@@ -1,0 +1,607 @@
+fileFormatVersion: 2
+guid: ebe9d547fe17f234a862bb36b23aaf7c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7783977329805070899
+    second: eviterno_room_spritesheet_0
+  - first:
+      213: 7912981142854116286
+    second: eviterno_room_spritesheet_1
+  - first:
+      213: -7946592708163311978
+    second: eviterno_room_spritesheet_2
+  - first:
+      213: 5415785974070634764
+    second: eviterno_room_spritesheet_3
+  - first:
+      213: -1309756744615643404
+    second: eviterno_room_spritesheet_4
+  - first:
+      213: 6278935897667587872
+    second: eviterno_room_spritesheet_5
+  - first:
+      213: -5655579663968780701
+    second: eviterno_room_spritesheet_6
+  - first:
+      213: 9017797218861027917
+    second: eviterno_room_spritesheet_7
+  - first:
+      213: -4047022461041752375
+    second: eviterno_room_spritesheet_8
+  - first:
+      213: -5345598856452735386
+    second: eviterno_room_spritesheet_9
+  - first:
+      213: 3920334000816774187
+    second: eviterno_room_spritesheet_10
+  - first:
+      213: 289709804304460
+    second: eviterno_room_spritesheet_11
+  - first:
+      213: -1596352428840082790
+    second: eviterno_room_spritesheet_12
+  - first:
+      213: -4196539378043582475
+    second: eviterno_room_spritesheet_13
+  - first:
+      213: -3113313884370931131
+    second: eviterno_room_spritesheet_14
+  - first:
+      213: 6554619766036782881
+    second: eviterno_room_spritesheet_15
+  - first:
+      213: -7904055526973554440
+    second: eviterno_room_spritesheet_16
+  - first:
+      213: -3668657002249146040
+    second: eviterno_room_spritesheet_17
+  - first:
+      213: 6447425866650025712
+    second: eviterno_room_bg_1
+  - first:
+      213: -3926265606259675130
+    second: eviterno_room_bg_2
+  - first:
+      213: -8643630229448367162
+    second: eviterno_room_entrance
+  - first:
+      213: 7225001880071227174
+    second: eviterno_room_fg_1
+  - first:
+      213: 1285640377868946738
+    second: eviterno_room_fg_2
+  - first:
+      213: 2246343142904722176
+    second: eviterno_room_filler
+  - first:
+      213: -2985018906683909537
+    second: eviterno_room_floor_0
+  - first:
+      213: -1334622459589995515
+    second: eviterno_room_floor_filler
+  - first:
+      213: 7334085913787901470
+    second: eviterno_room_martyr_1
+  - first:
+      213: 4778670522270008424
+    second: eviterno_room_martyr_2
+  - first:
+      213: 6513685780964566512
+    second: eviterno_room_martyr_3
+  - first:
+      213: 5099661289809176218
+    second: eviterno_room_martyr_4
+  - first:
+      213: 8050431502413182637
+    second: eviterno_room_martyr_5
+  - first:
+      213: 3026116731101626518
+    second: eviterno_room_martyr_6
+  - first:
+      213: -5177750512369027805
+    second: eviterno_room_throne
+  - first:
+      213: 5407538372370498548
+    second: eviterno_room_tombs
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: eviterno_room_bg_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 512
+        height: 424
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fef6517aabd97950800000000000000
+      internalID: 6447425866650025712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_bg_2
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 2
+        width: 416
+        height: 186
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600fe0dbb3a1389c0800000000000000
+      internalID: -3926265606259675130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_entrance
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 554
+        width: 108
+        height: 393
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3e6eb2a18ab0880800000000000000
+      internalID: -8643630229448367162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_fg_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 428
+        width: 140
+        height: 106
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627cc232eec544460800000000000000
+      internalID: 7225001880071227174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_fg_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 428
+        width: 118
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d07cfac1387d110800000000000000
+      internalID: 1285640377868946738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_filler
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 15
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0037874df2d9c2f10800000000000000
+      internalID: 2246343142904722176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_floor_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 949
+        width: 384
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ad743ae151396d0800000000000000
+      internalID: -2985018906683909537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_floor_filler
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 951
+        width: 14
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50451e2b1f77a7de0800000000000000
+      internalID: -1334622459589995515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_martyr_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 590
+        width: 234
+        height: 278
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16268be748e7c560800000000000000
+      internalID: 7334085913787901470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_martyr_2
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 656
+        width: 286
+        height: 212
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864c882858f315240800000000000000
+      internalID: 4778670522270008424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_martyr_3
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 800
+        width: 210
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5e7e0f4b2456a50800000000000000
+      internalID: 6513685780964566512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_martyr_4
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 605
+        width: 196
+        height: 194
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96e2e58ce2a5c640800000000000000
+      internalID: 5099661289809176218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_martyr_5
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 864
+        width: 130
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6b3f56cc0e8bf60800000000000000
+      internalID: 8050431502413182637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_martyr_6
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 623
+        width: 166
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690cd26422deef920800000000000000
+      internalID: 3026116731101626518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_throne
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 936
+        width: 88
+        height: 86
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325b5a6875fe428b0800000000000000
+      internalID: -5177750512369027805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_tombs
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 901
+        width: 104
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f30072df7f6b0b40800000000000000
+      internalID: 5407538372370498548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      eviterno_room_bg_1: 6447425866650025712
+      eviterno_room_bg_2: -3926265606259675130
+      eviterno_room_entrance: -8643630229448367162
+      eviterno_room_fg_1: 7225001880071227174
+      eviterno_room_fg_2: 1285640377868946738
+      eviterno_room_filler: 2246343142904722176
+      eviterno_room_floor_0: -2985018906683909537
+      eviterno_room_floor_filler: -1334622459589995515
+      eviterno_room_martyr_1: 7334085913787901470
+      eviterno_room_martyr_2: 4778670522270008424
+      eviterno_room_martyr_3: 6513685780964566512
+      eviterno_room_martyr_4: 5099661289809176218
+      eviterno_room_martyr_5: 8050431502413182637
+      eviterno_room_martyr_6: 3026116731101626518
+      eviterno_room_spritesheet_0: 7783977329805070899
+      eviterno_room_spritesheet_1: 7912981142854116286
+      eviterno_room_spritesheet_10: 3920334000816774187
+      eviterno_room_spritesheet_11: 289709804304460
+      eviterno_room_spritesheet_12: -1596352428840082790
+      eviterno_room_spritesheet_13: -4196539378043582475
+      eviterno_room_spritesheet_14: -3113313884370931131
+      eviterno_room_spritesheet_15: 6554619766036782881
+      eviterno_room_spritesheet_16: -7904055526973554440
+      eviterno_room_spritesheet_17: -3668657002249146040
+      eviterno_room_spritesheet_2: -7946592708163311978
+      eviterno_room_spritesheet_3: 5415785974070634764
+      eviterno_room_spritesheet_4: -1309756744615643404
+      eviterno_room_spritesheet_5: 6278935897667587872
+      eviterno_room_spritesheet_6: -5655579663968780701
+      eviterno_room_spritesheet_7: 9017797218861027917
+      eviterno_room_spritesheet_8: -4047022461041752375
+      eviterno_room_spritesheet_9: -5345598856452735386
+      eviterno_room_throne: -5177750512369027805
+      eviterno_room_tombs: 5407538372370498548
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

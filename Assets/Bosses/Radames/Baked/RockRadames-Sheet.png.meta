@@ -1,0 +1,625 @@
+fileFormatVersion: 2
+guid: 8f803e5fe4d45484fad7ef852a5969ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -338099835217745358
+    second: RockRadames-Sheet_0
+  - first:
+      213: -4717905831909890288
+    second: RockRadames-Sheet_1
+  - first:
+      213: 5405258327318311332
+    second: RockRadames-Sheet_2
+  - first:
+      213: 3369830592257969659
+    second: RockRadames-Sheet_3
+  - first:
+      213: -8348035975496319296
+    second: RockRadames-Sheet_4
+  - first:
+      213: 1291992478155257735
+    second: RockRadames-Sheet_5
+  - first:
+      213: 2472196716391322526
+    second: RockRadames-Sheet_6
+  - first:
+      213: -5319283668378799926
+    second: RockRadames-Sheet_7
+  - first:
+      213: 5047186418503669146
+    second: RockRadames-Sheet_8
+  - first:
+      213: 5741610575920247815
+    second: RockRadames-Sheet_9
+  - first:
+      213: 14035461215086259
+    second: RockRadames-Sheet_10
+  - first:
+      213: -4909673346100326967
+    second: RockRadames-Sheet_11
+  - first:
+      213: -3918719315345100096
+    second: RockRadames-Sheet_12
+  - first:
+      213: -3445867478470003301
+    second: RockRadames-Sheet_13
+  - first:
+      213: 5415599127289600470
+    second: RockRadames-Sheet_14
+  - first:
+      213: 3947363657261717514
+    second: RockRadames-Sheet_15
+  - first:
+      213: -8798969043307545677
+    second: RockRadames-Sheet_16
+  - first:
+      213: 6263885175010620864
+    second: RockRadames-Sheet_17
+  - first:
+      213: -71918385732348817
+    second: RockRadames-Sheet_18
+  - first:
+      213: 8716368339970292336
+    second: RockRadames-Sheet_19
+  - first:
+      213: 2123809095882019555
+    second: RockRadames-Sheet_20
+  - first:
+      213: 7108120705338283502
+    second: RockRadames-Sheet_21
+  - first:
+      213: 4868786229267287441
+    second: RockRadames-Sheet_22
+  - first:
+      213: -7393780371456966663
+    second: RockRadames-Sheet_23
+  - first:
+      213: 6612171908607105107
+    second: RockRadames-Sheet_24
+  - first:
+      213: -1951714929074308761
+    second: RockRadames-Sheet_25
+  - first:
+      213: -8597369702591812241
+    second: RockRadames-Sheet_26
+  - first:
+      213: -1597283333719383199
+    second: RockRadames-Sheet_27
+  - first:
+      213: 118271169078706915
+    second: RockRadames-Sheet_28
+  - first:
+      213: -4341960914194557389
+    second: RockRadames-Sheet_29
+  - first:
+      213: 3709143160207080825
+    second: RockRadames-Sheet_30
+  - first:
+      213: -6997152061006214165
+    second: RockRadames-Sheet_31
+  - first:
+      213: 6236684224528318163
+    second: RockRadames-Sheet_32
+  - first:
+      213: 1360761696637683044
+    second: RockRadames-Sheet_33
+  - first:
+      213: -482933881541779069
+    second: RockRadames-Sheet_34
+  - first:
+      213: 1894756281873547706
+    second: RockRadames-Sheet_35
+  - first:
+      213: 2199428748637565794
+    second: RockRadames-Sheet_36
+  - first:
+      213: 2403759140232525954
+    second: RockRadames-Sheet_37
+  - first:
+      213: 2514980538154482095
+    second: RockRadames-Sheet_38
+  - first:
+      213: -7513973684486437493
+    second: RockRadames-Sheet_39
+  - first:
+      213: 8003343211341397162
+    second: RockRadames-Sheet_40
+  - first:
+      213: 7981151800172296258
+    second: RockRadames-Sheet_41
+  - first:
+      213: -2163806258773982424
+    second: RockRadames-Sheet_42
+  - first:
+      213: -6561144552926738795
+    second: RockRadames-Sheet_43
+  - first:
+      213: -7433834365137667873
+    second: RockRadames-Sheet_44
+  - first:
+      213: 7975099708471252129
+    second: RockRadames-Sheet_45
+  - first:
+      213: 7728429177479948350
+    second: RockRadames-Sheet_46
+  - first:
+      213: 2504543314172883557
+    second: RockRadames-Sheet_47
+  - first:
+      213: 5686025460262600835
+    second: RockRadames-Sheet_48
+  - first:
+      213: 6774370128561896788
+    second: RockRadames-Sheet_49
+  - first:
+      213: -516710670497232819
+    second: RockRadames-Sheet_50
+  - first:
+      213: 6792962155056288924
+    second: RockRadames-Sheet_51
+  - first:
+      213: 6796784957532349652
+    second: RockRadames-Sheet_52
+  - first:
+      213: -8859020605415485533
+    second: RockRadames-Sheet_53
+  - first:
+      213: 3686533139091680753
+    second: RockRadames-Sheet_54
+  - first:
+      213: -8146832965042774810
+    second: RockRadames-Sheet_55
+  - first:
+      213: 8412372759310136490
+    second: RockRadames-Sheet_56
+  - first:
+      213: 2358358243812971110
+    second: RockRadames-Sheet_57
+  - first:
+      213: 1591294867868653034
+    second: RockRadames-Sheet_58
+  - first:
+      213: -4161361310216019744
+    second: RockRadames-Sheet_59
+  - first:
+      213: -4762958278541305063
+    second: RockRadames-Sheet_60
+  - first:
+      213: -2376470613028182215
+    second: RockRadames-Sheet_61
+  - first:
+      213: 4788312143761048597
+    second: RockRadames-Sheet_62
+  - first:
+      213: -6738333034746347739
+    second: RockRadames-Sheet_63
+  - first:
+      213: 3575885996837468381
+    second: RockRadames-Sheet_64
+  - first:
+      213: -4714432783409806383
+    second: RockRadames-Sheet_65
+  - first:
+      213: -4395538664394190600
+    second: RockRadames-Sheet_66
+  - first:
+      213: 4742761661080588554
+    second: RockRadames-Sheet_67
+  - first:
+      213: -5129496402522604137
+    second: RockRadames-Sheet_000
+  - first:
+      213: -6733066140253592875
+    second: RockRadames-Sheet_001
+  - first:
+      213: -4027307003522568323
+    second: RockRadames-Sheet_002
+  - first:
+      213: -2734115107125459230
+    second: RockRadames-Sheet_003
+  - first:
+      213: -5959239128344297458
+    second: RockRadames-Sheet_004
+  - first:
+      213: -7464921263659683581
+    second: RockRadames-Sheet_005
+  - first:
+      213: -2771278194112057107
+    second: RockRadames-Sheet_006
+  - first:
+      213: 1719231741941050407
+    second: RockRadames-Sheet_007
+  - first:
+      213: 3880049967523475071
+    second: RockRadames-Sheet_008
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RockRadames-Sheet_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 225
+        width: 70
+        height: 77
+      alignment: 9
+      pivot: {x: 0.4857143, y: 0.4935065}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dfefaf23e50d8b0800000000000000
+      internalID: -5129496402522604137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockRadames-Sheet_001
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 155
+        width: 89
+        height: 60
+      alignment: 9
+      pivot: {x: 0.4494382, y: 0.68333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d269fcc4085f82a0800000000000000
+      internalID: -6733066140253592875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockRadames-Sheet_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 155
+        width: 107
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5046729, y: 0.62857145}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f289d2e912c18c0800000000000000
+      internalID: -4027307003522568323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockRadames-Sheet_003
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 77
+        width: 114
+        height: 75
+      alignment: 9
+      pivot: {x: 0.50877196, y: 0.58666664}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e602c8cbc87e0ad0800000000000000
+      internalID: -2734115107125459230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockRadames-Sheet_004
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 0
+        width: 117
+        height: 76
+      alignment: 9
+      pivot: {x: 0.51282054, y: 0.57894737}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e000e6f06978c4da0800000000000000
+      internalID: -5959239128344297458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockRadames-Sheet_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 77
+        width: 117
+        height: 78
+      alignment: 9
+      pivot: {x: 0.51282054, y: 0.5641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301fd4b59a5476890800000000000000
+      internalID: -7464921263659683581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockRadames-Sheet_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 119
+        height: 77
+      alignment: 9
+      pivot: {x: 0.52100843, y: 0.5584416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de03a225a217a89d0800000000000000
+      internalID: -2771278194112057107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockRadames-Sheet_007
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 225
+        width: 64
+        height: 20
+      alignment: 9
+      pivot: {x: 0.484375, y: 2.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ce8f01920fbd710800000000000000
+      internalID: 1719231741941050407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockRadames-Sheet_008
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 245
+        width: 62
+        height: 13
+      alignment: 9
+      pivot: {x: 0.46774194, y: 2.7692308}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ea00953e4b8d530800000000000000
+      internalID: 3880049967523475071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RockRadames-Sheet_0: -338099835217745358
+      RockRadames-Sheet_000: -5129496402522604137
+      RockRadames-Sheet_001: -6733066140253592875
+      RockRadames-Sheet_002: -4027307003522568323
+      RockRadames-Sheet_003: -2734115107125459230
+      RockRadames-Sheet_004: -5959239128344297458
+      RockRadames-Sheet_005: -7464921263659683581
+      RockRadames-Sheet_006: -2771278194112057107
+      RockRadames-Sheet_007: 1719231741941050407
+      RockRadames-Sheet_008: 3880049967523475071
+      RockRadames-Sheet_1: -4717905831909890288
+      RockRadames-Sheet_10: 14035461215086259
+      RockRadames-Sheet_11: -4909673346100326967
+      RockRadames-Sheet_12: -3918719315345100096
+      RockRadames-Sheet_13: -3445867478470003301
+      RockRadames-Sheet_14: 5415599127289600470
+      RockRadames-Sheet_15: 3947363657261717514
+      RockRadames-Sheet_16: -8798969043307545677
+      RockRadames-Sheet_17: 6263885175010620864
+      RockRadames-Sheet_18: -71918385732348817
+      RockRadames-Sheet_19: 8716368339970292336
+      RockRadames-Sheet_2: 5405258327318311332
+      RockRadames-Sheet_20: 2123809095882019555
+      RockRadames-Sheet_21: 7108120705338283502
+      RockRadames-Sheet_22: 4868786229267287441
+      RockRadames-Sheet_23: -7393780371456966663
+      RockRadames-Sheet_24: 6612171908607105107
+      RockRadames-Sheet_25: -1951714929074308761
+      RockRadames-Sheet_26: -8597369702591812241
+      RockRadames-Sheet_27: -1597283333719383199
+      RockRadames-Sheet_28: 118271169078706915
+      RockRadames-Sheet_29: -4341960914194557389
+      RockRadames-Sheet_3: 3369830592257969659
+      RockRadames-Sheet_30: 3709143160207080825
+      RockRadames-Sheet_31: -6997152061006214165
+      RockRadames-Sheet_32: 6236684224528318163
+      RockRadames-Sheet_33: 1360761696637683044
+      RockRadames-Sheet_34: -482933881541779069
+      RockRadames-Sheet_35: 1894756281873547706
+      RockRadames-Sheet_36: 2199428748637565794
+      RockRadames-Sheet_37: 2403759140232525954
+      RockRadames-Sheet_38: 2514980538154482095
+      RockRadames-Sheet_39: -7513973684486437493
+      RockRadames-Sheet_4: -8348035975496319296
+      RockRadames-Sheet_40: 8003343211341397162
+      RockRadames-Sheet_41: 7981151800172296258
+      RockRadames-Sheet_42: -2163806258773982424
+      RockRadames-Sheet_43: -6561144552926738795
+      RockRadames-Sheet_44: -7433834365137667873
+      RockRadames-Sheet_45: 7975099708471252129
+      RockRadames-Sheet_46: 7728429177479948350
+      RockRadames-Sheet_47: 2504543314172883557
+      RockRadames-Sheet_48: 5686025460262600835
+      RockRadames-Sheet_49: 6774370128561896788
+      RockRadames-Sheet_5: 1291992478155257735
+      RockRadames-Sheet_50: -516710670497232819
+      RockRadames-Sheet_51: 6792962155056288924
+      RockRadames-Sheet_52: 6796784957532349652
+      RockRadames-Sheet_53: -8859020605415485533
+      RockRadames-Sheet_54: 3686533139091680753
+      RockRadames-Sheet_55: -8146832965042774810
+      RockRadames-Sheet_56: 8412372759310136490
+      RockRadames-Sheet_57: 2358358243812971110
+      RockRadames-Sheet_58: 1591294867868653034
+      RockRadames-Sheet_59: -4161361310216019744
+      RockRadames-Sheet_6: 2472196716391322526
+      RockRadames-Sheet_60: -4762958278541305063
+      RockRadames-Sheet_61: -2376470613028182215
+      RockRadames-Sheet_62: 4788312143761048597
+      RockRadames-Sheet_63: -6738333034746347739
+      RockRadames-Sheet_64: 3575885996837468381
+      RockRadames-Sheet_65: -4714432783409806383
+      RockRadames-Sheet_66: -4395538664394190600
+      RockRadames-Sheet_67: 4742761661080588554
+      RockRadames-Sheet_7: -5319283668378799926
+      RockRadames-Sheet_8: 5047186418503669146
+      RockRadames-Sheet_9: 5741610575920247815
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

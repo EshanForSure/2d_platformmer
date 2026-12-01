@@ -77,6 +77,27 @@ TextureImporter:
   - first:
       213: 2591897984439406674
     second: overhead_attack_013
+  - first:
+      213: 5900864322353965531
+    second: overhead_attack_014
+  - first:
+      213: -3702756299272156321
+    second: overhead_attack_015
+  - first:
+      213: 2567708811170241190
+    second: overhead_attack_016
+  - first:
+      213: 1295453362871361958
+    second: overhead_attack_017
+  - first:
+      213: -822395471697312704
+    second: overhead_attack_018
+  - first:
+      213: -8995982482760524372
+    second: overhead_attack_019
+  - first:
+      213: 4405157926188311535
+    second: overhead_attack_020
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -177,12 +198,12 @@ TextureImporter:
       name: overhead_attack_000
       rect:
         serializedVersion: 2
-        x: 215
-        y: 75
-        width: 37
-        height: 73
+        x: 244
+        y: 143
+        width: 40
+        height: 67
       alignment: 9
-      pivot: {x: 0.6216216, y: -0.0005479447}
+      pivot: {x: 0.325, y: -0.0005970144}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -199,12 +220,12 @@ TextureImporter:
       name: overhead_attack_001
       rect:
         serializedVersion: 2
-        x: 194
+        x: 244
         y: 0
-        width: 39
-        height: 71
+        width: 42
+        height: 68
       alignment: 9
-      pivot: {x: 0.6666667, y: -0.0005633797}
+      pivot: {x: 0.30952382, y: -0.00058823475}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -221,12 +242,12 @@ TextureImporter:
       name: overhead_attack_002
       rect:
         serializedVersion: 2
-        x: 176
-        y: 75
-        width: 39
-        height: 70
+        x: 286
+        y: 140
+        width: 32
+        height: 76
       alignment: 9
-      pivot: {x: 0.6923077, y: -0.00057142804}
+      pivot: {x: 0.0625, y: -0.0005263153}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -243,12 +264,12 @@ TextureImporter:
       name: overhead_attack_003
       rect:
         serializedVersion: 2
-        x: 150
-        y: 0
-        width: 44
-        height: 64
+        x: 107
+        y: 144
+        width: 42
+        height: 75
       alignment: 9
-      pivot: {x: 0.65909094, y: -0.0006249994}
+      pivot: {x: 0.023809524, y: -0.040533334}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -265,12 +286,12 @@ TextureImporter:
       name: overhead_attack_004
       rect:
         serializedVersion: 2
-        x: 102
-        y: 0
-        width: 48
-        height: 61
+        x: 155
+        y: 64
+        width: 40
+        height: 77
       alignment: 9
-      pivot: {x: 0.6458333, y: -0.00065573707}
+      pivot: {x: -0.15, y: -0.052467532}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -287,12 +308,12 @@ TextureImporter:
       name: overhead_attack_005
       rect:
         serializedVersion: 2
-        x: 0
-        y: 148
-        width: 50
-        height: 72
+        x: 155
+        y: 141
+        width: 40
+        height: 77
       alignment: 9
-      pivot: {x: 0.66, y: -0.00055555505}
+      pivot: {x: -0.15, y: -0.052467532}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -309,12 +330,12 @@ TextureImporter:
       name: overhead_attack_006
       rect:
         serializedVersion: 2
-        x: 54
+        x: 286
         y: 0
-        width: 48
-        height: 75
+        width: 43
+        height: 64
       alignment: 9
-      pivot: {x: 0.7083333, y: -0.0005333328}
+      pivot: {x: -0.23255815, y: -0.1725}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -331,12 +352,12 @@ TextureImporter:
       name: overhead_attack_007
       rect:
         serializedVersion: 2
-        x: 96
-        y: 75
-        width: 43
-        height: 77
+        x: 155
+        y: 0
+        width: 49
+        height: 64
       alignment: 9
-      pivot: {x: 0.6976744, y: -0.00051948003}
+      pivot: {x: -0.08163265, y: -0.1725}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -353,12 +374,12 @@ TextureImporter:
       name: overhead_attack_008
       rect:
         serializedVersion: 2
-        x: 96
-        y: 152
-        width: 39
-        height: 83
+        x: 0
+        y: 0
+        width: 60
+        height: 69
       alignment: 9
-      pivot: {x: 0.5897436, y: -0.00048192724}
+      pivot: {x: 0.033333335, y: -0.0005797096}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -375,12 +396,12 @@ TextureImporter:
       name: overhead_attack_009
       rect:
         serializedVersion: 2
-        x: 54
-        y: 156
-        width: 40
-        height: 82
+        x: 0
+        y: 69
+        width: 60
+        height: 69
       alignment: 9
-      pivot: {x: 0.375, y: -0.0004878044}
+      pivot: {x: 0.033333335, y: -0.0005797096}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -397,12 +418,12 @@ TextureImporter:
       name: overhead_attack_010
       rect:
         serializedVersion: 2
-        x: 54
-        y: 75
-        width: 42
-        height: 81
+        x: 107
+        y: 0
+        width: 48
+        height: 71
       alignment: 9
-      pivot: {x: 0.35714287, y: -0.0004938267}
+      pivot: {x: 0.020833334, y: -0.0005633797}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -419,12 +440,12 @@ TextureImporter:
       name: overhead_attack_011
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 54
-        height: 74
+        x: 107
+        y: 71
+        width: 44
+        height: 73
       alignment: 9
-      pivot: {x: 0.5, y: -0.00054054003}
+      pivot: {x: 0.022727273, y: -0.0005479447}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -442,11 +463,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 74
+        y: 138
         width: 49
-        height: 74
+        height: 73
       alignment: 9
-      pivot: {x: 0.59183675, y: -0.00054054003}
+      pivot: {x: 0.2857143, y: -0.0005479447}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -463,8 +484,162 @@ TextureImporter:
       name: overhead_attack_013
       rect:
         serializedVersion: 2
-        x: 139
+        x: 60
         y: 75
+        width: 45
+        height: 76
+      alignment: 9
+      pivot: {x: 0.31111112, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250df800c7548f320800000000000000
+      internalID: 2591897984439406674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overhead_attack_014
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 151
+        width: 42
+        height: 77
+      alignment: 9
+      pivot: {x: 0.30952382, y: -0.00051948003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd92fa946d414e150800000000000000
+      internalID: 5900864322353965531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overhead_attack_015
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 68
+        width: 37
+        height: 75
+      alignment: 9
+      pivot: {x: 0.1891892, y: -0.0005333328}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b0b0c83ca2d9cc0800000000000000
+      internalID: -3702756299272156321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overhead_attack_016
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 0
+        width: 40
+        height: 76
+      alignment: 9
+      pivot: {x: 0.375, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa51783f8552a320800000000000000
+      internalID: 2567708811170241190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overhead_attack_017
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 47
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5531915, y: -0.0005333328}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1680d48ff5af110800000000000000
+      internalID: 1295453362871361958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overhead_attack_018
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 64
+        width: 34
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5294118, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044879cfca34694f0800000000000000
+      internalID: -822395471697312704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overhead_attack_019
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 76
+        width: 40
+        height: 76
+      alignment: 9
+      pivot: {x: 0.55, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad1c6d3899d72380800000000000000
+      internalID: -8995982482760524372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overhead_attack_020
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 152
         width: 37
         height: 76
       alignment: 9
@@ -475,8 +650,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 250df800c7548f320800000000000000
-      internalID: 2591897984439406674
+      spriteID: fe363f95bc3422d30800000000000000
+      internalID: 4405157926188311535
       vertices: []
       indices: 
       edges: []
@@ -510,6 +685,13 @@ TextureImporter:
       overhead_attack_011: -3673548273375631213
       overhead_attack_012: -5979672892743216165
       overhead_attack_013: 2591897984439406674
+      overhead_attack_014: 5900864322353965531
+      overhead_attack_015: -3702756299272156321
+      overhead_attack_016: 2567708811170241190
+      overhead_attack_017: 1295453362871361958
+      overhead_attack_018: -822395471697312704
+      overhead_attack_019: -8995982482760524372
+      overhead_attack_020: 4405157926188311535
       overhead_attack_1: -7950955304814439548
       overhead_attack_10: 8179604935091235256
       overhead_attack_2: -7471952221166100987

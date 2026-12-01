@@ -1,0 +1,475 @@
+fileFormatVersion: 2
+guid: fe6b9190cb43a914187d1ee1197df896
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5889779630400696617
+    second: BS10_EviternoSword_sprintVFX_0
+  - first:
+      213: -1183617052134551938
+    second: BS10_EviternoSword_sprintVFX_1
+  - first:
+      213: 8904741564554963423
+    second: BS10_EviternoSword_sprintVFX_2
+  - first:
+      213: 4782932009318324021
+    second: BS10_EviternoSword_sprintVFX_3
+  - first:
+      213: -3590260138221309093
+    second: BS10_EviternoSword_sprintVFX_4
+  - first:
+      213: -136809876921709659
+    second: BS10_EviternoSword_sprintVFX_5
+  - first:
+      213: 6298382737083619895
+    second: BS10_EviternoSword_sprintVFX_6
+  - first:
+      213: -541107355922677351
+    second: BS10_EviternoSword_sprintVFX_7
+  - first:
+      213: -6294533715386454490
+    second: BS10_EviternoSword_sprintVFX_8
+  - first:
+      213: 4467848101553775000
+    second: BS10_EviternoSword_sprintVFX_9
+  - first:
+      213: -2075495129598442950
+    second: BS10_EviternoSword_sprintVFX_10
+  - first:
+      213: -2251771004665668584
+    second: BS10_EviternoSword_sprintVFX_11
+  - first:
+      213: -3745011676930224774
+    second: BS10_EviternoSword_sprintVFX_12
+  - first:
+      213: -7469434494691408322
+    second: BS10_EviternoSword_sprintVFX_13
+  - first:
+      213: 6907717826065582817
+    second: BS10_EviternoSword_sprintVFX_14
+  - first:
+      213: 6748062301656945780
+    second: BS10_EviternoSword_sprintVFX_15
+  - first:
+      213: 4282095573394585250
+    second: BS10_EviternoSword_sprintVFX_16
+  - first:
+      213: 3505790017411591210
+    second: BS10_EviternoSword_sprintVFX_17
+  - first:
+      213: -6922885936464863372
+    second: BS10_EviternoSword_sprintVFX_18
+  - first:
+      213: -3677724028844516039
+    second: BS10_EviternoSword_sprintVFX_19
+  - first:
+      213: -3509969317955171025
+    second: BS10_EviternoSword_sprintVFX_20
+  - first:
+      213: 1200142505415995243
+    second: BS10_EviternoSword_sprintVFX_21
+  - first:
+      213: 4236111572527503052
+    second: BS10_EviternoSword_sprintVFX_22
+  - first:
+      213: -2451302559631799724
+    second: BS10_EviternoSword_sprintVFX_23
+  - first:
+      213: -6404878498454973878
+    second: BS10_EviternoSword_sprintVFX_000
+  - first:
+      213: 5102106569470249870
+    second: BS10_EviternoSword_sprintVFX_001
+  - first:
+      213: 7352228050516935813
+    second: BS10_EviternoSword_sprintVFX_002
+  - first:
+      213: -763317642263370338
+    second: BS10_EviternoSword_sprintVFX_003
+  - first:
+      213: -6557413994303763380
+    second: BS10_EviternoSword_sprintVFX_004
+  - first:
+      213: 48468470764292270
+    second: BS10_EviternoSword_sprintVFX_005
+  - first:
+      213: 6493369124941357027
+    second: BS10_EviternoSword_sprintVFX_006
+  - first:
+      213: 5605935614634267132
+    second: BS10_EviternoSword_sprintVFX_007
+  - first:
+      213: -493828446885022854
+    second: BS10_EviternoSword_sprintVFX_008
+  - first:
+      213: 3421670333184111122
+    second: BS10_EviternoSword_sprintVFX_009
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS10_EviternoSword_sprintVFX_000
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 90
+        width: 6
+        height: 6
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42dd0ea0fc4d17a0800000000000000
+      internalID: -6404878498454973878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_sprintVFX_001
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 35
+        width: 21
+        height: 17
+      alignment: 9
+      pivot: {x: 0.8095238, y: 0.29411754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b067f84e25ec640800000000000000
+      internalID: 5102106569470249870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_sprintVFX_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 56
+        height: 38
+      alignment: 9
+      pivot: {x: 0.91071427, y: 0.18421048}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58489ba457c580660800000000000000
+      internalID: 7352228050516935813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_sprintVFX_003
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 0
+        width: 62
+        height: 44
+      alignment: 9
+      pivot: {x: 0.9354839, y: 0.1363636}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e956a1a06a62865f0800000000000000
+      internalID: -763317642263370338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_sprintVFX_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 67
+        height: 45
+      alignment: 9
+      pivot: {x: 0.9701493, y: 0.08888885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c495007b26ff4a0800000000000000
+      internalID: -6557413994303763380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_sprintVFX_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 45
+        width: 66
+        height: 45
+      alignment: 9
+      pivot: {x: 1.0151515, y: 0.1333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea846be31d13ca000800000000000000
+      internalID: 48468470764292270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_sprintVFX_006
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 44
+        width: 61
+        height: 39
+      alignment: 9
+      pivot: {x: 1.0819672, y: 0.10256405}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef5e97d0d41d1a50800000000000000
+      internalID: 6493369124941357027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_sprintVFX_007
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 83
+        width: 61
+        height: 39
+      alignment: 9
+      pivot: {x: 1.0983607, y: 0.10256405}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf19cff6db84ccd40800000000000000
+      internalID: 5605935614634267132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_sprintVFX_008
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 0
+        width: 54
+        height: 35
+      alignment: 9
+      pivot: {x: 1.2407408, y: 0.11428566}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a737f6bd4a19529f0800000000000000
+      internalID: -493828446885022854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_sprintVFX_009
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 54
+        height: 35
+      alignment: 9
+      pivot: {x: 1.2407408, y: 0.11428566}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2127eeb0a073c7f20800000000000000
+      internalID: 3421670333184111122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS10_EviternoSword_sprintVFX_0: -5889779630400696617
+      BS10_EviternoSword_sprintVFX_000: -6404878498454973878
+      BS10_EviternoSword_sprintVFX_001: 5102106569470249870
+      BS10_EviternoSword_sprintVFX_002: 7352228050516935813
+      BS10_EviternoSword_sprintVFX_003: -763317642263370338
+      BS10_EviternoSword_sprintVFX_004: -6557413994303763380
+      BS10_EviternoSword_sprintVFX_005: 48468470764292270
+      BS10_EviternoSword_sprintVFX_006: 6493369124941357027
+      BS10_EviternoSword_sprintVFX_007: 5605935614634267132
+      BS10_EviternoSword_sprintVFX_008: -493828446885022854
+      BS10_EviternoSword_sprintVFX_009: 3421670333184111122
+      BS10_EviternoSword_sprintVFX_1: -1183617052134551938
+      BS10_EviternoSword_sprintVFX_10: -2075495129598442950
+      BS10_EviternoSword_sprintVFX_11: -2251771004665668584
+      BS10_EviternoSword_sprintVFX_12: -3745011676930224774
+      BS10_EviternoSword_sprintVFX_13: -7469434494691408322
+      BS10_EviternoSword_sprintVFX_14: 6907717826065582817
+      BS10_EviternoSword_sprintVFX_15: 6748062301656945780
+      BS10_EviternoSword_sprintVFX_16: 4282095573394585250
+      BS10_EviternoSword_sprintVFX_17: 3505790017411591210
+      BS10_EviternoSword_sprintVFX_18: -6922885936464863372
+      BS10_EviternoSword_sprintVFX_19: -3677724028844516039
+      BS10_EviternoSword_sprintVFX_2: 8904741564554963423
+      BS10_EviternoSword_sprintVFX_20: -3509969317955171025
+      BS10_EviternoSword_sprintVFX_21: 1200142505415995243
+      BS10_EviternoSword_sprintVFX_22: 4236111572527503052
+      BS10_EviternoSword_sprintVFX_23: -2451302559631799724
+      BS10_EviternoSword_sprintVFX_3: 4782932009318324021
+      BS10_EviternoSword_sprintVFX_4: -3590260138221309093
+      BS10_EviternoSword_sprintVFX_5: -136809876921709659
+      BS10_EviternoSword_sprintVFX_6: 6298382737083619895
+      BS10_EviternoSword_sprintVFX_7: -541107355922677351
+      BS10_EviternoSword_sprintVFX_8: -6294533715386454490
+      BS10_EviternoSword_sprintVFX_9: 4467848101553775000
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

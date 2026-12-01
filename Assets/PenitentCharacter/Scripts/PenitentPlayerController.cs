@@ -6,7 +6,6 @@ namespace PenitentCharacter
     public class PenitentPlayerController : MonoBehaviour
     {
         private PenitentStateMachine stateMachine;
-        private PenitentTelemetry telemetry;
 
         [Header("Controls")]
         public KeyCode leftKey = KeyCode.A;
@@ -15,28 +14,12 @@ namespace PenitentCharacter
         public KeyCode dodgeKey = KeyCode.LeftShift;
         public KeyCode attackKey = KeyCode.J;
         public KeyCode parryKey = KeyCode.K;
-        public KeyCode switchWeaponKey = KeyCode.Q;
-
-        [Header("Auto-setup")]
-        [Tooltip("Adds PenitentAudio (action sound effects) automatically if missing.")]
-        public bool autoAddAudio = true;
-        [Tooltip("Adds PenitentTelemetry (last-30s behaviour recorder + live file) automatically if missing.")]
-        public bool autoAddTelemetry = true;
+        public KeyCode igniteKey = KeyCode.Q;
+        public KeyCode switchWeaponKey = KeyCode.X;
 
         private void Awake()
         {
             stateMachine = GetComponent<PenitentStateMachine>();
-
-            if (autoAddAudio && GetComponent<PenitentAudio>() == null)
-            {
-                gameObject.AddComponent<PenitentAudio>();
-            }
-
-            telemetry = GetComponent<PenitentTelemetry>();
-            if (telemetry == null && autoAddTelemetry)
-            {
-                telemetry = gameObject.AddComponent<PenitentTelemetry>();
-            }
         }
 
         private void Update()
@@ -51,11 +34,13 @@ namespace PenitentCharacter
             bool attackPressed = Input.GetKeyDown(attackKey) || Input.GetMouseButtonDown(0);
             bool parryPressed = Input.GetKeyDown(parryKey) || Input.GetMouseButtonDown(1);
 
-            if (telemetry != null)
+            // "Q" key to ignite weapon with fire & toggle continuous burn
+            if (Input.GetKeyDown(igniteKey))
             {
-                telemetry.RecordInput(moveInput, jumpPressed, dodgePressed, attackPressed, parryPressed);
+                stateMachine.TriggerIgnition();
             }
 
+            // "X" key to switch weapon (Mea Culpa <-> Veredicto)
             if (Input.GetKeyDown(switchWeaponKey))
             {
                 stateMachine.SwitchWeapon();

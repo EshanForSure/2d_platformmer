@@ -35,7 +35,7 @@ public class BossController : MonoBehaviour
     [SerializeField] private LayerMask groundLayer = ~0;
 
     [Header("Attack Settings")]
-    [SerializeField] private int attackDamage = 1;
+    [SerializeField] private int attackDamage = 100;
     [SerializeField] private float attackReach = 2.4f;
     [SerializeField] private float attackHeight = 0.9f;
     [SerializeField] private float attackCooldown = 1.3f;

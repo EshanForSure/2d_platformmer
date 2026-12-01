@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: bf6c9da9ef2c7c340956d6f177290338
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8822237551675212929
+    second: BS10_EviternoSword_ATK03_attackVFX01_0
+  - first:
+      213: -2064533343185720293
+    second: BS10_EviternoSword_ATK03_attackVFX01_1
+  - first:
+      213: 5078116658531991751
+    second: BS10_EviternoSword_ATK03_attackVFX01_2
+  - first:
+      213: -8768855277023183736
+    second: BS10_EviternoSword_ATK03_attackVFX01_3
+  - first:
+      213: 1220936670708826486
+    second: BS10_EviternoSword_ATK03_attackVFX01_4
+  - first:
+      213: 4352866041263947252
+    second: BS10_EviternoSword_ATK03_attackVFX01_5
+  - first:
+      213: 4044039883727514999
+    second: BS10_EviternoSword_ATK03_attackVFX01_6
+  - first:
+      213: -3266634968874464016
+    second: BS10_EviternoSword_ATK03_attackVFX01_7
+  - first:
+      213: 4778105552180897761
+    second: BS10_EviternoSword_ATK03_attackVFX01_8
+  - first:
+      213: -5740435921214471845
+    second: BS10_EviternoSword_ATK03_attackVFX01_9
+  - first:
+      213: -6983028788211513745
+    second: BS10_EviternoSword_ATK03_attackVFX01_10
+  - first:
+      213: -39652025492208506
+    second: BS10_EviternoSword_ATK03_attackVFX01_11
+  - first:
+      213: -7642403942103398596
+    second: BS10_EviternoSword_ATK03_attackVFX01_12
+  - first:
+      213: -3568585567258348031
+    second: BS10_EviternoSword_ATK03_attackVFX01_13
+  - first:
+      213: 1858422240931628068
+    second: BS10_EviternoSword_ATK03_attackVFX01_14
+  - first:
+      213: -2153963504561189088
+    second: BS10_EviternoSword_ATK03_attackVFX01_15
+  - first:
+      213: 4844842115988376407
+    second: BS10_EviternoSword_ATK03_attackVFX01_16
+  - first:
+      213: -909518872482404372
+    second: BS10_EviternoSword_ATK03_attackVFX01_17
+  - first:
+      213: -3328959278822217842
+    second: BS10_EviternoSword_ATK03_attackVFX01_18
+  - first:
+      213: -8946870125962714577
+    second: BS10_EviternoSword_ATK03_attackVFX01_19
+  - first:
+      213: 5782885006095810864
+    second: BS10_EviternoSword_ATK03_attackVFX01_20
+  - first:
+      213: -7186787337538256746
+    second: BS10_EviternoSword_ATK03_attackVFX01_21
+  - first:
+      213: -2339524224209480254
+    second: BS10_EviternoSword_ATK03_attackVFX01_22
+  - first:
+      213: -7775532920814200090
+    second: BS10_EviternoSword_ATK03_attackVFX01_23
+  - first:
+      213: -7064547572017510225
+    second: BS10_EviternoSword_ATK03_attackVFX01_24
+  - first:
+      213: 7079451581490096011
+    second: BS10_EviternoSword_ATK03_attackVFX01_25
+  - first:
+      213: 5614519387453232483
+    second: BS10_EviternoSword_ATK03_attackVFX01_26
+  - first:
+      213: 3345833383562941113
+    second: BS10_EviternoSword_ATK03_attackVFX01_27
+  - first:
+      213: 8974729367067202652
+    second: BS10_EviternoSword_ATK03_attackVFX01_28
+  - first:
+      213: 2354325649012229313
+    second: BS10_EviternoSword_ATK03_attackVFX01_29
+  - first:
+      213: -5958696734729776110
+    second: BS10_EviternoSword_ATK03_attackVFX01_30
+  - first:
+      213: -8354767619267141126
+    second: BS10_EviternoSword_ATK03_attackVFX01_31
+  - first:
+      213: -8330339552742447738
+    second: BS10_EviternoSword_ATK03_attackVFX01_000
+  - first:
+      213: 9158319978263539910
+    second: BS10_EviternoSword_ATK03_attackVFX01_001
+  - first:
+      213: -2243958396167005301
+    second: BS10_EviternoSword_ATK03_attackVFX01_002
+  - first:
+      213: -3710613288977576865
+    second: BS10_EviternoSword_ATK03_attackVFX01_003
+  - first:
+      213: 8025550720882724036
+    second: BS10_EviternoSword_ATK03_attackVFX01_004
+  - first:
+      213: -2485588942234269870
+    second: BS10_EviternoSword_ATK03_attackVFX01_005
+  - first:
+      213: -4594618687689483194
+    second: BS10_EviternoSword_ATK03_attackVFX01_006
+  - first:
+      213: 5820703536652236826
+    second: BS10_EviternoSword_ATK03_attackVFX01_007
+  - first:
+      213: -1939136396111127797
+    second: BS10_EviternoSword_ATK03_attackVFX01_008
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK03_attackVFX01_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 279
+        width: 480
+        height: 250
+      alignment: 9
+      pivot: {x: 0.50208336, y: 0.548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68566641050b46c80800000000000000
+      internalID: -8330339552742447738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK03_attackVFX01_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 755
+        width: 480
+        height: 196
+      alignment: 9
+      pivot: {x: 0.50208336, y: 0.32142857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0f2c35f73e81f70800000000000000
+      internalID: 9158319978263539910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK03_attackVFX01_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 529
+        width: 471
+        height: 226
+      alignment: 9
+      pivot: {x: 0.492569, y: 0.46902654}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bd5b94abbdbd0e0800000000000000
+      internalID: -2243958396167005301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK03_attackVFX01_003
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 279
+        width: 163
+        height: 232
+      alignment: 9
+      pivot: {x: -0.46625766, y: 0.5603448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cc5a39fd0418cc0800000000000000
+      internalID: -3710613288977576865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK03_attackVFX01_004
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 549
+        width: 163
+        height: 225
+      alignment: 9
+      pivot: {x: -0.46625766, y: 0.5777778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc48150cdb706f60800000000000000
+      internalID: 8025550720882724036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK03_attackVFX01_005
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 774
+        width: 139
+        height: 78
+      alignment: 9
+      pivot: {x: -0.60431653, y: 1.6410257}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257cc78b60a618dd0800000000000000
+      internalID: -2485588942234269870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK03_attackVFX01_006
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 279
+        width: 344
+        height: 270
+      alignment: 9
+      pivot: {x: 0.30523255, y: 0.5074074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c95e995a2ac30c0800000000000000
+      internalID: -4594618687689483194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK03_attackVFX01_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 492
+        height: 279
+      alignment: 9
+      pivot: {x: 0.5142276, y: 0.5232975}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a183405f60b47c050800000000000000
+      internalID: 5820703536652236826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK03_attackVFX01_008
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 0
+        width: 492
+        height: 279
+      alignment: 9
+      pivot: {x: 0.5142276, y: 0.5232975}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bd3c2c8bdc615e0800000000000000
+      internalID: -1939136396111127797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS10_EviternoSword_ATK03_attackVFX01_0: 8822237551675212929
+      BS10_EviternoSword_ATK03_attackVFX01_000: -8330339552742447738
+      BS10_EviternoSword_ATK03_attackVFX01_001: 9158319978263539910
+      BS10_EviternoSword_ATK03_attackVFX01_002: -2243958396167005301
+      BS10_EviternoSword_ATK03_attackVFX01_003: -3710613288977576865
+      BS10_EviternoSword_ATK03_attackVFX01_004: 8025550720882724036
+      BS10_EviternoSword_ATK03_attackVFX01_005: -2485588942234269870
+      BS10_EviternoSword_ATK03_attackVFX01_006: -4594618687689483194
+      BS10_EviternoSword_ATK03_attackVFX01_007: 5820703536652236826
+      BS10_EviternoSword_ATK03_attackVFX01_008: -1939136396111127797
+      BS10_EviternoSword_ATK03_attackVFX01_1: -2064533343185720293
+      BS10_EviternoSword_ATK03_attackVFX01_10: -6983028788211513745
+      BS10_EviternoSword_ATK03_attackVFX01_11: -39652025492208506
+      BS10_EviternoSword_ATK03_attackVFX01_12: -7642403942103398596
+      BS10_EviternoSword_ATK03_attackVFX01_13: -3568585567258348031
+      BS10_EviternoSword_ATK03_attackVFX01_14: 1858422240931628068
+      BS10_EviternoSword_ATK03_attackVFX01_15: -2153963504561189088
+      BS10_EviternoSword_ATK03_attackVFX01_16: 4844842115988376407
+      BS10_EviternoSword_ATK03_attackVFX01_17: -909518872482404372
+      BS10_EviternoSword_ATK03_attackVFX01_18: -3328959278822217842
+      BS10_EviternoSword_ATK03_attackVFX01_19: -8946870125962714577
+      BS10_EviternoSword_ATK03_attackVFX01_2: 5078116658531991751
+      BS10_EviternoSword_ATK03_attackVFX01_20: 5782885006095810864
+      BS10_EviternoSword_ATK03_attackVFX01_21: -7186787337538256746
+      BS10_EviternoSword_ATK03_attackVFX01_22: -2339524224209480254
+      BS10_EviternoSword_ATK03_attackVFX01_23: -7775532920814200090
+      BS10_EviternoSword_ATK03_attackVFX01_24: -7064547572017510225
+      BS10_EviternoSword_ATK03_attackVFX01_25: 7079451581490096011
+      BS10_EviternoSword_ATK03_attackVFX01_26: 5614519387453232483
+      BS10_EviternoSword_ATK03_attackVFX01_27: 3345833383562941113
+      BS10_EviternoSword_ATK03_attackVFX01_28: 8974729367067202652
+      BS10_EviternoSword_ATK03_attackVFX01_29: 2354325649012229313
+      BS10_EviternoSword_ATK03_attackVFX01_3: -8768855277023183736
+      BS10_EviternoSword_ATK03_attackVFX01_30: -5958696734729776110
+      BS10_EviternoSword_ATK03_attackVFX01_31: -8354767619267141126
+      BS10_EviternoSword_ATK03_attackVFX01_4: 1220936670708826486
+      BS10_EviternoSword_ATK03_attackVFX01_5: 4352866041263947252
+      BS10_EviternoSword_ATK03_attackVFX01_6: 4044039883727514999
+      BS10_EviternoSword_ATK03_attackVFX01_7: -3266634968874464016
+      BS10_EviternoSword_ATK03_attackVFX01_8: 4778105552180897761
+      BS10_EviternoSword_ATK03_attackVFX01_9: -5740435921214471845
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1315 @@
+fileFormatVersion: 2
+guid: a56ba5da86798c24cb236e0b9051ba73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4862847899309896522
+    second: tombseq_0
+  - first:
+      213: -9189635447467081019
+    second: tombseq_1
+  - first:
+      213: -2651803435412782612
+    second: tombseq_2
+  - first:
+      213: -2323803543049506164
+    second: tombseq_3
+  - first:
+      213: 2613330715903474401
+    second: tombseq_4
+  - first:
+      213: 1734846566460954736
+    second: tombseq_5
+  - first:
+      213: -2398849455534154130
+    second: tombseq_6
+  - first:
+      213: -5823608025504668696
+    second: tombseq_7
+  - first:
+      213: -3308659760049826322
+    second: tombseq_8
+  - first:
+      213: 4662001125305548254
+    second: tombseq_9
+  - first:
+      213: 2496080563238678853
+    second: tombseq_10
+  - first:
+      213: -4594729208848330126
+    second: tombseq_11
+  - first:
+      213: -1856429599045365966
+    second: tombseq_12
+  - first:
+      213: 1047390065973820675
+    second: tombseq_13
+  - first:
+      213: 2863051980056093829
+    second: tombseq_14
+  - first:
+      213: 5025429595491777026
+    second: tombseq_15
+  - first:
+      213: 1947851625684420664
+    second: tombseq_16
+  - first:
+      213: 8819926102774264023
+    second: tombseq_17
+  - first:
+      213: -6602333887490816052
+    second: tombseq_18
+  - first:
+      213: -2425473487238060058
+    second: tombseq_19
+  - first:
+      213: 4344840336205886661
+    second: tombseq_20
+  - first:
+      213: 7496750979364213549
+    second: tombseq_21
+  - first:
+      213: -2131391995592845969
+    second: tombseq_22
+  - first:
+      213: -676231965433519131
+    second: tombseq_23
+  - first:
+      213: -7103879448495953318
+    second: tombseq_24
+  - first:
+      213: -3436442333742578198
+    second: tombseq_25
+  - first:
+      213: 5869341576046651093
+    second: tombseq_26
+  - first:
+      213: -3051182183999081091
+    second: tombseq_27
+  - first:
+      213: 4577430997276580518
+    second: tombseq_28
+  - first:
+      213: 7580929777685411358
+    second: tombseq_29
+  - first:
+      213: 4256446980840743398
+    second: tombseq_30
+  - first:
+      213: -4503000419334801283
+    second: tombseq_31
+  - first:
+      213: 8694335516038068327
+    second: tombseq_32
+  - first:
+      213: 5670913240554643921
+    second: tombseq_33
+  - first:
+      213: 6196741313634950250
+    second: tombseq_34
+  - first:
+      213: 2588169245400036105
+    second: tombseq_35
+  - first:
+      213: -7559436375577627906
+    second: tombseq_36
+  - first:
+      213: 9164445890341190890
+    second: tombseq_37
+  - first:
+      213: -8246062900143838808
+    second: tombseq_38
+  - first:
+      213: 4401654479029733951
+    second: tombseq_39
+  - first:
+      213: -4183635684459425658
+    second: tombseq_40
+  - first:
+      213: -1495135729542615109
+    second: tombseq_41
+  - first:
+      213: 6822108918947228305
+    second: tombseq_42
+  - first:
+      213: 1921287730380201544
+    second: tombseq_43
+  - first:
+      213: 6895454879538226861
+    second: tombseq_44
+  - first:
+      213: -2732663087452229762
+    second: tombseq_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tombseq_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1512
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc01ec9991b38cb0800000000000000
+      internalID: -4862847899309896522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_1
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1512
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c20362df3bd77080800000000000000
+      internalID: -9189635447467081019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_2
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1512
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce18f0a43d6e23bd0800000000000000
+      internalID: -2651803435412782612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_3
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1512
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c827db85df030cfd0800000000000000
+      internalID: -2323803543049506164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_4
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1512
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea3b0aa07a644420800000000000000
+      internalID: 2613330715903474401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_5
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1512
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07816b5b2c9631810800000000000000
+      internalID: 1734846566460954736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1296
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e5f3d312395bed0800000000000000
+      internalID: -2398849455534154130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_7
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1296
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e32ea80b536e2fa0800000000000000
+      internalID: -5823608025504668696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_8
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1296
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5d99f6a774512d0800000000000000
+      internalID: -3308659760049826322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_9
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1296
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddfe48b251c2b040800000000000000
+      internalID: 4662001125305548254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_10
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1296
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54139962c0cd3a220800000000000000
+      internalID: 2496080563238678853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_11
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1296
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272db73e02e3c30c0800000000000000
+      internalID: -4594729208848330126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1080
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f416e8d13ac36e0800000000000000
+      internalID: -1856429599045365966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_13
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1080
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d74a737b3198e00800000000000000
+      internalID: 1047390065973820675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_14
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1080
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584e8b45b9a9bb720800000000000000
+      internalID: 2863051980056093829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_15
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1080
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ab50b5799edb540800000000000000
+      internalID: 5025429595491777026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_16
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1080
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8384610cbb8280b10800000000000000
+      internalID: 1947851625684420664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_17
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1080
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d03e0d7f0ca66a70800000000000000
+      internalID: 8819926102774264023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7069b5f4ccf54a0800000000000000
+      internalID: -6602333887490816052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_19
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 864
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e72c0dc6bcf65ed0800000000000000
+      internalID: -2425473487238060058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_20
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 864
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4375d0449fb4c30800000000000000
+      internalID: 4344840336205886661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_21
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 864
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23d096db4fc90860800000000000000
+      internalID: 7496750979364213549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_22
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 864
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65d399c546cb62e0800000000000000
+      internalID: -2131391995592845969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_23
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 864
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3229a3c9a8d96f0800000000000000
+      internalID: -676231965433519131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 648
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a63319743f96d90800000000000000
+      internalID: -7103879448495953318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_25
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 648
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5c82e87ed4f40d0800000000000000
+      internalID: -3436442333742578198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_26
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 648
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d621b9f017147150800000000000000
+      internalID: 5869341576046651093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_27
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 648
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75fbb138f508a5d0800000000000000
+      internalID: -3051182183999081091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_28
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 648
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa58806d3d468f30800000000000000
+      internalID: 4577430997276580518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_29
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 648
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16be12a77fd43960800000000000000
+      internalID: 7580929777685411358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1eb4a3affe11b30800000000000000
+      internalID: 4256446980840743398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_31
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 432
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d783d1ef9f02281c0800000000000000
+      internalID: -4503000419334801283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_32
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 432
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768f287561c78a870800000000000000
+      internalID: 8694335516038068327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_33
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 432
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1a157eb8123be40800000000000000
+      internalID: 5670913240554643921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_34
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 432
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cd23c946f3ff550800000000000000
+      internalID: 6196741313634950250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_35
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 432
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903f8aa47360be320800000000000000
+      internalID: 2588169245400036105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef277830bac771790800000000000000
+      internalID: -7559436375577627906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_37
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 216
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec33116bf6ae2f70800000000000000
+      internalID: 9164445890341190890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_38
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 216
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a926695b79109d80800000000000000
+      internalID: -8246062900143838808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_39
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 216
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a039e7d61d51d30800000000000000
+      internalID: 4401654479029733951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_40
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 216
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680d526c28db0f5c0800000000000000
+      internalID: -4183635684459425658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_41
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 216
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf2e9db9f5304be0800000000000000
+      internalID: -1495135729542615109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19aafdcaaeffcae50800000000000000
+      internalID: 6822108918947228305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_43
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 0
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ed0a8e209c9aa10800000000000000
+      internalID: 1921287730380201544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_44
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 0
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da62c93eda391bf50800000000000000
+      internalID: 6895454879538226861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tombseq_45
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 0
+        width: 290
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f66957661a31ad0800000000000000
+      internalID: -2732663087452229762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tombseq_0: -4862847899309896522
+      tombseq_1: -9189635447467081019
+      tombseq_10: 2496080563238678853
+      tombseq_11: -4594729208848330126
+      tombseq_12: -1856429599045365966
+      tombseq_13: 1047390065973820675
+      tombseq_14: 2863051980056093829
+      tombseq_15: 5025429595491777026
+      tombseq_16: 1947851625684420664
+      tombseq_17: 8819926102774264023
+      tombseq_18: -6602333887490816052
+      tombseq_19: -2425473487238060058
+      tombseq_2: -2651803435412782612
+      tombseq_20: 4344840336205886661
+      tombseq_21: 7496750979364213549
+      tombseq_22: -2131391995592845969
+      tombseq_23: -676231965433519131
+      tombseq_24: -7103879448495953318
+      tombseq_25: -3436442333742578198
+      tombseq_26: 5869341576046651093
+      tombseq_27: -3051182183999081091
+      tombseq_28: 4577430997276580518
+      tombseq_29: 7580929777685411358
+      tombseq_3: -2323803543049506164
+      tombseq_30: 4256446980840743398
+      tombseq_31: -4503000419334801283
+      tombseq_32: 8694335516038068327
+      tombseq_33: 5670913240554643921
+      tombseq_34: 6196741313634950250
+      tombseq_35: 2588169245400036105
+      tombseq_36: -7559436375577627906
+      tombseq_37: 9164445890341190890
+      tombseq_38: -8246062900143838808
+      tombseq_39: 4401654479029733951
+      tombseq_4: 2613330715903474401
+      tombseq_40: -4183635684459425658
+      tombseq_41: -1495135729542615109
+      tombseq_42: 6822108918947228305
+      tombseq_43: 1921287730380201544
+      tombseq_44: 6895454879538226861
+      tombseq_45: -2732663087452229762
+      tombseq_5: 1734846566460954736
+      tombseq_6: -2398849455534154130
+      tombseq_7: -5823608025504668696
+      tombseq_8: -3308659760049826322
+      tombseq_9: 4662001125305548254
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

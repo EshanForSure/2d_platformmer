@@ -1,0 +1,763 @@
+fileFormatVersion: 2
+guid: 4c0800b90066c9378daef35850b3cccb
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 176
+        width: 20
+        height: 41
+      alignment: 9
+      pivot: {x: -0.3, y: -0.95219517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69a59d21988325ae3b75abef33f016a7
+      internalID: -1791984468595917506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_1
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 90
+        width: 20
+        height: 43
+      alignment: 9
+      pivot: {x: -0.3, y: -0.907907}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72adb70429853e817417588e017e5b3f
+      internalID: 9027856248839187498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_2
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 0
+        width: 21
+        height: 44
+      alignment: 9
+      pivot: {x: -0.2857143, y: -0.8872728}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e390e0135ba99af0f54a13d967c1dbd4
+      internalID: -5970855184501004230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_3
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 186
+        width: 21
+        height: 46
+      alignment: 9
+      pivot: {x: -0.2857143, y: -0.8486957}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3351d017995c68a2c140367017985e38
+      internalID: 682851755590034158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_4
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 45
+        width: 22
+        height: 47
+      alignment: 9
+      pivot: {x: -0.27272728, y: -0.8306383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51d3ea43624c2d0b1f37d3d1613c962f
+      internalID: -5093480809675330531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_5
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 0
+        width: 23
+        height: 43
+      alignment: 9
+      pivot: {x: -0.26086956, y: -0.907907}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f70823fd396d21c9e61bab389edd6527
+      internalID: -7811360421086858022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_6
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 0
+        width: 23
+        height: 45
+      alignment: 9
+      pivot: {x: -0.26086956, y: -0.86755556}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43a5abfd632757b8119828d7d19f99d2
+      internalID: 157901516974222858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 23
+        height: 46
+      alignment: 9
+      pivot: {x: -0.26086956, y: -0.8486957}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b7e0dbe0b1b122a9b9971fd0a256220
+      internalID: -5481556325943210048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_8
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 92
+        width: 22
+        height: 47
+      alignment: 9
+      pivot: {x: -0.27272728, y: -0.8306383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29f4af6f68ce6f90357573b4fb6a5ce1
+      internalID: -4033561035622737585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 139
+        width: 22
+        height: 48
+      alignment: 9
+      pivot: {x: -0.27272728, y: -0.81333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97f4c9f4a3ca7c039d2b543392c887b5
+      internalID: -7965474557776909475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 0
+        width: 22
+        height: 42
+      alignment: 9
+      pivot: {x: -0.27272728, y: -0.9295238}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 328869fe06c873455fba977d06d4f7c7
+      internalID: 7605573493884347418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_11
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 0
+        width: 22
+        height: 42
+      alignment: 9
+      pivot: {x: -0.27272728, y: -0.9533334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b543301d7b9c50cb72083e8f52356daf
+      internalID: 8271635944452992637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_12
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 178
+        width: 20
+        height: 45
+      alignment: 9
+      pivot: {x: -0.35, y: -0.84533334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38e8256de6a6d495d7b308ded72dc131
+      internalID: -3445854950361279003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_13
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 45
+        width: 20
+        height: 45
+      alignment: 9
+      pivot: {x: -0.35, y: -0.84533334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3861a953df71b0aca5e1b693719f049
+      internalID: -5565418675554793840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_14
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 45
+        width: 20
+        height: 41
+      alignment: 9
+      pivot: {x: -0.35, y: -0.9278049}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 269fd44dfa7a3011994c3a32b236d086
+      internalID: -5578922455331715685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_15
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 133
+        width: 20
+        height: 43
+      alignment: 9
+      pivot: {x: -0.35, y: -0.8846512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5528cb5f902aa1464c48c11733b9c32
+      internalID: -6798966282938881149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_16
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 0
+        width: 21
+        height: 44
+      alignment: 9
+      pivot: {x: -0.33333334, y: -0.86454546}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7b249d001f597d8744ea27548796e51
+      internalID: -7554863124091212223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_17
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 45
+        width: 21
+        height: 46
+      alignment: 9
+      pivot: {x: -0.33333334, y: -0.82695657}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2ff4e6719047e80cd05ca173bd727e2
+      internalID: 5151835153606888014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 23
+        height: 47
+      alignment: 9
+      pivot: {x: -0.26086956, y: -0.8093617}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7c7558a009afdbbb09c54e5a928a2af
+      internalID: 6944861487575483640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_19
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 0
+        width: 24
+        height: 43
+      alignment: 9
+      pivot: {x: -0.25, y: -0.8846512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da540b8b452a66c6f50c932799d61a07
+      internalID: 2471124378586146911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_20
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 0
+        width: 23
+        height: 45
+      alignment: 9
+      pivot: {x: -0.26086956, y: -0.86755556}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 708fdde8acfb6481c18ea5a73a0f4b48
+      internalID: 3397524312391179165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 93
+        width: 23
+        height: 46
+      alignment: 9
+      pivot: {x: -0.26086956, y: -0.8486957}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85f1e3595216175aed525658212ec8b9
+      internalID: -8882093580104838950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_22
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 139
+        width: 22
+        height: 47
+      alignment: 9
+      pivot: {x: -0.27272728, y: -0.8306383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f76c37ea903ef1b6eac98122defb9f72
+      internalID: 25888519760021257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 187
+        width: 22
+        height: 48
+      alignment: 9
+      pivot: {x: -0.27272728, y: -0.81333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65904fa8414104944ebc4f7cf225c2d4
+      internalID: -442267435398354851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_24
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 0
+        width: 22
+        height: 42
+      alignment: 9
+      pivot: {x: -0.27272728, y: -0.9295238}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a994251feef892b0485767b7acc6088a
+      internalID: -7076184526534234356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_25
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 22
+        height: 42
+      alignment: 9
+      pivot: {x: -0.27272728, y: -0.9533334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bac7e367f9a5964870033b1a4877193
+      internalID: -3568283333329449081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_26
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 135
+        width: 21
+        height: 43
+      alignment: 9
+      pivot: {x: -0.2857143, y: -0.93116283}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f793d07c8b1e0d3ea3204a657eaf068f
+      internalID: -1752446172082200248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_idle_wieldingCenser_FireVFX_27
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 91
+        width: 21
+        height: 44
+      alignment: 9
+      pivot: {x: -0.2857143, y: -0.8872728}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0f6ba256ebaac1137484917ab47e028
+      internalID: 6541236202209918765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4c0800b90066c9378daef35850b3cccb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TPO_idle_wieldingCenser_FireVFX_0: -1791984468595917506
+      TPO_idle_wieldingCenser_FireVFX_1: 9027856248839187498
+      TPO_idle_wieldingCenser_FireVFX_10: 7605573493884347418
+      TPO_idle_wieldingCenser_FireVFX_11: 8271635944452992637
+      TPO_idle_wieldingCenser_FireVFX_12: -3445854950361279003
+      TPO_idle_wieldingCenser_FireVFX_13: -5565418675554793840
+      TPO_idle_wieldingCenser_FireVFX_14: -5578922455331715685
+      TPO_idle_wieldingCenser_FireVFX_15: -6798966282938881149
+      TPO_idle_wieldingCenser_FireVFX_16: -7554863124091212223
+      TPO_idle_wieldingCenser_FireVFX_17: 5151835153606888014
+      TPO_idle_wieldingCenser_FireVFX_18: 6944861487575483640
+      TPO_idle_wieldingCenser_FireVFX_19: 2471124378586146911
+      TPO_idle_wieldingCenser_FireVFX_2: -5970855184501004230
+      TPO_idle_wieldingCenser_FireVFX_20: 3397524312391179165
+      TPO_idle_wieldingCenser_FireVFX_21: -8882093580104838950
+      TPO_idle_wieldingCenser_FireVFX_22: 25888519760021257
+      TPO_idle_wieldingCenser_FireVFX_23: -442267435398354851
+      TPO_idle_wieldingCenser_FireVFX_24: -7076184526534234356
+      TPO_idle_wieldingCenser_FireVFX_25: -3568283333329449081
+      TPO_idle_wieldingCenser_FireVFX_26: -1752446172082200248
+      TPO_idle_wieldingCenser_FireVFX_27: 6541236202209918765
+      TPO_idle_wieldingCenser_FireVFX_3: 682851755590034158
+      TPO_idle_wieldingCenser_FireVFX_4: -5093480809675330531
+      TPO_idle_wieldingCenser_FireVFX_5: -7811360421086858022
+      TPO_idle_wieldingCenser_FireVFX_6: 157901516974222858
+      TPO_idle_wieldingCenser_FireVFX_7: -5481556325943210048
+      TPO_idle_wieldingCenser_FireVFX_8: -4033561035622737585
+      TPO_idle_wieldingCenser_FireVFX_9: -7965474557776909475
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -12,7 +12,7 @@ public class MainMenu : MonoBehaviour
 
     [Header("Scenes")]
     [Tooltip("Scene loaded by Play. It must be in File > Build Profiles > Scene List.")]
-    [SerializeField] private string levelSceneName = "SampleScene";
+    [SerializeField] private string levelSceneName = "IntroCoffin";   // IntroCoffin -> TutorialMap; SampleScene is the arena level
 
     [Header("Panels")]
     [SerializeField] private GameObject mainPanel;

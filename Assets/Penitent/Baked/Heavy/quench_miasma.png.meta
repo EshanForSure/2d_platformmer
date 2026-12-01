@@ -1,0 +1,1089 @@
+fileFormatVersion: 2
+guid: b392b973518fabc458f71f8ee21a4ab7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2875352747467001177
+    second: quench_miasma_0
+  - first:
+      213: -5391168209453469534
+    second: quench_miasma_1
+  - first:
+      213: 3305972218419145405
+    second: quench_miasma_2
+  - first:
+      213: -33688246627013130
+    second: quench_miasma_3
+  - first:
+      213: -3868063408387498186
+    second: quench_miasma_4
+  - first:
+      213: -3859468545848461895
+    second: quench_miasma_5
+  - first:
+      213: 1748341154052573758
+    second: quench_miasma_6
+  - first:
+      213: 898577701904050336
+    second: quench_miasma_7
+  - first:
+      213: -1856740382578176027
+    second: quench_miasma_8
+  - first:
+      213: -8657471151798767958
+    second: quench_miasma_9
+  - first:
+      213: 1259797555597305689
+    second: quench_miasma_10
+  - first:
+      213: -188632965702592291
+    second: quench_miasma_11
+  - first:
+      213: 7495168510941328098
+    second: quench_miasma_12
+  - first:
+      213: 4889097702834796366
+    second: quench_miasma_13
+  - first:
+      213: 9109630111447546735
+    second: quench_miasma_14
+  - first:
+      213: -4859087454772129737
+    second: quench_miasma_15
+  - first:
+      213: 8145975514653374481
+    second: quench_miasma_16
+  - first:
+      213: -6445391953979419358
+    second: quench_miasma_17
+  - first:
+      213: 177735508135059043
+    second: quench_miasma_18
+  - first:
+      213: 500710508259222355
+    second: quench_miasma_19
+  - first:
+      213: 5526829154348255300
+    second: quench_miasma_20
+  - first:
+      213: -8331648089110744846
+    second: quench_miasma_21
+  - first:
+      213: -5030763821759220866
+    second: quench_miasma_22
+  - first:
+      213: -7720560612113554706
+    second: quench_miasma_23
+  - first:
+      213: -3359725261774286203
+    second: quench_miasma_24
+  - first:
+      213: -3264567951518624403
+    second: quench_miasma_25
+  - first:
+      213: -3770005357919850093
+    second: quench_miasma_26
+  - first:
+      213: -3270522725237019649
+    second: quench_miasma_27
+  - first:
+      213: -7981220274664192488
+    second: quench_miasma_28
+  - first:
+      213: -6942245924299840789
+    second: quench_miasma_29
+  - first:
+      213: 3909999786186527591
+    second: quench_miasma_30
+  - first:
+      213: 3299584912136850237
+    second: quench_miasma_31
+  - first:
+      213: -8918490807407348275
+    second: quench_miasma_32
+  - first:
+      213: -4667109371165677873
+    second: quench_miasma_33
+  - first:
+      213: -683939601682550776
+    second: quench_miasma_34
+  - first:
+      213: -7290598481166444276
+    second: quench_miasma_35
+  - first:
+      213: 6350777037550263258
+    second: quench_miasma_36
+  - first:
+      213: 7809434015214482859
+    second: quench_miasma_37
+  - first:
+      213: -391549434559308268
+    second: quench_miasma_38
+  - first:
+      213: 6177421548315579554
+    second: quench_miasma_39
+  - first:
+      213: -6327072552673533862
+    second: quench_miasma_40
+  - first:
+      213: 6206046234556908879
+    second: quench_miasma_41
+  - first:
+      213: 7986118893642889153
+    second: quench_miasma_42
+  - first:
+      213: -5132565689441110874
+    second: quench_miasma_43
+  - first:
+      213: 103579422284894004
+    second: quench_miasma_44
+  - first:
+      213: -2555473853510966361
+    second: quench_miasma_45
+  - first:
+      213: 3207000937335628071
+    second: quench_miasma_46
+  - first:
+      213: -27811896727726845
+    second: quench_miasma_47
+  - first:
+      213: 1706363307622459385
+    second: quench_miasma_48
+  - first:
+      213: -5385899643008077915
+    second: quench_miasma_49
+  - first:
+      213: 8402103802467173699
+    second: quench_miasma_50
+  - first:
+      213: 8306733010122280147
+    second: quench_miasma_51
+  - first:
+      213: -5803287466577809016
+    second: quench_miasma_52
+  - first:
+      213: 5399754312560266857
+    second: quench_miasma_53
+  - first:
+      213: -2768690681233319289
+    second: quench_miasma_54
+  - first:
+      213: 2398046336331337139
+    second: quench_miasma_55
+  - first:
+      213: 2480410052017143079
+    second: quench_miasma_56
+  - first:
+      213: -1434808921805014397
+    second: quench_miasma_57
+  - first:
+      213: 3482663658866639444
+    second: quench_miasma_58
+  - first:
+      213: -1999497146978356359
+    second: quench_miasma_59
+  - first:
+      213: 5819401281445865067
+    second: quench_miasma_60
+  - first:
+      213: 2153255447297157629
+    second: quench_miasma_61
+  - first:
+      213: 8908822205271192516
+    second: quench_miasma_62
+  - first:
+      213: 3159946066521665093
+    second: quench_miasma_63
+  - first:
+      213: -1173887693300286104
+    second: quench_miasma_64
+  - first:
+      213: -2302015350159156910
+    second: quench_miasma_65
+  - first:
+      213: -7468204724212965629
+    second: quench_miasma_66
+  - first:
+      213: 7709501279084232396
+    second: quench_miasma_67
+  - first:
+      213: -443250471955757082
+    second: quench_miasma_68
+  - first:
+      213: 8738462217389096434
+    second: quench_miasma_69
+  - first:
+      213: 368912449515334227
+    second: quench_miasma_70
+  - first:
+      213: 576353220759753829
+    second: quench_miasma_71
+  - first:
+      213: 3181626730382379
+    second: quench_miasma_72
+  - first:
+      213: 2594978019584387377
+    second: quench_miasma_73
+  - first:
+      213: -6105335041699719984
+    second: quench_miasma_74
+  - first:
+      213: -4091122195400734548
+    second: quench_miasma_75
+  - first:
+      213: -6689363252842102591
+    second: quench_miasma_76
+  - first:
+      213: -7564591002057376116
+    second: quench_miasma_77
+  - first:
+      213: 449377196522860567
+    second: quench_miasma_78
+  - first:
+      213: -5644222418200134046
+    second: quench_miasma_79
+  - first:
+      213: 13979319512912087
+    second: quench_miasma_80
+  - first:
+      213: -7460876619394747969
+    second: quench_miasma_81
+  - first:
+      213: -4947198836859236598
+    second: quench_miasma_82
+  - first:
+      213: 5284459662948464043
+    second: quench_miasma_83
+  - first:
+      213: -3902252576844889164
+    second: quench_miasma_84
+  - first:
+      213: 5257869222498868384
+    second: quench_miasma_85
+  - first:
+      213: 2430501380121076771
+    second: quench_miasma_86
+  - first:
+      213: -3412080527934446641
+    second: quench_miasma_87
+  - first:
+      213: -6863693148370482955
+    second: quench_miasma_88
+  - first:
+      213: 3112910588843081547
+    second: quench_miasma_89
+  - first:
+      213: 5206433344503963806
+    second: quench_miasma_90
+  - first:
+      213: 7283126935467112737
+    second: quench_miasma_91
+  - first:
+      213: -7941619101331772231
+    second: quench_miasma_92
+  - first:
+      213: -2421542191801010768
+    second: quench_miasma_93
+  - first:
+      213: 794490989123097368
+    second: quench_miasma_94
+  - first:
+      213: 5172956923741144972
+    second: quench_miasma_95
+  - first:
+      213: 6348766913796460115
+    second: quench_miasma_96
+  - first:
+      213: -5622595484972985452
+    second: quench_miasma_97
+  - first:
+      213: -2697052413804653605
+    second: quench_miasma_98
+  - first:
+      213: -7944190400077502376
+    second: quench_miasma_99
+  - first:
+      213: -3227167816780942968
+    second: quench_miasma_100
+  - first:
+      213: 1462072754542088998
+    second: quench_miasma_101
+  - first:
+      213: 1609103991894412947
+    second: quench_miasma_102
+  - first:
+      213: -6729187835672431038
+    second: quench_miasma_103
+  - first:
+      213: -6393779372288133604
+    second: quench_miasma_104
+  - first:
+      213: 6810959375955598455
+    second: quench_miasma_105
+  - first:
+      213: 6199701662235171352
+    second: quench_miasma_106
+  - first:
+      213: -3191514657531473758
+    second: quench_miasma_107
+  - first:
+      213: 7588411150695166391
+    second: quench_miasma_108
+  - first:
+      213: 1463294094129271169
+    second: quench_miasma_109
+  - first:
+      213: -6291865516118077143
+    second: quench_miasma_110
+  - first:
+      213: 9200974064183809932
+    second: quench_miasma_111
+  - first:
+      213: -382155595889300353
+    second: quench_miasma_112
+  - first:
+      213: 3784831547757554620
+    second: quench_miasma_113
+  - first:
+      213: -6690337895799566817
+    second: quench_miasma_114
+  - first:
+      213: 2641484070245116861
+    second: quench_miasma_115
+  - first:
+      213: -3811664603853245822
+    second: quench_miasma_116
+  - first:
+      213: 3071645209224564160
+    second: quench_miasma_117
+  - first:
+      213: -7704670348492226573
+    second: quench_miasma_118
+  - first:
+      213: -2128741981137227423
+    second: quench_miasma_000
+  - first:
+      213: 4351930722417047870
+    second: quench_miasma_001
+  - first:
+      213: 3456443966529475824
+    second: quench_miasma_002
+  - first:
+      213: -4194522887593998768
+    second: quench_miasma_003
+  - first:
+      213: 819893027117879397
+    second: quench_miasma_004
+  - first:
+      213: -5679537747037103658
+    second: quench_miasma_005
+  - first:
+      213: -1598145364010630014
+    second: quench_miasma_006
+  - first:
+      213: 1870366593836912610
+    second: quench_miasma_007
+  - first:
+      213: -7226783102909524453
+    second: quench_miasma_008
+  - first:
+      213: -5296304423476188562
+    second: quench_miasma_009
+  - first:
+      213: -4005367757069082690
+    second: quench_miasma_010
+  - first:
+      213: 3359086397029498463
+    second: quench_miasma_011
+  - first:
+      213: -4819078554586840013
+    second: quench_miasma_012
+  - first:
+      213: 4612795505465452234
+    second: quench_miasma_013
+  - first:
+      213: -7041672522866680336
+    second: quench_miasma_014
+  - first:
+      213: 8667721045266806429
+    second: quench_miasma_015
+  - first:
+      213: -3260646265054137998
+    second: quench_miasma_016
+  - first:
+      213: 6360409161962470504
+    second: quench_miasma_017
+  - first:
+      213: -5991833277981350292
+    second: quench_miasma_018
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: quench_miasma_000
+      rect:
+        serializedVersion: 2
+        x: 59.076122
+        y: 526.05133
+        width: 33.872562
+        height: 31.905777
+      alignment: 9
+      pivot: {x: -0.2679491, y: -0.15957394}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161badb52703572e0800000000000000
+      internalID: -2128741981137227423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_001
+      rect:
+        serializedVersion: 2
+        x: 232.07613
+        y: 524.05133
+        width: 50.89713
+        height: 38.89737
+      alignment: 9
+      pivot: {x: 0.35215884, y: -0.079474024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39f6cc3fe9256c30800000000000000
+      internalID: 4351930722417047870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_002
+      rect:
+        serializedVersion: 2
+        x: 419.0129
+        y: 527.0761
+        width: 60.91097
+        height: 63.910973
+      alignment: 9
+      pivot: {x: 0.5087276, y: -0.09569735}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4180b7971c7ff20800000000000000
+      internalID: 3456443966529475824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_003
+      rect:
+        serializedVersion: 2
+        x: 622.0761
+        y: 528.0761
+        width: 54.847763
+        height: 56.847763
+      alignment: 9
+      pivot: {x: 0.5091163, y: -0.12517838}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056c6b248af0ac5c0800000000000000
+      internalID: -4194522887593998768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_004
+      rect:
+        serializedVersion: 2
+        x: 10.012913
+        y: 401.0761
+        width: 71.97418
+        height: 70.91097
+      alignment: 9
+      pivot: {x: 0.55557543, y: -0.11445493}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5605e2b3d58d06b00800000000000000
+      internalID: 819893027117879397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_005
+      rect:
+        serializedVersion: 2
+        x: 210.01291
+        y: 401.0761
+        width: 71.97418
+        height: 70.91097
+      alignment: 9
+      pivot: {x: 0.5555755, y: -0.11445493}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d95e63b28a3e21b0800000000000000
+      internalID: -5679537747037103658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_006
+      rect:
+        serializedVersion: 2
+        x: 406.0129
+        y: 398.0129
+        width: 91.96034
+        height: 79.97418
+      alignment: 9
+      pivot: {x: 0.47832674, y: -0.06318175}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28485be324f32d9e0800000000000000
+      internalID: -1598145364010630014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_007
+      rect:
+        serializedVersion: 2
+        x: 609.14935
+        y: 396.0129
+        width: 172.79933
+        height: 80.97418
+      alignment: 9
+      pivot: {x: 0.23640512, y: -0.03770225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef0869e180e4f910800000000000000
+      internalID: 1870366593836912610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_008
+      rect:
+        serializedVersion: 2
+        x: 12.012913
+        y: 273.0761
+        width: 187.98709
+        height: 74.91097
+      alignment: 9
+      pivot: {x: 0.20207284, y: -0.108343415}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16584a9e0f45bb90800000000000000
+      internalID: -7226783102909524453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_009
+      rect:
+        serializedVersion: 2
+        x: 210.01291
+        y: 270.0129
+        width: 189.98709
+        height: 82.97418
+      alignment: 9
+      pivot: {x: 0.21047267, y: -0.06089736}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a2f58103fbf76b0800000000000000
+      internalID: -5296304423476188562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_010
+      rect:
+        serializedVersion: 2
+        x: 411.0129
+        y: 270.02676
+        width: 187.96034
+        height: 79.96034
+      alignment: 9
+      pivot: {x: 0.2074219, y: -0.06336596}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf181d0f331a68c0800000000000000
+      internalID: -4005367757069082690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_011
+      rect:
+        serializedVersion: 2
+        x: 609.0761
+        y: 273.02267
+        width: 188.9092
+        height: 65.92602
+      alignment: 9
+      pivot: {x: 0.21663259, y: -0.12229882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e3ac8e74fdd9e20800000000000000
+      internalID: 3359086397029498463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 182.85065
+        height: 62.957092
+      alignment: 9
+      pivot: {x: 0.27344722, y: -0.11182219}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334062156913f1db0800000000000000
+      internalID: -4819078554586840013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_013
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 144.02675
+        width: 174.85065
+        height: 73.90687
+      alignment: 9
+      pivot: {x: 0.28595835, y: -0.095616944}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac669c49211f30040800000000000000
+      internalID: 4612795505465452234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_014
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 146.01291
+        width: 59.89443
+        height: 81.92735
+      alignment: 9
+      pivot: {x: 0.8348022, y: -0.110499226}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd17e91624f64e90800000000000000
+      internalID: -7041672522866680336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_015
+      rect:
+        serializedVersion: 2
+        x: 601.0761
+        y: 147.00404
+        width: 46.872562
+        height: 80.95967
+      alignment: 9
+      pivot: {x: 1.0437639, y: -0.12406231}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d963e4bfd5ee94870800000000000000
+      internalID: 8667721045266806429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_016
+      rect:
+        serializedVersion: 2
+        x: 3.0761204
+        y: 20.0335
+        width: 42.805557
+        height: 78.92359
+      alignment: 9
+      pivot: {x: 1.09621, y: -0.14030659}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2717e316f7bdfb2d0800000000000000
+      internalID: -3260646265054137998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_017
+      rect:
+        serializedVersion: 2
+        x: 203.07613
+        y: 24.051317
+        width: 43.847755
+        height: 74.89737
+      alignment: 9
+      pivot: {x: 1.0701545, y: -0.2014933}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cb9e41f66b44850800000000000000
+      internalID: 6360409161962470504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quench_miasma_018
+      rect:
+        serializedVersion: 2
+        x: 403.0129
+        y: 25.051317
+        width: 45.910965
+        height: 74.84311
+      alignment: 9
+      pivot: {x: 1.0234394, y: -0.21500064}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66ae88316bb8dca0800000000000000
+      internalID: -5991833277981350292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      quench_miasma_0: -2875352747467001177
+      quench_miasma_000: -2128741981137227423
+      quench_miasma_001: 4351930722417047870
+      quench_miasma_002: 3456443966529475824
+      quench_miasma_003: -4194522887593998768
+      quench_miasma_004: 819893027117879397
+      quench_miasma_005: -5679537747037103658
+      quench_miasma_006: -1598145364010630014
+      quench_miasma_007: 1870366593836912610
+      quench_miasma_008: -7226783102909524453
+      quench_miasma_009: -5296304423476188562
+      quench_miasma_010: -4005367757069082690
+      quench_miasma_011: 3359086397029498463
+      quench_miasma_012: -4819078554586840013
+      quench_miasma_013: 4612795505465452234
+      quench_miasma_014: -7041672522866680336
+      quench_miasma_015: 8667721045266806429
+      quench_miasma_016: -3260646265054137998
+      quench_miasma_017: 6360409161962470504
+      quench_miasma_018: -5991833277981350292
+      quench_miasma_1: -5391168209453469534
+      quench_miasma_10: 1259797555597305689
+      quench_miasma_100: -3227167816780942968
+      quench_miasma_101: 1462072754542088998
+      quench_miasma_102: 1609103991894412947
+      quench_miasma_103: -6729187835672431038
+      quench_miasma_104: -6393779372288133604
+      quench_miasma_105: 6810959375955598455
+      quench_miasma_106: 6199701662235171352
+      quench_miasma_107: -3191514657531473758
+      quench_miasma_108: 7588411150695166391
+      quench_miasma_109: 1463294094129271169
+      quench_miasma_11: -188632965702592291
+      quench_miasma_110: -6291865516118077143
+      quench_miasma_111: 9200974064183809932
+      quench_miasma_112: -382155595889300353
+      quench_miasma_113: 3784831547757554620
+      quench_miasma_114: -6690337895799566817
+      quench_miasma_115: 2641484070245116861
+      quench_miasma_116: -3811664603853245822
+      quench_miasma_117: 3071645209224564160
+      quench_miasma_118: -7704670348492226573
+      quench_miasma_12: 7495168510941328098
+      quench_miasma_13: 4889097702834796366
+      quench_miasma_14: 9109630111447546735
+      quench_miasma_15: -4859087454772129737
+      quench_miasma_16: 8145975514653374481
+      quench_miasma_17: -6445391953979419358
+      quench_miasma_18: 177735508135059043
+      quench_miasma_19: 500710508259222355
+      quench_miasma_2: 3305972218419145405
+      quench_miasma_20: 5526829154348255300
+      quench_miasma_21: -8331648089110744846
+      quench_miasma_22: -5030763821759220866
+      quench_miasma_23: -7720560612113554706
+      quench_miasma_24: -3359725261774286203
+      quench_miasma_25: -3264567951518624403
+      quench_miasma_26: -3770005357919850093
+      quench_miasma_27: -3270522725237019649
+      quench_miasma_28: -7981220274664192488
+      quench_miasma_29: -6942245924299840789
+      quench_miasma_3: -33688246627013130
+      quench_miasma_30: 3909999786186527591
+      quench_miasma_31: 3299584912136850237
+      quench_miasma_32: -8918490807407348275
+      quench_miasma_33: -4667109371165677873
+      quench_miasma_34: -683939601682550776
+      quench_miasma_35: -7290598481166444276
+      quench_miasma_36: 6350777037550263258
+      quench_miasma_37: 7809434015214482859
+      quench_miasma_38: -391549434559308268
+      quench_miasma_39: 6177421548315579554
+      quench_miasma_4: -3868063408387498186
+      quench_miasma_40: -6327072552673533862
+      quench_miasma_41: 6206046234556908879
+      quench_miasma_42: 7986118893642889153
+      quench_miasma_43: -5132565689441110874
+      quench_miasma_44: 103579422284894004
+      quench_miasma_45: -2555473853510966361
+      quench_miasma_46: 3207000937335628071
+      quench_miasma_47: -27811896727726845
+      quench_miasma_48: 1706363307622459385
+      quench_miasma_49: -5385899643008077915
+      quench_miasma_5: -3859468545848461895
+      quench_miasma_50: 8402103802467173699
+      quench_miasma_51: 8306733010122280147
+      quench_miasma_52: -5803287466577809016
+      quench_miasma_53: 5399754312560266857
+      quench_miasma_54: -2768690681233319289
+      quench_miasma_55: 2398046336331337139
+      quench_miasma_56: 2480410052017143079
+      quench_miasma_57: -1434808921805014397
+      quench_miasma_58: 3482663658866639444
+      quench_miasma_59: -1999497146978356359
+      quench_miasma_6: 1748341154052573758
+      quench_miasma_60: 5819401281445865067
+      quench_miasma_61: 2153255447297157629
+      quench_miasma_62: 8908822205271192516
+      quench_miasma_63: 3159946066521665093
+      quench_miasma_64: -1173887693300286104
+      quench_miasma_65: -2302015350159156910
+      quench_miasma_66: -7468204724212965629
+      quench_miasma_67: 7709501279084232396
+      quench_miasma_68: -443250471955757082
+      quench_miasma_69: 8738462217389096434
+      quench_miasma_7: 898577701904050336
+      quench_miasma_70: 368912449515334227
+      quench_miasma_71: 576353220759753829
+      quench_miasma_72: 3181626730382379
+      quench_miasma_73: 2594978019584387377
+      quench_miasma_74: -6105335041699719984
+      quench_miasma_75: -4091122195400734548
+      quench_miasma_76: -6689363252842102591
+      quench_miasma_77: -7564591002057376116
+      quench_miasma_78: 449377196522860567
+      quench_miasma_79: -5644222418200134046
+      quench_miasma_8: -1856740382578176027
+      quench_miasma_80: 13979319512912087
+      quench_miasma_81: -7460876619394747969
+      quench_miasma_82: -4947198836859236598
+      quench_miasma_83: 5284459662948464043
+      quench_miasma_84: -3902252576844889164
+      quench_miasma_85: 5257869222498868384
+      quench_miasma_86: 2430501380121076771
+      quench_miasma_87: -3412080527934446641
+      quench_miasma_88: -6863693148370482955
+      quench_miasma_89: 3112910588843081547
+      quench_miasma_9: -8657471151798767958
+      quench_miasma_90: 5206433344503963806
+      quench_miasma_91: 7283126935467112737
+      quench_miasma_92: -7941619101331772231
+      quench_miasma_93: -2421542191801010768
+      quench_miasma_94: 794490989123097368
+      quench_miasma_95: 5172956923741144972
+      quench_miasma_96: 6348766913796460115
+      quench_miasma_97: -5622595484972985452
+      quench_miasma_98: -2697052413804653605
+      quench_miasma_99: -7944190400077502376
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

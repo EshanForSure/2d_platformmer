@@ -1,0 +1,599 @@
+fileFormatVersion: 2
+guid: 80382e92f5b19cd4ea204b36a1bf6d17
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8417666918412185719
+    second: BS10_EviternoSword_5penitencias_0
+  - first:
+      213: -7924029890113750722
+    second: BS10_EviternoSword_5penitencias_1
+  - first:
+      213: -4689449150999897446
+    second: BS10_EviternoSword_5penitencias_2
+  - first:
+      213: 1854875331370185961
+    second: BS10_EviternoSword_5penitencias_3
+  - first:
+      213: -4848482168064589401
+    second: BS10_EviternoSword_5penitencias_4
+  - first:
+      213: 6290486292371240670
+    second: BS10_EviternoSword_5penitencias_5
+  - first:
+      213: 2913191736275179520
+    second: BS10_EviternoSword_5penitencias_6
+  - first:
+      213: -7024668370595456040
+    second: BS10_EviternoSword_5penitencias_7
+  - first:
+      213: 8060887836137127177
+    second: BS10_EviternoSword_5penitencias_8
+  - first:
+      213: -8286969259750937889
+    second: BS10_EviternoSword_5penitencias_9
+  - first:
+      213: 7443886693374653626
+    second: BS10_EviternoSword_5penitencias_10
+  - first:
+      213: -838247920061768723
+    second: BS10_EviternoSword_5penitencias_11
+  - first:
+      213: -7464360169655707252
+    second: BS10_EviternoSword_5penitencias_12
+  - first:
+      213: -9220208117632286087
+    second: BS10_EviternoSword_5penitencias_13
+  - first:
+      213: -3007398341566411172
+    second: BS10_EviternoSword_5penitencias_14
+  - first:
+      213: 4241463242125810797
+    second: BS10_EviternoSword_5penitencias_15
+  - first:
+      213: 6194998594708919850
+    second: BS10_EviternoSword_5penitencias_000
+  - first:
+      213: 9030746152854582922
+    second: BS10_EviternoSword_5penitencias_001
+  - first:
+      213: 5998493364333424642
+    second: BS10_EviternoSword_5penitencias_002
+  - first:
+      213: 2351223741215103924
+    second: BS10_EviternoSword_5penitencias_003
+  - first:
+      213: -5974223647049961939
+    second: BS10_EviternoSword_5penitencias_004
+  - first:
+      213: -5557656079023318896
+    second: BS10_EviternoSword_5penitencias_005
+  - first:
+      213: 7112995323039208580
+    second: BS10_EviternoSword_5penitencias_006
+  - first:
+      213: -8452408822718951790
+    second: BS10_EviternoSword_5penitencias_007
+  - first:
+      213: -2208066398031753995
+    second: BS10_EviternoSword_5penitencias_008
+  - first:
+      213: 1612502726012753554
+    second: BS10_EviternoSword_5penitencias_009
+  - first:
+      213: 6803867421927010442
+    second: BS10_EviternoSword_5penitencias_010
+  - first:
+      213: -7216793776288353220
+    second: BS10_EviternoSword_5penitencias_011
+  - first:
+      213: 4429529672144889432
+    second: BS10_EviternoSword_5penitencias_012
+  - first:
+      213: -7409292188146768468
+    second: BS10_EviternoSword_5penitencias_013
+  - first:
+      213: 4648273538605046663
+    second: BS10_EviternoSword_5penitencias_014
+  - first:
+      213: -5166144779620458043
+    second: BS10_EviternoSword_5penitencias_015
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_000
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 0
+        width: 57
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.015384608}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a265bad366e09f550800000000000000
+      internalID: 6194998594708919850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 159
+        width: 57
+        height: 64
+      alignment: 9
+      pivot: {x: 0.6315789, y: 0.015624993}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a867f9177c7a35d70800000000000000
+      internalID: 9030746152854582922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_002
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 61
+        height: 76
+      alignment: 9
+      pivot: {x: 0.52459013, y: -0.000000006274173}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200b1a8feedee3350800000000000000
+      internalID: 5998493364333424642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 61
+        height: 77
+      alignment: 9
+      pivot: {x: 0.57377046, y: -0.0000000061926904}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb579a098931a020800000000000000
+      internalID: 2351223741215103924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 77
+        width: 58
+        height: 77
+      alignment: 9
+      pivot: {x: 0.5862069, y: -0.0000000061926904}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e29dcee3b471da0800000000000000
+      internalID: -5974223647049961939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 154
+        width: 58
+        height: 77
+      alignment: 9
+      pivot: {x: 0.5689655, y: -0.0000000061926904}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098560aed3d3fd2b0800000000000000
+      internalID: -5557656079023318896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_006
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 79
+        width: 58
+        height: 78
+      alignment: 9
+      pivot: {x: 0.5862069, y: -0.000000006113297}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48454ce5f8f66b260800000000000000
+      internalID: 7112995323039208580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_007
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 76
+        width: 52
+        height: 49
+      alignment: 9
+      pivot: {x: 0.53846157, y: 0.020408154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e857165f203ba80800000000000000
+      internalID: -8452408822718951790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_008
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 125
+        width: 52
+        height: 49
+      alignment: 9
+      pivot: {x: 0.53846157, y: 0.020408154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc47d05f4f5b51e0800000000000000
+      internalID: -2208066398031753995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_009
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 174
+        width: 52
+        height: 49
+      alignment: 9
+      pivot: {x: 0.53846157, y: 0.020408154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296d6579fa2c06610800000000000000
+      internalID: 1612502726012753554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_010
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 76
+        width: 52
+        height: 49
+      alignment: 9
+      pivot: {x: 0.53846157, y: 0.020408154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80ffce2f513c6e50800000000000000
+      internalID: 6803867421927010442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_011
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 76
+        width: 52
+        height: 49
+      alignment: 9
+      pivot: {x: 0.53846157, y: 0.020408154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c343513fb4cc8db90800000000000000
+      internalID: -7216793776288353220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_012
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 125
+        width: 52
+        height: 49
+      alignment: 9
+      pivot: {x: 0.53846157, y: 0.020408154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856af36a4c9d87d30800000000000000
+      internalID: 4429529672144889432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 225
+        width: 52
+        height: 49
+      alignment: 9
+      pivot: {x: 0.53846157, y: 0.020408154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca56f60d208ec2990800000000000000
+      internalID: -7409292188146768468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_014
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 225
+        width: 52
+        height: 49
+      alignment: 9
+      pivot: {x: 0.53846157, y: 0.020408154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78bd66fd72cf18040800000000000000
+      internalID: 4648273538605046663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_5penitencias_015
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 225
+        width: 52
+        height: 49
+      alignment: 9
+      pivot: {x: 0.53846157, y: 0.020408154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1eb70c1ba2e48b0800000000000000
+      internalID: -5166144779620458043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS10_EviternoSword_5penitencias_0: 8417666918412185719
+      BS10_EviternoSword_5penitencias_000: 6194998594708919850
+      BS10_EviternoSword_5penitencias_001: 9030746152854582922
+      BS10_EviternoSword_5penitencias_002: 5998493364333424642
+      BS10_EviternoSword_5penitencias_003: 2351223741215103924
+      BS10_EviternoSword_5penitencias_004: -5974223647049961939
+      BS10_EviternoSword_5penitencias_005: -5557656079023318896
+      BS10_EviternoSword_5penitencias_006: 7112995323039208580
+      BS10_EviternoSword_5penitencias_007: -8452408822718951790
+      BS10_EviternoSword_5penitencias_008: -2208066398031753995
+      BS10_EviternoSword_5penitencias_009: 1612502726012753554
+      BS10_EviternoSword_5penitencias_010: 6803867421927010442
+      BS10_EviternoSword_5penitencias_011: -7216793776288353220
+      BS10_EviternoSword_5penitencias_012: 4429529672144889432
+      BS10_EviternoSword_5penitencias_013: -7409292188146768468
+      BS10_EviternoSword_5penitencias_014: 4648273538605046663
+      BS10_EviternoSword_5penitencias_015: -5166144779620458043
+      BS10_EviternoSword_5penitencias_1: -7924029890113750722
+      BS10_EviternoSword_5penitencias_10: 7443886693374653626
+      BS10_EviternoSword_5penitencias_11: -838247920061768723
+      BS10_EviternoSword_5penitencias_12: -7464360169655707252
+      BS10_EviternoSword_5penitencias_13: -9220208117632286087
+      BS10_EviternoSword_5penitencias_14: -3007398341566411172
+      BS10_EviternoSword_5penitencias_15: 4241463242125810797
+      BS10_EviternoSword_5penitencias_2: -4689449150999897446
+      BS10_EviternoSword_5penitencias_3: 1854875331370185961
+      BS10_EviternoSword_5penitencias_4: -4848482168064589401
+      BS10_EviternoSword_5penitencias_5: 6290486292371240670
+      BS10_EviternoSword_5penitencias_6: 2913191736275179520
+      BS10_EviternoSword_5penitencias_7: -7024668370595456040
+      BS10_EviternoSword_5penitencias_8: 8060887836137127177
+      BS10_EviternoSword_5penitencias_9: -8286969259750937889
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

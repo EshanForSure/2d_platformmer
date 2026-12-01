@@ -92,7 +92,7 @@ public static class PenitentHeavyAttackBuilder
     {
         // Left click: the swing at full speed.
         new ActionSetup { field = "slash", clip = "heavy_slash", duration = 0.70f, keyFrame = 14, cancelFrame = 20, rangeField = "attackRange", range = 2.0f },
-        // Right click: the same swing as a slow charged slam - the spinning wind-up lasts longer, the blow reaches further.
+        // Right click: the same swing as a slower heavy slam - the spinning wind-up lasts longer, the blow reaches further.
         new ActionSetup { field = "overhead", clip = "heavy_slash", duration = 0.92f, keyFrame = 14, cancelFrame = 21, rangeField = "overheadRange", range = 2.4f },
         // Any attack started in the air.
         new ActionSetup { field = "airSlash", clip = "heavy_air", duration = 0.48f, keyFrame = 11, cancelFrame = 14 },

@@ -1,0 +1,1071 @@
+fileFormatVersion: 2
+guid: 3acd6f23973f970479066dec33c9c7a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 788264837489049740
+    second: EviternoProjectilehitable-Sheet_0
+  - first:
+      213: 4631796933240789598
+    second: EviternoProjectilehitable-Sheet_1
+  - first:
+      213: 5463020741595164364
+    second: EviternoProjectilehitable-Sheet_2
+  - first:
+      213: -8186441294943281223
+    second: EviternoProjectilehitable-Sheet_3
+  - first:
+      213: -3037230529881906093
+    second: EviternoProjectilehitable-Sheet_4
+  - first:
+      213: -1481850856609521378
+    second: EviternoProjectilehitable-Sheet_5
+  - first:
+      213: 1027142361944275786
+    second: EviternoProjectilehitable-Sheet_6
+  - first:
+      213: -2061135781179963892
+    second: EviternoProjectilehitable-Sheet_7
+  - first:
+      213: 4253361022967808876
+    second: EviternoProjectilehitable-Sheet_8
+  - first:
+      213: -7770473484923514790
+    second: EviternoProjectilehitable-Sheet_9
+  - first:
+      213: 6749759326103274990
+    second: EviternoProjectilehitable-Sheet_10
+  - first:
+      213: 3029833026373965002
+    second: EviternoProjectilehitable-Sheet_11
+  - first:
+      213: -1657046033006006011
+    second: EviternoProjectilehitable-Sheet_12
+  - first:
+      213: 4724544302202614895
+    second: EviternoProjectilehitable-Sheet_13
+  - first:
+      213: -8148486272856438909
+    second: EviternoProjectilehitable-Sheet_14
+  - first:
+      213: -1268112513401282579
+    second: EviternoProjectilehitable-Sheet_15
+  - first:
+      213: -2453754276224389195
+    second: EviternoProjectilehitable-Sheet_16
+  - first:
+      213: -7941583815990752933
+    second: EviternoProjectilehitable-Sheet_17
+  - first:
+      213: -8677328666218739588
+    second: EviternoProjectilehitable-Sheet_18
+  - first:
+      213: 336874389904065578
+    second: EviternoProjectilehitable-Sheet_19
+  - first:
+      213: 7150250683131556709
+    second: EviternoProjectilehitable-Sheet_20
+  - first:
+      213: -7765840736371875045
+    second: EviternoProjectilehitable-Sheet_21
+  - first:
+      213: 7332011356629737731
+    second: EviternoProjectilehitable-Sheet_22
+  - first:
+      213: -5362384124925947114
+    second: EviternoProjectilehitable-Sheet_23
+  - first:
+      213: 2774425492411587600
+    second: EviternoProjectilehitable-Sheet_24
+  - first:
+      213: 6537131294467618342
+    second: EviternoProjectilehitable-Sheet_25
+  - first:
+      213: 6701734229199935367
+    second: EviternoProjectilehitable-Sheet_26
+  - first:
+      213: 3342357469959327366
+    second: EviternoProjectilehitable-Sheet_27
+  - first:
+      213: 6840352445765438021
+    second: EviternoProjectilehitable-Sheet_28
+  - first:
+      213: 6195609065312907938
+    second: EviternoProjectilehitable-Sheet_29
+  - first:
+      213: -1660734676534935925
+    second: EviternoProjectilehitable-Sheet_30
+  - first:
+      213: 4060743744036690338
+    second: EviternoProjectilehitable-Sheet_31
+  - first:
+      213: 3356014960173783901
+    second: EviternoProjectilehitable-Sheet_32
+  - first:
+      213: -4769849205987748607
+    second: EviternoProjectilehitable-Sheet_33
+  - first:
+      213: 5929171170429065986
+    second: EviternoProjectilehitable-Sheet_34
+  - first:
+      213: 9170007643013045456
+    second: EviternoProjectilehitable-Sheet_35
+  - first:
+      213: 6280907324476971700
+    second: EviternoProjectilehitable-Sheet_36
+  - first:
+      213: 2179523656661508710
+    second: EviternoProjectilehitable-Sheet_37
+  - first:
+      213: 2018255858303493352
+    second: EviternoProjectilehitable-Sheet_38
+  - first:
+      213: -5059603342442970226
+    second: EviternoProjectilehitable-Sheet_39
+  - first:
+      213: 5350396551019459259
+    second: EviternoProjectilehitable-Sheet_40
+  - first:
+      213: -2132302366899849222
+    second: EviternoProjectilehitable-Sheet_41
+  - first:
+      213: -746359047923728092
+    second: EviternoProjectilehitable-Sheet_42
+  - first:
+      213: -7367252929932423078
+    second: EviternoProjectilehitable-Sheet_000
+  - first:
+      213: -5823413703082191429
+    second: EviternoProjectilehitable-Sheet_001
+  - first:
+      213: -6808095818701643178
+    second: EviternoProjectilehitable-Sheet_002
+  - first:
+      213: -4499230986516459368
+    second: EviternoProjectilehitable-Sheet_003
+  - first:
+      213: -2596550102395728115
+    second: EviternoProjectilehitable-Sheet_004
+  - first:
+      213: -1800745249785763041
+    second: EviternoProjectilehitable-Sheet_005
+  - first:
+      213: 8695873265296177908
+    second: EviternoProjectilehitable-Sheet_006
+  - first:
+      213: -9014943582838298697
+    second: EviternoProjectilehitable-Sheet_007
+  - first:
+      213: -1102298620159110108
+    second: EviternoProjectilehitable-Sheet_008
+  - first:
+      213: 4565770900706149275
+    second: EviternoProjectilehitable-Sheet_009
+  - first:
+      213: -4003306911004570921
+    second: EviternoProjectilehitable-Sheet_010
+  - first:
+      213: 5892970161588430494
+    second: EviternoProjectilehitable-Sheet_011
+  - first:
+      213: 4259509258871323851
+    second: EviternoProjectilehitable-Sheet_012
+  - first:
+      213: -5926764315181338163
+    second: EviternoProjectilehitable-Sheet_013
+  - first:
+      213: -3538504247993774927
+    second: EviternoProjectilehitable-Sheet_014
+  - first:
+      213: 1111486664780975902
+    second: EviternoProjectilehitable-Sheet_015
+  - first:
+      213: -4251796974564504840
+    second: EviternoProjectilehitable-Sheet_016
+  - first:
+      213: 4763549873466692787
+    second: EviternoProjectilehitable-Sheet_017
+  - first:
+      213: -4663547975611276206
+    second: EviternoProjectilehitable-Sheet_018
+  - first:
+      213: -7058945936701746405
+    second: EviternoProjectilehitable-Sheet_019
+  - first:
+      213: 9192287533915164512
+    second: EviternoProjectilehitable-Sheet_020
+  - first:
+      213: -6776442473819049021
+    second: EviternoProjectilehitable-Sheet_021
+  - first:
+      213: 7960115523338917393
+    second: EviternoProjectilehitable-Sheet_022
+  - first:
+      213: -6000080766229696329
+    second: EviternoProjectilehitable-Sheet_023
+  - first:
+      213: 4183428504473920938
+    second: EviternoProjectilehitable-Sheet_024
+  - first:
+      213: 3995639198954014375
+    second: EviternoProjectilehitable-Sheet_025
+  - first:
+      213: -7289524580821530157
+    second: EviternoProjectilehitable-Sheet_026
+  - first:
+      213: 8908435903619278246
+    second: EviternoProjectilehitable-Sheet_027
+  - first:
+      213: 2193018178557556194
+    second: EviternoProjectilehitable-Sheet_028
+  - first:
+      213: -43150915225014973
+    second: EviternoProjectilehitable-Sheet_029
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_000
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 46
+        width: 14
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5028733, y: 0.5019635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a501cec5e7242c990800000000000000
+      internalID: -7367252929932423078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_001
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 0
+        width: 20
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5020113, y: 0.5013744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5d4af37141f2fa0800000000000000
+      internalID: -5823413703082191429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_002
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 77
+        width: 28
+        height: 28
+      alignment: 9
+      pivot: {x: 0.50143665, y: 0.50098175}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65267797ce8c481a0800000000000000
+      internalID: -6808095818701643178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_003
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 0
+        width: 38
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5010586, y: 0.50072336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890914671458f81c0800000000000000
+      internalID: -4499230986516459368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 37
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5146007, y: 0.5563191}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fc231607337fbd0800000000000000
+      internalID: -2596550102395728115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 35
+        height: 36
+      alignment: 9
+      pivot: {x: 0.54400647, y: 0.5285413}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b2c8f6cb77207e0800000000000000
+      internalID: -1800745249785763041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 156
+        width: 36
+        height: 34
+      alignment: 9
+      pivot: {x: 0.52889514, y: 0.4713967}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa7bcd79a2fda870800000000000000
+      internalID: 8695873265296177908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_007
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 142
+        width: 34
+        height: 35
+      alignment: 9
+      pivot: {x: 0.47177136, y: 0.45792824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b76cba139c74e280800000000000000
+      internalID: -9014943582838298697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_008
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 177
+        width: 34
+        height: 35
+      alignment: 9
+      pivot: {x: 0.47177136, y: 0.45792824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4245305ce39d3b0f0800000000000000
+      internalID: -1102298620159110108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 222
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.50134087, y: 0.5009163}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93c7669170ec5f30800000000000000
+      internalID: 4565770900706149275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_010
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 46
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.50134087, y: 0.5009163}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dac4ba23956178c0800000000000000
+      internalID: -4003306911004570921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_011
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 46
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.50134087, y: 0.5009163}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e966471c32908c150800000000000000
+      internalID: 5892970161588430494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_012
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 46
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.50134087, y: 0.5009163}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc33846a11dc1b30800000000000000
+      internalID: 4259509258871323851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_013
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 46
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.50134087, y: 0.5009163}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1b726b147efbda0800000000000000
+      internalID: -5926764315181338163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_014
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 46
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.50134087, y: 0.5009163}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcce1e5225b4eec0800000000000000
+      internalID: -3538504247993774927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_015
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 212
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.50134087, y: 0.5009163}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f8ad29b3bcc6f00800000000000000
+      internalID: 1111486664780975902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_016
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 77
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.50134087, y: 0.5009163}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa800abd259ef4c0800000000000000
+      internalID: -4251796974564504840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_017
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 77
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.50134087, y: 0.5009163}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4d6dd1f578b1240800000000000000
+      internalID: 4763549873466692787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_018
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 77
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.50134087, y: 0.5009163}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254a2b023dfb74fb0800000000000000
+      internalID: -4663547975611276206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_019
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 46
+        width: 38
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5010586, y: 0.50072336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13943a0216990e90800000000000000
+      internalID: -7058945936701746405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_020
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 77
+        width: 39
+        height: 33
+      alignment: 9
+      pivot: {x: 0.48821092, y: 0.4250754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fc34c2fc0919f70800000000000000
+      internalID: 9192287533915164512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_021
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 52
+        height: 41
+      alignment: 9
+      pivot: {x: 0.4815428, y: 0.43969485}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c37523297d35f1a0800000000000000
+      internalID: -6776442473819049021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 51
+        height: 46
+      alignment: 9
+      pivot: {x: 0.49098483, y: 0.45711932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11650bbd4e2087e60800000000000000
+      internalID: 7960115523338917393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_023
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 0
+        width: 49
+        height: 45
+      alignment: 9
+      pivot: {x: 0.511025, y: 0.4450553}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0b939355e6bbca0800000000000000
+      internalID: -6000080766229696329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_024
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 0
+        width: 46
+        height: 45
+      alignment: 9
+      pivot: {x: 0.47913533, y: 0.42283309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa569606f068e0a30800000000000000
+      internalID: 4183428504473920938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_025
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 46
+        width: 43
+        height: 31
+      alignment: 9
+      pivot: {x: 0.48930758, y: 0.12991899}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6c7408eac537730800000000000000
+      internalID: 3995639198954014375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_026
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 110
+        width: 39
+        height: 32
+      alignment: 9
+      pivot: {x: 0.48821092, y: 0.06335902}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d987aae30866da90800000000000000
+      internalID: -7289524580821530157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 190
+        width: 38
+        height: 32
+      alignment: 9
+      pivot: {x: 0.4747428, y: 0.032109022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a52093614f11ab70800000000000000
+      internalID: 8908435903619278246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_028
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 77
+        width: 32
+        height: 28
+      alignment: 9
+      pivot: {x: 0.47000706, y: -0.1418754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5b5ee0a6a2f6e10800000000000000
+      internalID: 2193018178557556194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EviternoProjectilehitable-Sheet_029
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 20
+        width: 20
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5520113, y: -0.8318062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34da742a872b66ff0800000000000000
+      internalID: -43150915225014973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EviternoProjectilehitable-Sheet_0: 788264837489049740
+      EviternoProjectilehitable-Sheet_000: -7367252929932423078
+      EviternoProjectilehitable-Sheet_001: -5823413703082191429
+      EviternoProjectilehitable-Sheet_002: -6808095818701643178
+      EviternoProjectilehitable-Sheet_003: -4499230986516459368
+      EviternoProjectilehitable-Sheet_004: -2596550102395728115
+      EviternoProjectilehitable-Sheet_005: -1800745249785763041
+      EviternoProjectilehitable-Sheet_006: 8695873265296177908
+      EviternoProjectilehitable-Sheet_007: -9014943582838298697
+      EviternoProjectilehitable-Sheet_008: -1102298620159110108
+      EviternoProjectilehitable-Sheet_009: 4565770900706149275
+      EviternoProjectilehitable-Sheet_010: -4003306911004570921
+      EviternoProjectilehitable-Sheet_011: 5892970161588430494
+      EviternoProjectilehitable-Sheet_012: 4259509258871323851
+      EviternoProjectilehitable-Sheet_013: -5926764315181338163
+      EviternoProjectilehitable-Sheet_014: -3538504247993774927
+      EviternoProjectilehitable-Sheet_015: 1111486664780975902
+      EviternoProjectilehitable-Sheet_016: -4251796974564504840
+      EviternoProjectilehitable-Sheet_017: 4763549873466692787
+      EviternoProjectilehitable-Sheet_018: -4663547975611276206
+      EviternoProjectilehitable-Sheet_019: -7058945936701746405
+      EviternoProjectilehitable-Sheet_020: 9192287533915164512
+      EviternoProjectilehitable-Sheet_021: -6776442473819049021
+      EviternoProjectilehitable-Sheet_022: 7960115523338917393
+      EviternoProjectilehitable-Sheet_023: -6000080766229696329
+      EviternoProjectilehitable-Sheet_024: 4183428504473920938
+      EviternoProjectilehitable-Sheet_025: 3995639198954014375
+      EviternoProjectilehitable-Sheet_026: -7289524580821530157
+      EviternoProjectilehitable-Sheet_027: 8908435903619278246
+      EviternoProjectilehitable-Sheet_028: 2193018178557556194
+      EviternoProjectilehitable-Sheet_029: -43150915225014973
+      EviternoProjectilehitable-Sheet_1: 4631796933240789598
+      EviternoProjectilehitable-Sheet_10: 6749759326103274990
+      EviternoProjectilehitable-Sheet_11: 3029833026373965002
+      EviternoProjectilehitable-Sheet_12: -1657046033006006011
+      EviternoProjectilehitable-Sheet_13: 4724544302202614895
+      EviternoProjectilehitable-Sheet_14: -8148486272856438909
+      EviternoProjectilehitable-Sheet_15: -1268112513401282579
+      EviternoProjectilehitable-Sheet_16: -2453754276224389195
+      EviternoProjectilehitable-Sheet_17: -7941583815990752933
+      EviternoProjectilehitable-Sheet_18: -8677328666218739588
+      EviternoProjectilehitable-Sheet_19: 336874389904065578
+      EviternoProjectilehitable-Sheet_2: 5463020741595164364
+      EviternoProjectilehitable-Sheet_20: 7150250683131556709
+      EviternoProjectilehitable-Sheet_21: -7765840736371875045
+      EviternoProjectilehitable-Sheet_22: 7332011356629737731
+      EviternoProjectilehitable-Sheet_23: -5362384124925947114
+      EviternoProjectilehitable-Sheet_24: 2774425492411587600
+      EviternoProjectilehitable-Sheet_25: 6537131294467618342
+      EviternoProjectilehitable-Sheet_26: 6701734229199935367
+      EviternoProjectilehitable-Sheet_27: 3342357469959327366
+      EviternoProjectilehitable-Sheet_28: 6840352445765438021
+      EviternoProjectilehitable-Sheet_29: 6195609065312907938
+      EviternoProjectilehitable-Sheet_3: -8186441294943281223
+      EviternoProjectilehitable-Sheet_30: -1660734676534935925
+      EviternoProjectilehitable-Sheet_31: 4060743744036690338
+      EviternoProjectilehitable-Sheet_32: 3356014960173783901
+      EviternoProjectilehitable-Sheet_33: -4769849205987748607
+      EviternoProjectilehitable-Sheet_34: 5929171170429065986
+      EviternoProjectilehitable-Sheet_35: 9170007643013045456
+      EviternoProjectilehitable-Sheet_36: 6280907324476971700
+      EviternoProjectilehitable-Sheet_37: 2179523656661508710
+      EviternoProjectilehitable-Sheet_38: 2018255858303493352
+      EviternoProjectilehitable-Sheet_39: -5059603342442970226
+      EviternoProjectilehitable-Sheet_4: -3037230529881906093
+      EviternoProjectilehitable-Sheet_40: 5350396551019459259
+      EviternoProjectilehitable-Sheet_41: -2132302366899849222
+      EviternoProjectilehitable-Sheet_42: -746359047923728092
+      EviternoProjectilehitable-Sheet_5: -1481850856609521378
+      EviternoProjectilehitable-Sheet_6: 1027142361944275786
+      EviternoProjectilehitable-Sheet_7: -2061135781179963892
+      EviternoProjectilehitable-Sheet_8: 4253361022967808876
+      EviternoProjectilehitable-Sheet_9: -7770473484923514790
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

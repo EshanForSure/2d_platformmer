@@ -1,0 +1,695 @@
+fileFormatVersion: 2
+guid: 927a14481c4f65b40a014c14af36a202
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6811958655370297511
+    second: heal_vfx_0
+  - first:
+      213: -4786586092805780929
+    second: heal_vfx_1
+  - first:
+      213: 5386530654050413978
+    second: heal_vfx_2
+  - first:
+      213: -5041278084956425411
+    second: heal_vfx_3
+  - first:
+      213: -5563468243292694676
+    second: heal_vfx_4
+  - first:
+      213: 7013232583146971523
+    second: heal_vfx_5
+  - first:
+      213: 4906541817257205742
+    second: heal_vfx_6
+  - first:
+      213: -120058637114678716
+    second: heal_vfx_7
+  - first:
+      213: -8736789489447605249
+    second: heal_vfx_8
+  - first:
+      213: 4875767878417168121
+    second: heal_vfx_9
+  - first:
+      213: -4816742102939534325
+    second: heal_vfx_10
+  - first:
+      213: 894904692980876497
+    second: heal_vfx_11
+  - first:
+      213: -42639128120985698
+    second: heal_vfx_12
+  - first:
+      213: 5107193435564697279
+    second: heal_vfx_13
+  - first:
+      213: 5445456020319498590
+    second: heal_vfx_14
+  - first:
+      213: -3906035709364939496
+    second: heal_vfx_15
+  - first:
+      213: 1589810992851991845
+    second: heal_vfx_16
+  - first:
+      213: 5781539783464297091
+    second: heal_vfx_17
+  - first:
+      213: 725562569634842309
+    second: heal_vfx_18
+  - first:
+      213: 5247030388983369052
+    second: heal_vfx_19
+  - first:
+      213: -7418218296169834052
+    second: heal_vfx_20
+  - first:
+      213: -1656233163040534203
+    second: heal_vfx_21
+  - first:
+      213: 6786838812546397419
+    second: heal_vfx_22
+  - first:
+      213: -3458832633812845727
+    second: heal_vfx_23
+  - first:
+      213: 4283650504670883559
+    second: heal_vfx_24
+  - first:
+      213: 1099032626168432541
+    second: heal_vfx_25
+  - first:
+      213: 8586376664826797778
+    second: heal_vfx_26
+  - first:
+      213: -4952354712565915141
+    second: heal_vfx_000
+  - first:
+      213: 570772585572644554
+    second: heal_vfx_001
+  - first:
+      213: -249380912627214524
+    second: heal_vfx_002
+  - first:
+      213: 2769267081747493789
+    second: heal_vfx_003
+  - first:
+      213: 2705439252416323061
+    second: heal_vfx_004
+  - first:
+      213: 4722395449006976476
+    second: heal_vfx_005
+  - first:
+      213: -2722760984443650704
+    second: heal_vfx_006
+  - first:
+      213: 7602809137290902879
+    second: heal_vfx_007
+  - first:
+      213: -142802121236623229
+    second: heal_vfx_008
+  - first:
+      213: -2525165604940341391
+    second: heal_vfx_009
+  - first:
+      213: 9167358595259676928
+    second: heal_vfx_010
+  - first:
+      213: -5241630750288857509
+    second: heal_vfx_011
+  - first:
+      213: -7345908834060880483
+    second: heal_vfx_012
+  - first:
+      213: -2526672910309967688
+    second: heal_vfx_013
+  - first:
+      213: 1556677659131265906
+    second: heal_vfx_014
+  - first:
+      213: 129694884776274306
+    second: heal_vfx_015
+  - first:
+      213: 6064635579045697015
+    second: heal_vfx_016
+  - first:
+      213: -2358156610388414551
+    second: heal_vfx_017
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: heal_vfx_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 178
+        width: 46
+        height: 66
+      alignment: 9
+      pivot: {x: 0.4347826, y: -0.00060606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1e6cba0a3b54bb0800000000000000
+      internalID: -4952354712565915141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_001
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 130
+        width: 41
+        height: 19
+      alignment: 9
+      pivot: {x: 0.36585367, y: 0.15578948}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6b69a74aacbe700800000000000000
+      internalID: 570772585572644554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_002
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 233
+        width: 42
+        height: 20
+      alignment: 9
+      pivot: {x: 0.35714287, y: 0.148}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447971991650a8cf0800000000000000
+      internalID: -249380912627214524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_003
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 62
+        width: 41
+        height: 26
+      alignment: 9
+      pivot: {x: 0.41463414, y: 0.07538462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93fdb71db96e6620800000000000000
+      internalID: 2769267081747493789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_004
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 94
+        width: 42
+        height: 36
+      alignment: 9
+      pivot: {x: 0.42857143, y: 0.054444447}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd5ca18aa6ab8520800000000000000
+      internalID: 2705439252416323061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_005
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 94
+        width: 47
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5106383, y: 0.038431372}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd6bfaf3a1598140800000000000000
+      internalID: 4722395449006976476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 98
+        width: 51
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5294118, y: 0.024500001}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d71f97f4fc63ad0800000000000000
+      internalID: -2722760984443650704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_007
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 94
+        width: 45
+        height: 57
+      alignment: 9
+      pivot: {x: 0.53333336, y: -0.05333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d715301aa928960800000000000000
+      internalID: 7602809137290902879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_008
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 0
+        width: 53
+        height: 94
+      alignment: 9
+      pivot: {x: 0.4716981, y: 0.020851064}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380d4823a3aa40ef0800000000000000
+      internalID: -142802121236623229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_009
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 53
+        height: 91
+      alignment: 9
+      pivot: {x: 0.4716981, y: 0.021538462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f1f7ed24fc4fcd0800000000000000
+      internalID: -2525165604940341391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_010
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 170
+        width: 48
+        height: 63
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.031111112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009b3175210093f70800000000000000
+      internalID: 9167358595259676928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_011
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 94
+        width: 56
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56b44d9a9cf147b0800000000000000
+      internalID: -5241630750288857509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_012
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 0
+        width: 57
+        height: 83
+      alignment: 9
+      pivot: {x: 0.50877196, y: -0.00048192724}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95b561f5d61e0a90800000000000000
+      internalID: -7345908834060880483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 51
+        height: 98
+      alignment: 9
+      pivot: {x: 0.49019608, y: -0.0004081629}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b83f5dff547fecd0800000000000000
+      internalID: -2526672910309967688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_014
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 0
+        width: 40
+        height: 62
+      alignment: 9
+      pivot: {x: 0.45, y: -0.6780645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2734e46551e6a9510800000000000000
+      internalID: 1556677659131265906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_015
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 151
+        width: 29
+        height: 51
+      alignment: 9
+      pivot: {x: 0.51724136, y: -0.9419608}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28966408fc4ccc100800000000000000
+      internalID: 129694884776274306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_016
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 151
+        width: 32
+        height: 46
+      alignment: 9
+      pivot: {x: 0.4375, y: -1.1530435}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5d6356de9e92450800000000000000
+      internalID: 6064635579045697015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_vfx_017
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 197
+        width: 30
+        height: 45
+      alignment: 9
+      pivot: {x: 0.53333336, y: -1.2008889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af2f019e05264fd0800000000000000
+      internalID: -2358156610388414551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      heal_vfx_0: 6811958655370297511
+      heal_vfx_000: -4952354712565915141
+      heal_vfx_001: 570772585572644554
+      heal_vfx_002: -249380912627214524
+      heal_vfx_003: 2769267081747493789
+      heal_vfx_004: 2705439252416323061
+      heal_vfx_005: 4722395449006976476
+      heal_vfx_006: -2722760984443650704
+      heal_vfx_007: 7602809137290902879
+      heal_vfx_008: -142802121236623229
+      heal_vfx_009: -2525165604940341391
+      heal_vfx_010: 9167358595259676928
+      heal_vfx_011: -5241630750288857509
+      heal_vfx_012: -7345908834060880483
+      heal_vfx_013: -2526672910309967688
+      heal_vfx_014: 1556677659131265906
+      heal_vfx_015: 129694884776274306
+      heal_vfx_016: 6064635579045697015
+      heal_vfx_017: -2358156610388414551
+      heal_vfx_1: -4786586092805780929
+      heal_vfx_10: -4816742102939534325
+      heal_vfx_11: 894904692980876497
+      heal_vfx_12: -42639128120985698
+      heal_vfx_13: 5107193435564697279
+      heal_vfx_14: 5445456020319498590
+      heal_vfx_15: -3906035709364939496
+      heal_vfx_16: 1589810992851991845
+      heal_vfx_17: 5781539783464297091
+      heal_vfx_18: 725562569634842309
+      heal_vfx_19: 5247030388983369052
+      heal_vfx_2: 5386530654050413978
+      heal_vfx_20: -7418218296169834052
+      heal_vfx_21: -1656233163040534203
+      heal_vfx_22: 6786838812546397419
+      heal_vfx_23: -3458832633812845727
+      heal_vfx_24: 4283650504670883559
+      heal_vfx_25: 1099032626168432541
+      heal_vfx_26: 8586376664826797778
+      heal_vfx_3: -5041278084956425411
+      heal_vfx_4: -5563468243292694676
+      heal_vfx_5: 7013232583146971523
+      heal_vfx_6: 4906541817257205742
+      heal_vfx_7: -120058637114678716
+      heal_vfx_8: -8736789489447605249
+      heal_vfx_9: 4875767878417168121
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

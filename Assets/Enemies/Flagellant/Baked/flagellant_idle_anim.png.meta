@@ -1,0 +1,907 @@
+fileFormatVersion: 2
+guid: cf4139c4b4168474886bb97d431fb619
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8254718161333070898
+    second: flagellant_idle_anim_0
+  - first:
+      213: 6846550827230538870
+    second: flagellant_idle_anim_1
+  - first:
+      213: -1571697302708499636
+    second: flagellant_idle_anim_2
+  - first:
+      213: 599992345923127706
+    second: flagellant_idle_anim_3
+  - first:
+      213: 1794495834232858904
+    second: flagellant_idle_anim_4
+  - first:
+      213: -4714055147071477637
+    second: flagellant_idle_anim_5
+  - first:
+      213: -5029906904728689810
+    second: flagellant_idle_anim_6
+  - first:
+      213: -195744375528021126
+    second: flagellant_idle_anim_7
+  - first:
+      213: 8516648003706878670
+    second: flagellant_idle_anim_8
+  - first:
+      213: 3062989067139873501
+    second: flagellant_idle_anim_9
+  - first:
+      213: 6137553098668022740
+    second: flagellant_idle_anim_10
+  - first:
+      213: 2068137254619058627
+    second: flagellant_idle_anim_11
+  - first:
+      213: -295716724022232270
+    second: flagellant_idle_anim_12
+  - first:
+      213: -1608427862481860809
+    second: flagellant_idle_anim_13
+  - first:
+      213: -7647562044196132544
+    second: flagellant_idle_anim_14
+  - first:
+      213: 2943022862238846642
+    second: flagellant_idle_anim_000
+  - first:
+      213: -1797770943780771046
+    second: flagellant_idle_anim_001
+  - first:
+      213: -3541487949782005818
+    second: flagellant_idle_anim_002
+  - first:
+      213: 6292115137569774606
+    second: flagellant_idle_anim_003
+  - first:
+      213: -7772962086951089053
+    second: flagellant_idle_anim_004
+  - first:
+      213: -4283759226084475072
+    second: flagellant_idle_anim_005
+  - first:
+      213: 5168254871811591061
+    second: flagellant_idle_anim_006
+  - first:
+      213: -7477179847226950524
+    second: flagellant_idle_anim_007
+  - first:
+      213: 6178237807659610725
+    second: flagellant_idle_anim_008
+  - first:
+      213: 1303218509043237915
+    second: flagellant_idle_anim_009
+  - first:
+      213: 9180161583880478308
+    second: flagellant_idle_anim_010
+  - first:
+      213: 8915326980705235076
+    second: flagellant_idle_anim_011
+  - first:
+      213: -1353860053730500586
+    second: flagellant_idle_anim_012
+  - first:
+      213: -8530297831296686138
+    second: flagellant_idle_anim_013
+  - first:
+      213: -4342021630042615863
+    second: flagellant_idle_anim_014
+  - first:
+      213: -329376971405974622
+    second: flagellant_idle_anim_015
+  - first:
+      213: -7880175575178039061
+    second: flagellant_idle_anim_016
+  - first:
+      213: -2689180052962242950
+    second: flagellant_idle_anim_017
+  - first:
+      213: 4283844990559065656
+    second: flagellant_idle_anim_018
+  - first:
+      213: -2384962400631832926
+    second: flagellant_idle_anim_019
+  - first:
+      213: -8845017644282665131
+    second: flagellant_idle_anim_020
+  - first:
+      213: 5409656740697823121
+    second: flagellant_idle_anim_021
+  - first:
+      213: -3734083883436793700
+    second: flagellant_idle_anim_022
+  - first:
+      213: 1795900626594854367
+    second: flagellant_idle_anim_023
+  - first:
+      213: 3943810714482405155
+    second: flagellant_idle_anim_024
+  - first:
+      213: -2430787568027292092
+    second: flagellant_idle_anim_025
+  - first:
+      213: -178557860351458466
+    second: flagellant_idle_anim_026
+  - first:
+      213: 6890894297888484967
+    second: flagellant_idle_anim_027
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flagellant_idle_anim_000
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 103
+        width: 33
+        height: 48
+      alignment: 9
+      pivot: {x: 0.57575756, y: 0.041666668}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be899d43b7b7d820800000000000000
+      internalID: 2943022862238846642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_001
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 154
+        width: 32
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5625, y: 0.040816326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bad640ad80d07e0800000000000000
+      internalID: -1797770943780771046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_002
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 53
+        width: 31
+        height: 50
+      alignment: 9
+      pivot: {x: 0.58064514, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7cae8297b1adec0800000000000000
+      internalID: -3541487949782005818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_003
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 205
+        width: 32
+        height: 51
+      alignment: 9
+      pivot: {x: 0.59375, y: 0.039215688}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c54bc6165125750800000000000000
+      internalID: 6292115137569774606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_004
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 103
+        width: 33
+        height: 51
+      alignment: 9
+      pivot: {x: 0.57575756, y: 0.039215688}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c83b23a24e02490800000000000000
+      internalID: -7772962086951089053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_005
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 53
+        width: 32
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5625, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fbee12ea70d84c0800000000000000
+      internalID: -4283759226084475072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_006
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 203
+        width: 32
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5625, y: 0.040816326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b030f5c6459b740800000000000000
+      internalID: 5168254871811591061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_007
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 103
+        width: 33
+        height: 48
+      alignment: 9
+      pivot: {x: 0.57575756, y: 0.041666668}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48cf3547b88bb3890800000000000000
+      internalID: -7477179847226950524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_008
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 151
+        width: 32
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5625, y: 0.040816326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56270776d828db550800000000000000
+      internalID: 6178237807659610725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_009
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 151
+        width: 31
+        height: 50
+      alignment: 9
+      pivot: {x: 0.58064514, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b148c384456f51210800000000000000
+      internalID: 1303218509043237915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_010
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 103
+        width: 32
+        height: 51
+      alignment: 9
+      pivot: {x: 0.59375, y: 0.039215688}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e12eb625c766f70800000000000000
+      internalID: 9180161583880478308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_011
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 154
+        width: 33
+        height: 51
+      alignment: 9
+      pivot: {x: 0.57575756, y: 0.039215688}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480346d47aa99bb70800000000000000
+      internalID: 8915326980705235076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_012
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 53
+        width: 32
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5625, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6106dc5447f163de0800000000000000
+      internalID: -1353860053730500586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_013
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 200
+        width: 32
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5625, y: 0.040816326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7a641615b4e9980800000000000000
+      internalID: -8530297831296686138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_014
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 53
+        width: 35
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5714286, y: 0.040816326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf4f3e155a0eb3c0800000000000000
+      internalID: -4342021630042615863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_015
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 53
+        width: 38
+        height: 50
+      alignment: 9
+      pivot: {x: 0.6052632, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3272eb361dd6bf0800000000000000
+      internalID: -329376971405974622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_016
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 40
+        height: 50
+      alignment: 9
+      pivot: {x: 0.625, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0bdc9b01ef3a290800000000000000
+      internalID: -7880175575178039061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_017
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 0
+        width: 40
+        height: 50
+      alignment: 9
+      pivot: {x: 0.65, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e8e1e5dfc1eaad0800000000000000
+      internalID: -2689180052962242950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 118
+        width: 52
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8361c177256437b30800000000000000
+      internalID: 4283844990559065656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_019
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 52
+        height: 58
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03448276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae3dab2559e6eed0800000000000000
+      internalID: -2384962400631832926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 58
+        width: 48
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5416667, y: 0.033333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5572870c05f204580800000000000000
+      internalID: -8845017644282665131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_021
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 165
+        width: 35
+        height: 50
+      alignment: 9
+      pivot: {x: 0.8, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1975712e426f21b40800000000000000
+      internalID: 5409656740697823121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_022
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 109
+        width: 33
+        height: 56
+      alignment: 9
+      pivot: {x: 0.7878788, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c902d36fd7edd2cc0800000000000000
+      internalID: -3734083883436793700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_023
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 53
+        width: 36
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8055556, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd57614da125ce810800000000000000
+      internalID: 1795900626594854367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_024
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 0
+        width: 38
+        height: 53
+      alignment: 9
+      pivot: {x: 0.81578946, y: 0.056603774}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f6a1a13fa3bb630800000000000000
+      internalID: 3943810714482405155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_025
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 0
+        width: 40
+        height: 53
+      alignment: 9
+      pivot: {x: 0.8, y: 0.056603774}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e2c43f59b144ed0800000000000000
+      internalID: -2430787568027292092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_026
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 0
+        width: 46
+        height: 53
+      alignment: 9
+      pivot: {x: 0.7173913, y: 0.056603774}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53c5e17292a58df0800000000000000
+      internalID: -178557860351458466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_idle_anim_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 49
+        height: 52
+      alignment: 9
+      pivot: {x: 0.6938776, y: 0.057692308}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e686abadf51af50800000000000000
+      internalID: 6890894297888484967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      flagellant_idle_anim_0: -8254718161333070898
+      flagellant_idle_anim_000: 2943022862238846642
+      flagellant_idle_anim_001: -1797770943780771046
+      flagellant_idle_anim_002: -3541487949782005818
+      flagellant_idle_anim_003: 6292115137569774606
+      flagellant_idle_anim_004: -7772962086951089053
+      flagellant_idle_anim_005: -4283759226084475072
+      flagellant_idle_anim_006: 5168254871811591061
+      flagellant_idle_anim_007: -7477179847226950524
+      flagellant_idle_anim_008: 6178237807659610725
+      flagellant_idle_anim_009: 1303218509043237915
+      flagellant_idle_anim_010: 9180161583880478308
+      flagellant_idle_anim_011: 8915326980705235076
+      flagellant_idle_anim_012: -1353860053730500586
+      flagellant_idle_anim_013: -8530297831296686138
+      flagellant_idle_anim_014: -4342021630042615863
+      flagellant_idle_anim_015: -329376971405974622
+      flagellant_idle_anim_016: -7880175575178039061
+      flagellant_idle_anim_017: -2689180052962242950
+      flagellant_idle_anim_018: 4283844990559065656
+      flagellant_idle_anim_019: -2384962400631832926
+      flagellant_idle_anim_020: -8845017644282665131
+      flagellant_idle_anim_021: 5409656740697823121
+      flagellant_idle_anim_022: -3734083883436793700
+      flagellant_idle_anim_023: 1795900626594854367
+      flagellant_idle_anim_024: 3943810714482405155
+      flagellant_idle_anim_025: -2430787568027292092
+      flagellant_idle_anim_026: -178557860351458466
+      flagellant_idle_anim_027: 6890894297888484967
+      flagellant_idle_anim_1: 6846550827230538870
+      flagellant_idle_anim_10: 6137553098668022740
+      flagellant_idle_anim_11: 2068137254619058627
+      flagellant_idle_anim_12: -295716724022232270
+      flagellant_idle_anim_13: -1608427862481860809
+      flagellant_idle_anim_14: -7647562044196132544
+      flagellant_idle_anim_2: -1571697302708499636
+      flagellant_idle_anim_3: 599992345923127706
+      flagellant_idle_anim_4: 1794495834232858904
+      flagellant_idle_anim_5: -4714055147071477637
+      flagellant_idle_anim_6: -5029906904728689810
+      flagellant_idle_anim_7: -195744375528021126
+      flagellant_idle_anim_8: 8516648003706878670
+      flagellant_idle_anim_9: 3062989067139873501
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

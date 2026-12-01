@@ -1,0 +1,631 @@
+fileFormatVersion: 2
+guid: c2943e9158094394e9265fd8e64bb91a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5452920417943435848
+    second: x_fxDustBig_0
+  - first:
+      213: 588442388313371371
+    second: x_fxDustBig_1
+  - first:
+      213: -7162308353321851558
+    second: x_fxDustBig_2
+  - first:
+      213: 6228707618732085334
+    second: x_fxDustBig_3
+  - first:
+      213: -4586337212263642088
+    second: x_fxDustBig_4
+  - first:
+      213: 4591141439154096267
+    second: x_fxDustBig_5
+  - first:
+      213: -7456533461932779720
+    second: x_fxDustBig_6
+  - first:
+      213: -7407906658697839951
+    second: x_fxDustBig_7
+  - first:
+      213: 5847637527006030287
+    second: x_fxDustBig_8
+  - first:
+      213: -4568761290501589623
+    second: x_fxDustBig_9
+  - first:
+      213: -4955485472841211028
+    second: x_fxDustBig_10
+  - first:
+      213: -4304728397561473806
+    second: x_fxDustBig_11
+  - first:
+      213: -3791807819361726979
+    second: x_fxDustBig_12
+  - first:
+      213: -7358238220297155197
+    second: x_fxDustBig_13
+  - first:
+      213: -7889727843304219147
+    second: x_fxDustBig_14
+  - first:
+      213: -7383247917865271965
+    second: x_fxDustBig_15
+  - first:
+      213: 244544437221497898
+    second: x_fxDustBig_16
+  - first:
+      213: 153451909647135690
+    second: x_fxDustBig_17
+  - first:
+      213: -4255807945377122036
+    second: x_fxDustBig_18
+  - first:
+      213: -4509961874537835426
+    second: x_fxDustBig_19
+  - first:
+      213: -2406419129773541159
+    second: x_fxDustBig_20
+  - first:
+      213: -6853172750233329411
+    second: x_fxDustBig_21
+  - first:
+      213: -3593251403480240398
+    second: x_fxDustBig_22
+  - first:
+      213: 1360420691171281685
+    second: x_fxDustBig_23
+  - first:
+      213: -3712980034553164233
+    second: x_fxDustBig_24
+  - first:
+      213: -4236261493809528539
+    second: x_fxDustBig_25
+  - first:
+      213: 628421713405002728
+    second: x_fxDustBig_26
+  - first:
+      213: -748117909829790954
+    second: x_fxDustBig_27
+  - first:
+      213: -8247277543048177854
+    second: x_fxDustBig_28
+  - first:
+      213: -1933298881873108223
+    second: x_fxDustBig_29
+  - first:
+      213: 7327185030568075992
+    second: x_fxDustBig_30
+  - first:
+      213: 5322825387507179093
+    second: x_fxDustBig_31
+  - first:
+      213: 3524391073736290676
+    second: x_fxDustBig_32
+  - first:
+      213: -7241881119976491875
+    second: x_fxDustBig_33
+  - first:
+      213: -245556737984845401
+    second: x_fxDustBig_34
+  - first:
+      213: -8865288277852059842
+    second: x_fxDustBig_35
+  - first:
+      213: 8510550992158971745
+    second: x_fxDustBig_36
+  - first:
+      213: 5513328467883089095
+    second: x_fxDustBig_37
+  - first:
+      213: 4849334151456357625
+    second: x_fxDustBig_38
+  - first:
+      213: -5404298994811014183
+    second: x_fxDustBig_39
+  - first:
+      213: 2355905868805825907
+    second: x_fxDustBig_40
+  - first:
+      213: -6575926867847205828
+    second: x_fxDustBig_41
+  - first:
+      213: 4587881443361832712
+    second: x_fxDustBig_42
+  - first:
+      213: -6848788666583575560
+    second: x_fxDustBig_43
+  - first:
+      213: -2336861629863942751
+    second: x_fxDustBig_44
+  - first:
+      213: 8230540746113060792
+    second: x_fxDustBig_45
+  - first:
+      213: -8072728135348526744
+    second: x_fxDustBig_46
+  - first:
+      213: 1918799101082911001
+    second: x_fxDustBig_47
+  - first:
+      213: 4963745394721316496
+    second: x_fxDustBig_48
+  - first:
+      213: -789811118565279483
+    second: x_fxDustBig_49
+  - first:
+      213: -7310819155177504936
+    second: x_fxDustBig_50
+  - first:
+      213: -4218445282926516698
+    second: x_fxDustBig_51
+  - first:
+      213: -6874302387572104654
+    second: x_fxDustBig_52
+  - first:
+      213: -10886073929624781
+    second: x_fxDustBig_53
+  - first:
+      213: 6532322528462757582
+    second: x_fxDustBig_54
+  - first:
+      213: 6807865840938493085
+    second: x_fxDustBig_55
+  - first:
+      213: 8583260902211398644
+    second: x_fxDustBig_56
+  - first:
+      213: 8939602461413358643
+    second: x_fxDustBig_57
+  - first:
+      213: 2735414464969870794
+    second: x_fxDustBig_58
+  - first:
+      213: 4172970725926038152
+    second: x_fxDustBig_59
+  - first:
+      213: 5043983931462965473
+    second: x_fxDustBig_60
+  - first:
+      213: -6253024996048198303
+    second: x_fxDustBig_61
+  - first:
+      213: 6464420942920278705
+    second: x_fxDustBig_62
+  - first:
+      213: -6580140473770816131
+    second: x_fxDustBig_000
+  - first:
+      213: 6425005882059807404
+    second: x_fxDustBig_001
+  - first:
+      213: 5443032520391723150
+    second: x_fxDustBig_002
+  - first:
+      213: -5698314889288636130
+    second: x_fxDustBig_003
+  - first:
+      213: -7628523586685896340
+    second: x_fxDustBig_004
+  - first:
+      213: -1997106392882537476
+    second: x_fxDustBig_005
+  - first:
+      213: -3589662563482390618
+    second: x_fxDustBig_006
+  - first:
+      213: -6202341443601295104
+    second: x_fxDustBig_007
+  - first:
+      213: -8876190612805317876
+    second: x_fxDustBig_008
+  - first:
+      213: 9111930790602683274
+    second: x_fxDustBig_009
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: x_fxDustBig_000
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 55
+        width: 37
+        height: 37
+      alignment: 9
+      pivot: {x: 0.4864865, y: 0.5135135}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d48b82a15aea4a0800000000000000
+      internalID: -6580140473770816131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxDustBig_001
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 55
+        width: 46
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5217391, y: 0.5217391}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa58fffec43a2950800000000000000
+      internalID: 6425005882059807404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxDustBig_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 56
+        height: 56
+      alignment: 9
+      pivot: {x: 0.51785713, y: 0.48214287}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8809d62d39898b40800000000000000
+      internalID: 5443032520391723150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxDustBig_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 172
+        width: 53
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5283019, y: 0.42105263}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19a1a59cc48be0b0800000000000000
+      internalID: -5698314889288636130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxDustBig_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 60
+        width: 57
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5263158, y: 0.39285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69f5ee273a022690800000000000000
+      internalID: -7628523586685896340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxDustBig_005
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 0
+        width: 59
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5423729, y: 0.29090908}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb1399115ad844e0800000000000000
+      internalID: -1997106392882537476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxDustBig_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 58
+        height: 60
+      alignment: 9
+      pivot: {x: 0.55172414, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af2d18dae4fe2ec0800000000000000
+      internalID: -3589662563482390618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxDustBig_007
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 0
+        width: 54
+        height: 54
+      alignment: 9
+      pivot: {x: 0.537037, y: 0.2037037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0091676815bdce9a0800000000000000
+      internalID: -6202341443601295104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxDustBig_008
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 0
+        width: 50
+        height: 48
+      alignment: 9
+      pivot: {x: 0.52, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b051d6aaf61d480800000000000000
+      internalID: -8876190612805317876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxDustBig_009
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 55
+        width: 47
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5319149, y: -0.09756097}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8331d7e6c4147e70800000000000000
+      internalID: 9111930790602683274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      x_fxDustBig_0: -5452920417943435848
+      x_fxDustBig_000: -6580140473770816131
+      x_fxDustBig_001: 6425005882059807404
+      x_fxDustBig_002: 5443032520391723150
+      x_fxDustBig_003: -5698314889288636130
+      x_fxDustBig_004: -7628523586685896340
+      x_fxDustBig_005: -1997106392882537476
+      x_fxDustBig_006: -3589662563482390618
+      x_fxDustBig_007: -6202341443601295104
+      x_fxDustBig_008: -8876190612805317876
+      x_fxDustBig_009: 9111930790602683274
+      x_fxDustBig_1: 588442388313371371
+      x_fxDustBig_10: -4955485472841211028
+      x_fxDustBig_11: -4304728397561473806
+      x_fxDustBig_12: -3791807819361726979
+      x_fxDustBig_13: -7358238220297155197
+      x_fxDustBig_14: -7889727843304219147
+      x_fxDustBig_15: -7383247917865271965
+      x_fxDustBig_16: 244544437221497898
+      x_fxDustBig_17: 153451909647135690
+      x_fxDustBig_18: -4255807945377122036
+      x_fxDustBig_19: -4509961874537835426
+      x_fxDustBig_2: -7162308353321851558
+      x_fxDustBig_20: -2406419129773541159
+      x_fxDustBig_21: -6853172750233329411
+      x_fxDustBig_22: -3593251403480240398
+      x_fxDustBig_23: 1360420691171281685
+      x_fxDustBig_24: -3712980034553164233
+      x_fxDustBig_25: -4236261493809528539
+      x_fxDustBig_26: 628421713405002728
+      x_fxDustBig_27: -748117909829790954
+      x_fxDustBig_28: -8247277543048177854
+      x_fxDustBig_29: -1933298881873108223
+      x_fxDustBig_3: 6228707618732085334
+      x_fxDustBig_30: 7327185030568075992
+      x_fxDustBig_31: 5322825387507179093
+      x_fxDustBig_32: 3524391073736290676
+      x_fxDustBig_33: -7241881119976491875
+      x_fxDustBig_34: -245556737984845401
+      x_fxDustBig_35: -8865288277852059842
+      x_fxDustBig_36: 8510550992158971745
+      x_fxDustBig_37: 5513328467883089095
+      x_fxDustBig_38: 4849334151456357625
+      x_fxDustBig_39: -5404298994811014183
+      x_fxDustBig_4: -4586337212263642088
+      x_fxDustBig_40: 2355905868805825907
+      x_fxDustBig_41: -6575926867847205828
+      x_fxDustBig_42: 4587881443361832712
+      x_fxDustBig_43: -6848788666583575560
+      x_fxDustBig_44: -2336861629863942751
+      x_fxDustBig_45: 8230540746113060792
+      x_fxDustBig_46: -8072728135348526744
+      x_fxDustBig_47: 1918799101082911001
+      x_fxDustBig_48: 4963745394721316496
+      x_fxDustBig_49: -789811118565279483
+      x_fxDustBig_5: 4591141439154096267
+      x_fxDustBig_50: -7310819155177504936
+      x_fxDustBig_51: -4218445282926516698
+      x_fxDustBig_52: -6874302387572104654
+      x_fxDustBig_53: -10886073929624781
+      x_fxDustBig_54: 6532322528462757582
+      x_fxDustBig_55: 6807865840938493085
+      x_fxDustBig_56: 8583260902211398644
+      x_fxDustBig_57: 8939602461413358643
+      x_fxDustBig_58: 2735414464969870794
+      x_fxDustBig_59: 4172970725926038152
+      x_fxDustBig_6: -7456533461932779720
+      x_fxDustBig_60: 5043983931462965473
+      x_fxDustBig_61: -6253024996048198303
+      x_fxDustBig_62: 6464420942920278705
+      x_fxDustBig_7: -7407906658697839951
+      x_fxDustBig_8: 5847637527006030287
+      x_fxDustBig_9: -4568761290501589623
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

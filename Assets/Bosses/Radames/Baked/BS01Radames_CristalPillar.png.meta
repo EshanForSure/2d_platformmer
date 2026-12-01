@@ -1,0 +1,641 @@
+fileFormatVersion: 2
+guid: ae55ab6c9fa1e85478e5ce7bd74038ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5834262547239759396
+    second: BS01Radames_CristalPillar_0
+  - first:
+      213: 3058546962964279496
+    second: BS01Radames_CristalPillar_1
+  - first:
+      213: 1354604840945485741
+    second: BS01Radames_CristalPillar_2
+  - first:
+      213: -1994343894079931898
+    second: BS01Radames_CristalPillar_3
+  - first:
+      213: 8164599001329577510
+    second: BS01Radames_CristalPillar_4
+  - first:
+      213: -3681225656195516557
+    second: BS01Radames_CristalPillar_5
+  - first:
+      213: 2302996662714330457
+    second: BS01Radames_CristalPillar_6
+  - first:
+      213: -7361384576571582393
+    second: BS01Radames_CristalPillar_7
+  - first:
+      213: 4280229355122826320
+    second: BS01Radames_CristalPillar_8
+  - first:
+      213: -1689533068021656472
+    second: BS01Radames_CristalPillar_9
+  - first:
+      213: -4776159718655294020
+    second: BS01Radames_CristalPillar_10
+  - first:
+      213: -5443917325815878093
+    second: BS01Radames_CristalPillar_11
+  - first:
+      213: 5026927951063275706
+    second: BS01Radames_CristalPillar_12
+  - first:
+      213: 7591103364346202623
+    second: BS01Radames_CristalPillar_13
+  - first:
+      213: -8312582466244206826
+    second: BS01Radames_CristalPillar_14
+  - first:
+      213: -1966576579061230117
+    second: BS01Radames_CristalPillar_15
+  - first:
+      213: 2107739611531106863
+    second: BS01Radames_CristalPillar_16
+  - first:
+      213: 3173693934023120219
+    second: BS01Radames_CristalPillar_17
+  - first:
+      213: -146973716458376154
+    second: BS01Radames_CristalPillar_18
+  - first:
+      213: -2696536837035201982
+    second: BS01Radames_CristalPillar_19
+  - first:
+      213: -911253435259622839
+    second: BS01Radames_CristalPillar_20
+  - first:
+      213: -3900337401381038247
+    second: BS01Radames_CristalPillar_21
+  - first:
+      213: 4080814703340186624
+    second: BS01Radames_CristalPillar_22
+  - first:
+      213: -1316020549974409043
+    second: BS01Radames_CristalPillar_23
+  - first:
+      213: 4672502017395704676
+    second: BS01Radames_CristalPillar_24
+  - first:
+      213: -3264971670731753146
+    second: BS01Radames_CristalPillar_25
+  - first:
+      213: -8257569066160777967
+    second: BS01Radames_CristalPillar_26
+  - first:
+      213: 8564343014149754979
+    second: BS01Radames_CristalPillar_27
+  - first:
+      213: -4613017499053433011
+    second: BS01Radames_CristalPillar_28
+  - first:
+      213: 5010936444573107609
+    second: BS01Radames_CristalPillar_29
+  - first:
+      213: -1895262523041695142
+    second: BS01Radames_CristalPillar_30
+  - first:
+      213: -2102550362223839904
+    second: BS01Radames_CristalPillar_31
+  - first:
+      213: -6496393212448953986
+    second: BS01Radames_CristalPillar_32
+  - first:
+      213: 4012809399668775744
+    second: BS01Radames_CristalPillar_000
+  - first:
+      213: 4207530585106869948
+    second: BS01Radames_CristalPillar_001
+  - first:
+      213: -5297984184466434323
+    second: BS01Radames_CristalPillar_002
+  - first:
+      213: -4514335700434582327
+    second: BS01Radames_CristalPillar_003
+  - first:
+      213: -2341963920322783235
+    second: BS01Radames_CristalPillar_004
+  - first:
+      213: 4868530892547473060
+    second: BS01Radames_CristalPillar_005
+  - first:
+      213: 3142271431571133204
+    second: BS01Radames_CristalPillar_006
+  - first:
+      213: -2449663195687560874
+    second: BS01Radames_CristalPillar_007
+  - first:
+      213: -2653538706006824801
+    second: BS01Radames_CristalPillar_008
+  - first:
+      213: 3878226590275703595
+    second: BS01Radames_CristalPillar_009
+  - first:
+      213: -5197747854458092556
+    second: BS01Radames_CristalPillar_010
+  - first:
+      213: -2311373466369018728
+    second: BS01Radames_CristalPillar_011
+  - first:
+      213: 2196558927100549678
+    second: BS01Radames_CristalPillar_012
+  - first:
+      213: -4778180363024611589
+    second: BS01Radames_CristalPillar_013
+  - first:
+      213: 2154717775700412693
+    second: BS01Radames_CristalPillar_014
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_000
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 27
+        width: 40
+        height: 9
+      alignment: 9
+      pivot: {x: 0.65, y: -0.22222222}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b1b9263ec50b730800000000000000
+      internalID: 4012809399668775744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_001
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 0
+        width: 58
+        height: 15
+      alignment: 9
+      pivot: {x: 0.6034483, y: -0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbee2e256c6246a30800000000000000
+      internalID: 4207530585106869948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 206
+        width: 56
+        height: 49
+      alignment: 9
+      pivot: {x: 0.60714287, y: -0.040816326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de69d334477c976b0800000000000000
+      internalID: -5297984184466434323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 63
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5714286, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c48bb2399bd951c0800000000000000
+      internalID: -4514335700434582327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_004
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 65
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5846154, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df71164093caf7fd0800000000000000
+      internalID: -2341963920322783235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 63
+        height: 67
+      alignment: 9
+      pivot: {x: 0.5714286, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aebe4c5d0f709340800000000000000
+      internalID: 4868530892547473060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 139
+        width: 62
+        height: 67
+      alignment: 9
+      pivot: {x: 0.5645161, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413d7a2f7379b9b20800000000000000
+      internalID: 3142271431571133204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_007
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 69
+        width: 62
+        height: 67
+      alignment: 9
+      pivot: {x: 0.5645161, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659d1b96d4c010ed0800000000000000
+      internalID: -2449663195687560874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_008
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 67
+        height: 64
+      alignment: 9
+      pivot: {x: 0.52238804, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98a6be1b9cbc2bd0800000000000000
+      internalID: -2653538706006824801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_009
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 69
+        width: 70
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5285714, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b239bdf398a32d530800000000000000
+      internalID: 3878226590275703595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_010
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 120
+        width: 72
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5138889, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f30afe7dd3edd7b0800000000000000
+      internalID: -5197747854458092556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_011
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 155
+        width: 63
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5555556, y: -0.04347826}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894bfc9141a5cefd0800000000000000
+      internalID: -2311373466369018728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_012
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 15
+        width: 58
+        height: 12
+      alignment: 9
+      pivot: {x: 0.5689655, y: -0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a9a02d4bebb7e10800000000000000
+      internalID: 2196558927100549678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_013
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 26
+        height: 3
+      alignment: 9
+      pivot: {x: 0.5, y: -0.6666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6cb25964e70bdb0800000000000000
+      internalID: -4778180363024611589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_CristalPillar_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 10
+        height: 1
+      alignment: 9
+      pivot: {x: 0.7, y: -2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519c7db966817ed10800000000000000
+      internalID: 2154717775700412693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS01Radames_CristalPillar_0: -5834262547239759396
+      BS01Radames_CristalPillar_000: 4012809399668775744
+      BS01Radames_CristalPillar_001: 4207530585106869948
+      BS01Radames_CristalPillar_002: -5297984184466434323
+      BS01Radames_CristalPillar_003: -4514335700434582327
+      BS01Radames_CristalPillar_004: -2341963920322783235
+      BS01Radames_CristalPillar_005: 4868530892547473060
+      BS01Radames_CristalPillar_006: 3142271431571133204
+      BS01Radames_CristalPillar_007: -2449663195687560874
+      BS01Radames_CristalPillar_008: -2653538706006824801
+      BS01Radames_CristalPillar_009: 3878226590275703595
+      BS01Radames_CristalPillar_010: -5197747854458092556
+      BS01Radames_CristalPillar_011: -2311373466369018728
+      BS01Radames_CristalPillar_012: 2196558927100549678
+      BS01Radames_CristalPillar_013: -4778180363024611589
+      BS01Radames_CristalPillar_014: 2154717775700412693
+      BS01Radames_CristalPillar_1: 3058546962964279496
+      BS01Radames_CristalPillar_10: -4776159718655294020
+      BS01Radames_CristalPillar_11: -5443917325815878093
+      BS01Radames_CristalPillar_12: 5026927951063275706
+      BS01Radames_CristalPillar_13: 7591103364346202623
+      BS01Radames_CristalPillar_14: -8312582466244206826
+      BS01Radames_CristalPillar_15: -1966576579061230117
+      BS01Radames_CristalPillar_16: 2107739611531106863
+      BS01Radames_CristalPillar_17: 3173693934023120219
+      BS01Radames_CristalPillar_18: -146973716458376154
+      BS01Radames_CristalPillar_19: -2696536837035201982
+      BS01Radames_CristalPillar_2: 1354604840945485741
+      BS01Radames_CristalPillar_20: -911253435259622839
+      BS01Radames_CristalPillar_21: -3900337401381038247
+      BS01Radames_CristalPillar_22: 4080814703340186624
+      BS01Radames_CristalPillar_23: -1316020549974409043
+      BS01Radames_CristalPillar_24: 4672502017395704676
+      BS01Radames_CristalPillar_25: -3264971670731753146
+      BS01Radames_CristalPillar_26: -8257569066160777967
+      BS01Radames_CristalPillar_27: 8564343014149754979
+      BS01Radames_CristalPillar_28: -4613017499053433011
+      BS01Radames_CristalPillar_29: 5010936444573107609
+      BS01Radames_CristalPillar_3: -1994343894079931898
+      BS01Radames_CristalPillar_30: -1895262523041695142
+      BS01Radames_CristalPillar_31: -2102550362223839904
+      BS01Radames_CristalPillar_32: -6496393212448953986
+      BS01Radames_CristalPillar_4: 8164599001329577510
+      BS01Radames_CristalPillar_5: -3681225656195516557
+      BS01Radames_CristalPillar_6: 2302996662714330457
+      BS01Radames_CristalPillar_7: -7361384576571582393
+      BS01Radames_CristalPillar_8: 4280229355122826320
+      BS01Radames_CristalPillar_9: -1689533068021656472
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

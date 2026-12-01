@@ -3,7 +3,7 @@ using UnityEngine;
 public class MagicProjectile : MonoBehaviour
 {
     [SerializeField] private float speed = 7.5f;
-    [SerializeField] private int damage = 1;
+    [SerializeField] private int damage = 100;
     [SerializeField] private float lifetime = 5f;
 
     private Vector2 moveDirection = Vector2.right;

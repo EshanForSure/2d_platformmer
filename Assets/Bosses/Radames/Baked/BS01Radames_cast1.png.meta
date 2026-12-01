@@ -1,0 +1,539 @@
+fileFormatVersion: 2
+guid: 5cabbca08ada33c48bbb45d8f50828e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1795857531133831429
+    second: BS01Radames_cast1_0
+  - first:
+      213: -3291755486283498692
+    second: BS01Radames_cast1_1
+  - first:
+      213: 3915453359753215377
+    second: BS01Radames_cast1_2
+  - first:
+      213: -5299330972351791411
+    second: BS01Radames_cast1_3
+  - first:
+      213: 6625573449953501654
+    second: BS01Radames_cast1_4
+  - first:
+      213: 1940081535959280993
+    second: BS01Radames_cast1_5
+  - first:
+      213: -6723674258084080444
+    second: BS01Radames_cast1_6
+  - first:
+      213: 88501226870889871
+    second: BS01Radames_cast1_7
+  - first:
+      213: -32749720120368636
+    second: BS01Radames_cast1_8
+  - first:
+      213: -8532040431954134662
+    second: BS01Radames_cast1_9
+  - first:
+      213: 5703104371388138078
+    second: BS01Radames_cast1_10
+  - first:
+      213: 1678603134319780680
+    second: BS01Radames_cast1_11
+  - first:
+      213: -6214454932056849285
+    second: BS01Radames_cast1_12
+  - first:
+      213: 4245140636114479903
+    second: BS01Radames_cast1_13
+  - first:
+      213: -8591033487150022649
+    second: BS01Radames_cast1_000
+  - first:
+      213: -9158512035709067048
+    second: BS01Radames_cast1_001
+  - first:
+      213: -5991584560278999211
+    second: BS01Radames_cast1_002
+  - first:
+      213: -7715055410392144987
+    second: BS01Radames_cast1_003
+  - first:
+      213: 2235865680458633235
+    second: BS01Radames_cast1_004
+  - first:
+      213: -6829779541078221130
+    second: BS01Radames_cast1_005
+  - first:
+      213: -5838596997740152160
+    second: BS01Radames_cast1_006
+  - first:
+      213: 39060435048708389
+    second: BS01Radames_cast1_007
+  - first:
+      213: -2674528499443172975
+    second: BS01Radames_cast1_008
+  - first:
+      213: -3246780499725057474
+    second: BS01Radames_cast1_009
+  - first:
+      213: 968649126470360325
+    second: BS01Radames_cast1_010
+  - first:
+      213: 6792264977592531101
+    second: BS01Radames_cast1_011
+  - first:
+      213: -2764128898665176715
+    second: BS01Radames_cast1_012
+  - first:
+      213: -20878214093195486
+    second: BS01Radames_cast1_013
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS01Radames_cast1_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 153
+        height: 149
+      alignment: 9
+      pivot: {x: 0.39869282, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70000f88f8486c880800000000000000
+      internalID: -8591033487150022649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 298
+        width: 153
+        height: 144
+      alignment: 9
+      pivot: {x: 0.39869282, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0eb60d3dd66e080800000000000000
+      internalID: -9158512035709067048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_002
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 287
+        width: 151
+        height: 142
+      alignment: 9
+      pivot: {x: 0.40397352, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fead2569d99dca0800000000000000
+      internalID: -5991584560278999211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_003
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 0
+        width: 150
+        height: 140
+      alignment: 9
+      pivot: {x: 0.40666667, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3ee19fafd9ee490800000000000000
+      internalID: -7715055410392144987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_004
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 142
+        width: 150
+        height: 140
+      alignment: 9
+      pivot: {x: 0.40666667, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31059318df3670f10800000000000000
+      internalID: 2235865680458633235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_005
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 284
+        width: 150
+        height: 139
+      alignment: 9
+      pivot: {x: 0.40666667, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be5dcf61bfb731a0800000000000000
+      internalID: -6829779541078221130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_006
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 0
+        width: 137
+        height: 138
+      alignment: 9
+      pivot: {x: 0.47445256, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa390bf6f229fea0800000000000000
+      internalID: -5838596997740152160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_007
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 141
+        width: 159
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5408805, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529b9db3245ca8000800000000000000
+      internalID: 39060435048708389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_008
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 282
+        width: 159
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5408805, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199f701008a22ead0800000000000000
+      internalID: -2674528499443172975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_009
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 160
+        height: 139
+      alignment: 9
+      pivot: {x: 0.54375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e320932765e11f2d0800000000000000
+      internalID: -3246780499725057474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_010
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 0
+        width: 159
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5408805, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d12479f35517d00800000000000000
+      internalID: 968649126470360325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_011
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 0
+        width: 149
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5302013, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98bab99209f24e50800000000000000
+      internalID: 6792264977592531101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_012
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 141
+        width: 149
+        height: 144
+      alignment: 9
+      pivot: {x: 0.44966444, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571aba16967d3a9d0800000000000000
+      internalID: -2764128898665176715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_cast1_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 151
+        width: 153
+        height: 145
+      alignment: 9
+      pivot: {x: 0.4379085, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2273e69ff53d5bff0800000000000000
+      internalID: -20878214093195486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS01Radames_cast1_0: 1795857531133831429
+      BS01Radames_cast1_000: -8591033487150022649
+      BS01Radames_cast1_001: -9158512035709067048
+      BS01Radames_cast1_002: -5991584560278999211
+      BS01Radames_cast1_003: -7715055410392144987
+      BS01Radames_cast1_004: 2235865680458633235
+      BS01Radames_cast1_005: -6829779541078221130
+      BS01Radames_cast1_006: -5838596997740152160
+      BS01Radames_cast1_007: 39060435048708389
+      BS01Radames_cast1_008: -2674528499443172975
+      BS01Radames_cast1_009: -3246780499725057474
+      BS01Radames_cast1_010: 968649126470360325
+      BS01Radames_cast1_011: 6792264977592531101
+      BS01Radames_cast1_012: -2764128898665176715
+      BS01Radames_cast1_013: -20878214093195486
+      BS01Radames_cast1_1: -3291755486283498692
+      BS01Radames_cast1_10: 5703104371388138078
+      BS01Radames_cast1_11: 1678603134319780680
+      BS01Radames_cast1_12: -6214454932056849285
+      BS01Radames_cast1_13: 4245140636114479903
+      BS01Radames_cast1_2: 3915453359753215377
+      BS01Radames_cast1_3: -5299330972351791411
+      BS01Radames_cast1_4: 6625573449953501654
+      BS01Radames_cast1_5: 1940081535959280993
+      BS01Radames_cast1_6: -6723674258084080444
+      BS01Radames_cast1_7: 88501226870889871
+      BS01Radames_cast1_8: -32749720120368636
+      BS01Radames_cast1_9: -8532040431954134662
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

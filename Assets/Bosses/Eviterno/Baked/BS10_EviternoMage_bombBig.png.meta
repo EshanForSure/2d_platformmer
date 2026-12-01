@@ -1,0 +1,1165 @@
+fileFormatVersion: 2
+guid: 8e78266c513e17b4b8d6e487609c4096
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8259629451588717834
+    second: BS10_EviternoMage_bombBig_0
+  - first:
+      213: -1398404322044211690
+    second: BS10_EviternoMage_bombBig_1
+  - first:
+      213: -3021292749919755020
+    second: BS10_EviternoMage_bombBig_2
+  - first:
+      213: -1525859008265707826
+    second: BS10_EviternoMage_bombBig_3
+  - first:
+      213: 2429786586315947756
+    second: BS10_EviternoMage_bombBig_4
+  - first:
+      213: -342718218507085695
+    second: BS10_EviternoMage_bombBig_5
+  - first:
+      213: -7336733901197766935
+    second: BS10_EviternoMage_bombBig_6
+  - first:
+      213: 4593121335627407215
+    second: BS10_EviternoMage_bombBig_7
+  - first:
+      213: 843810732938728000
+    second: BS10_EviternoMage_bombBig_8
+  - first:
+      213: -6440077678983266973
+    second: BS10_EviternoMage_bombBig_9
+  - first:
+      213: -3490876606874566160
+    second: BS10_EviternoMage_bombBig_10
+  - first:
+      213: 6911780950430865187
+    second: BS10_EviternoMage_bombBig_11
+  - first:
+      213: 3786795980294308796
+    second: BS10_EviternoMage_bombBig_12
+  - first:
+      213: -8378575985950366497
+    second: BS10_EviternoMage_bombBig_13
+  - first:
+      213: 5950047589209260780
+    second: BS10_EviternoMage_bombBig_14
+  - first:
+      213: -1585742293974858356
+    second: BS10_EviternoMage_bombBig_15
+  - first:
+      213: -8657186031374786483
+    second: BS10_EviternoMage_bombBig_16
+  - first:
+      213: 8697151872613044400
+    second: BS10_EviternoMage_bombBig_17
+  - first:
+      213: -3398480028890634970
+    second: BS10_EviternoMage_bombBig_18
+  - first:
+      213: 108913956526075427
+    second: BS10_EviternoMage_bombBig_19
+  - first:
+      213: -6762054249338543343
+    second: BS10_EviternoMage_bombBig_20
+  - first:
+      213: 6573838764738863217
+    second: BS10_EviternoMage_bombBig_21
+  - first:
+      213: -4994051198707809166
+    second: BS10_EviternoMage_bombBig_22
+  - first:
+      213: -7080836169749498866
+    second: BS10_EviternoMage_bombBig_23
+  - first:
+      213: 7491653921123802395
+    second: BS10_EviternoMage_bombBig_24
+  - first:
+      213: -3258630598902180042
+    second: BS10_EviternoMage_bombBig_25
+  - first:
+      213: 730015919246882647
+    second: BS10_EviternoMage_bombBig_26
+  - first:
+      213: 6948806981407097857
+    second: BS10_EviternoMage_bombBig_27
+  - first:
+      213: -366232280852993043
+    second: BS10_EviternoMage_bombBig_28
+  - first:
+      213: 7831861733045151989
+    second: BS10_EviternoMage_bombBig_29
+  - first:
+      213: 1203944412656483495
+    second: BS10_EviternoMage_bombBig_30
+  - first:
+      213: 8458196552018614937
+    second: BS10_EviternoMage_bombBig_31
+  - first:
+      213: 3732620056093453875
+    second: BS10_EviternoMage_bombBig_32
+  - first:
+      213: -8670324394717919579
+    second: BS10_EviternoMage_bombBig_33
+  - first:
+      213: -4710389572007919605
+    second: BS10_EviternoMage_bombBig_34
+  - first:
+      213: 3457341519660366348
+    second: BS10_EviternoMage_bombBig_35
+  - first:
+      213: -9209005228861658113
+    second: BS10_EviternoMage_bombBig_36
+  - first:
+      213: -5646408752389500989
+    second: BS10_EviternoMage_bombBig_37
+  - first:
+      213: 1929674434014655051
+    second: BS10_EviternoMage_bombBig_38
+  - first:
+      213: -5689392927590114444
+    second: BS10_EviternoMage_bombBig_39
+  - first:
+      213: 3508983727163700448
+    second: BS10_EviternoMage_bombBig_40
+  - first:
+      213: 2498291608832610405
+    second: BS10_EviternoMage_bombBig_41
+  - first:
+      213: -6827352475661122130
+    second: BS10_EviternoMage_bombBig_42
+  - first:
+      213: -671696456390227400
+    second: BS10_EviternoMage_bombBig_43
+  - first:
+      213: -6014506737330828418
+    second: BS10_EviternoMage_bombBig_44
+  - first:
+      213: 136855118254131217
+    second: BS10_EviternoMage_bombBig_45
+  - first:
+      213: -5107089214260226537
+    second: BS10_EviternoMage_bombBig_46
+  - first:
+      213: 7240941368754603000
+    second: BS10_EviternoMage_bombBig_000
+  - first:
+      213: 2215798027956537706
+    second: BS10_EviternoMage_bombBig_001
+  - first:
+      213: 7187748007172365909
+    second: BS10_EviternoMage_bombBig_002
+  - first:
+      213: -8187461085742897729
+    second: BS10_EviternoMage_bombBig_003
+  - first:
+      213: -5852383348275976053
+    second: BS10_EviternoMage_bombBig_004
+  - first:
+      213: 8836430129234421454
+    second: BS10_EviternoMage_bombBig_005
+  - first:
+      213: -7938987828778477881
+    second: BS10_EviternoMage_bombBig_006
+  - first:
+      213: 6278458202810569917
+    second: BS10_EviternoMage_bombBig_007
+  - first:
+      213: 1634001873761101646
+    second: BS10_EviternoMage_bombBig_008
+  - first:
+      213: 517356331426541545
+    second: BS10_EviternoMage_bombBig_009
+  - first:
+      213: 7131615573944398318
+    second: BS10_EviternoMage_bombBig_010
+  - first:
+      213: -7323937350170819737
+    second: BS10_EviternoMage_bombBig_011
+  - first:
+      213: 9126745350017078457
+    second: BS10_EviternoMage_bombBig_012
+  - first:
+      213: 2850409678221951368
+    second: BS10_EviternoMage_bombBig_013
+  - first:
+      213: -6921481209942990452
+    second: BS10_EviternoMage_bombBig_014
+  - first:
+      213: 6307705753051865650
+    second: BS10_EviternoMage_bombBig_015
+  - first:
+      213: -1509611669341987742
+    second: BS10_EviternoMage_bombBig_016
+  - first:
+      213: 2787344332738115182
+    second: BS10_EviternoMage_bombBig_017
+  - first:
+      213: -8270806721352888718
+    second: BS10_EviternoMage_bombBig_018
+  - first:
+      213: 4746331946554799179
+    second: BS10_EviternoMage_bombBig_019
+  - first:
+      213: -1008105966675311770
+    second: BS10_EviternoMage_bombBig_020
+  - first:
+      213: -3091506317471958846
+    second: BS10_EviternoMage_bombBig_021
+  - first:
+      213: -8845699775351216839
+    second: BS10_EviternoMage_bombBig_022
+  - first:
+      213: 1106024976513389746
+    second: BS10_EviternoMage_bombBig_023
+  - first:
+      213: 7641395854172615745
+    second: BS10_EviternoMage_bombBig_024
+  - first:
+      213: -4925236183842681498
+    second: BS10_EviternoMage_bombBig_025
+  - first:
+      213: -6795594077749616430
+    second: BS10_EviternoMage_bombBig_026
+  - first:
+      213: 3833789766772791218
+    second: BS10_EviternoMage_bombBig_027
+  - first:
+      213: 7105695879221322271
+    second: BS10_EviternoMage_bombBig_028
+  - first:
+      213: 6516608164357401866
+    second: BS10_EviternoMage_bombBig_029
+  - first:
+      213: -319401281351419414
+    second: BS10_EviternoMage_bombBig_030
+  - first:
+      213: -8201943000306215229
+    second: BS10_EviternoMage_bombBig_031
+  - first:
+      213: -7079296730749935496
+    second: BS10_EviternoMage_bombBig_032
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_000
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 799
+        width: 134
+        height: 134
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f38c0c8fcdfc7460800000000000000
+      internalID: 7240941368754603000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a694c5e019810ce10800000000000000
+      internalID: 2215798027956537706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_002
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 0
+        width: 186
+        height: 186
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ed78eeab200c360800000000000000
+      internalID: 7187748007172365909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_003
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 0
+        width: 188
+        height: 188
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5e5f3858b406e80800000000000000
+      internalID: -8187461085742897729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_004
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 190
+        height: 190
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88699c1a5828cea0800000000000000
+      internalID: -5852383348275976053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6a397926e41aa70800000000000000
+      internalID: 8836430129234421454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_006
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 0
+        width: 187
+        height: 187
+      alignment: 9
+      pivot: {x: 0.486631, y: 0.5026738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6528dd1ac03d190800000000000000
+      internalID: -7938987828778477881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 372
+        width: 161
+        height: 161
+      alignment: 9
+      pivot: {x: 0.5652174, y: 0.47826087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db459a38870912750800000000000000
+      internalID: 6278458202810569917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_008
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 348
+        width: 139
+        height: 159
+      alignment: 9
+      pivot: {x: 0.53956836, y: 0.4716981}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e476adffb042da610800000000000000
+      internalID: 1634001873761101646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_009
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 499
+        width: 143
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5244755, y: 0.48701298}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef6af4a7d40e2700800000000000000
+      internalID: 517356331426541545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_010
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 348
+        width: 146
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5068493, y: 0.5033113}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1799f549698f260800000000000000
+      internalID: 7131615573944398318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 533
+        width: 148
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7634adda8c52c5a90800000000000000
+      internalID: -7323937350170819737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_012
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 648
+        width: 145
+        height: 156
+      alignment: 9
+      pivot: {x: 0.48965517, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4573f4a86b8ae70800000000000000
+      internalID: 9126745350017078457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_013
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 499
+        width: 146
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5068493, y: 0.49333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88141ce0080be8720800000000000000
+      internalID: 2850409678221951368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_014
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 192
+        width: 149
+        height: 152
+      alignment: 9
+      pivot: {x: 0.52348995, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81aec9d285f1ff90800000000000000
+      internalID: -6921481209942990452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_015
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 192
+        width: 146
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5273973, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232285676f8798750800000000000000
+      internalID: 6307705753051865650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_016
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 507
+        width: 139
+        height: 153
+      alignment: 9
+      pivot: {x: 0.53956836, y: 0.49019608}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c161c5f28cc0be0800000000000000
+      internalID: -1509611669341987742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_017
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 653
+        width: 143
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5244755, y: 0.48701298}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66bd8317e2aea620800000000000000
+      internalID: 2787344332738115182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_018
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 348
+        width: 146
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5068493, y: 0.5033113}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e09d78b11383d80800000000000000
+      internalID: -8270806721352888718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_019
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 687
+        width: 148
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44bc7c12cb5ed140800000000000000
+      internalID: 4746331946554799179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_020
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 804
+        width: 145
+        height: 156
+      alignment: 9
+      pivot: {x: 0.48965517, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663cd58e6fc7202f0800000000000000
+      internalID: -1008105966675311770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_021
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 499
+        width: 146
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5068493, y: 0.49333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8353e3263c815d0800000000000000
+      internalID: -3091506317471958846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_022
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 344
+        width: 149
+        height: 152
+      alignment: 9
+      pivot: {x: 0.52348995, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935207cbbe2cd3580800000000000000
+      internalID: -8845699775351216839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_023
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 192
+        width: 146
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5273973, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b45acd2bd3695f00800000000000000
+      internalID: 1106024976513389746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_024
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 660
+        width: 139
+        height: 153
+      alignment: 9
+      pivot: {x: 0.53956836, y: 0.49019608}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144f9142b01bb0a60800000000000000
+      internalID: 7641395854172615745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_025
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 807
+        width: 143
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5244755, y: 0.48701298}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d082b29cb06abb0800000000000000
+      internalID: -4925236183842681498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_026
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 348
+        width: 146
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5068493, y: 0.5033113}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d06cfdd03331b1a0800000000000000
+      internalID: -6795594077749616430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 841
+        width: 148
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b715080b7b543530800000000000000
+      internalID: 3833789766772791218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_028
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 192
+        width: 145
+        height: 156
+      alignment: 9
+      pivot: {x: 0.48965517, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12a1fa21c08c9260800000000000000
+      internalID: 7105695879221322271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_029
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 649
+        width: 146
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5068493, y: 0.49333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0deee85994af6a50800000000000000
+      internalID: 6516608164357401866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_030
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 496
+        width: 149
+        height: 152
+      alignment: 9
+      pivot: {x: 0.52348995, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae97e341a32419bf0800000000000000
+      internalID: -319401281351419414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_031
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 192
+        width: 146
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5273973, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c61fb60c48dc2e80800000000000000
+      internalID: -8201943000306215229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_bombBig_032
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 813
+        width: 139
+        height: 153
+      alignment: 9
+      pivot: {x: 0.53956836, y: 0.49019608}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870e010912941cd90800000000000000
+      internalID: -7079296730749935496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS10_EviternoMage_bombBig_0: -8259629451588717834
+      BS10_EviternoMage_bombBig_000: 7240941368754603000
+      BS10_EviternoMage_bombBig_001: 2215798027956537706
+      BS10_EviternoMage_bombBig_002: 7187748007172365909
+      BS10_EviternoMage_bombBig_003: -8187461085742897729
+      BS10_EviternoMage_bombBig_004: -5852383348275976053
+      BS10_EviternoMage_bombBig_005: 8836430129234421454
+      BS10_EviternoMage_bombBig_006: -7938987828778477881
+      BS10_EviternoMage_bombBig_007: 6278458202810569917
+      BS10_EviternoMage_bombBig_008: 1634001873761101646
+      BS10_EviternoMage_bombBig_009: 517356331426541545
+      BS10_EviternoMage_bombBig_010: 7131615573944398318
+      BS10_EviternoMage_bombBig_011: -7323937350170819737
+      BS10_EviternoMage_bombBig_012: 9126745350017078457
+      BS10_EviternoMage_bombBig_013: 2850409678221951368
+      BS10_EviternoMage_bombBig_014: -6921481209942990452
+      BS10_EviternoMage_bombBig_015: 6307705753051865650
+      BS10_EviternoMage_bombBig_016: -1509611669341987742
+      BS10_EviternoMage_bombBig_017: 2787344332738115182
+      BS10_EviternoMage_bombBig_018: -8270806721352888718
+      BS10_EviternoMage_bombBig_019: 4746331946554799179
+      BS10_EviternoMage_bombBig_020: -1008105966675311770
+      BS10_EviternoMage_bombBig_021: -3091506317471958846
+      BS10_EviternoMage_bombBig_022: -8845699775351216839
+      BS10_EviternoMage_bombBig_023: 1106024976513389746
+      BS10_EviternoMage_bombBig_024: 7641395854172615745
+      BS10_EviternoMage_bombBig_025: -4925236183842681498
+      BS10_EviternoMage_bombBig_026: -6795594077749616430
+      BS10_EviternoMage_bombBig_027: 3833789766772791218
+      BS10_EviternoMage_bombBig_028: 7105695879221322271
+      BS10_EviternoMage_bombBig_029: 6516608164357401866
+      BS10_EviternoMage_bombBig_030: -319401281351419414
+      BS10_EviternoMage_bombBig_031: -8201943000306215229
+      BS10_EviternoMage_bombBig_032: -7079296730749935496
+      BS10_EviternoMage_bombBig_1: -1398404322044211690
+      BS10_EviternoMage_bombBig_10: -3490876606874566160
+      BS10_EviternoMage_bombBig_11: 6911780950430865187
+      BS10_EviternoMage_bombBig_12: 3786795980294308796
+      BS10_EviternoMage_bombBig_13: -8378575985950366497
+      BS10_EviternoMage_bombBig_14: 5950047589209260780
+      BS10_EviternoMage_bombBig_15: -1585742293974858356
+      BS10_EviternoMage_bombBig_16: -8657186031374786483
+      BS10_EviternoMage_bombBig_17: 8697151872613044400
+      BS10_EviternoMage_bombBig_18: -3398480028890634970
+      BS10_EviternoMage_bombBig_19: 108913956526075427
+      BS10_EviternoMage_bombBig_2: -3021292749919755020
+      BS10_EviternoMage_bombBig_20: -6762054249338543343
+      BS10_EviternoMage_bombBig_21: 6573838764738863217
+      BS10_EviternoMage_bombBig_22: -4994051198707809166
+      BS10_EviternoMage_bombBig_23: -7080836169749498866
+      BS10_EviternoMage_bombBig_24: 7491653921123802395
+      BS10_EviternoMage_bombBig_25: -3258630598902180042
+      BS10_EviternoMage_bombBig_26: 730015919246882647
+      BS10_EviternoMage_bombBig_27: 6948806981407097857
+      BS10_EviternoMage_bombBig_28: -366232280852993043
+      BS10_EviternoMage_bombBig_29: 7831861733045151989
+      BS10_EviternoMage_bombBig_3: -1525859008265707826
+      BS10_EviternoMage_bombBig_30: 1203944412656483495
+      BS10_EviternoMage_bombBig_31: 8458196552018614937
+      BS10_EviternoMage_bombBig_32: 3732620056093453875
+      BS10_EviternoMage_bombBig_33: -8670324394717919579
+      BS10_EviternoMage_bombBig_34: -4710389572007919605
+      BS10_EviternoMage_bombBig_35: 3457341519660366348
+      BS10_EviternoMage_bombBig_36: -9209005228861658113
+      BS10_EviternoMage_bombBig_37: -5646408752389500989
+      BS10_EviternoMage_bombBig_38: 1929674434014655051
+      BS10_EviternoMage_bombBig_39: -5689392927590114444
+      BS10_EviternoMage_bombBig_4: 2429786586315947756
+      BS10_EviternoMage_bombBig_40: 3508983727163700448
+      BS10_EviternoMage_bombBig_41: 2498291608832610405
+      BS10_EviternoMage_bombBig_42: -6827352475661122130
+      BS10_EviternoMage_bombBig_43: -671696456390227400
+      BS10_EviternoMage_bombBig_44: -6014506737330828418
+      BS10_EviternoMage_bombBig_45: 136855118254131217
+      BS10_EviternoMage_bombBig_46: -5107089214260226537
+      BS10_EviternoMage_bombBig_5: -342718218507085695
+      BS10_EviternoMage_bombBig_6: -7336733901197766935
+      BS10_EviternoMage_bombBig_7: 4593121335627407215
+      BS10_EviternoMage_bombBig_8: 843810732938728000
+      BS10_EviternoMage_bombBig_9: -6440077678983266973
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

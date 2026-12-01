@@ -1,0 +1,648 @@
+fileFormatVersion: 2
+guid: d36ef6dcfcd1593b8b07a2759dbfaab9
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 73
+        width: 35
+        height: 31
+      alignment: 9
+      pivot: {x: 0.6571429, y: -0.1948387}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47fc0e9f9f6e53063b4e3a9e56cc5c34
+      internalID: 5194573416112201423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_1
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 39
+        width: 36
+        height: 31
+      alignment: 9
+      pivot: {x: 0.6944444, y: -0.1948387}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5017fb871ef87152691231d324222bf
+      internalID: 3629645701467085892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 190
+        width: 38
+        height: 32
+      alignment: 9
+      pivot: {x: 0.7105263, y: -0.12625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c56a58d4f681651961a04b0a18bcec5
+      internalID: -6243052710980073544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 122
+        width: 40
+        height: 34
+      alignment: 9
+      pivot: {x: 0.725, y: -0.089411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee010633f76c44892fdcb7ff09ab9774
+      internalID: -8954339180682393078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_4
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 41
+        height: 34
+      alignment: 9
+      pivot: {x: 0.73170733, y: -0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5c483baf4ef04eebe1f038a5cbbe920
+      internalID: 9075736103822046804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_5
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 0
+        width: 43
+        height: 35
+      alignment: 9
+      pivot: {x: 0.74418604, y: -0.058285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79ce4fe042afb97a71074a3879bf0d86
+      internalID: 7239431808024331150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 81
+        width: 40
+        height: 41
+      alignment: 9
+      pivot: {x: 0.8, y: -0.049756095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f287b82349f124827858488fbaaab998
+      internalID: 2287046944098248356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_7
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 73
+        width: 31
+        height: 28
+      alignment: 9
+      pivot: {x: 1.1935484, y: -0.68}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13b7028af010ae3b7b88875a275f8c9f
+      internalID: 7160237538657275813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 175
+        width: 35
+        height: 28
+      alignment: 9
+      pivot: {x: 1.4, y: -0.85857147}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82bf1fe5099c8fcde0d31dd4854f0a30
+      internalID: 7645524554957912779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_9
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 39
+        width: 38
+        height: 30
+      alignment: 9
+      pivot: {x: 1.3157895, y: -1.0680001}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 287b525538b3516e489062046c6295ec
+      internalID: 1503336132483855842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_10
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 39
+        width: 37
+        height: 32
+      alignment: 9
+      pivot: {x: 1.4054054, y: -1.00125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8804898ccc9ea1a273b2926169040ace
+      internalID: -5864634051934680146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_11
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 203
+        width: 33
+        height: 28
+      alignment: 9
+      pivot: {x: 1.4545455, y: -1.6800001}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e2607e0fe0c8ea4cebf86355ad6bd29
+      internalID: -7381467230759798942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_12
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 104
+        width: 35
+        height: 31
+      alignment: 9
+      pivot: {x: 1.4285715, y: -1.7109678}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54701d27a76db8893456bbf61e1a3170
+      internalID: 8842940359897809699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_13
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 39
+        width: 36
+        height: 31
+      alignment: 9
+      pivot: {x: 1.4444444, y: -1.7109678}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cb6a9f4ce125de9281094869140db38
+      internalID: 2303807504255325487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 222
+        width: 38
+        height: 32
+      alignment: 9
+      pivot: {x: 1.4210526, y: -1.68875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0df9c6ce02e8068333b71ff3e7004524
+      internalID: 2840168880469029204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 156
+        width: 40
+        height: 34
+      alignment: 9
+      pivot: {x: 1.4, y: -1.5600001}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4c290f557a1d4d98db698c91ae39f3e
+      internalID: -6992653286448746451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_16
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 39
+        width: 41
+        height: 34
+      alignment: 9
+      pivot: {x: 1.3902439, y: -1.5894117}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6085e9b5d0037bf82da5e60bd9da3973
+      internalID: 511967262054267168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_17
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 0
+        width: 43
+        height: 35
+      alignment: 9
+      pivot: {x: 1.3720931, y: -1.5154285}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31c0751b3b5e8113fbb5d02e96bc090b
+      internalID: 4082424846114562998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 40
+        height: 42
+      alignment: 9
+      pivot: {x: 0.975, y: -0.9295238}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83fbd9a653012c947428d106d35dcf2f
+      internalID: -5343058222048329471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 49
+        height: 39
+      alignment: 9
+      pivot: {x: 0.79591835, y: -1.2061539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7c7052c32d278aac58fed7fd0212473
+      internalID: 4096268808663883292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_20
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 0
+        width: 49
+        height: 32
+      alignment: 9
+      pivot: {x: 0.6122449, y: -1.5325}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12f1ffe1596dc98bb3e95267b64fe316
+      internalID: 3372960351546247550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_21
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 0
+        width: 25
+        height: 37
+      alignment: 9
+      pivot: {x: 0.04, y: -1.0281081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d067a57dc13a9908c580da3c90f07877
+      internalID: 7360628124142528061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_22
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 135
+        width: 26
+        height: 40
+      alignment: 9
+      pivot: {x: -0.07692308, y: -0.976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b32727380100d4dd659be5df677d8c5
+      internalID: -2167836246599698158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d36ef6dcfcd1593b8b07a2759dbfaab9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_0: 5194573416112201423
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_1: 3629645701467085892
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_10: -5864634051934680146
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_11: -7381467230759798942
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_12: 8842940359897809699
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_13: 2303807504255325487
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_14: 2840168880469029204
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_15: -6992653286448746451
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_16: 511967262054267168
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_17: 4082424846114562998
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_18: -5343058222048329471
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_19: 4096268808663883292
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_2: -6243052710980073544
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_20: 3372960351546247550
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_21: 7360628124142528061
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_22: -2167836246599698158
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_3: -8954339180682393078
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_4: 9075736103822046804
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_5: 7239431808024331150
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_6: 2287046944098248356
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_7: 7160237538657275813
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_8: 7645524554957912779
+      TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_9: 1503336132483855842
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,625 @@
+fileFormatVersion: 2
+guid: d8174b5616eb20a4299c205ca519b600
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3670168800301097105
+    second: x_fxRocks_0
+  - first:
+      213: 5787501995982924952
+    second: x_fxRocks_1
+  - first:
+      213: -2757160308326130636
+    second: x_fxRocks_2
+  - first:
+      213: 4204830080725096619
+    second: x_fxRocks_3
+  - first:
+      213: 6411319143621959898
+    second: x_fxRocks_4
+  - first:
+      213: -4274651012801998154
+    second: x_fxRocks_5
+  - first:
+      213: 5477275412053728393
+    second: x_fxRocks_6
+  - first:
+      213: 1407593240194575712
+    second: x_fxRocks_7
+  - first:
+      213: 4278932867408056794
+    second: x_fxRocks_8
+  - first:
+      213: -6025675857166919603
+    second: x_fxRocks_9
+  - first:
+      213: -8367507396798173423
+    second: x_fxRocks_10
+  - first:
+      213: -4839713456049229732
+    second: x_fxRocks_11
+  - first:
+      213: -7370724475444539095
+    second: x_fxRocks_12
+  - first:
+      213: 4176296523885375915
+    second: x_fxRocks_13
+  - first:
+      213: -1550730363342237118
+    second: x_fxRocks_14
+  - first:
+      213: 8635983817226822515
+    second: x_fxRocks_15
+  - first:
+      213: -4954980311223442628
+    second: x_fxRocks_16
+  - first:
+      213: -2056429164425771144
+    second: x_fxRocks_17
+  - first:
+      213: 6439072488216308423
+    second: x_fxRocks_18
+  - first:
+      213: 8905767034634725318
+    second: x_fxRocks_19
+  - first:
+      213: 722495300242027342
+    second: x_fxRocks_20
+  - first:
+      213: 472176583066606022
+    second: x_fxRocks_21
+  - first:
+      213: 568764563730123449
+    second: x_fxRocks_22
+  - first:
+      213: -6750387298717550383
+    second: x_fxRocks_23
+  - first:
+      213: -938548285389622390
+    second: x_fxRocks_24
+  - first:
+      213: 6124859920344482644
+    second: x_fxRocks_25
+  - first:
+      213: -3301882422814967048
+    second: x_fxRocks_26
+  - first:
+      213: -6710571330313434448
+    second: x_fxRocks_27
+  - first:
+      213: -850979085843629683
+    second: x_fxRocks_28
+  - first:
+      213: -2864691703193734870
+    second: x_fxRocks_29
+  - first:
+      213: 6875588137848424605
+    second: x_fxRocks_30
+  - first:
+      213: 5240871617294506150
+    second: x_fxRocks_31
+  - first:
+      213: 8876841327766948823
+    second: x_fxRocks_32
+  - first:
+      213: 5496577184197464605
+    second: x_fxRocks_33
+  - first:
+      213: 8309121139613982302
+    second: x_fxRocks_34
+  - first:
+      213: -1874931756144947577
+    second: x_fxRocks_35
+  - first:
+      213: 2649519680850995042
+    second: x_fxRocks_36
+  - first:
+      213: -3241578331268131675
+    second: x_fxRocks_37
+  - first:
+      213: -2133405137193440415
+    second: x_fxRocks_38
+  - first:
+      213: 3431077610698484315
+    second: x_fxRocks_39
+  - first:
+      213: 9114399313857735339
+    second: x_fxRocks_40
+  - first:
+      213: -3354552835197218489
+    second: x_fxRocks_41
+  - first:
+      213: 6423021622369795743
+    second: x_fxRocks_42
+  - first:
+      213: -3590650805471168818
+    second: x_fxRocks_43
+  - first:
+      213: -749841574739783936
+    second: x_fxRocks_44
+  - first:
+      213: -6072183448931263413
+    second: x_fxRocks_45
+  - first:
+      213: -3469839649993018144
+    second: x_fxRocks_46
+  - first:
+      213: -8941127432190411734
+    second: x_fxRocks_47
+  - first:
+      213: -1489789929142747148
+    second: x_fxRocks_48
+  - first:
+      213: -8301163431062208411
+    second: x_fxRocks_49
+  - first:
+      213: -5440156901669996811
+    second: x_fxRocks_50
+  - first:
+      213: 5290635640449497767
+    second: x_fxRocks_51
+  - first:
+      213: 8150733688216089374
+    second: x_fxRocks_52
+  - first:
+      213: 1300622237547801125
+    second: x_fxRocks_53
+  - first:
+      213: -3138574176212617453
+    second: x_fxRocks_54
+  - first:
+      213: -1824362986886294620
+    second: x_fxRocks_55
+  - first:
+      213: -905272977540586806
+    second: x_fxRocks_56
+  - first:
+      213: 8381372926965238958
+    second: x_fxRocks_57
+  - first:
+      213: -808232145283179640
+    second: x_fxRocks_58
+  - first:
+      213: -3693021396424666273
+    second: x_fxRocks_59
+  - first:
+      213: 8428769662297105576
+    second: x_fxRocks_60
+  - first:
+      213: 1037311148889709646
+    second: x_fxRocks_61
+  - first:
+      213: -8828727638360650225
+    second: x_fxRocks_62
+  - first:
+      213: -6500404797744555487
+    second: x_fxRocks_63
+  - first:
+      213: -2778329367639160176
+    second: x_fxRocks_64
+  - first:
+      213: -4404223075218179471
+    second: x_fxRocks_65
+  - first:
+      213: -5036732746607091716
+    second: x_fxRocks_66
+  - first:
+      213: -7951302705244137883
+    second: x_fxRocks_67
+  - first:
+      213: -4813296545104663797
+    second: x_fxRocks_000
+  - first:
+      213: 6570916351874478089
+    second: x_fxRocks_001
+  - first:
+      213: 926726316846149672
+    second: x_fxRocks_002
+  - first:
+      213: -5342897876179796548
+    second: x_fxRocks_003
+  - first:
+      213: -4450354191498542719
+    second: x_fxRocks_004
+  - first:
+      213: 5374878720041007542
+    second: x_fxRocks_005
+  - first:
+      213: 5312189075001406726
+    second: x_fxRocks_006
+  - first:
+      213: 6561679117785666334
+    second: x_fxRocks_007
+  - first:
+      213: 4841582077826679608
+    second: x_fxRocks_008
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: x_fxRocks_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 225
+        width: 70
+        height: 77
+      alignment: 9
+      pivot: {x: 0.4857143, y: 0.4935065}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0beb6e4b4cb33db0800000000000000
+      internalID: -4813296545104663797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxRocks_001
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 155
+        width: 89
+        height: 60
+      alignment: 9
+      pivot: {x: 0.4494382, y: 0.68333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900b84a9b95903b50800000000000000
+      internalID: 6570916351874478089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxRocks_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 155
+        width: 107
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5046729, y: 0.62857145}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820fe97dca46cdc00800000000000000
+      internalID: 926726316846149672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxRocks_003
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 77
+        width: 114
+        height: 75
+      alignment: 9
+      pivot: {x: 0.50877196, y: 0.58666664}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd3d1380b63ad5b0800000000000000
+      internalID: -5342897876179796548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxRocks_004
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 0
+        width: 117
+        height: 76
+      alignment: 9
+      pivot: {x: 0.51282054, y: 0.57894737}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1810f0b117a2d32c0800000000000000
+      internalID: -4450354191498542719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxRocks_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 77
+        width: 117
+        height: 78
+      alignment: 9
+      pivot: {x: 0.51282054, y: 0.5641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9b9d2f7b7679a40800000000000000
+      internalID: 5374878720041007542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxRocks_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 119
+        height: 77
+      alignment: 9
+      pivot: {x: 0.52100843, y: 0.5584416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6057b2b81dfa8b940800000000000000
+      internalID: 5312189075001406726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxRocks_007
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 225
+        width: 64
+        height: 20
+      alignment: 9
+      pivot: {x: 0.484375, y: 2.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1396b17464cf0b50800000000000000
+      internalID: 6561679117785666334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxRocks_008
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 245
+        width: 62
+        height: 13
+      alignment: 9
+      pivot: {x: 0.46774194, y: 2.7692308}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833c1cb7f31c03340800000000000000
+      internalID: 4841582077826679608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      x_fxRocks_0: 3670168800301097105
+      x_fxRocks_000: -4813296545104663797
+      x_fxRocks_001: 6570916351874478089
+      x_fxRocks_002: 926726316846149672
+      x_fxRocks_003: -5342897876179796548
+      x_fxRocks_004: -4450354191498542719
+      x_fxRocks_005: 5374878720041007542
+      x_fxRocks_006: 5312189075001406726
+      x_fxRocks_007: 6561679117785666334
+      x_fxRocks_008: 4841582077826679608
+      x_fxRocks_1: 5787501995982924952
+      x_fxRocks_10: -8367507396798173423
+      x_fxRocks_11: -4839713456049229732
+      x_fxRocks_12: -7370724475444539095
+      x_fxRocks_13: 4176296523885375915
+      x_fxRocks_14: -1550730363342237118
+      x_fxRocks_15: 8635983817226822515
+      x_fxRocks_16: -4954980311223442628
+      x_fxRocks_17: -2056429164425771144
+      x_fxRocks_18: 6439072488216308423
+      x_fxRocks_19: 8905767034634725318
+      x_fxRocks_2: -2757160308326130636
+      x_fxRocks_20: 722495300242027342
+      x_fxRocks_21: 472176583066606022
+      x_fxRocks_22: 568764563730123449
+      x_fxRocks_23: -6750387298717550383
+      x_fxRocks_24: -938548285389622390
+      x_fxRocks_25: 6124859920344482644
+      x_fxRocks_26: -3301882422814967048
+      x_fxRocks_27: -6710571330313434448
+      x_fxRocks_28: -850979085843629683
+      x_fxRocks_29: -2864691703193734870
+      x_fxRocks_3: 4204830080725096619
+      x_fxRocks_30: 6875588137848424605
+      x_fxRocks_31: 5240871617294506150
+      x_fxRocks_32: 8876841327766948823
+      x_fxRocks_33: 5496577184197464605
+      x_fxRocks_34: 8309121139613982302
+      x_fxRocks_35: -1874931756144947577
+      x_fxRocks_36: 2649519680850995042
+      x_fxRocks_37: -3241578331268131675
+      x_fxRocks_38: -2133405137193440415
+      x_fxRocks_39: 3431077610698484315
+      x_fxRocks_4: 6411319143621959898
+      x_fxRocks_40: 9114399313857735339
+      x_fxRocks_41: -3354552835197218489
+      x_fxRocks_42: 6423021622369795743
+      x_fxRocks_43: -3590650805471168818
+      x_fxRocks_44: -749841574739783936
+      x_fxRocks_45: -6072183448931263413
+      x_fxRocks_46: -3469839649993018144
+      x_fxRocks_47: -8941127432190411734
+      x_fxRocks_48: -1489789929142747148
+      x_fxRocks_49: -8301163431062208411
+      x_fxRocks_5: -4274651012801998154
+      x_fxRocks_50: -5440156901669996811
+      x_fxRocks_51: 5290635640449497767
+      x_fxRocks_52: 8150733688216089374
+      x_fxRocks_53: 1300622237547801125
+      x_fxRocks_54: -3138574176212617453
+      x_fxRocks_55: -1824362986886294620
+      x_fxRocks_56: -905272977540586806
+      x_fxRocks_57: 8381372926965238958
+      x_fxRocks_58: -808232145283179640
+      x_fxRocks_59: -3693021396424666273
+      x_fxRocks_6: 5477275412053728393
+      x_fxRocks_60: 8428769662297105576
+      x_fxRocks_61: 1037311148889709646
+      x_fxRocks_62: -8828727638360650225
+      x_fxRocks_63: -6500404797744555487
+      x_fxRocks_64: -2778329367639160176
+      x_fxRocks_65: -4404223075218179471
+      x_fxRocks_66: -5036732746607091716
+      x_fxRocks_67: -7951302705244137883
+      x_fxRocks_7: 1407593240194575712
+      x_fxRocks_8: 4278932867408056794
+      x_fxRocks_9: -6025675857166919603
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

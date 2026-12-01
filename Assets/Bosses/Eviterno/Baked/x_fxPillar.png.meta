@@ -1,0 +1,1971 @@
+fileFormatVersion: 2
+guid: fdc34460a8e20a941b40afb82f49e8d3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5440821101817934136
+    second: x_fxPillar_0
+  - first:
+      213: -7864988884651468460
+    second: x_fxPillar_1
+  - first:
+      213: 5565509647919603593
+    second: x_fxPillar_2
+  - first:
+      213: -946374214316534865
+    second: x_fxPillar_3
+  - first:
+      213: -985753790134432395
+    second: x_fxPillar_4
+  - first:
+      213: -1373103803270000347
+    second: x_fxPillar_5
+  - first:
+      213: -5402513802999449987
+    second: x_fxPillar_6
+  - first:
+      213: -8243185612588752610
+    second: x_fxPillar_7
+  - first:
+      213: 5992003476448440311
+    second: x_fxPillar_8
+  - first:
+      213: 1820396875435519358
+    second: x_fxPillar_9
+  - first:
+      213: 3769556984398884873
+    second: x_fxPillar_10
+  - first:
+      213: 1741002041490831925
+    second: x_fxPillar_11
+  - first:
+      213: 7598881229028985350
+    second: x_fxPillar_12
+  - first:
+      213: 250124410892435026
+    second: x_fxPillar_13
+  - first:
+      213: -7419220851823149517
+    second: x_fxPillar_14
+  - first:
+      213: 1607625438683514701
+    second: x_fxPillar_15
+  - first:
+      213: -7038892714901324156
+    second: x_fxPillar_16
+  - first:
+      213: 7839026752361660766
+    second: x_fxPillar_17
+  - first:
+      213: -291575890005851883
+    second: x_fxPillar_18
+  - first:
+      213: -8277171147047905157
+    second: x_fxPillar_19
+  - first:
+      213: -4493824554252994070
+    second: x_fxPillar_20
+  - first:
+      213: -658145633588552223
+    second: x_fxPillar_21
+  - first:
+      213: 5951793605012919682
+    second: x_fxPillar_22
+  - first:
+      213: 6883030423433441858
+    second: x_fxPillar_23
+  - first:
+      213: 559990846690446549
+    second: x_fxPillar_24
+  - first:
+      213: 5951179394883048059
+    second: x_fxPillar_25
+  - first:
+      213: -399609101725688309
+    second: x_fxPillar_26
+  - first:
+      213: -2964442141084579120
+    second: x_fxPillar_27
+  - first:
+      213: -739716985545811102
+    second: x_fxPillar_28
+  - first:
+      213: 2686747946190079484
+    second: x_fxPillar_29
+  - first:
+      213: 4301592821886363042
+    second: x_fxPillar_30
+  - first:
+      213: 4191629821857353584
+    second: x_fxPillar_31
+  - first:
+      213: -8451277777074752998
+    second: x_fxPillar_32
+  - first:
+      213: -5317814894493310500
+    second: x_fxPillar_33
+  - first:
+      213: -5769554323256041241
+    second: x_fxPillar_34
+  - first:
+      213: 6356085146340914097
+    second: x_fxPillar_35
+  - first:
+      213: -1377535964868261309
+    second: x_fxPillar_36
+  - first:
+      213: 5682592436737161131
+    second: x_fxPillar_37
+  - first:
+      213: -5260160896120207952
+    second: x_fxPillar_38
+  - first:
+      213: 2491953790019934006
+    second: x_fxPillar_39
+  - first:
+      213: 274129882320017719
+    second: x_fxPillar_40
+  - first:
+      213: -6519060676937603927
+    second: x_fxPillar_41
+  - first:
+      213: 9015387048234564133
+    second: x_fxPillar_42
+  - first:
+      213: 5187048336628375630
+    second: x_fxPillar_43
+  - first:
+      213: -7919700243564833751
+    second: x_fxPillar_44
+  - first:
+      213: 235350286575554742
+    second: x_fxPillar_45
+  - first:
+      213: -8786003557175981224
+    second: x_fxPillar_46
+  - first:
+      213: 760286151055460222
+    second: x_fxPillar_000
+  - first:
+      213: -7860390066780651754
+    second: x_fxPillar_001
+  - first:
+      213: 5044201083425623447
+    second: x_fxPillar_002
+  - first:
+      213: -3020159657440113458
+    second: x_fxPillar_003
+  - first:
+      213: 5299527588976947923
+    second: x_fxPillar_004
+  - first:
+      213: 302640609450851160
+    second: x_fxPillar_005
+  - first:
+      213: -5034181508922088694
+    second: x_fxPillar_006
+  - first:
+      213: 258441094335097143
+    second: x_fxPillar_007
+  - first:
+      213: 2361290201097838256
+    second: x_fxPillar_008
+  - first:
+      213: 7370109446268509618
+    second: x_fxPillar_009
+  - first:
+      213: -2644429215790428914
+    second: x_fxPillar_010
+  - first:
+      213: 1252381361444520727
+    second: x_fxPillar_011
+  - first:
+      213: 2748077978826683766
+    second: x_fxPillar_012
+  - first:
+      213: -1214743109032794171
+    second: x_fxPillar_013
+  - first:
+      213: -8133546751708261442
+    second: x_fxPillar_014
+  - first:
+      213: -2865928516731756482
+    second: x_fxPillar_015
+  - first:
+      213: 5742841948745691115
+    second: x_fxPillar_016
+  - first:
+      213: 4562014059292901020
+    second: x_fxPillar_017
+  - first:
+      213: 2505717783493458633
+    second: x_fxPillar_018
+  - first:
+      213: 5841996459800845200
+    second: x_fxPillar_019
+  - first:
+      213: 2607052487702720338
+    second: x_fxPillar_020
+  - first:
+      213: -1458156669347693571
+    second: x_fxPillar_021
+  - first:
+      213: -5729024104359900522
+    second: x_fxPillar_022
+  - first:
+      213: -4148315029521350906
+    second: x_fxPillar_023
+  - first:
+      213: -8392558242733571672
+    second: x_fxPillar_024
+  - first:
+      213: 4297907963462046326
+    second: x_fxPillar_025
+  - first:
+      213: 8305038926850653643
+    second: x_fxPillar_026
+  - first:
+      213: -8100959435555920808
+    second: x_fxPillar_027
+  - first:
+      213: 3919515131867681488
+    second: x_fxPillar_028
+  - first:
+      213: -6157865235384663034
+    second: x_fxPillar_029
+  - first:
+      213: -8444690771100805222
+    second: x_fxPillar_030
+  - first:
+      213: -3937375815986126655
+    second: x_fxPillar_031
+  - first:
+      213: -785025536656920085
+    second: x_fxPillar_032
+  - first:
+      213: 7264501812014933646
+    second: x_fxPillar_033
+  - first:
+      213: 8771512424607086760
+    second: x_fxPillar_034
+  - first:
+      213: -8791718898251409874
+    second: x_fxPillar_035
+  - first:
+      213: -6640908453428031973
+    second: x_fxPillar_036
+  - first:
+      213: 8421846522788078132
+    second: x_fxPillar_037
+  - first:
+      213: -1119612137503252745
+    second: x_fxPillar_038
+  - first:
+      213: 9185859759349274118
+    second: x_fxPillar_039
+  - first:
+      213: 5023566972984718537
+    second: x_fxPillar_040
+  - first:
+      213: 4854065740856800024
+    second: x_fxPillar_041
+  - first:
+      213: -3812792588441445090
+    second: x_fxPillar_042
+  - first:
+      213: -5229092378669571300
+    second: x_fxPillar_043
+  - first:
+      213: 2961728176949064740
+    second: x_fxPillar_044
+  - first:
+      213: -6459271052745919313
+    second: x_fxPillar_045
+  - first:
+      213: 7838535890564389867
+    second: x_fxPillar_046
+  - first:
+      213: 5119483602375224672
+    second: x_fxPillar_047
+  - first:
+      213: 2316208147462280121
+    second: x_fxPillar_048
+  - first:
+      213: -6014500820721407385
+    second: x_fxPillar_049
+  - first:
+      213: 2310010635593138248
+    second: x_fxPillar_050
+  - first:
+      213: 8201459910237584792
+    second: x_fxPillar_051
+  - first:
+      213: -4454767295318609806
+    second: x_fxPillar_052
+  - first:
+      213: -8303866031095734042
+    second: x_fxPillar_053
+  - first:
+      213: -4682245023903076870
+    second: x_fxPillar_054
+  - first:
+      213: -6458220103067540156
+    second: x_fxPillar_055
+  - first:
+      213: -3707538683283979831
+    second: x_fxPillar_056
+  - first:
+      213: -7476761771775755378
+    second: x_fxPillar_057
+  - first:
+      213: 1572972244046627744
+    second: x_fxPillar_058
+  - first:
+      213: 3618985821627654800
+    second: x_fxPillar_059
+  - first:
+      213: -7083569099342827900
+    second: x_fxPillar_060
+  - first:
+      213: -3978889942241651343
+    second: x_fxPillar_061
+  - first:
+      213: 6769250480058047172
+    second: x_fxPillar_062
+  - first:
+      213: 4737390848983004661
+    second: x_fxPillar_063
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: x_fxPillar_000
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 276
+        width: 14
+        height: 143
+      alignment: 9
+      pivot: {x: 0.58571434, y: -0.012587408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e774f49e9341d8a00800000000000000
+      internalID: 760286151055460222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_001
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 282
+        width: 13
+        height: 143
+      alignment: 9
+      pivot: {x: 0.55384624, y: 0.008391614}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61fb78161e84ae290800000000000000
+      internalID: -7860390066780651754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_002
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 288
+        width: 15
+        height: 159
+      alignment: 9
+      pivot: {x: 0.54666674, y: 0.026415098}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d8939f82a900640800000000000000
+      internalID: 5044201083425623447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_003
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 276
+        width: 15
+        height: 140
+      alignment: 9
+      pivot: {x: 0.54666674, y: -0.105714284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc01550bcc3616d0800000000000000
+      internalID: -3020159657440113458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_004
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 131
+        width: 15
+        height: 140
+      alignment: 9
+      pivot: {x: 0.54666674, y: -0.08428571}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d27a5a9344bb8940800000000000000
+      internalID: 5299527588976947923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_005
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 271
+        width: 16
+        height: 140
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.062857136}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bfce4e702333400800000000000000
+      internalID: 302640609450851160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_006
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 271
+        width: 16
+        height: 140
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.041428566}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03ebd1079ef22ab0800000000000000
+      internalID: -5034181508922088694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_007
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 131
+        width: 16
+        height: 140
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.019999994}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739e4375eca269300800000000000000
+      internalID: 258441094335097143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_008
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 131
+        width: 16
+        height: 140
+      alignment: 9
+      pivot: {x: 0.57500005, y: 0.0014285769}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be1c006decf4c020800000000000000
+      internalID: 2361290201097838256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_009
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 271
+        width: 15
+        height: 140
+      alignment: 9
+      pivot: {x: 0.6133334, y: 0.022857148}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdd59c2e73e74660800000000000000
+      internalID: 7370109446268509618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_010
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 131
+        width: 15
+        height: 148
+      alignment: 9
+      pivot: {x: 0.6133334, y: -0.045945942}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d852793a91d4bd0800000000000000
+      internalID: -2644429215790428914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_011
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 0
+        width: 14
+        height: 119
+      alignment: 9
+      pivot: {x: 0.65714294, y: -0.2840336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713883c763a516110800000000000000
+      internalID: 1252381361444520727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_012
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 0
+        width: 13
+        height: 119
+      alignment: 9
+      pivot: {x: 0.6307693, y: -0.2588235}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675b90f9c52232620800000000000000
+      internalID: 2748077978826683766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_013
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 0
+        width: 12
+        height: 119
+      alignment: 9
+      pivot: {x: 0.6833334, y: -0.23361345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c72fbc049d542fe0800000000000000
+      internalID: -1214743109032794171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_014
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 0
+        width: 11
+        height: 119
+      alignment: 9
+      pivot: {x: 0.65454555, y: -0.20840335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3956c9256df1f80800000000000000
+      internalID: -8133546751708261442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_015
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 10
+        height: 119
+      alignment: 9
+      pivot: {x: 0.62000006, y: -0.18319327}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30aa88c23d2a38d0800000000000000
+      internalID: -2865928516731756482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_016
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 0
+        width: 8
+        height: 119
+      alignment: 9
+      pivot: {x: 0.6500001, y: -0.15798318}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befe234535ca2bf40800000000000000
+      internalID: 5742841948745691115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_017
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 0
+        width: 8
+        height: 119
+      alignment: 9
+      pivot: {x: 0.6500001, y: -0.1327731}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ebd78cd978f4f30800000000000000
+      internalID: 4562014059292901020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_018
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 0
+        width: 10
+        height: 119
+      alignment: 9
+      pivot: {x: 0.62000006, y: -0.10756302}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cab1885c0916c220800000000000000
+      internalID: 2505717783493458633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_019
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 314
+        width: 11
+        height: 119
+      alignment: 9
+      pivot: {x: 0.65454555, y: -0.082352936}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bd485f3d0f21150800000000000000
+      internalID: 5841996459800845200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_020
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 0
+        width: 12
+        height: 119
+      alignment: 9
+      pivot: {x: 0.6833334, y: -0.05714285}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fa150cc6c1e2420800000000000000
+      internalID: 2607052487702720338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_021
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 270
+        width: 12
+        height: 151
+      alignment: 9
+      pivot: {x: 0.6833334, y: -0.025165558}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbf9a02c3693cbe0800000000000000
+      internalID: -1458156669347693571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_022
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 270
+        width: 12
+        height: 151
+      alignment: 9
+      pivot: {x: 0.6833334, y: -0.005298008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a4af54eea6e70b0800000000000000
+      internalID: -5729024104359900522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_023
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 131
+        width: 13
+        height: 151
+      alignment: 9
+      pivot: {x: 0.7076924, y: 0.014569541}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f37f895793e66c0800000000000000
+      internalID: -4148315029521350906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_024
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 131
+        width: 13
+        height: 137
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.129927}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1c6117eb4a78b80800000000000000
+      internalID: -8392558242733571672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_025
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 131
+        width: 13
+        height: 137
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.08613138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6725a7f758c35ab30800000000000000
+      internalID: 4297907963462046326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_026
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 131
+        width: 14
+        height: 137
+      alignment: 9
+      pivot: {x: 0.65714294, y: -0.06423357}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd79b8e6ec614370800000000000000
+      internalID: 8305038926850653643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_027
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 268
+        width: 15
+        height: 137
+      alignment: 9
+      pivot: {x: 0.6133334, y: -0.04233576}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85427d7605c939f80800000000000000
+      internalID: -8100959435555920808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_028
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 131
+        width: 15
+        height: 137
+      alignment: 9
+      pivot: {x: 0.6133334, y: -0.02043795}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2ddb6fe3ae46630800000000000000
+      internalID: 3919515131867681488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_029
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 131
+        width: 14
+        height: 137
+      alignment: 9
+      pivot: {x: 0.58571434, y: 0.0014598595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6048b26b13eda8aa0800000000000000
+      internalID: -6157865235384663034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_030
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 131
+        width: 16
+        height: 157
+      alignment: 9
+      pivot: {x: 0.57500005, y: 0.02038217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97548e4c7e6eca80800000000000000
+      internalID: -8444690771100805222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_031
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 131
+        width: 16
+        height: 144
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.06805555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0eee47e81ab59c0800000000000000
+      internalID: -3937375815986126655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_032
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 275
+        width: 16
+        height: 144
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.047222216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be134f30f670b15f0800000000000000
+      internalID: -785025536656920085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_033
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 0
+        width: 16
+        height: 131
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.1664122}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86e457b8e1b0d460800000000000000
+      internalID: 7264501812014933646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_034
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 0
+        width: 16
+        height: 131
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.14351144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a871a3a31caab970800000000000000
+      internalID: 8771512424607086760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_035
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 0
+        width: 16
+        height: 131
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.120610684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26d2a81e3a8df580800000000000000
+      internalID: -8791718898251409874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_036
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 0
+        width: 16
+        height: 131
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.09770992}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e888752f0c6d3a0800000000000000
+      internalID: -6640908453428031973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_037
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 0
+        width: 14
+        height: 131
+      alignment: 9
+      pivot: {x: 0.58571434, y: -0.07480916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43264a7aac860e470800000000000000
+      internalID: 8421846522788078132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_038
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 0
+        width: 14
+        height: 131
+      alignment: 9
+      pivot: {x: 0.58571434, y: -0.051908392}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe17e161b65670f0800000000000000
+      internalID: -1119612137503252745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_039
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 0
+        width: 13
+        height: 131
+      alignment: 9
+      pivot: {x: 0.6307693, y: -0.029007629}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606919848caba7f70800000000000000
+      internalID: 9185859759349274118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_040
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 0
+        width: 12
+        height: 131
+      alignment: 9
+      pivot: {x: 0.6833334, y: -0.006106864}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c47322cb8b47b540800000000000000
+      internalID: 5023566972984718537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_041
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 0
+        width: 13
+        height: 131
+      alignment: 9
+      pivot: {x: 0.7076924, y: 0.0167939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813b928c21b1d5340800000000000000
+      internalID: 4854065740856800024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_042
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 131
+        width: 13
+        height: 139
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.11366906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d94b3875d361bc0800000000000000
+      internalID: -3812792588441445090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_043
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 131
+        width: 13
+        height: 139
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.09208632}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13a2bfbf288e67b0800000000000000
+      internalID: -5229092378669571300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_044
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 131
+        width: 13
+        height: 139
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.07050359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4247054c51c2a1920800000000000000
+      internalID: 2961728176949064740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_045
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 131
+        width: 13
+        height: 138
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.049275357}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4bd11433f0c56a0800000000000000
+      internalID: -6459271052745919313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_046
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 131
+        width: 14
+        height: 138
+      alignment: 9
+      pivot: {x: 0.65714294, y: -0.027536226}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb9d34bcd218cc60800000000000000
+      internalID: 7838535890564389867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_047
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 131
+        width: 14
+        height: 138
+      alignment: 9
+      pivot: {x: 0.65714294, y: -0.005797096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d2301563f0c0740800000000000000
+      internalID: 5119483602375224672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_048
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 131
+        width: 14
+        height: 139
+      alignment: 9
+      pivot: {x: 0.58571434, y: 0.023021588}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3da5fc903d42020800000000000000
+      internalID: 2316208147462280121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_049
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 131
+        width: 14
+        height: 145
+      alignment: 9
+      pivot: {x: 0.58571434, y: -0.0675862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76aea97ae53388ca0800000000000000
+      internalID: -6014500820721407385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_050
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 131
+        width: 15
+        height: 145
+      alignment: 9
+      pivot: {x: 0.54666674, y: -0.046896547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84047e12f6ece0020800000000000000
+      internalID: 2310010635593138248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_051
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 279
+        width: 15
+        height: 146
+      alignment: 9
+      pivot: {x: 0.54666674, y: -0.046575338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d715dc55071d170800000000000000
+      internalID: 8201459910237584792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_052
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 0
+        width: 25
+        height: 65
+      alignment: 9
+      pivot: {x: 0.688, y: -1.3815385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270b18d4fbc7d22c0800000000000000
+      internalID: -4454767295318609806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_053
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 65
+        width: 25
+        height: 65
+      alignment: 9
+      pivot: {x: 0.688, y: -1.3815385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e02b1a27ddb2cc80800000000000000
+      internalID: -8303866031095734042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_054
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 314
+        width: 43
+        height: 158
+      alignment: 9
+      pivot: {x: 0.49302328, y: 0.02025317}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdaae655f2550fb0800000000000000
+      internalID: -4682245023903076870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 470
+        width: 45
+        height: 22
+      alignment: 9
+      pivot: {x: 0.49333334, y: 0.10000003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4456f5b880bcf56a0800000000000000
+      internalID: -6458220103067540156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_056
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 156
+        width: 53
+        height: 158
+      alignment: 9
+      pivot: {x: 0.49433964, y: 0.02025317}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1c6dff53d2c8cc0800000000000000
+      internalID: -3707538683283979831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_057
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 157
+        width: 56
+        height: 158
+      alignment: 9
+      pivot: {x: 0.46785715, y: 0.02025317}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8bf51b38c43d3890800000000000000
+      internalID: -7476761771775755378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_058
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 0
+        width: 57
+        height: 131
+      alignment: 9
+      pivot: {x: 0.45964915, y: 0.0167939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3c2f70ce154d510800000000000000
+      internalID: 1572972244046627744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_059
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 57
+        height: 157
+      alignment: 9
+      pivot: {x: 0.45964915, y: 0.014012744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092aa493e68393230800000000000000
+      internalID: 3618985821627654800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_060
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 0
+        width: 54
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5222222, y: 0.020512825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48eacbb3f6b12bd90800000000000000
+      internalID: -7083569099342827900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_061
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 57
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5122807, y: 0.02709678}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175df48bda428c8c0800000000000000
+      internalID: -3978889942241651343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_062
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 49
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5755102, y: -0.038095232}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca9083527531fd50800000000000000
+      internalID: 6769250480058047172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxPillar_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 492
+        width: 28
+        height: 5
+      alignment: 9
+      pivot: {x: 0.54285717, y: -0.7599999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f571db90e79eb140800000000000000
+      internalID: 4737390848983004661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      x_fxPillar_0: 5440821101817934136
+      x_fxPillar_000: 760286151055460222
+      x_fxPillar_001: -7860390066780651754
+      x_fxPillar_002: 5044201083425623447
+      x_fxPillar_003: -3020159657440113458
+      x_fxPillar_004: 5299527588976947923
+      x_fxPillar_005: 302640609450851160
+      x_fxPillar_006: -5034181508922088694
+      x_fxPillar_007: 258441094335097143
+      x_fxPillar_008: 2361290201097838256
+      x_fxPillar_009: 7370109446268509618
+      x_fxPillar_010: -2644429215790428914
+      x_fxPillar_011: 1252381361444520727
+      x_fxPillar_012: 2748077978826683766
+      x_fxPillar_013: -1214743109032794171
+      x_fxPillar_014: -8133546751708261442
+      x_fxPillar_015: -2865928516731756482
+      x_fxPillar_016: 5742841948745691115
+      x_fxPillar_017: 4562014059292901020
+      x_fxPillar_018: 2505717783493458633
+      x_fxPillar_019: 5841996459800845200
+      x_fxPillar_020: 2607052487702720338
+      x_fxPillar_021: -1458156669347693571
+      x_fxPillar_022: -5729024104359900522
+      x_fxPillar_023: -4148315029521350906
+      x_fxPillar_024: -8392558242733571672
+      x_fxPillar_025: 4297907963462046326
+      x_fxPillar_026: 8305038926850653643
+      x_fxPillar_027: -8100959435555920808
+      x_fxPillar_028: 3919515131867681488
+      x_fxPillar_029: -6157865235384663034
+      x_fxPillar_030: -8444690771100805222
+      x_fxPillar_031: -3937375815986126655
+      x_fxPillar_032: -785025536656920085
+      x_fxPillar_033: 7264501812014933646
+      x_fxPillar_034: 8771512424607086760
+      x_fxPillar_035: -8791718898251409874
+      x_fxPillar_036: -6640908453428031973
+      x_fxPillar_037: 8421846522788078132
+      x_fxPillar_038: -1119612137503252745
+      x_fxPillar_039: 9185859759349274118
+      x_fxPillar_040: 5023566972984718537
+      x_fxPillar_041: 4854065740856800024
+      x_fxPillar_042: -3812792588441445090
+      x_fxPillar_043: -5229092378669571300
+      x_fxPillar_044: 2961728176949064740
+      x_fxPillar_045: -6459271052745919313
+      x_fxPillar_046: 7838535890564389867
+      x_fxPillar_047: 5119483602375224672
+      x_fxPillar_048: 2316208147462280121
+      x_fxPillar_049: -6014500820721407385
+      x_fxPillar_050: 2310010635593138248
+      x_fxPillar_051: 8201459910237584792
+      x_fxPillar_052: -4454767295318609806
+      x_fxPillar_053: -8303866031095734042
+      x_fxPillar_054: -4682245023903076870
+      x_fxPillar_055: -6458220103067540156
+      x_fxPillar_056: -3707538683283979831
+      x_fxPillar_057: -7476761771775755378
+      x_fxPillar_058: 1572972244046627744
+      x_fxPillar_059: 3618985821627654800
+      x_fxPillar_060: -7083569099342827900
+      x_fxPillar_061: -3978889942241651343
+      x_fxPillar_062: 6769250480058047172
+      x_fxPillar_063: 4737390848983004661
+      x_fxPillar_1: -7864988884651468460
+      x_fxPillar_10: 3769556984398884873
+      x_fxPillar_11: 1741002041490831925
+      x_fxPillar_12: 7598881229028985350
+      x_fxPillar_13: 250124410892435026
+      x_fxPillar_14: -7419220851823149517
+      x_fxPillar_15: 1607625438683514701
+      x_fxPillar_16: -7038892714901324156
+      x_fxPillar_17: 7839026752361660766
+      x_fxPillar_18: -291575890005851883
+      x_fxPillar_19: -8277171147047905157
+      x_fxPillar_2: 5565509647919603593
+      x_fxPillar_20: -4493824554252994070
+      x_fxPillar_21: -658145633588552223
+      x_fxPillar_22: 5951793605012919682
+      x_fxPillar_23: 6883030423433441858
+      x_fxPillar_24: 559990846690446549
+      x_fxPillar_25: 5951179394883048059
+      x_fxPillar_26: -399609101725688309
+      x_fxPillar_27: -2964442141084579120
+      x_fxPillar_28: -739716985545811102
+      x_fxPillar_29: 2686747946190079484
+      x_fxPillar_3: -946374214316534865
+      x_fxPillar_30: 4301592821886363042
+      x_fxPillar_31: 4191629821857353584
+      x_fxPillar_32: -8451277777074752998
+      x_fxPillar_33: -5317814894493310500
+      x_fxPillar_34: -5769554323256041241
+      x_fxPillar_35: 6356085146340914097
+      x_fxPillar_36: -1377535964868261309
+      x_fxPillar_37: 5682592436737161131
+      x_fxPillar_38: -5260160896120207952
+      x_fxPillar_39: 2491953790019934006
+      x_fxPillar_4: -985753790134432395
+      x_fxPillar_40: 274129882320017719
+      x_fxPillar_41: -6519060676937603927
+      x_fxPillar_42: 9015387048234564133
+      x_fxPillar_43: 5187048336628375630
+      x_fxPillar_44: -7919700243564833751
+      x_fxPillar_45: 235350286575554742
+      x_fxPillar_46: -8786003557175981224
+      x_fxPillar_5: -1373103803270000347
+      x_fxPillar_6: -5402513802999449987
+      x_fxPillar_7: -8243185612588752610
+      x_fxPillar_8: 5992003476448440311
+      x_fxPillar_9: 1820396875435519358
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

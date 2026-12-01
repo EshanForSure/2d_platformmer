@@ -1,0 +1,685 @@
+fileFormatVersion: 2
+guid: 1290e621b430ad94b95808eeb4f2e0e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1991598265058784086
+    second: x_fxBlood_0
+  - first:
+      213: 7951614565175497607
+    second: x_fxBlood_1
+  - first:
+      213: -891427317302233780
+    second: x_fxBlood_2
+  - first:
+      213: -4336037278652941400
+    second: x_fxBlood_3
+  - first:
+      213: 7807897480658121521
+    second: x_fxBlood_4
+  - first:
+      213: -9003824927332870992
+    second: x_fxBlood_5
+  - first:
+      213: 8050533354335540504
+    second: x_fxBlood_6
+  - first:
+      213: 6430348493048411767
+    second: x_fxBlood_7
+  - first:
+      213: 2200319404239917023
+    second: x_fxBlood_8
+  - first:
+      213: 4080674169030224131
+    second: x_fxBlood_9
+  - first:
+      213: -983727802087822186
+    second: x_fxBlood_10
+  - first:
+      213: 3824938448293949921
+    second: x_fxBlood_11
+  - first:
+      213: 8184999758322948130
+    second: x_fxBlood_12
+  - first:
+      213: -946794700043492765
+    second: x_fxBlood_13
+  - first:
+      213: 7022627099525268403
+    second: x_fxBlood_14
+  - first:
+      213: 8245295928530341942
+    second: x_fxBlood_15
+  - first:
+      213: 783757981964827072
+    second: x_fxBlood_16
+  - first:
+      213: -5410876425344403496
+    second: x_fxBlood_17
+  - first:
+      213: -4985498250501871932
+    second: x_fxBlood_18
+  - first:
+      213: -4168405662570225750
+    second: x_fxBlood_19
+  - first:
+      213: 8462027533657989241
+    second: x_fxBlood_20
+  - first:
+      213: 3184127954085714102
+    second: x_fxBlood_21
+  - first:
+      213: -1655987271244214910
+    second: x_fxBlood_22
+  - first:
+      213: -8191644336719802845
+    second: x_fxBlood_23
+  - first:
+      213: 8357324009508617086
+    second: x_fxBlood_24
+  - first:
+      213: 8778978439770260315
+    second: x_fxBlood_25
+  - first:
+      213: 2373819978296469086
+    second: x_fxBlood_26
+  - first:
+      213: 3947860296850333322
+    second: x_fxBlood_27
+  - first:
+      213: -2937917764433136969
+    second: x_fxBlood_28
+  - first:
+      213: 3504542369841858116
+    second: x_fxBlood_29
+  - first:
+      213: -6938253040617659283
+    second: x_fxBlood_30
+  - first:
+      213: 1769262991500952272
+    second: x_fxBlood_31
+  - first:
+      213: -6893331475742378453
+    second: x_fxBlood_32
+  - first:
+      213: 5948384797269786253
+    second: x_fxBlood_33
+  - first:
+      213: -3768944880446295376
+    second: x_fxBlood_34
+  - first:
+      213: -488658792902203195
+    second: x_fxBlood_35
+  - first:
+      213: -3186389302713404254
+    second: x_fxBlood_36
+  - first:
+      213: -6511219873944949268
+    second: x_fxBlood_37
+  - first:
+      213: -2989592370556745824
+    second: x_fxBlood_38
+  - first:
+      213: -4645243574242159827
+    second: x_fxBlood_39
+  - first:
+      213: -5657683431763509497
+    second: x_fxBlood_40
+  - first:
+      213: -5413167344388264327
+    second: x_fxBlood_41
+  - first:
+      213: 5773930802775306005
+    second: x_fxBlood_42
+  - first:
+      213: 2896708877986733434
+    second: x_fxBlood_43
+  - first:
+      213: 2904357063664264875
+    second: x_fxBlood_44
+  - first:
+      213: 2105835213199943684
+    second: x_fxBlood_45
+  - first:
+      213: -6382736508897157365
+    second: x_fxBlood_46
+  - first:
+      213: -1335680793625007639
+    second: x_fxBlood_47
+  - first:
+      213: -4007924517159022431
+    second: x_fxBlood_48
+  - first:
+      213: 1162588693480839299
+    second: x_fxBlood_49
+  - first:
+      213: 1021768370844210332
+    second: x_fxBlood_50
+  - first:
+      213: -8471109835592878116
+    second: x_fxBlood_51
+  - first:
+      213: -7535468607106088748
+    second: x_fxBlood_52
+  - first:
+      213: 1991325553808563282
+    second: x_fxBlood_53
+  - first:
+      213: -2255504610664063545
+    second: x_fxBlood_54
+  - first:
+      213: -4103803946256945630
+    second: x_fxBlood_55
+  - first:
+      213: -3973535569442818804
+    second: x_fxBlood_56
+  - first:
+      213: -753528801833818103
+    second: x_fxBlood_000
+  - first:
+      213: 8065485771569286065
+    second: x_fxBlood_001
+  - first:
+      213: 5782891229581338025
+    second: x_fxBlood_002
+  - first:
+      213: 3534187584427746994
+    second: x_fxBlood_003
+  - first:
+      213: 7300302586453692053
+    second: x_fxBlood_004
+  - first:
+      213: 6979688125757223018
+    second: x_fxBlood_005
+  - first:
+      213: 231194954621003361
+    second: x_fxBlood_006
+  - first:
+      213: -4835096570342660482
+    second: x_fxBlood_007
+  - first:
+      213: -7300975241278314252
+    second: x_fxBlood_008
+  - first:
+      213: -2611800270344736225
+    second: x_fxBlood_009
+  - first:
+      213: -8080862523341422343
+    second: x_fxBlood_010
+  - first:
+      213: 2955888141072596464
+    second: x_fxBlood_011
+  - first:
+      213: 1039309461985966011
+    second: x_fxBlood_012
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: x_fxBlood_000
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 57
+        width: 40
+        height: 17
+      alignment: 9
+      pivot: {x: -0.004999995, y: 0.047058836}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9086bae0c8dea85f0800000000000000
+      internalID: -753528801833818103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_001
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 57
+        width: 44
+        height: 26
+      alignment: 9
+      pivot: {x: -0.027272724, y: 0.06923078}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbca53939c5eef60800000000000000
+      internalID: 8065485771569286065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_002
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 219
+        width: 40
+        height: 34
+      alignment: 9
+      pivot: {x: -0.13, y: 0.17058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5eae92fe4f04050800000000000000
+      internalID: 5782891229581338025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 219
+        width: 38
+        height: 36
+      alignment: 9
+      pivot: {x: -0.21578947, y: 0.16111112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6696312e4fb0130800000000000000
+      internalID: 3534187584427746994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_004
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 57
+        width: 37
+        height: 34
+      alignment: 9
+      pivot: {x: -0.3027027, y: 0.14117648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e00721682ef4560800000000000000
+      internalID: 7300302586453692053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_005
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 189
+        width: 28
+        height: 30
+      alignment: 9
+      pivot: {x: -0.6857143, y: 0.19333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6075c2de55dcd060800000000000000
+      internalID: 6979688125757223018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 189
+        width: 50
+        height: 30
+      alignment: 9
+      pivot: {x: 0.016000004, y: 0.29333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1662c08169e553300800000000000000
+      internalID: 231194954621003361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 147
+        width: 78
+        height: 42
+      alignment: 9
+      pivot: {x: 0.010256412, y: 0.2809524}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e762406694946ecb0800000000000000
+      internalID: -4835096570342660482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_008
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 0
+        width: 83
+        height: 54
+      alignment: 9
+      pivot: {x: -0.014457829, y: 0.21851853}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f82fa543b9bdaa90800000000000000
+      internalID: -7300975241278314252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 85
+        height: 57
+      alignment: 9
+      pivot: {x: -0.049411763, y: 0.18947369}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1235d5fd7501cbd0800000000000000
+      internalID: -2611800270344736225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 57
+        width: 84
+        height: 48
+      alignment: 9
+      pivot: {x: -0.06190476, y: 0.20416667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0c77969520bdf80800000000000000
+      internalID: -8080862523341422343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_011
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 83
+        height: 49
+      alignment: 9
+      pivot: {x: -0.07469879, y: 0.22040817}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdfb647a9c650920800000000000000
+      internalID: 2955888141072596464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBlood_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 105
+        width: 82
+        height: 42
+      alignment: 9
+      pivot: {x: -0.099999994, y: 0.2809524}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7306df27e5c6e00800000000000000
+      internalID: 1039309461985966011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      x_fxBlood_0: -1991598265058784086
+      x_fxBlood_000: -753528801833818103
+      x_fxBlood_001: 8065485771569286065
+      x_fxBlood_002: 5782891229581338025
+      x_fxBlood_003: 3534187584427746994
+      x_fxBlood_004: 7300302586453692053
+      x_fxBlood_005: 6979688125757223018
+      x_fxBlood_006: 231194954621003361
+      x_fxBlood_007: -4835096570342660482
+      x_fxBlood_008: -7300975241278314252
+      x_fxBlood_009: -2611800270344736225
+      x_fxBlood_010: -8080862523341422343
+      x_fxBlood_011: 2955888141072596464
+      x_fxBlood_012: 1039309461985966011
+      x_fxBlood_1: 7951614565175497607
+      x_fxBlood_10: -983727802087822186
+      x_fxBlood_11: 3824938448293949921
+      x_fxBlood_12: 8184999758322948130
+      x_fxBlood_13: -946794700043492765
+      x_fxBlood_14: 7022627099525268403
+      x_fxBlood_15: 8245295928530341942
+      x_fxBlood_16: 783757981964827072
+      x_fxBlood_17: -5410876425344403496
+      x_fxBlood_18: -4985498250501871932
+      x_fxBlood_19: -4168405662570225750
+      x_fxBlood_2: -891427317302233780
+      x_fxBlood_20: 8462027533657989241
+      x_fxBlood_21: 3184127954085714102
+      x_fxBlood_22: -1655987271244214910
+      x_fxBlood_23: -8191644336719802845
+      x_fxBlood_24: 8357324009508617086
+      x_fxBlood_25: 8778978439770260315
+      x_fxBlood_26: 2373819978296469086
+      x_fxBlood_27: 3947860296850333322
+      x_fxBlood_28: -2937917764433136969
+      x_fxBlood_29: 3504542369841858116
+      x_fxBlood_3: -4336037278652941400
+      x_fxBlood_30: -6938253040617659283
+      x_fxBlood_31: 1769262991500952272
+      x_fxBlood_32: -6893331475742378453
+      x_fxBlood_33: 5948384797269786253
+      x_fxBlood_34: -3768944880446295376
+      x_fxBlood_35: -488658792902203195
+      x_fxBlood_36: -3186389302713404254
+      x_fxBlood_37: -6511219873944949268
+      x_fxBlood_38: -2989592370556745824
+      x_fxBlood_39: -4645243574242159827
+      x_fxBlood_4: 7807897480658121521
+      x_fxBlood_40: -5657683431763509497
+      x_fxBlood_41: -5413167344388264327
+      x_fxBlood_42: 5773930802775306005
+      x_fxBlood_43: 2896708877986733434
+      x_fxBlood_44: 2904357063664264875
+      x_fxBlood_45: 2105835213199943684
+      x_fxBlood_46: -6382736508897157365
+      x_fxBlood_47: -1335680793625007639
+      x_fxBlood_48: -4007924517159022431
+      x_fxBlood_49: 1162588693480839299
+      x_fxBlood_5: -9003824927332870992
+      x_fxBlood_50: 1021768370844210332
+      x_fxBlood_51: -8471109835592878116
+      x_fxBlood_52: -7535468607106088748
+      x_fxBlood_53: 1991325553808563282
+      x_fxBlood_54: -2255504610664063545
+      x_fxBlood_55: -4103803946256945630
+      x_fxBlood_56: -3973535569442818804
+      x_fxBlood_6: 8050533354335540504
+      x_fxBlood_7: 6430348493048411767
+      x_fxBlood_8: 2200319404239917023
+      x_fxBlood_9: 4080674169030224131
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,901 @@
+fileFormatVersion: 2
+guid: a32d2cb134aad244f3e569e2fc26927a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_0
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 194
+        width: 25
+        height: 43
+      alignment: 9
+      pivot: {x: 0, y: -0.907907}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a589de0d53299770737083942d87473
+      internalID: -2870113631365120173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_1
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 0
+        width: 26
+        height: 37
+      alignment: 9
+      pivot: {x: 0.1923077, y: -1.2443243}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28fc7d3a6cd0a26865328439632d0588
+      internalID: -1428957046633725951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_2
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 152
+        width: 39
+        height: 34
+      alignment: 9
+      pivot: {x: 0.46153846, y: -1.5011765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bc5a02270ea8fd7bf720b0d5650bb7f
+      internalID: -4121487061302518419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_3
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 114
+        width: 44
+        height: 34
+      alignment: 9
+      pivot: {x: 0.52272725, y: -1.5305883}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecffedd72a5d250d35801eba8c6f6b4d
+      internalID: -3119793932432220394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 114
+        width: 46.923878
+        height: 38
+      alignment: 9
+      pivot: {x: 0.7032667, y: -1.2642106}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f70647f9998556e54f21ad48cc94d719
+      internalID: -1606209847016352117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_5
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 54
+        height: 52
+      alignment: 9
+      pivot: {x: 0.7777778, y: -0.6546154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 458218a95d44cf8689ca910e8932fa09
+      internalID: 824915873487529796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_6
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 0
+        width: 52
+        height: 58
+      alignment: 9
+      pivot: {x: 0.90384614, y: -0.4662069}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70085556bd5cfae7229324804aa57fee
+      internalID: -628843295625883378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 49
+        height: 67
+      alignment: 9
+      pivot: {x: 0.9183673, y: -0.28417912}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 732131f5e59127783c6f555b006ea25d
+      internalID: 682752441570314909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_8
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 114
+        width: 41
+        height: 34
+      alignment: 9
+      pivot: {x: 1.3414634, y: -0.32470587}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d9bd5f0dfef60f2328eb080c38c59f0
+      internalID: -3168559176924847209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_9
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 114
+        width: 41
+        height: 38
+      alignment: 9
+      pivot: {x: 1.3658537, y: -0.15894736}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7802cf8cd6c151c67178eeab2d364f76
+      internalID: -4236985035864176487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_10
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 152
+        width: 41
+        height: 39
+      alignment: 9
+      pivot: {x: 1.2682927, y: -0.10358974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aae4a6e1e13802fea28046d1eaa174e0
+      internalID: -7613055337323968150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_11
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 152
+        width: 41
+        height: 40
+      alignment: 9
+      pivot: {x: 1.2926829, y: -0.025999999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce6bbc0589866bb3d5625ab999c9ce88
+      internalID: -1892113195342304464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_12
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 67
+        width: 54
+        height: 40
+      alignment: 9
+      pivot: {x: 1.037037, y: -0.000999999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 644deafb89c83a48f55d9567c9ca0d22
+      internalID: 2728592733708674629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_13
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 67
+        width: 59
+        height: 36
+      alignment: 9
+      pivot: {x: 0.9830508, y: -0.0011111101}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 976280daf72e079021011ad19b7fa7af
+      internalID: -7244414557758437060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_14
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 38
+        width: 64
+        height: 29
+      alignment: 9
+      pivot: {x: 0.90625, y: -0.001379309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91be9bdd3a937b7df8047d2afb711947
+      internalID: 5387282270555232672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_15
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 114
+        width: 67
+        height: 30
+      alignment: 9
+      pivot: {x: 0.880597, y: -0.001333332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc3658f1fd0010f358bbbb614abbf299
+      internalID: 2793831046661078143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_16
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 194
+        width: 40
+        height: 27
+      alignment: 9
+      pivot: {x: 0.925, y: -0.0014814801}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ecac8409936586b11f6bdf949cacbc9
+      internalID: 167110860884730811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_17
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 152
+        width: 39
+        height: 28
+      alignment: 9
+      pivot: {x: 0.974359, y: -0.00142857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db9d6c3410262ec00987eadd1e65e9fe
+      internalID: 6084752339173717575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_18
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 239
+        width: 36
+        height: 26
+      alignment: 9
+      pivot: {x: 1.0833334, y: -0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab3619fadd2fdbfde7e7fc8b2f97b9e6
+      internalID: 5631471433627223470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 239
+        width: 33
+        height: 29
+      alignment: 9
+      pivot: {x: 1.3333334, y: -0.07034483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7203e2c95458c9715759b4317c7b93ae
+      internalID: -7940605814135641634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_20
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 239
+        width: 35
+        height: 27
+      alignment: 9
+      pivot: {x: 1.3428571, y: -0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76dc3244c2dcacf9c3f2ee30ef99b6e4
+      internalID: 159986074206463330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_21
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 194
+        width: 36
+        height: 28
+      alignment: 9
+      pivot: {x: 1.4166666, y: -0.25142857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c03275a999c9b849de5c8c8dc14b447
+      internalID: -702154824970956640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_22
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 194
+        width: 36
+        height: 29
+      alignment: 9
+      pivot: {x: 1.5, y: -0.4151724}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deb9dc99a884aa0e604fdc0b1c95bc9a
+      internalID: -4224231351649933264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_23
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 38
+        width: 37
+        height: 29
+      alignment: 9
+      pivot: {x: 1.4864864, y: -0.48413792}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9faacbec0390e7638a2cb2c046675830
+      internalID: 2611563020896837272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 194
+        width: 36
+        height: 45
+      alignment: 9
+      pivot: {x: 1.3333334, y: -0.40088892}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36aa92e3be4cf9b7466bf9867b5588f8
+      internalID: 7207882496635212498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 44
+        height: 42
+      alignment: 9
+      pivot: {x: 1.0227273, y: -0.6914286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33145e4102800ebf56eeeb22b65765c9
+      internalID: -793514456229350340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 67
+        width: 58
+        height: 47
+      alignment: 9
+      pivot: {x: 0.8103448, y: -0.63914895}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cab1aa3da1c2e1597de44c6a1fd0d51
+      internalID: -4427436032986308409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_27
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 67
+        width: 64
+        height: 37
+      alignment: 9
+      pivot: {x: 0.671875, y: -1.0010811}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70de5d029d949221ddfef4e19a083cef
+      internalID: -1294721808617478983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_28
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 72
+        height: 38
+      alignment: 9
+      pivot: {x: 0.6111111, y: -1.0010526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aee001635cde1f2e196c72c5ce4a4922
+      internalID: -7952732789418011251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_29
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 194
+        width: 26
+        height: 40
+      alignment: 9
+      pivot: {x: -0.15384616, y: -0.976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3524c21798befdd0d46dd855b4e8a8f
+      internalID: 5734706137258875307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_30
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 152
+        width: 26
+        height: 42
+      alignment: 9
+      pivot: {x: -0.15384616, y: -0.90571433}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d853132ff46ed66a37aa5e1b3a6d98f
+      internalID: 1664258447752462589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_31
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 152
+        width: 26
+        height: 42
+      alignment: 9
+      pivot: {x: -0.115384616, y: -0.9533334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e474550f1fc37bf852fd9021c19331
+      internalID: -1012552331687869121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_32
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 194
+        width: 27
+        height: 43
+      alignment: 9
+      pivot: {x: -0.037037037, y: -0.907907}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b63cc2b2ee5846a4d3b1197a0321fff
+      internalID: 6010356893633302438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_runCycleCompleteWieldingWarcenser_FireVFX_33
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 67
+        width: 21
+        height: 44
+      alignment: 9
+      pivot: {x: -0.2857143, y: -0.8872728}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 782a9b23fcf1cc2c93ca7dea1c2b55ef
+      internalID: -3429426144109103908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a32d2cb134aad244f3e569e2fc26927a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_0: -2870113631365120173
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_1: -1428957046633725951
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_10: -7613055337323968150
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_11: -1892113195342304464
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_12: 2728592733708674629
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_13: -7244414557758437060
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_14: 5387282270555232672
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_15: 2793831046661078143
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_16: 167110860884730811
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_17: 6084752339173717575
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_18: 5631471433627223470
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_19: -7940605814135641634
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_2: -4121487061302518419
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_20: 159986074206463330
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_21: -702154824970956640
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_22: -4224231351649933264
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_23: 2611563020896837272
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_24: 7207882496635212498
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_25: -793514456229350340
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_26: -4427436032986308409
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_27: -1294721808617478983
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_28: -7952732789418011251
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_29: 5734706137258875307
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_3: -3119793932432220394
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_30: 1664258447752462589
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_31: -1012552331687869121
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_32: 6010356893633302438
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_33: -3429426144109103908
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_4: -1606209847016352117
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_5: 824915873487529796
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_6: -628843295625883378
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_7: 682752441570314909
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_8: -3168559176924847209
+      TPO_runCycleCompleteWieldingWarcenser_FireVFX_9: -4236985035864176487
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

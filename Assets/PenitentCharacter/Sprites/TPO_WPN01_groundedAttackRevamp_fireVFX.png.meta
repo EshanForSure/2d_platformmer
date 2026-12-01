@@ -1,0 +1,717 @@
+fileFormatVersion: 2
+guid: a1bd941b7a957fd244afbe157e2d3aa3
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_0
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 99
+        width: 20
+        height: 43
+      alignment: 9
+      pivot: {x: -0.3, y: -0.93116283}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9a06b787a44f04f72d51fc833de86d
+      internalID: 5992969382582250445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_1
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 99
+        width: 19
+        height: 39
+      alignment: 9
+      pivot: {x: -0.21052632, y: -1.1548718}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c0d3f11aa1c358e466e2ec78ba227ca
+      internalID: 4201594862516264508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_2
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 303
+        width: 21
+        height: 44
+      alignment: 9
+      pivot: {x: -0.0952381, y: -0.9327273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 783e9b20eceadb35b1ebbd53edaa10a4
+      internalID: 2180696033005565595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_3
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 45
+        width: 26
+        height: 41
+      alignment: 9
+      pivot: {x: 0.42307693, y: -1.147317}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4c6c26eb6451fd66b771db90b715bd9
+      internalID: -4897475058064755775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_4
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 99
+        width: 38
+        height: 38
+      alignment: 9
+      pivot: {x: 0.39473686, y: -1.1589473}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c5730354298689aa129e861ed768b7f
+      internalID: 516506753444079600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_5
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 363
+        width: 39
+        height: 58
+      alignment: 9
+      pivot: {x: 0.15384616, y: -0.4662069}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4be1df3531756210783574977839a24e
+      internalID: -199418383418065623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 363
+        width: 50
+        height: 67
+      alignment: 9
+      pivot: {x: 0.34, y: -0.13492538}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e8ef5b1a93a4ae6bb9b3a43f6da4238
+      internalID: 8285237977685501870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 303
+        width: 78
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5897436, y: -0.16733335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 328875e71052c7eb55102fdce08b463d
+      internalID: 4942681721413536160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_8
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 107
+        width: 85
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5764706, y: -0.41294122}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 988c5d061801317695f2dda42ab51835
+      internalID: -3639477533426876977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_9
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 0
+        width: 28
+        height: 45
+      alignment: 9
+      pivot: {x: 1.1428572, y: -0.6008889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8c267d56bf11b95e310c17c6b755989
+      internalID: 2116354793059351719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 430
+        width: 34
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5882353, y: -0.3905085}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f2c08406f1b6a369a16ae8adf4b3e90
+      internalID: 5161845339370794616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_11
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 142
+        width: 133
+        height: 83
+      alignment: 9
+      pivot: {x: 0.15789473, y: -0.38602412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 714889caeee758372a45b9bd44f20aa1
+      internalID: 2871860804635284532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 155
+        height: 142
+      alignment: 9
+      pivot: {x: 0.13548388, y: 0.16873239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39071b878bb4cf56ad95a893ca49d7ba
+      internalID: 6027222594435102985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 142
+        width: 99
+        height: 161
+      alignment: 9
+      pivot: {x: -0.46464646, y: 0.33515528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dcdd8db4a1478f304a77a25faaedaf0
+      internalID: 2557695169342500091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_14
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 254
+        width: 122
+        height: 122
+      alignment: 9
+      pivot: {x: -0.18032786, y: 0.44229507}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78e6d2771529a7444593958e5b6a9f00
+      internalID: 4859777253867847284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_15
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 160
+        height: 107
+      alignment: 9
+      pivot: {x: 0.1375, y: 0.5323364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efef2d004e31d4e2c7cf21e5011d1022
+      internalID: 8625508583419368314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_16
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 0
+        width: 164
+        height: 99
+      alignment: 9
+      pivot: {x: 0.17073171, y: 0.5450505}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11f09c928329828b15a7100f81122e7c
+      internalID: 2229330925886494151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_17
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 142
+        width: 136
+        height: 110
+      alignment: 9
+      pivot: {x: 0.24264705, y: 0.51781815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3df8510c9549a52ed87ce564f1479b1
+      internalID: 4069007641159508868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_18
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 142
+        width: 134
+        height: 112
+      alignment: 9
+      pivot: {x: 0.2835821, y: 0.45499998}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79736efae24f332fb58e898bdbf1ccb4
+      internalID: 4770667068727399677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_19
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 376
+        width: 112
+        height: 109
+      alignment: 9
+      pivot: {x: 0.41964287, y: 0.4491743}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34cfd1cee13881ac10ab802065b518df
+      internalID: -1392281897941868370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_20
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 430
+        width: 23
+        height: 46
+      alignment: 9
+      pivot: {x: 1.7826087, y: -0.5008696}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4874d02cd3b578c5733a4af82260e3a0
+      internalID: 3300946559435846545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_21
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 430
+        width: 38
+        height: 47
+      alignment: 9
+      pivot: {x: 1.0263158, y: -0.46893618}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 579daef5424b4411e7acd1f467007214
+      internalID: -2453384056663409728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_22
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 107
+        width: 53
+        height: 34
+      alignment: 9
+      pivot: {x: 0.8490566, y: -1.442353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a466d9042c5f4e6ddabebcfc4ca40e9
+      internalID: 2147116268690130733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_23
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 107
+        width: 20
+        height: 35
+      alignment: 9
+      pivot: {x: 0.25, y: -1.3725715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 093950946dbc9d2da3d186454c4dc6f6
+      internalID: 554643450446122730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_24
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 99
+        width: 19
+        height: 41
+      alignment: 9
+      pivot: {x: -0.2631579, y: -0.95219517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 130667dc8bf4585998b8b840940f583b
+      internalID: 4200095318364209854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedAttackRevamp_fireVFX_25
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 376
+        width: 20
+        height: 44
+      alignment: 9
+      pivot: {x: -0.3, y: -0.8872728}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 189e0130e60d6170dc01176cecc95180
+      internalID: -4180313603773200027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a1bd941b7a957fd244afbe157e2d3aa3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TPO_WPN01_groundedAttackRevamp_fireVFX_0: 5992969382582250445
+      TPO_WPN01_groundedAttackRevamp_fireVFX_1: 4201594862516264508
+      TPO_WPN01_groundedAttackRevamp_fireVFX_10: 5161845339370794616
+      TPO_WPN01_groundedAttackRevamp_fireVFX_11: 2871860804635284532
+      TPO_WPN01_groundedAttackRevamp_fireVFX_12: 6027222594435102985
+      TPO_WPN01_groundedAttackRevamp_fireVFX_13: 2557695169342500091
+      TPO_WPN01_groundedAttackRevamp_fireVFX_14: 4859777253867847284
+      TPO_WPN01_groundedAttackRevamp_fireVFX_15: 8625508583419368314
+      TPO_WPN01_groundedAttackRevamp_fireVFX_16: 2229330925886494151
+      TPO_WPN01_groundedAttackRevamp_fireVFX_17: 4069007641159508868
+      TPO_WPN01_groundedAttackRevamp_fireVFX_18: 4770667068727399677
+      TPO_WPN01_groundedAttackRevamp_fireVFX_19: -1392281897941868370
+      TPO_WPN01_groundedAttackRevamp_fireVFX_2: 2180696033005565595
+      TPO_WPN01_groundedAttackRevamp_fireVFX_20: 3300946559435846545
+      TPO_WPN01_groundedAttackRevamp_fireVFX_21: -2453384056663409728
+      TPO_WPN01_groundedAttackRevamp_fireVFX_22: 2147116268690130733
+      TPO_WPN01_groundedAttackRevamp_fireVFX_23: 554643450446122730
+      TPO_WPN01_groundedAttackRevamp_fireVFX_24: 4200095318364209854
+      TPO_WPN01_groundedAttackRevamp_fireVFX_25: -4180313603773200027
+      TPO_WPN01_groundedAttackRevamp_fireVFX_3: -4897475058064755775
+      TPO_WPN01_groundedAttackRevamp_fireVFX_4: 516506753444079600
+      TPO_WPN01_groundedAttackRevamp_fireVFX_5: -199418383418065623
+      TPO_WPN01_groundedAttackRevamp_fireVFX_6: 8285237977685501870
+      TPO_WPN01_groundedAttackRevamp_fireVFX_7: 4942681721413536160
+      TPO_WPN01_groundedAttackRevamp_fireVFX_8: -3639477533426876977
+      TPO_WPN01_groundedAttackRevamp_fireVFX_9: 2116354793059351719
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

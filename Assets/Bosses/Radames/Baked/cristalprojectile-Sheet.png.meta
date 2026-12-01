@@ -1,0 +1,763 @@
+fileFormatVersion: 2
+guid: 88b38b49a91ad25488ca527c7b27ade4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6927919068172491715
+    second: cristalprojectile-Sheet_0
+  - first:
+      213: -4872421353534155833
+    second: cristalprojectile-Sheet_1
+  - first:
+      213: 2104006364891547941
+    second: cristalprojectile-Sheet_2
+  - first:
+      213: 6155098559378157163
+    second: cristalprojectile-Sheet_3
+  - first:
+      213: 8086310853258796761
+    second: cristalprojectile-Sheet_4
+  - first:
+      213: -5707242630778413712
+    second: cristalprojectile-Sheet_5
+  - first:
+      213: -1143268599546169275
+    second: cristalprojectile-Sheet_6
+  - first:
+      213: 1619819592165375562
+    second: cristalprojectile-Sheet_7
+  - first:
+      213: 1193149723364599393
+    second: cristalprojectile-Sheet_8
+  - first:
+      213: -1779851720270446623
+    second: cristalprojectile-Sheet_9
+  - first:
+      213: 8631826668738348945
+    second: cristalprojectile-Sheet_10
+  - first:
+      213: 712974166700215731
+    second: cristalprojectile-Sheet_11
+  - first:
+      213: 5584935306759464025
+    second: cristalprojectile-Sheet_12
+  - first:
+      213: 486750544871862495
+    second: cristalprojectile-Sheet_13
+  - first:
+      213: 6421949192180285114
+    second: cristalprojectile-Sheet_14
+  - first:
+      213: -6579051145011569162
+    second: cristalprojectile-Sheet_15
+  - first:
+      213: -4110655438112599099
+    second: cristalprojectile-Sheet_16
+  - first:
+      213: -3784905160657719412
+    second: cristalprojectile-Sheet_17
+  - first:
+      213: -3444627245481047761
+    second: cristalprojectile-Sheet_18
+  - first:
+      213: -1006979339391881170
+    second: cristalprojectile-Sheet_19
+  - first:
+      213: -3395935752303737769
+    second: cristalprojectile-Sheet_20
+  - first:
+      213: 343489313558562295
+    second: cristalprojectile-Sheet_21
+  - first:
+      213: -4870336072808226504
+    second: cristalprojectile-Sheet_22
+  - first:
+      213: 3240160742735461494
+    second: cristalprojectile-Sheet_23
+  - first:
+      213: 2641970193796845935
+    second: cristalprojectile-Sheet_24
+  - first:
+      213: -5169586507711838956
+    second: cristalprojectile-Sheet_25
+  - first:
+      213: -5971213307316633090
+    second: cristalprojectile-Sheet_26
+  - first:
+      213: 6075218121761522099
+    second: cristalprojectile-Sheet_27
+  - first:
+      213: 7596914062963339040
+    second: cristalprojectile-Sheet_28
+  - first:
+      213: 2707702491565908809
+    second: cristalprojectile-Sheet_29
+  - first:
+      213: -3070284997199100128
+    second: cristalprojectile-Sheet_30
+  - first:
+      213: 210294174703920675
+    second: cristalprojectile-Sheet_000
+  - first:
+      213: 1479358088576731474
+    second: cristalprojectile-Sheet_001
+  - first:
+      213: -1021694564752785591
+    second: cristalprojectile-Sheet_002
+  - first:
+      213: -7213176581295351422
+    second: cristalprojectile-Sheet_003
+  - first:
+      213: 3527541089083317165
+    second: cristalprojectile-Sheet_004
+  - first:
+      213: -8591885640061486030
+    second: cristalprojectile-Sheet_005
+  - first:
+      213: -1071515079005632125
+    second: cristalprojectile-Sheet_006
+  - first:
+      213: 8877321944490032035
+    second: cristalprojectile-Sheet_007
+  - first:
+      213: 274546687499862606
+    second: cristalprojectile-Sheet_008
+  - first:
+      213: 1281141336085833440
+    second: cristalprojectile-Sheet_009
+  - first:
+      213: -7837433999542572737
+    second: cristalprojectile-Sheet_010
+  - first:
+      213: 6413680245531490093
+    second: cristalprojectile-Sheet_011
+  - first:
+      213: -6150962359729460334
+    second: cristalprojectile-Sheet_012
+  - first:
+      213: -1658294090996647360
+    second: cristalprojectile-Sheet_013
+  - first:
+      213: -2307534874010692671
+    second: cristalprojectile-Sheet_014
+  - first:
+      213: -6257478837394933744
+    second: cristalprojectile-Sheet_015
+  - first:
+      213: -442327548290457290
+    second: cristalprojectile-Sheet_016
+  - first:
+      213: 3037005336427205941
+    second: cristalprojectile-Sheet_017
+  - first:
+      213: -1302857753531204221
+    second: cristalprojectile-Sheet_018
+  - first:
+      213: -5826199381566897870
+    second: cristalprojectile-Sheet_019
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_000
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 42
+        width: 28
+        height: 9
+      alignment: 9
+      pivot: {x: 0.71428573, y: 0.23733419}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326af8d007d1be200800000000000000
+      internalID: 210294174703920675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 241
+        width: 36
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5833333, y: 0.22400056}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2598735f75cb78410800000000000000
+      internalID: 1479358088576731474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_002
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 20
+        width: 37
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5675676, y: 0.05163672}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f76fed43632d1f0800000000000000
+      internalID: -1021694564752785591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_003
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 0
+        width: 46
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5, y: 0.023183832}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28959b9cd16a5eb90800000000000000
+      internalID: -7213176581295351422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 60
+        width: 48
+        height: 61
+      alignment: 9
+      pivot: {x: 0.4375, y: 0.018623078}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabd7694ee754f030800000000000000
+      internalID: 3527541089083317165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 121
+        width: 48
+        height: 60
+      alignment: 9
+      pivot: {x: 0.4375, y: 0.018933464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cfa59388d73c880800000000000000
+      internalID: -8591885640061486030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 181
+        width: 48
+        height: 60
+      alignment: 9
+      pivot: {x: 0.4375, y: 0.018933464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389056876b63121f0800000000000000
+      internalID: -1071515079005632125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_007
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 58
+        width: 48
+        height: 60
+      alignment: 9
+      pivot: {x: 0.4375, y: 0.018933464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abbb124645923b70800000000000000
+      internalID: 8877321944490032035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_008
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 118
+        width: 48
+        height: 60
+      alignment: 9
+      pivot: {x: 0.4375, y: 0.018933464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4280b6f1c26fc300800000000000000
+      internalID: 274546687499862606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_009
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 178
+        width: 48
+        height: 60
+      alignment: 9
+      pivot: {x: 0.4375, y: 0.018933464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e62774e14787c110800000000000000
+      internalID: 1281141336085833440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_010
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 58
+        width: 48
+        height: 60
+      alignment: 9
+      pivot: {x: 0.4375, y: 0.018933464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3922ba4d47db3390800000000000000
+      internalID: -7837433999542572737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 51
+        height: 60
+      alignment: 9
+      pivot: {x: 0.4509804, y: 0.018933464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2738d1c338f10950800000000000000
+      internalID: 6413680245531490093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_012
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 0
+        width: 52
+        height: 58
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.03682772}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29be681b25463aaa0800000000000000
+      internalID: -6150962359729460334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_013
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 0
+        width: 55
+        height: 47
+      alignment: 9
+      pivot: {x: 0.47272727, y: 0.0028937827}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04af30d6f4e8cf8e0800000000000000
+      internalID: -1658294090996647360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_014
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 58
+        width: 56
+        height: 38
+      alignment: 9
+      pivot: {x: 0.48214287, y: -0.022736637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c354c7024df9ffd0800000000000000
+      internalID: -2307534874010692671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_015
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 118
+        width: 56
+        height: 32
+      alignment: 9
+      pivot: {x: 0.48214287, y: -0.026999757}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018fc83a628f829a0800000000000000
+      internalID: -6257478837394933744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_016
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 0
+        width: 49
+        height: 20
+      alignment: 9
+      pivot: {x: 0.53061223, y: -0.04319961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63127c930798cd9f0800000000000000
+      internalID: -442327548290457290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_017
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 47
+        width: 42
+        height: 8
+      alignment: 9
+      pivot: {x: 0.64285713, y: -0.10799903}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53595b2434c952a20800000000000000
+      internalID: 3037005336427205941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_018
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 49
+        width: 45
+        height: 6
+      alignment: 9
+      pivot: {x: 0.6, y: -0.1439987}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38db8e7a6c15bede0800000000000000
+      internalID: -1302857753531204221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cristalprojectile-Sheet_019
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 51
+        width: 24
+        height: 4
+      alignment: 9
+      pivot: {x: 0.20833333, y: -0.21599805}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231ca1fe78e252fa0800000000000000
+      internalID: -5826199381566897870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cristalprojectile-Sheet_0: -6927919068172491715
+      cristalprojectile-Sheet_000: 210294174703920675
+      cristalprojectile-Sheet_001: 1479358088576731474
+      cristalprojectile-Sheet_002: -1021694564752785591
+      cristalprojectile-Sheet_003: -7213176581295351422
+      cristalprojectile-Sheet_004: 3527541089083317165
+      cristalprojectile-Sheet_005: -8591885640061486030
+      cristalprojectile-Sheet_006: -1071515079005632125
+      cristalprojectile-Sheet_007: 8877321944490032035
+      cristalprojectile-Sheet_008: 274546687499862606
+      cristalprojectile-Sheet_009: 1281141336085833440
+      cristalprojectile-Sheet_010: -7837433999542572737
+      cristalprojectile-Sheet_011: 6413680245531490093
+      cristalprojectile-Sheet_012: -6150962359729460334
+      cristalprojectile-Sheet_013: -1658294090996647360
+      cristalprojectile-Sheet_014: -2307534874010692671
+      cristalprojectile-Sheet_015: -6257478837394933744
+      cristalprojectile-Sheet_016: -442327548290457290
+      cristalprojectile-Sheet_017: 3037005336427205941
+      cristalprojectile-Sheet_018: -1302857753531204221
+      cristalprojectile-Sheet_019: -5826199381566897870
+      cristalprojectile-Sheet_1: -4872421353534155833
+      cristalprojectile-Sheet_10: 8631826668738348945
+      cristalprojectile-Sheet_11: 712974166700215731
+      cristalprojectile-Sheet_12: 5584935306759464025
+      cristalprojectile-Sheet_13: 486750544871862495
+      cristalprojectile-Sheet_14: 6421949192180285114
+      cristalprojectile-Sheet_15: -6579051145011569162
+      cristalprojectile-Sheet_16: -4110655438112599099
+      cristalprojectile-Sheet_17: -3784905160657719412
+      cristalprojectile-Sheet_18: -3444627245481047761
+      cristalprojectile-Sheet_19: -1006979339391881170
+      cristalprojectile-Sheet_2: 2104006364891547941
+      cristalprojectile-Sheet_20: -3395935752303737769
+      cristalprojectile-Sheet_21: 343489313558562295
+      cristalprojectile-Sheet_22: -4870336072808226504
+      cristalprojectile-Sheet_23: 3240160742735461494
+      cristalprojectile-Sheet_24: 2641970193796845935
+      cristalprojectile-Sheet_25: -5169586507711838956
+      cristalprojectile-Sheet_26: -5971213307316633090
+      cristalprojectile-Sheet_27: 6075218121761522099
+      cristalprojectile-Sheet_28: 7596914062963339040
+      cristalprojectile-Sheet_29: 2707702491565908809
+      cristalprojectile-Sheet_3: 6155098559378157163
+      cristalprojectile-Sheet_30: -3070284997199100128
+      cristalprojectile-Sheet_4: 8086310853258796761
+      cristalprojectile-Sheet_5: -5707242630778413712
+      cristalprojectile-Sheet_6: -1143268599546169275
+      cristalprojectile-Sheet_7: 1619819592165375562
+      cristalprojectile-Sheet_8: 1193149723364599393
+      cristalprojectile-Sheet_9: -1779851720270446623
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,14 +1,16 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 // The player's heads-up display, built in code (no scene setup) and drawn with the Blasphemous 2 HUD art.
 // It appears by itself in any scene that has a PlayerController and shows, top-left:
 //   MEDALLION - the heavy-weapon (censer) medallion, like the weapon medallion in the game
-//   HEALTH    - the ornate gold frame with the red bar; a gold "chip" trails behind to show what you just lost
-//   FERVOR    - fills as you land hits; every notch is one heal's worth
+//   HEALTH    - a long ornate gold bar that grows out from behind the medallion; the remaining health ends in a
+//               slanted "\" edge, and a white "chip" marks what you just lost, then wipes away
+//   FERVOR    - a long bar built the same way; every notch is one heal's worth. It glides to its value, and drains while ignite (Q) is on
 //   FLASKS    - red flasks that fill up as fervor builds; a full flask is one heal you can use (R / left shoulder)
-// plus a red flash when you are hit, a green flash when you heal, a pulse at low health and a "YOU DIED" banner.
+// plus a red flash when you are hit, a pulse at low health and a "YOU DIED" banner.
 //
 // The art is loaded from Resources/BlasphemousHUD (copied from the exported game by
 // Tools > Blasphemous > Copy HUD Assets). Sprites are looked up by their number in the sheet.
@@ -18,11 +20,17 @@ public class GameHUD : MonoBehaviour
     private const float S = 3f;
     private const string Dir = "BlasphemousHUD/";
 
+    // How much longer than the original art the bars are, in art pixels (the frames are 43 and 31 wide).
+    private const int HealthExtra = 37;
+    private const int FervorExtra = 27;
+    // How far the end of a bar leans, in art pixels, across its 4 rows. 0 = straight cut, 4 = 45 degrees.
+    private const float Slant = 3f;
+
     // Player-HUD-v2 sheet ("HudV2")
     private const int Medallion = 49;     // censer medallion with the cherub
-    private const int HealthFrame = 67;   // ornate gold bar frame
+    private const int HealthFrame = 67;   // ornate gold bar frame (hollow)
     private const int HealthFill = 68;    // red bar
-    private const int FervorFrame = 89;   // smaller frame
+    private const int FervorFrame = 89;   // smaller frame (dark inside)
     private const int FervorFill = 71;    // pink bar
     private const int FervorBack = 72;    // dark purple bar behind it
     // player-HUD sheet ("HudV1")
@@ -31,18 +39,33 @@ public class GameHUD : MonoBehaviour
     private const int Banner = 62;        // wide dark banner with gold lines
 
     private static readonly Color Parchment = new Color(0.93f, 0.88f, 0.76f, 1f);
-    private static readonly Color Chip = new Color(1f, 0.78f, 0.35f, 0.95f);
+    private static readonly Color Chip = new Color(1f, 1f, 1f, 0.95f);   // the just-lost part of the health bar flashes white
+    private static readonly Color IgniteTint = new Color(1f, 0.6f, 0.25f, 1f);
     private static readonly Color LowTint = new Color(1f, 0.55f, 0.45f, 1f);
     private static readonly Color ReadyTint = new Color(0.65f, 0.95f, 1f, 1f);
     private static readonly Color FlaskPart = new Color(0.62f, 0.62f, 0.62f, 1f);
+    private static readonly Color HealthBack = new Color(0.13f, 0.03f, 0.05f, 0.95f);
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void Boot()
     {
-        if (FindFirstObjectByType<GameHUD>() == null)
-        {
-            new GameObject("GameHUD").AddComponent<GameHUD>();
-        }
+        Ensure();
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    // The HUD lives across scene loads (respawn = reload of the level), and is rebuilt if something destroyed it.
+    private static void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        Ensure();
+    }
+
+    private static void Ensure()
+    {
+        if (FindFirstObjectByType<GameHUD>() != null) return;
+        GameObject host = new GameObject("GameHUD");
+        host.AddComponent<GameHUD>();
+        DontDestroyOnLoad(host);
     }
 
     private PlayerController player;
@@ -51,17 +74,21 @@ public class GameHUD : MonoBehaviour
     private Font textFont, titleFont;
     private Dictionary<int, Sprite> v2, v1;
 
-    private Image healthFill, healthChip, fervorFill, damageFlash, healFlash, deathShade, banner;
+    private SlantedFill healthFill, healthChip, fervorFill;
+    private Image damageFlash, healFlash, deathShade, banner;
     private RectTransform healthTicks, fervorTicks, flaskHolder;
     private Text deathText;
     private Image[] flaskFill;
     private Vector2 healthFillSize, fervorFillSize;
 
-    private float chipHealth = -1f;
+    private float chipHealth = -1f, chipVelocity;
+    private float shownPower = -1f, powerVelocity;   // what the fervor bar currently shows (glides to the real value)
+    private float shownHealth = -1f, shownVelocity, chipHoldUntil;   // shownHealth = what the red bar currently shows (glides to the real value)
     private float lastHealth = -1f;
     private float damageAlpha, healAlpha, deathAlpha;
     private int builtHealthSegments = -1, builtFlasks = -1;
     private float searchTimer;
+    private bool hadPlayer;
 
     // ------------------------------------------------------------------ build
 
@@ -90,33 +117,31 @@ public class GameHUD : MonoBehaviour
         root.anchoredPosition = new Vector2(44f, -34f);
         root.sizeDelta = new Vector2(700f, 190f);
 
-        // HEALTH: frame first, then the chip and the red fill inside it (the bar slides out from behind the medallion)
-        Sprite hFrame = Sp(v2, HealthFrame), hFill = Sp(v2, HealthFill);
-        Vector2 hFrameSize = SizeOf(hFrame);
-        healthFillSize = SizeOf(hFill);
-        Vector2 hPos = new Vector2(150f, -22f);
-        Vector2 hInner = hPos + new Vector2((hFrameSize.x - healthFillSize.x) * 0.5f, -(hFrameSize.y - healthFillSize.y) * 0.5f);
-        Place("HealthFrame", root, hFrame, hPos, hFrameSize);
-        healthChip = Place("Chip", root, hFill, hInner, healthFillSize);
+        // HEALTH: the long frame, a dark inside, the gold chip and the red fill. The frame's left tip starts behind the
+        // medallion (drawn last) so the bar seems to grow out of it. Rows 5-8 of the 14-row frame are the inside.
+        Vector2 hPos = new Vector2(122f, -22f);
+        BuildLongFrame(root, Sp(v2, HealthFrame), 13, 29, HealthExtra, hPos);
+        Vector2 hInnerPos = hPos + new Vector2(6f * S, -5f * S);
+        healthFillSize = new Vector2((31 + HealthExtra) * S, 4f * S);
+        var hBack = Place("HealthBack", root, null, hInnerPos, healthFillSize);
+        hBack.color = HealthBack;
+        Sprite redBar = Art(v2, HealthFill);
+        healthChip = MakeSlanted("Chip", root, redBar, hInnerPos, healthFillSize);
+        healthChip.Sprite = null;   // no art: a plain white block, so the lost part really shows up white
         healthChip.color = Chip;
-        MakeFilled(healthChip);
-        healthFill = Place("HealthFill", root, hFill, hInner, healthFillSize);
-        MakeFilled(healthFill);
+        healthFill = MakeSlanted("HealthFill", root, redBar, hInnerPos, healthFillSize);
         healthTicks = NewRect("HealthTicks", root);
-        PlaceRect(healthTicks, hInner, healthFillSize);
+        PlaceRect(healthTicks, hInnerPos, healthFillSize);
 
-        // FERVOR
-        Sprite fFrame = Sp(v2, FervorFrame);
-        Vector2 fFrameSize = SizeOf(fFrame);
-        fervorFillSize = new Vector2(fFrameSize.x - 2f * S, 6f * S);
-        Vector2 fPos = new Vector2(162f, -72f);
-        Vector2 fInner = fPos + new Vector2((fFrameSize.x - fervorFillSize.x) * 0.5f, -(fFrameSize.y - fervorFillSize.y) * 0.5f);
-        Place("FervorFrame", root, fFrame, fPos, fFrameSize);
-        Place("FervorBack", root, Sp(v2, FervorBack), fInner, fervorFillSize);
-        fervorFill = Place("FervorFill", root, Sp(v2, FervorFill), fInner, fervorFillSize);
-        MakeFilled(fervorFill);
+        // FERVOR: same construction, a little shorter and further right
+        Vector2 fPos = new Vector2(128f, -72f);
+        BuildLongFrame(root, Sp(v2, FervorFrame), 9, 21, FervorExtra, fPos);
+        Vector2 fInnerPos = fPos + new Vector2(3f * S, -5f * S);
+        fervorFillSize = new Vector2((25 + FervorExtra) * S, 4f * S);
+        Place("FervorBack", root, Art(v2, FervorBack), fInnerPos, fervorFillSize);
+        fervorFill = MakeSlanted("FervorFill", root, Art(v2, FervorFill), fInnerPos, fervorFillSize);
         fervorTicks = NewRect("FervorTicks", root);
-        PlaceRect(fervorTicks, fInner, fervorFillSize);
+        PlaceRect(fervorTicks, fInnerPos, fervorFillSize);
 
         // FLASKS (built when the player is found, they depend on its settings)
         flaskHolder = NewRect("Flasks", root);
@@ -128,10 +153,15 @@ public class GameHUD : MonoBehaviour
         Place("Medallion", root, medal, Vector2.zero, SizeOf(medal));
 
         // Controls hint, bottom-left
-        var hint = MakeText("Hint", go.transform, "Click: swing    Right click: charged slam    Shift: dash    E: teleport    R: heal", 20, TextAnchor.LowerLeft, Vector2.zero, new Vector2(1300f, 30f), textFont);
+        var hint = MakeText("Hint", go.transform, "Click: swing    Right click: power swing    Q: ignite    F: parry    Shift: dash (in air: teleport)    E: teleport    R: heal", 20, TextAnchor.LowerLeft, Vector2.zero, new Vector2(1300f, 30f), textFont);
         hint.rectTransform.anchorMin = hint.rectTransform.anchorMax = hint.rectTransform.pivot = new Vector2(0f, 0f);
         hint.rectTransform.anchoredPosition = new Vector2(44f, 22f);
         hint.color = new Color(Parchment.r, Parchment.g, Parchment.b, 0.55f);
+        // the same controls on a controller, one line above
+        var padHint = MakeText("PadHint", go.transform, "Pad:  X: swing    Y: power swing    RT: ignite    LT: parry    B: dash (in air: teleport)    RB: teleport    LB: heal    A: jump", 20, TextAnchor.LowerLeft, Vector2.zero, new Vector2(1500f, 30f), textFont);
+        padHint.rectTransform.anchorMin = padHint.rectTransform.anchorMax = padHint.rectTransform.pivot = new Vector2(0f, 0f);
+        padHint.rectTransform.anchoredPosition = new Vector2(44f, 52f);
+        padHint.color = hint.color;
     }
 
     // Full-screen flashes and the death screen sit behind the panel but over the game.
@@ -164,8 +194,8 @@ public class GameHUD : MonoBehaviour
 
     private void BuildPlayerWidgets()
     {
-        // one notch on the health bar for every point of health
-        int segments = Mathf.Max(1, player.MaxHealth);
+        // one notch on the health bar for every point of health, or ten even notches once the pool is large
+        int segments = player.MaxHealth <= 12 ? Mathf.Max(1, player.MaxHealth) : 10;
         if (segments != builtHealthSegments)
         {
             builtHealthSegments = segments;
@@ -241,6 +271,11 @@ public class GameHUD : MonoBehaviour
     {
         if (player == null)
         {
+            if (hadPlayer)
+            {
+                hadPlayer = false;
+                ResetForNewPlayer();   // the old player is gone (respawn / back to menu): start the bars fresh for the next one
+            }
             searchTimer -= dt;
             if (searchTimer <= 0f)
             {
@@ -250,33 +285,64 @@ public class GameHUD : MonoBehaviour
             canvas.enabled = player != null;
             if (player == null) return;
         }
+        hadPlayer = true;
 
         canvas.enabled = true;
         BuildPlayerWidgets();
 
         float max = Mathf.Max(1, player.MaxHealth);
         float hp = player.CurrentHealth;
-        if (lastHealth < 0f) { lastHealth = hp; chipHealth = hp; }
+        if (lastHealth < 0f) { lastHealth = hp; chipHealth = hp; shownHealth = hp; }
 
-        if (hp < lastHealth) damageAlpha = 0.5f;
-        if (hp > lastHealth) healAlpha = 0.4f;
+        if (hp < lastHealth) { damageAlpha = 0.5f; chipHoldUntil = Time.unscaledTime + 0.25f; }
+        // heal no longer flashes the screen green: the red burst at the crush is the only heal effect
         lastHealth = hp;
 
-        // the chip waits a moment, then drains down to the real value
-        if (chipHealth > hp) chipHealth = Mathf.MoveTowards(chipHealth, hp, dt * max * 0.6f);
-        else chipHealth = hp;
+        // the red bar glides to the real value (down when hurt, up when healed) instead of jumping a whole notch
+        shownHealth = Mathf.SmoothDamp(shownHealth, hp, ref shownVelocity, 0.3f, Mathf.Infinity, dt);
+        if (Mathf.Abs(shownHealth - hp) < 0.002f) shownHealth = hp;
+
+        // the white chip marks what was just lost, waits a moment, then wipes away behind the red bar.
+        // At zero health there is nothing left to wait for: it follows the red bar straight down, no hold.
+        if (hp <= 0f)
+        {
+            chipHealth = shownHealth;
+            chipVelocity = 0f;
+        }
+        else if (chipHealth > shownHealth)
+        {
+            if (Time.unscaledTime >= chipHoldUntil)
+            {
+                chipHealth = Mathf.SmoothDamp(chipHealth, shownHealth, ref chipVelocity, 0.16f, Mathf.Infinity, dt);
+                if (chipHealth - shownHealth < 0.002f) chipHealth = shownHealth;
+            }
+        }
+        else
+        {
+            chipHealth = shownHealth;
+            chipVelocity = 0f;
+        }
 
         float frac = Mathf.Clamp01(hp / max);
-        healthFill.fillAmount = frac;
-        healthChip.fillAmount = Mathf.Clamp01(chipHealth / max);
+        healthFill.Fill = Mathf.Clamp01(shownHealth / max);
+        healthChip.Fill = Mathf.Clamp01(chipHealth / max);
         bool low = frac <= 0.34f && hp > 0f;
         float pulse = low ? 0.5f + 0.5f * Mathf.Sin(Time.unscaledTime * 6f) : 0f;
         healthFill.color = Color.Lerp(Color.white, LowTint, pulse);
 
         // fervor
-        float pFrac = Mathf.Clamp01(player.Power / Mathf.Max(1f, player.MaxPower));
-        fervorFill.fillAmount = pFrac;
-        fervorFill.color = player.HealCharges > 0 ? Color.Lerp(Color.white, ReadyTint, 0.5f + 0.5f * Mathf.Sin(Time.unscaledTime * 4f)) : Color.white;
+        if (shownPower < 0f) shownPower = player.Power;
+        shownPower = Mathf.SmoothDamp(shownPower, player.Power, ref powerVelocity, 0.25f, Mathf.Infinity, dt);
+        if (Mathf.Abs(shownPower - player.Power) < 0.01f) shownPower = player.Power;
+        fervorFill.Fill = Mathf.Clamp01(shownPower / Mathf.Max(1f, player.MaxPower));
+        if (player.IsIgnited)
+        {
+            fervorFill.color = Color.Lerp(IgniteTint, Color.white, 0.3f * (0.5f + 0.5f * Mathf.Sin(Time.unscaledTime * 9f)));   // burning: the bar glows orange
+        }
+        else
+        {
+            fervorFill.color = player.HealCharges > 0 ? Color.Lerp(Color.white, ReadyTint, 0.5f + 0.5f * Mathf.Sin(Time.unscaledTime * 4f)) : Color.white;
+        }
 
         // flasks: each fills as fervor builds toward one heal; a full one is ready to use
         for (int i = 0; i < flaskFill.Length; i++)
@@ -289,7 +355,7 @@ public class GameHUD : MonoBehaviour
         // screen flashes
         damageAlpha = Mathf.MoveTowards(damageAlpha, 0f, dt * 0.9f);
         healAlpha = Mathf.MoveTowards(healAlpha, 0f, dt * 0.8f);
-        float lowGlow = low ? 0.18f + 0.14f * pulse : 0f;
+        float lowGlow = low && !player.IsHealing ? 0.18f + 0.14f * pulse : 0f;   // no border overlay during the heal
         SetAlpha(damageFlash, Mathf.Max(damageAlpha, lowGlow));
         SetAlpha(healFlash, healAlpha);
 
@@ -298,6 +364,19 @@ public class GameHUD : MonoBehaviour
         SetAlpha(deathShade, deathAlpha * 0.6f);
         SetAlpha(banner, deathAlpha);
         deathText.color = new Color(0.8f, 0.1f, 0.12f, deathAlpha);
+    }
+
+    private void ResetForNewPlayer()
+    {
+        lastHealth = chipHealth = shownHealth = shownPower = -1f;
+        chipVelocity = shownVelocity = powerVelocity = 0f;
+        damageAlpha = healAlpha = deathAlpha = 0f;
+        builtHealthSegments = builtFlasks = -1;
+        SetAlpha(damageFlash, 0f);
+        SetAlpha(healFlash, 0f);
+        SetAlpha(deathShade, 0f);
+        SetAlpha(banner, 0f);
+        deathText.color = new Color(0.8f, 0.1f, 0.12f, 0f);
     }
 
     // ---------------------------------------------------------------- helpers
@@ -328,6 +407,52 @@ public class GameHUD : MonoBehaviour
         return sheet != null && sheet.TryGetValue(id, out s) ? s : null;
     }
 
+    // A sprite cut down to its visible part: one transparent pixel is trimmed off every side (the bar sprites are 1px padded).
+    private static Sprite Art(Dictionary<int, Sprite> sheet, int id)
+    {
+        Sprite s = Sp(sheet, id);
+        if (s == null) return null;
+        Rect r = s.rect;
+        return Sprite.Create(s.texture, new Rect(r.x + 1f, r.y + 1f, r.width - 2f, r.height - 2f), new Vector2(0.5f, 0.5f), 100f, 0, SpriteMeshType.FullRect);
+    }
+
+    // Builds a frame longer than its art. The sprite is cut in five: left end | one plain column (stretched) | centre
+    // ornament | one plain column (stretched) | right end. Columns a and b are the plain ones; extraPx is how many art
+    // pixels longer than the original the frame becomes (split between the two stretched columns).
+    private static void BuildLongFrame(RectTransform parent, Sprite sheet, int a, int b, int extraPx, Vector2 pos)
+    {
+        if (sheet == null) return;
+        int width = (int)sheet.rect.width;
+        float half = extraPx * 0.5f * S;
+        float x = pos.x;
+        x = AddColumns(parent, sheet, 0, a, x, pos.y, 0f);                       // left end
+        x = AddColumns(parent, sheet, a, 1, x, pos.y, half);                     // stretched plain column
+        x = AddColumns(parent, sheet, a + 1, b - (a + 1), x, pos.y, 0f);         // centre ornament
+        x = AddColumns(parent, sheet, b, 1, x, pos.y, half);                     // stretched plain column
+        AddColumns(parent, sheet, b + 1, width - (b + 1), x, pos.y, 0f);         // right end
+    }
+
+    private static float AddColumns(RectTransform parent, Sprite sheet, int start, int count, float x, float y, float extraWidth)
+    {
+        Rect r = sheet.rect;
+        Sprite piece = Sprite.Create(sheet.texture, new Rect(r.x + start, r.y, count, r.height), new Vector2(0.5f, 0.5f), 100f, 0, SpriteMeshType.FullRect);
+        float w = count * S + extraWidth;
+        Place("Frame", parent, piece, new Vector2(x, y), new Vector2(w, r.height * S));
+        return x + w;
+    }
+
+    private static SlantedFill MakeSlanted(string name, Transform parent, Sprite sprite, Vector2 pos, Vector2 size)
+    {
+        var rt = NewRect(name, parent);
+        PlaceRect(rt, pos, size);
+        var f = rt.gameObject.AddComponent<SlantedFill>();
+        f.Sprite = sprite;
+        f.Slant = Slant * S;
+        f.Fill = 1f;
+        f.raycastTarget = false;
+        return f;
+    }
+
     private static Vector2 SizeOf(Sprite s)
     {
         return s != null ? s.rect.size * S : new Vector2(32f, 32f);
@@ -338,14 +463,6 @@ public class GameHUD : MonoBehaviour
         var c = image.color;
         c.a = a;
         image.color = c;
-    }
-
-    private static void MakeFilled(Image image)
-    {
-        image.type = Image.Type.Filled;
-        image.fillMethod = Image.FillMethod.Horizontal;
-        image.fillOrigin = (int)Image.OriginHorizontal.Left;
-        image.fillAmount = 1f;
     }
 
     private static void Clear(RectTransform holder)

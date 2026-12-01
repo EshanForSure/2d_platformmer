@@ -1,0 +1,1637 @@
+fileFormatVersion: 2
+guid: d9afa949ad165c0459f8d7aad507f82d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6284675880859600415
+    second: BS10_Eviterno_transition_0
+  - first:
+      213: -8465178168445667436
+    second: BS10_Eviterno_transition_1
+  - first:
+      213: 2105411337993157332
+    second: BS10_Eviterno_transition_2
+  - first:
+      213: -3012502306678438138
+    second: BS10_Eviterno_transition_3
+  - first:
+      213: 4563764611128641302
+    second: BS10_Eviterno_transition_4
+  - first:
+      213: -237864614650956397
+    second: BS10_Eviterno_transition_5
+  - first:
+      213: -1598026192541219322
+    second: BS10_Eviterno_transition_6
+  - first:
+      213: 8411033595304366575
+    second: BS10_Eviterno_transition_7
+  - first:
+      213: 8538526358684923870
+    second: BS10_Eviterno_transition_8
+  - first:
+      213: 2264928837069889893
+    second: BS10_Eviterno_transition_9
+  - first:
+      213: 9014684649987139575
+    second: BS10_Eviterno_transition_10
+  - first:
+      213: -6524331630264083174
+    second: BS10_Eviterno_transition_11
+  - first:
+      213: -550094762085209617
+    second: BS10_Eviterno_transition_12
+  - first:
+      213: -7860861519345259587
+    second: BS10_Eviterno_transition_13
+  - first:
+      213: 3269122131043968852
+    second: BS10_Eviterno_transition_14
+  - first:
+      213: -2751476809997515799
+    second: BS10_Eviterno_transition_15
+  - first:
+      213: -2978553285799378571
+    second: BS10_Eviterno_transition_16
+  - first:
+      213: 1653499397497090429
+    second: BS10_Eviterno_transition_17
+  - first:
+      213: 385423390682582064
+    second: BS10_Eviterno_transition_18
+  - first:
+      213: 4217066666239909350
+    second: BS10_Eviterno_transition_19
+  - first:
+      213: 1984030079156156464
+    second: BS10_Eviterno_transition_20
+  - first:
+      213: 5331406938205335658
+    second: BS10_Eviterno_transition_21
+  - first:
+      213: -4505071577940382157
+    second: BS10_Eviterno_transition_22
+  - first:
+      213: -8951225274746034765
+    second: BS10_Eviterno_transition_23
+  - first:
+      213: -2039437578410550581
+    second: BS10_Eviterno_transition_24
+  - first:
+      213: -4002972729160883956
+    second: BS10_Eviterno_transition_25
+  - first:
+      213: 7889210767763058484
+    second: BS10_Eviterno_transition_26
+  - first:
+      213: 2316838268442504781
+    second: BS10_Eviterno_transition_27
+  - first:
+      213: -5846787129117499651
+    second: BS10_Eviterno_transition_28
+  - first:
+      213: -3156072560320943255
+    second: BS10_Eviterno_transition_29
+  - first:
+      213: -7750194940958365128
+    second: BS10_Eviterno_transition_30
+  - first:
+      213: 8124466243052492249
+    second: BS10_Eviterno_transition_31
+  - first:
+      213: 787176901522614490
+    second: BS10_Eviterno_transition_32
+  - first:
+      213: -4085187862612160505
+    second: BS10_Eviterno_transition_33
+  - first:
+      213: 4321015806309697568
+    second: BS10_Eviterno_transition_34
+  - first:
+      213: -6298174012087877923
+    second: BS10_Eviterno_transition_35
+  - first:
+      213: 1539429610357432213
+    second: BS10_Eviterno_transition_36
+  - first:
+      213: 1984755583152020307
+    second: BS10_Eviterno_transition_37
+  - first:
+      213: -7211674069307256281
+    second: BS10_Eviterno_transition_38
+  - first:
+      213: -7252283804378759119
+    second: BS10_Eviterno_transition_39
+  - first:
+      213: -2369718996047494841
+    second: BS10_Eviterno_transition_40
+  - first:
+      213: 4259398305303092101
+    second: BS10_Eviterno_transition_41
+  - first:
+      213: 2594712213234092175
+    second: BS10_Eviterno_transition_42
+  - first:
+      213: 3828295204046861035
+    second: BS10_Eviterno_transition_43
+  - first:
+      213: 803894798361576799
+    second: BS10_Eviterno_transition_44
+  - first:
+      213: -4067584957202431345
+    second: BS10_Eviterno_transition_45
+  - first:
+      213: -4166082340421952557
+    second: BS10_Eviterno_transition_46
+  - first:
+      213: -8360958528083237870
+    second: BS10_Eviterno_transition_47
+  - first:
+      213: 2094187547087282555
+    second: BS10_Eviterno_transition_48
+  - first:
+      213: -7656074250103097411
+    second: BS10_Eviterno_transition_49
+  - first:
+      213: 369725270984282736
+    second: BS10_Eviterno_transition_50
+  - first:
+      213: 1276127170324033181
+    second: BS10_Eviterno_transition_51
+  - first:
+      213: 6927142594448897312
+    second: BS10_Eviterno_transition_52
+  - first:
+      213: -15292109948990633
+    second: BS10_Eviterno_transition_53
+  - first:
+      213: -2769860269503271090
+    second: BS10_Eviterno_transition_54
+  - first:
+      213: 8575302149868432861
+    second: BS10_Eviterno_transition_55
+  - first:
+      213: 8752805437176544840
+    second: BS10_Eviterno_transition_56
+  - first:
+      213: 2302038805229933012
+    second: BS10_Eviterno_transition_57
+  - first:
+      213: 4203336783117265623
+    second: BS10_Eviterno_transition_58
+  - first:
+      213: 5087519340131828024
+    second: BS10_Eviterno_transition_59
+  - first:
+      213: 3428433071305773449
+    second: BS10_Eviterno_transition_60
+  - first:
+      213: -7337705185572943721
+    second: BS10_Eviterno_transition_61
+  - first:
+      213: -2187339594485869295
+    second: BS10_Eviterno_transition_62
+  - first:
+      213: 8830144757620658101
+    second: BS10_Eviterno_transition_63
+  - first:
+      213: 7556967328260880590
+    second: BS10_Eviterno_transition_64
+  - first:
+      213: -413606626323704977
+    second: BS10_Eviterno_transition_65
+  - first:
+      213: 2954271067911834924
+    second: BS10_Eviterno_transition_66
+  - first:
+      213: 6877412098428445665
+    second: BS10_Eviterno_transition_67
+  - first:
+      213: 652684916608315280
+    second: BS10_Eviterno_transition_68
+  - first:
+      213: -990485343679998223
+    second: BS10_Eviterno_transition_69
+  - first:
+      213: -7322685856085659453
+    second: BS10_Eviterno_transition_70
+  - first:
+      213: -5827606765693234251
+    second: BS10_Eviterno_transition_71
+  - first:
+      213: 8247970403930550493
+    second: BS10_Eviterno_transition_72
+  - first:
+      213: 4533503394949325164
+    second: BS10_Eviterno_transition_73
+  - first:
+      213: 1389928310295706388
+    second: BS10_Eviterno_transition_000
+  - first:
+      213: -4442784057013669944
+    second: BS10_Eviterno_transition_001
+  - first:
+      213: -4527432169780695559
+    second: BS10_Eviterno_transition_002
+  - first:
+      213: -6838279348911630145
+    second: BS10_Eviterno_transition_003
+  - first:
+      213: -339975494258538204
+    second: BS10_Eviterno_transition_004
+  - first:
+      213: 6933165176001343234
+    second: BS10_Eviterno_transition_005
+  - first:
+      213: -4542033097701733539
+    second: BS10_Eviterno_transition_006
+  - first:
+      213: 7958537683047493699
+    second: BS10_Eviterno_transition_007
+  - first:
+      213: 1266754679283383257
+    second: BS10_Eviterno_transition_008
+  - first:
+      213: 6789616273109501694
+    second: BS10_Eviterno_transition_009
+  - first:
+      213: 8747041279364417041
+    second: BS10_Eviterno_transition_010
+  - first:
+      213: -6623861223558774376
+    second: BS10_Eviterno_transition_011
+  - first:
+      213: 4190021141661908783
+    second: BS10_Eviterno_transition_012
+  - first:
+      213: 6778357601950935896
+    second: BS10_Eviterno_transition_013
+  - first:
+      213: 6111129249930436112
+    second: BS10_Eviterno_transition_014
+  - first:
+      213: -8494071854338700636
+    second: BS10_Eviterno_transition_015
+  - first:
+      213: -8530052003208875367
+    second: BS10_Eviterno_transition_016
+  - first:
+      213: -5235333580902967995
+    second: BS10_Eviterno_transition_017
+  - first:
+      213: -9024858917907957969
+    second: BS10_Eviterno_transition_018
+  - first:
+      213: 949237942862538090
+    second: BS10_Eviterno_transition_019
+  - first:
+      213: -5233775607876217866
+    second: BS10_Eviterno_transition_020
+  - first:
+      213: 8003249357720868604
+    second: BS10_Eviterno_transition_021
+  - first:
+      213: 2994889991821373719
+    second: BS10_Eviterno_transition_022
+  - first:
+      213: 3939125671103197115
+    second: BS10_Eviterno_transition_023
+  - first:
+      213: 1909200827678946497
+    second: BS10_Eviterno_transition_024
+  - first:
+      213: -7918985192227020092
+    second: BS10_Eviterno_transition_025
+  - first:
+      213: 1664315258701927207
+    second: BS10_Eviterno_transition_026
+  - first:
+      213: 8918919016674881577
+    second: BS10_Eviterno_transition_027
+  - first:
+      213: -367378430872000062
+    second: BS10_Eviterno_transition_028
+  - first:
+      213: 9065890560351267604
+    second: BS10_Eviterno_transition_029
+  - first:
+      213: 3002213634672978757
+    second: BS10_Eviterno_transition_030
+  - first:
+      213: -4183096085361181563
+    second: BS10_Eviterno_transition_031
+  - first:
+      213: 1818442972175163507
+    second: BS10_Eviterno_transition_032
+  - first:
+      213: -8381094893591380089
+    second: BS10_Eviterno_transition_033
+  - first:
+      213: -1369302789395849506
+    second: BS10_Eviterno_transition_034
+  - first:
+      213: -2201881019293991599
+    second: BS10_Eviterno_transition_035
+  - first:
+      213: -6420597182487545219
+    second: BS10_Eviterno_transition_036
+  - first:
+      213: -2633103379237077896
+    second: BS10_Eviterno_transition_037
+  - first:
+      213: 1110742207282295054
+    second: BS10_Eviterno_transition_038
+  - first:
+      213: 9071105026084831291
+    second: BS10_Eviterno_transition_039
+  - first:
+      213: 5087056170157304043
+    second: BS10_Eviterno_transition_040
+  - first:
+      213: 305858896196077062
+    second: BS10_Eviterno_transition_041
+  - first:
+      213: -5163717163731326687
+    second: BS10_Eviterno_transition_042
+  - first:
+      213: 2206027864909487009
+    second: BS10_Eviterno_transition_043
+  - first:
+      213: 5482013767679681732
+    second: BS10_Eviterno_transition_044
+  - first:
+      213: -4780508775170434886
+    second: BS10_Eviterno_transition_045
+  - first:
+      213: 2612347917019568433
+    second: BS10_Eviterno_transition_046
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_000
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 325
+        width: 42
+        height: 71
+      alignment: 9
+      pivot: {x: 0.57142895, y: 0.014084507}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b3f6e1f640a4310800000000000000
+      internalID: 1389928310295706388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_001
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 389
+        width: 43
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5813957, y: 0.013888889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf6ee3607f0852c0800000000000000
+      internalID: -4442784057013669944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_002
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 398
+        width: 36
+        height: 69
+      alignment: 9
+      pivot: {x: 0.47222266, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdab8fcd645b21c0800000000000000
+      internalID: -4527432169780695559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_003
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 398
+        width: 35
+        height: 70
+      alignment: 9
+      pivot: {x: 0.40000042, y: 0.014285714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb89b35b92d8911a0800000000000000
+      internalID: -6838279348911630145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_004
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 398
+        width: 33
+        height: 71
+      alignment: 9
+      pivot: {x: 0.39393985, y: 0.014084507}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429c168d61a284bf0800000000000000
+      internalID: -339975494258538204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 270
+        width: 71
+        height: 70
+      alignment: 9
+      pivot: {x: 0.77464813, y: 0.028571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f2bac7efc873060800000000000000
+      internalID: 6933165176001343234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_006
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 71
+        width: 90
+        height: 69
+      alignment: 9
+      pivot: {x: 0.8000002, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bcb6d56f477f0c0800000000000000
+      internalID: -4542033097701733539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_007
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 0
+        width: 98
+        height: 69
+      alignment: 9
+      pivot: {x: 0.82653075, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3403b994bd7627e60800000000000000
+      internalID: 7958537683047493699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_008
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 0
+        width: 104
+        height: 69
+      alignment: 9
+      pivot: {x: 0.846154, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbff345baa649110800000000000000
+      internalID: 1266754679283383257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_009
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 0
+        width: 107
+        height: 69
+      alignment: 9
+      pivot: {x: 0.85046744, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef647e70700993e50800000000000000
+      internalID: 6789616273109501694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_010
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 0
+        width: 108
+        height: 69
+      alignment: 9
+      pivot: {x: 0.851852, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116c13423bbb36970800000000000000
+      internalID: 8747041279364417041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_011
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 71
+        width: 54
+        height: 69
+      alignment: 9
+      pivot: {x: 0.703704, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8918b48df415314a0800000000000000
+      internalID: -6623861223558774376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_012
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 254
+        width: 52
+        height: 69
+      alignment: 9
+      pivot: {x: 0.692308, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f72265702f52a30800000000000000
+      internalID: 4190021141661908783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_013
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 325
+        width: 40
+        height: 69
+      alignment: 9
+      pivot: {x: 0.47500038, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85baad06350911e50800000000000000
+      internalID: 6778357601950935896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_014
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 71
+        width: 85
+        height: 67
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.014925373}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e5a96bca71fc450800000000000000
+      internalID: 6111129249930436112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_015
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 148
+        width: 85
+        height: 56
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa8f79e6aefe1a80800000000000000
+      internalID: -8494071854338700636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_016
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 206
+        width: 85
+        height: 52
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.01923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9923021b5ea2f9980800000000000000
+      internalID: -8530052003208875367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_017
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 366
+        width: 85
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545da9d98db5857b0800000000000000
+      internalID: -5235333580902967995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_018
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 201
+        width: 85
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27741241a241c280800000000000000
+      internalID: -9024858917907957969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_019
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 419
+        width: 85
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65e4a731ee5c2d00800000000000000
+      internalID: 949237942862538090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_020
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 148
+        width: 85
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f31f6a70d4ed57b0800000000000000
+      internalID: -5233775607876217866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_021
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 201
+        width: 85
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf653d743e0411f60800000000000000
+      internalID: 8003249357720868604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_022
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 201
+        width: 85
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711b2e7749cff8920800000000000000
+      internalID: 2994889991821373719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_023
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 260
+        width: 85
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf6abf6de59aa630800000000000000
+      internalID: 3939125671103197115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_024
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 254
+        width: 85
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c47fa29908de7a10800000000000000
+      internalID: 1909200827678946497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_025
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 307
+        width: 85
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2eabb9cec1a1290800000000000000
+      internalID: -7918985192227020092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_026
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 360
+        width: 85
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723d03de8e5d81710800000000000000
+      internalID: 1664315258701927207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_027
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 148
+        width: 86
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15116297, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920f169579d56cb70800000000000000
+      internalID: 8918919016674881577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_028
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 148
+        width: 86
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15116297, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9ebb9734fc6eaf0800000000000000
+      internalID: -367378430872000062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_029
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 313
+        width: 85
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15294136, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bed467e6380dd70800000000000000
+      internalID: 9065890560351267604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 342
+        width: 82
+        height: 51
+      alignment: 9
+      pivot: {x: 0.15853678, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b6482f4610aa920800000000000000
+      internalID: 3002213634672978757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_031
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 395
+        width: 80
+        height: 51
+      alignment: 9
+      pivot: {x: 0.16250019, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c38baf548a2f5c0800000000000000
+      internalID: -4183096085361181563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 72
+        height: 53
+      alignment: 9
+      pivot: {x: 0.18055576, y: 0.018867925}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3706ec8af386c3910800000000000000
+      internalID: 1818442972175163507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_033
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 325
+        width: 52
+        height: 55
+      alignment: 9
+      pivot: {x: 0.2500003, y: 0.018181818}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f35a6699e50bb80800000000000000
+      internalID: -8381094893591380089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_034
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 452
+        width: 53
+        height: 58
+      alignment: 9
+      pivot: {x: 0.26415125, y: 0.01724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ededb103e524ffce0800000000000000
+      internalID: -1369302789395849506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_035
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 325
+        width: 53
+        height: 62
+      alignment: 9
+      pivot: {x: 0.320755, y: 0.016129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d7e4701e85171e0800000000000000
+      internalID: -2201881019293991599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_036
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 254
+        width: 52
+        height: 64
+      alignment: 9
+      pivot: {x: 0.34615415, y: 0.015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ab4fb51e475e6a0800000000000000
+      internalID: -6420597182487545219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_037
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 254
+        width: 51
+        height: 66
+      alignment: 9
+      pivot: {x: 0.43137285, y: 0.015151516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c71b76d66557bd0800000000000000
+      internalID: -2633103379237077896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_038
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 201
+        width: 83
+        height: 67
+      alignment: 9
+      pivot: {x: 0.66265076, y: 0.029850746}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01381e07262a6f00800000000000000
+      internalID: 1110742207282295054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_039
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 71
+        width: 91
+        height: 75
+      alignment: 9
+      pivot: {x: 0.7252749, y: 0.013333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b300c00e5f903ed70800000000000000
+      internalID: 9071105026084831291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 83
+        height: 107
+      alignment: 9
+      pivot: {x: 0.72289175, y: 0.18691589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be86fa662aad89640800000000000000
+      internalID: 5087056170157304043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_041
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 71
+        width: 99
+        height: 54
+      alignment: 9
+      pivot: {x: 0.76767695, y: 0.018518519}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606092bab01ae3400800000000000000
+      internalID: 305858896196077062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 109
+        width: 63
+        height: 90
+      alignment: 9
+      pivot: {x: 0.6349209, y: 0.011111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129e43f199ac658b0800000000000000
+      internalID: -5163717163731326687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_043
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 413
+        width: 56
+        height: 72
+      alignment: 9
+      pivot: {x: 0.58928597, y: 0.013888889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab1b84b7a26d9e10800000000000000
+      internalID: 2206027864909487009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_044
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 387
+        width: 57
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5964915, y: 0.015873017}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4295c0a76041c40800000000000000
+      internalID: 5482013767679681732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_045
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 321
+        width: 57
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5964915, y: 0.015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab81452e89838adb0800000000000000
+      internalID: -4780508775170434886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_Eviterno_transition_046
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 254
+        width: 57
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5964915, y: 0.015384615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139dea7f69ce04420800000000000000
+      internalID: 2612347917019568433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS10_Eviterno_transition_0: -6284675880859600415
+      BS10_Eviterno_transition_000: 1389928310295706388
+      BS10_Eviterno_transition_001: -4442784057013669944
+      BS10_Eviterno_transition_002: -4527432169780695559
+      BS10_Eviterno_transition_003: -6838279348911630145
+      BS10_Eviterno_transition_004: -339975494258538204
+      BS10_Eviterno_transition_005: 6933165176001343234
+      BS10_Eviterno_transition_006: -4542033097701733539
+      BS10_Eviterno_transition_007: 7958537683047493699
+      BS10_Eviterno_transition_008: 1266754679283383257
+      BS10_Eviterno_transition_009: 6789616273109501694
+      BS10_Eviterno_transition_010: 8747041279364417041
+      BS10_Eviterno_transition_011: -6623861223558774376
+      BS10_Eviterno_transition_012: 4190021141661908783
+      BS10_Eviterno_transition_013: 6778357601950935896
+      BS10_Eviterno_transition_014: 6111129249930436112
+      BS10_Eviterno_transition_015: -8494071854338700636
+      BS10_Eviterno_transition_016: -8530052003208875367
+      BS10_Eviterno_transition_017: -5235333580902967995
+      BS10_Eviterno_transition_018: -9024858917907957969
+      BS10_Eviterno_transition_019: 949237942862538090
+      BS10_Eviterno_transition_020: -5233775607876217866
+      BS10_Eviterno_transition_021: 8003249357720868604
+      BS10_Eviterno_transition_022: 2994889991821373719
+      BS10_Eviterno_transition_023: 3939125671103197115
+      BS10_Eviterno_transition_024: 1909200827678946497
+      BS10_Eviterno_transition_025: -7918985192227020092
+      BS10_Eviterno_transition_026: 1664315258701927207
+      BS10_Eviterno_transition_027: 8918919016674881577
+      BS10_Eviterno_transition_028: -367378430872000062
+      BS10_Eviterno_transition_029: 9065890560351267604
+      BS10_Eviterno_transition_030: 3002213634672978757
+      BS10_Eviterno_transition_031: -4183096085361181563
+      BS10_Eviterno_transition_032: 1818442972175163507
+      BS10_Eviterno_transition_033: -8381094893591380089
+      BS10_Eviterno_transition_034: -1369302789395849506
+      BS10_Eviterno_transition_035: -2201881019293991599
+      BS10_Eviterno_transition_036: -6420597182487545219
+      BS10_Eviterno_transition_037: -2633103379237077896
+      BS10_Eviterno_transition_038: 1110742207282295054
+      BS10_Eviterno_transition_039: 9071105026084831291
+      BS10_Eviterno_transition_040: 5087056170157304043
+      BS10_Eviterno_transition_041: 305858896196077062
+      BS10_Eviterno_transition_042: -5163717163731326687
+      BS10_Eviterno_transition_043: 2206027864909487009
+      BS10_Eviterno_transition_044: 5482013767679681732
+      BS10_Eviterno_transition_045: -4780508775170434886
+      BS10_Eviterno_transition_046: 2612347917019568433
+      BS10_Eviterno_transition_1: -8465178168445667436
+      BS10_Eviterno_transition_10: 9014684649987139575
+      BS10_Eviterno_transition_11: -6524331630264083174
+      BS10_Eviterno_transition_12: -550094762085209617
+      BS10_Eviterno_transition_13: -7860861519345259587
+      BS10_Eviterno_transition_14: 3269122131043968852
+      BS10_Eviterno_transition_15: -2751476809997515799
+      BS10_Eviterno_transition_16: -2978553285799378571
+      BS10_Eviterno_transition_17: 1653499397497090429
+      BS10_Eviterno_transition_18: 385423390682582064
+      BS10_Eviterno_transition_19: 4217066666239909350
+      BS10_Eviterno_transition_2: 2105411337993157332
+      BS10_Eviterno_transition_20: 1984030079156156464
+      BS10_Eviterno_transition_21: 5331406938205335658
+      BS10_Eviterno_transition_22: -4505071577940382157
+      BS10_Eviterno_transition_23: -8951225274746034765
+      BS10_Eviterno_transition_24: -2039437578410550581
+      BS10_Eviterno_transition_25: -4002972729160883956
+      BS10_Eviterno_transition_26: 7889210767763058484
+      BS10_Eviterno_transition_27: 2316838268442504781
+      BS10_Eviterno_transition_28: -5846787129117499651
+      BS10_Eviterno_transition_29: -3156072560320943255
+      BS10_Eviterno_transition_3: -3012502306678438138
+      BS10_Eviterno_transition_30: -7750194940958365128
+      BS10_Eviterno_transition_31: 8124466243052492249
+      BS10_Eviterno_transition_32: 787176901522614490
+      BS10_Eviterno_transition_33: -4085187862612160505
+      BS10_Eviterno_transition_34: 4321015806309697568
+      BS10_Eviterno_transition_35: -6298174012087877923
+      BS10_Eviterno_transition_36: 1539429610357432213
+      BS10_Eviterno_transition_37: 1984755583152020307
+      BS10_Eviterno_transition_38: -7211674069307256281
+      BS10_Eviterno_transition_39: -7252283804378759119
+      BS10_Eviterno_transition_4: 4563764611128641302
+      BS10_Eviterno_transition_40: -2369718996047494841
+      BS10_Eviterno_transition_41: 4259398305303092101
+      BS10_Eviterno_transition_42: 2594712213234092175
+      BS10_Eviterno_transition_43: 3828295204046861035
+      BS10_Eviterno_transition_44: 803894798361576799
+      BS10_Eviterno_transition_45: -4067584957202431345
+      BS10_Eviterno_transition_46: -4166082340421952557
+      BS10_Eviterno_transition_47: -8360958528083237870
+      BS10_Eviterno_transition_48: 2094187547087282555
+      BS10_Eviterno_transition_49: -7656074250103097411
+      BS10_Eviterno_transition_5: -237864614650956397
+      BS10_Eviterno_transition_50: 369725270984282736
+      BS10_Eviterno_transition_51: 1276127170324033181
+      BS10_Eviterno_transition_52: 6927142594448897312
+      BS10_Eviterno_transition_53: -15292109948990633
+      BS10_Eviterno_transition_54: -2769860269503271090
+      BS10_Eviterno_transition_55: 8575302149868432861
+      BS10_Eviterno_transition_56: 8752805437176544840
+      BS10_Eviterno_transition_57: 2302038805229933012
+      BS10_Eviterno_transition_58: 4203336783117265623
+      BS10_Eviterno_transition_59: 5087519340131828024
+      BS10_Eviterno_transition_6: -1598026192541219322
+      BS10_Eviterno_transition_60: 3428433071305773449
+      BS10_Eviterno_transition_61: -7337705185572943721
+      BS10_Eviterno_transition_62: -2187339594485869295
+      BS10_Eviterno_transition_63: 8830144757620658101
+      BS10_Eviterno_transition_64: 7556967328260880590
+      BS10_Eviterno_transition_65: -413606626323704977
+      BS10_Eviterno_transition_66: 2954271067911834924
+      BS10_Eviterno_transition_67: 6877412098428445665
+      BS10_Eviterno_transition_68: 652684916608315280
+      BS10_Eviterno_transition_69: -990485343679998223
+      BS10_Eviterno_transition_7: 8411033595304366575
+      BS10_Eviterno_transition_70: -7322685856085659453
+      BS10_Eviterno_transition_71: -5827606765693234251
+      BS10_Eviterno_transition_72: 8247970403930550493
+      BS10_Eviterno_transition_73: 4533503394949325164
+      BS10_Eviterno_transition_8: 8538526358684923870
+      BS10_Eviterno_transition_9: 2264928837069889893
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

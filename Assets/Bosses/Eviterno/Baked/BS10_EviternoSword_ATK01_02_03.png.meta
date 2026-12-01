@@ -1,0 +1,1683 @@
+fileFormatVersion: 2
+guid: bd7711142db64f140841136c755849a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1098877865824940772
+    second: BS10_EviternoSword_ATK01_02_03_0
+  - first:
+      213: -7598872153757016609
+    second: BS10_EviternoSword_ATK01_02_03_1
+  - first:
+      213: -8187180612921895778
+    second: BS10_EviternoSword_ATK01_02_03_2
+  - first:
+      213: 9037612749990323217
+    second: BS10_EviternoSword_ATK01_02_03_3
+  - first:
+      213: -8414957806114822349
+    second: BS10_EviternoSword_ATK01_02_03_4
+  - first:
+      213: -2508930690974440283
+    second: BS10_EviternoSword_ATK01_02_03_5
+  - first:
+      213: -7355995866904240708
+    second: BS10_EviternoSword_ATK01_02_03_6
+  - first:
+      213: 3780460482678353783
+    second: BS10_EviternoSword_ATK01_02_03_7
+  - first:
+      213: 7760913081693521269
+    second: BS10_EviternoSword_ATK01_02_03_8
+  - first:
+      213: -4373774782509742693
+    second: BS10_EviternoSword_ATK01_02_03_9
+  - first:
+      213: -7647785908541849037
+    second: BS10_EviternoSword_ATK01_02_03_10
+  - first:
+      213: 8974021449828859981
+    second: BS10_EviternoSword_ATK01_02_03_11
+  - first:
+      213: -3867892528194369716
+    second: BS10_EviternoSword_ATK01_02_03_12
+  - first:
+      213: 5725073624852093484
+    second: BS10_EviternoSword_ATK01_02_03_13
+  - first:
+      213: -5941604896803162029
+    second: BS10_EviternoSword_ATK01_02_03_14
+  - first:
+      213: -5190070421688151021
+    second: BS10_EviternoSword_ATK01_02_03_15
+  - first:
+      213: -8220946793599821457
+    second: BS10_EviternoSword_ATK01_02_03_16
+  - first:
+      213: -7252320375589772217
+    second: BS10_EviternoSword_ATK01_02_03_17
+  - first:
+      213: 4278396985293435111
+    second: BS10_EviternoSword_ATK01_02_03_18
+  - first:
+      213: -479512531561240646
+    second: BS10_EviternoSword_ATK01_02_03_19
+  - first:
+      213: -8234137757943514269
+    second: BS10_EviternoSword_ATK01_02_03_20
+  - first:
+      213: 1826303478435313993
+    second: BS10_EviternoSword_ATK01_02_03_21
+  - first:
+      213: 973319887894735550
+    second: BS10_EviternoSword_ATK01_02_03_22
+  - first:
+      213: -2961220158448801916
+    second: BS10_EviternoSword_ATK01_02_03_23
+  - first:
+      213: 1478187961648442256
+    second: BS10_EviternoSword_ATK01_02_03_24
+  - first:
+      213: -584345541096396237
+    second: BS10_EviternoSword_ATK01_02_03_25
+  - first:
+      213: 4705506610879302661
+    second: BS10_EviternoSword_ATK01_02_03_26
+  - first:
+      213: -6132392403146435512
+    second: BS10_EviternoSword_ATK01_02_03_27
+  - first:
+      213: 3077924407449406387
+    second: BS10_EviternoSword_ATK01_02_03_28
+  - first:
+      213: 8290302765162713024
+    second: BS10_EviternoSword_ATK01_02_03_29
+  - first:
+      213: 5013402872333746532
+    second: BS10_EviternoSword_ATK01_02_03_30
+  - first:
+      213: 5246758671313045291
+    second: BS10_EviternoSword_ATK01_02_03_31
+  - first:
+      213: -3876350612004277171
+    second: BS10_EviternoSword_ATK01_02_03_32
+  - first:
+      213: 2329311013572931305
+    second: BS10_EviternoSword_ATK01_02_03_33
+  - first:
+      213: 4810566907637254093
+    second: BS10_EviternoSword_ATK01_02_03_34
+  - first:
+      213: 1218017267362676595
+    second: BS10_EviternoSword_ATK01_02_03_35
+  - first:
+      213: 9112491649561709788
+    second: BS10_EviternoSword_ATK01_02_03_36
+  - first:
+      213: 9045450803445897367
+    second: BS10_EviternoSword_ATK01_02_03_37
+  - first:
+      213: 1823494590485283600
+    second: BS10_EviternoSword_ATK01_02_03_38
+  - first:
+      213: -409434703269310886
+    second: BS10_EviternoSword_ATK01_02_03_39
+  - first:
+      213: 2456074289696522793
+    second: BS10_EviternoSword_ATK01_02_03_40
+  - first:
+      213: -6345300266489914272
+    second: BS10_EviternoSword_ATK01_02_03_41
+  - first:
+      213: 8971796766531525885
+    second: BS10_EviternoSword_ATK01_02_03_42
+  - first:
+      213: 7334713736555050077
+    second: BS10_EviternoSword_ATK01_02_03_43
+  - first:
+      213: -8950878155450015362
+    second: BS10_EviternoSword_ATK01_02_03_44
+  - first:
+      213: 2903880239417880630
+    second: BS10_EviternoSword_ATK01_02_03_45
+  - first:
+      213: 6605374907540270653
+    second: BS10_EviternoSword_ATK01_02_03_46
+  - first:
+      213: -7184310155178123040
+    second: BS10_EviternoSword_ATK01_02_03_47
+  - first:
+      213: 8115839830852756885
+    second: BS10_EviternoSword_ATK01_02_03_48
+  - first:
+      213: -848750332258721790
+    second: BS10_EviternoSword_ATK01_02_03_49
+  - first:
+      213: 7798835565130773858
+    second: BS10_EviternoSword_ATK01_02_03_50
+  - first:
+      213: 732997765999010345
+    second: BS10_EviternoSword_ATK01_02_03_51
+  - first:
+      213: -3296923524676259944
+    second: BS10_EviternoSword_ATK01_02_03_52
+  - first:
+      213: -1460549546127235141
+    second: BS10_EviternoSword_ATK01_02_03_53
+  - first:
+      213: -4363044491750470194
+    second: BS10_EviternoSword_ATK01_02_03_54
+  - first:
+      213: 2372633209492105960
+    second: BS10_EviternoSword_ATK01_02_03_55
+  - first:
+      213: -6698550853088443653
+    second: BS10_EviternoSword_ATK01_02_03_56
+  - first:
+      213: 4247697260637507327
+    second: BS10_EviternoSword_ATK01_02_03_57
+  - first:
+      213: -2450571706142242958
+    second: BS10_EviternoSword_ATK01_02_03_58
+  - first:
+      213: -349307773770118388
+    second: BS10_EviternoSword_ATK01_02_03_59
+  - first:
+      213: -7562729697751637310
+    second: BS10_EviternoSword_ATK01_02_03_60
+  - first:
+      213: 2568822704379094946
+    second: BS10_EviternoSword_ATK01_02_03_61
+  - first:
+      213: -4167074296004792916
+    second: BS10_EviternoSword_ATK01_02_03_62
+  - first:
+      213: 7733670860770695922
+    second: BS10_EviternoSword_ATK01_02_03_63
+  - first:
+      213: -2313996569779425271
+    second: BS10_EviternoSword_ATK01_02_03_64
+  - first:
+      213: -3099346206275670701
+    second: BS10_EviternoSword_ATK01_02_03_65
+  - first:
+      213: 7325844092350624123
+    second: BS10_EviternoSword_ATK01_02_03_66
+  - first:
+      213: -8042024359174718417
+    second: BS10_EviternoSword_ATK01_02_03_67
+  - first:
+      213: -1382974081505524291
+    second: BS10_EviternoSword_ATK01_02_03_68
+  - first:
+      213: -5083565864429668685
+    second: BS10_EviternoSword_ATK01_02_03_69
+  - first:
+      213: 6827052647028246825
+    second: BS10_EviternoSword_ATK01_02_03_70
+  - first:
+      213: 9041634383798883808
+    second: BS10_EviternoSword_ATK01_02_03_71
+  - first:
+      213: -7664158982012323645
+    second: BS10_EviternoSword_ATK01_02_03_72
+  - first:
+      213: -1885025798057957455
+    second: BS10_EviternoSword_ATK01_02_03_73
+  - first:
+      213: 6585692282475920496
+    second: BS10_EviternoSword_ATK01_02_03_74
+  - first:
+      213: 1644301016046583777
+    second: BS10_EviternoSword_ATK01_02_03_75
+  - first:
+      213: 2573833487946161574
+    second: BS10_EviternoSword_ATK01_02_03_76
+  - first:
+      213: -8293846657582183591
+    second: BS10_EviternoSword_ATK01_02_03_77
+  - first:
+      213: -4203459404956539630
+    second: BS10_EviternoSword_ATK01_02_03_78
+  - first:
+      213: -7761717187272159756
+    second: BS10_EviternoSword_ATK01_02_03_000
+  - first:
+      213: -6734055941826020210
+    second: BS10_EviternoSword_ATK01_02_03_001
+  - first:
+      213: 3124447312554797366
+    second: BS10_EviternoSword_ATK01_02_03_002
+  - first:
+      213: -4280144077963309490
+    second: BS10_EviternoSword_ATK01_02_03_003
+  - first:
+      213: 7491491497639052767
+    second: BS10_EviternoSword_ATK01_02_03_004
+  - first:
+      213: 5321637799543915643
+    second: BS10_EviternoSword_ATK01_02_03_005
+  - first:
+      213: -4477345581487477460
+    second: BS10_EviternoSword_ATK01_02_03_006
+  - first:
+      213: 2367935424712018700
+    second: BS10_EviternoSword_ATK01_02_03_007
+  - first:
+      213: 52467391139702056
+    second: BS10_EviternoSword_ATK01_02_03_008
+  - first:
+      213: 1347067722855012877
+    second: BS10_EviternoSword_ATK01_02_03_009
+  - first:
+      213: 6082208610539848615
+    second: BS10_EviternoSword_ATK01_02_03_010
+  - first:
+      213: 6058438883683141334
+    second: BS10_EviternoSword_ATK01_02_03_011
+  - first:
+      213: 6721323452149963395
+    second: BS10_EviternoSword_ATK01_02_03_012
+  - first:
+      213: 1661338950132077215
+    second: BS10_EviternoSword_ATK01_02_03_013
+  - first:
+      213: -7778665367373330140
+    second: BS10_EviternoSword_ATK01_02_03_014
+  - first:
+      213: 2310661218884990875
+    second: BS10_EviternoSword_ATK01_02_03_015
+  - first:
+      213: 9049830764216740930
+    second: BS10_EviternoSword_ATK01_02_03_016
+  - first:
+      213: -7490118605133475982
+    second: BS10_EviternoSword_ATK01_02_03_017
+  - first:
+      213: -3183411575811094900
+    second: BS10_EviternoSword_ATK01_02_03_018
+  - first:
+      213: 4708676886860348628
+    second: BS10_EviternoSword_ATK01_02_03_019
+  - first:
+      213: 7069450420475364687
+    second: BS10_EviternoSword_ATK01_02_03_020
+  - first:
+      213: -5372657690675511645
+    second: BS10_EviternoSword_ATK01_02_03_021
+  - first:
+      213: -804845430315592272
+    second: BS10_EviternoSword_ATK01_02_03_022
+  - first:
+      213: -5324299910479393071
+    second: BS10_EviternoSword_ATK01_02_03_023
+  - first:
+      213: 2123104504832322076
+    second: BS10_EviternoSword_ATK01_02_03_024
+  - first:
+      213: 7417282400973737438
+    second: BS10_EviternoSword_ATK01_02_03_025
+  - first:
+      213: -834504306522192108
+    second: BS10_EviternoSword_ATK01_02_03_026
+  - first:
+      213: -2736987865665010952
+    second: BS10_EviternoSword_ATK01_02_03_027
+  - first:
+      213: 7210343800249537316
+    second: BS10_EviternoSword_ATK01_02_03_028
+  - first:
+      213: 8425036952809458917
+    second: BS10_EviternoSword_ATK01_02_03_029
+  - first:
+      213: 8352531536544087451
+    second: BS10_EviternoSword_ATK01_02_03_030
+  - first:
+      213: -596457938235417669
+    second: BS10_EviternoSword_ATK01_02_03_031
+  - first:
+      213: -4856775400342139303
+    second: BS10_EviternoSword_ATK01_02_03_032
+  - first:
+      213: 7760954473652787200
+    second: BS10_EviternoSword_ATK01_02_03_033
+  - first:
+      213: 2802486647228766538
+    second: BS10_EviternoSword_ATK01_02_03_034
+  - first:
+      213: -8986354851767576458
+    second: BS10_EviternoSword_ATK01_02_03_035
+  - first:
+      213: -3843989570779527041
+    second: BS10_EviternoSword_ATK01_02_03_036
+  - first:
+      213: -6498031434859822479
+    second: BS10_EviternoSword_ATK01_02_03_037
+  - first:
+      213: -3353210507998095225
+    second: BS10_EviternoSword_ATK01_02_03_038
+  - first:
+      213: -1143453698913186118
+    second: BS10_EviternoSword_ATK01_02_03_039
+  - first:
+      213: -2738141735838245214
+    second: BS10_EviternoSword_ATK01_02_03_040
+  - first:
+      213: -3949145813657283925
+    second: BS10_EviternoSword_ATK01_02_03_041
+  - first:
+      213: 3244452623116154009
+    second: BS10_EviternoSword_ATK01_02_03_042
+  - first:
+      213: -4305559975715098768
+    second: BS10_EviternoSword_ATK01_02_03_043
+  - first:
+      213: 8854046573510694228
+    second: BS10_EviternoSword_ATK01_02_03_044
+  - first:
+      213: -1308623528700437479
+    second: BS10_EviternoSword_ATK01_02_03_045
+  - first:
+      213: -7837996349116350395
+    second: BS10_EviternoSword_ATK01_02_03_046
+  - first:
+      213: -1653481110841594331
+    second: BS10_EviternoSword_ATK01_02_03_047
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_000
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 414
+        width: 57
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.015384615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd499d6757d84490800000000000000
+      internalID: -7761717187272159756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_001
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 397
+        width: 56
+        height: 64
+      alignment: 9
+      pivot: {x: 0.58928573, y: 0.015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cf9d9acc3db82a0800000000000000
+      internalID: -6734055941826020210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_002
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 337
+        width: 67
+        height: 93
+      alignment: 9
+      pivot: {x: 0.64179105, y: 0.010752688}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639a048d6444c5b20800000000000000
+      internalID: 3124447312554797366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_003
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 45
+        width: 102
+        height: 56
+      alignment: 9
+      pivot: {x: 0.7352941, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e418563afd994c0800000000000000
+      internalID: -4280144077963309490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_004
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 207
+        width: 102
+        height: 56
+      alignment: 9
+      pivot: {x: 0.7352941, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd582a253df17f760800000000000000
+      internalID: 7491491497639052767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_005
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 263
+        width: 101
+        height: 55
+      alignment: 9
+      pivot: {x: 0.7227723, y: 0.018181818}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b744b1922614ad940800000000000000
+      internalID: 5321637799543915643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_006
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 428
+        width: 80
+        height: 45
+      alignment: 9
+      pivot: {x: 0.6375, y: 0.022222223}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d26c66ae54dd1c0800000000000000
+      internalID: -4477345581487477460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_007
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 279
+        width: 150
+        height: 135
+      alignment: 9
+      pivot: {x: 0.47333333, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b060119b89cd020800000000000000
+      internalID: 2367935424712018700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_008
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 0
+        width: 150
+        height: 135
+      alignment: 9
+      pivot: {x: 0.47333333, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8256c2370d66ab000800000000000000
+      internalID: 52467391139702056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_009
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 135
+        width: 147
+        height: 126
+      alignment: 9
+      pivot: {x: 0.46938777, y: -0.007936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ada25f4feb1b210800000000000000
+      internalID: 1347067722855012877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_010
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 154
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4935065, y: -0.007194245}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3cc01a188586450800000000000000
+      internalID: 6082208610539848615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_011
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 0
+        width: 130
+        height: 126
+      alignment: 9
+      pivot: {x: 0.52307695, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d60953d016e31450800000000000000
+      internalID: 6058438883683141334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_012
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 139
+        width: 148
+        height: 140
+      alignment: 9
+      pivot: {x: 0.4864865, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a96e19110f64d50800000000000000
+      internalID: 6721323452149963395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_013
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 414
+        width: 93
+        height: 75
+      alignment: 9
+      pivot: {x: 0.7311828, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92942619f24e0710800000000000000
+      internalID: 1661338950132077215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_014
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 397
+        width: 92
+        height: 75
+      alignment: 9
+      pivot: {x: 0.73913044, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429441fbf01ac0490800000000000000
+      internalID: -7778665367373330140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_015
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 262
+        width: 92
+        height: 75
+      alignment: 9
+      pivot: {x: 0.73913044, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9739ebd22e111020800000000000000
+      internalID: 2310661218884990875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_016
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 430
+        width: 83
+        height: 69
+      alignment: 9
+      pivot: {x: 0.85542166, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c6a8ac125779d70800000000000000
+      internalID: 9049830764216740930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_017
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 318
+        width: 84
+        height: 54
+      alignment: 9
+      pivot: {x: 0.78571427, y: 0.018518519}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f897f10d0cd0890800000000000000
+      internalID: -7490118605133475982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_018
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 207
+        width: 104
+        height: 52
+      alignment: 9
+      pivot: {x: 0.58653843, y: 0.01923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86c9e9c90042d3d0800000000000000
+      internalID: -3183411575811094900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_019
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 207
+        width: 104
+        height: 52
+      alignment: 9
+      pivot: {x: 0.58653843, y: 0.01923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc37635ea4985140800000000000000
+      internalID: 4708676886860348628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_020
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 310
+        width: 106
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5660377, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f458bada3bbbb1260800000000000000
+      internalID: 7069450420475364687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_021
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 126
+        width: 174
+        height: 39
+      alignment: 9
+      pivot: {x: 0.3505747, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aef38fbb4c7075b0800000000000000
+      internalID: -5372657690675511645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_022
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 126
+        width: 178
+        height: 39
+      alignment: 9
+      pivot: {x: 0.34269664, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b551fa685d94d4f0800000000000000
+      internalID: -804845430315592272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_023
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 0
+        width: 140
+        height: 45
+      alignment: 9
+      pivot: {x: 0.2, y: 0.022222223}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de4b36d0794c16b0800000000000000
+      internalID: -5324299910479393071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 460
+        width: 147
+        height: 51
+      alignment: 9
+      pivot: {x: 0.23809524, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1aef876c48c67d10800000000000000
+      internalID: 2123104504832322076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_025
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 165
+        width: 153
+        height: 42
+      alignment: 9
+      pivot: {x: 0.27450982, y: 0.023809524}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddcbc49b0b7fe660800000000000000
+      internalID: 7417282400973737438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_026
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 406
+        width: 157
+        height: 54
+      alignment: 9
+      pivot: {x: 0.29299363, y: 0.018518519}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417063e21ce3b64f0800000000000000
+      internalID: -834504306522192108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_027
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 372
+        width: 72
+        height: 56
+      alignment: 9
+      pivot: {x: 0.6388889, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f28b709904440ad0800000000000000
+      internalID: -2736987865665010952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_028
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 165
+        width: 70
+        height: 37
+      alignment: 9
+      pivot: {x: 0.62857145, y: 0.027027028}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423505afb79401460800000000000000
+      internalID: 7210343800249537316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_029
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 165
+        width: 70
+        height: 37
+      alignment: 9
+      pivot: {x: 0.62857145, y: 0.027027028}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec4fb7887ebbe470800000000000000
+      internalID: 8425036952809458917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_030
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 472
+        width: 73
+        height: 37
+      alignment: 9
+      pivot: {x: 0.63013697, y: 0.027027028}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d35facd272ae370800000000000000
+      internalID: 8352531536544087451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_031
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 259
+        width: 75
+        height: 45
+      alignment: 9
+      pivot: {x: 0.61333334, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb14045aa4f8b7f0800000000000000
+      internalID: -596457938235417669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_032
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 207
+        width: 74
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5945946, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e40c47184499cb0800000000000000
+      internalID: -4856775400342139303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_033
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 463
+        width: 71
+        height: 48
+      alignment: 9
+      pivot: {x: 0.57746476, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0089d0879f274bb60800000000000000
+      internalID: 7760954473652787200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_034
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 310
+        width: 64
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4998d7e1ce64e620800000000000000
+      internalID: 2802486647228766538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_035
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 360
+        width: 65
+        height: 51
+      alignment: 9
+      pivot: {x: 0.30769232, y: 0.019607844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67819c2cfdd0a4380800000000000000
+      internalID: -8986354851767576458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_036
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 0
+        width: 126
+        height: 131
+      alignment: 9
+      pivot: {x: 0.26984128, y: 0.007633588}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7841690ad767aac0800000000000000
+      internalID: -3843989570779527041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_037
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 261
+        width: 134
+        height: 136
+      alignment: 9
+      pivot: {x: 0.2761194, y: 0.007352941}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172cbd986da52d5a0800000000000000
+      internalID: -6498031434859822479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_038
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 271
+        width: 164
+        height: 135
+      alignment: 9
+      pivot: {x: 0.49390244, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7889aad1fc00771d0800000000000000
+      internalID: -3353210507998095225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_039
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 183
+        height: 138
+      alignment: 9
+      pivot: {x: 0.49726775, y: 0.04347826}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe4c2b4be2a120f0800000000000000
+      internalID: -1143453698913186118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_040
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 131
+        width: 120
+        height: 131
+      alignment: 9
+      pivot: {x: 0.6666667, y: 0.030534351}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae90ba399a200ad0800000000000000
+      internalID: -2738141735838245214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_041
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 138
+        width: 167
+        height: 133
+      alignment: 9
+      pivot: {x: 0.56886226, y: 0.030075189}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba29cb25ec0d139c0800000000000000
+      internalID: -3949145813657283925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_042
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 0
+        width: 130
+        height: 118
+      alignment: 9
+      pivot: {x: 0.7307692, y: 0.042372882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9943c6b887c960d20800000000000000
+      internalID: 3244452623116154009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_043
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 310
+        width: 105
+        height: 51
+      alignment: 9
+      pivot: {x: 0.75238097, y: 0.09803922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fac5093049f34c0800000000000000
+      internalID: -4305559975715098768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_044
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 361
+        width: 105
+        height: 51
+      alignment: 9
+      pivot: {x: 0.75238097, y: 0.09803922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4559ed6a274efda70800000000000000
+      internalID: 8854046573510694228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_045
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 412
+        width: 105
+        height: 51
+      alignment: 9
+      pivot: {x: 0.75238097, y: 0.09803922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c971385d5d6dde0800000000000000
+      internalID: -1308623528700437479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_046
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 259
+        width: 105
+        height: 51
+      alignment: 9
+      pivot: {x: 0.75238097, y: 0.09803922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5408c1419d7d93390800000000000000
+      internalID: -7837996349116350395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_ATK01_02_03_047
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 259
+        width: 105
+        height: 51
+      alignment: 9
+      pivot: {x: 0.75238097, y: 0.09803922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ee771b0b7ad09e0800000000000000
+      internalID: -1653481110841594331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS10_EviternoSword_ATK01_02_03_0: -1098877865824940772
+      BS10_EviternoSword_ATK01_02_03_000: -7761717187272159756
+      BS10_EviternoSword_ATK01_02_03_001: -6734055941826020210
+      BS10_EviternoSword_ATK01_02_03_002: 3124447312554797366
+      BS10_EviternoSword_ATK01_02_03_003: -4280144077963309490
+      BS10_EviternoSword_ATK01_02_03_004: 7491491497639052767
+      BS10_EviternoSword_ATK01_02_03_005: 5321637799543915643
+      BS10_EviternoSword_ATK01_02_03_006: -4477345581487477460
+      BS10_EviternoSword_ATK01_02_03_007: 2367935424712018700
+      BS10_EviternoSword_ATK01_02_03_008: 52467391139702056
+      BS10_EviternoSword_ATK01_02_03_009: 1347067722855012877
+      BS10_EviternoSword_ATK01_02_03_010: 6082208610539848615
+      BS10_EviternoSword_ATK01_02_03_011: 6058438883683141334
+      BS10_EviternoSword_ATK01_02_03_012: 6721323452149963395
+      BS10_EviternoSword_ATK01_02_03_013: 1661338950132077215
+      BS10_EviternoSword_ATK01_02_03_014: -7778665367373330140
+      BS10_EviternoSword_ATK01_02_03_015: 2310661218884990875
+      BS10_EviternoSword_ATK01_02_03_016: 9049830764216740930
+      BS10_EviternoSword_ATK01_02_03_017: -7490118605133475982
+      BS10_EviternoSword_ATK01_02_03_018: -3183411575811094900
+      BS10_EviternoSword_ATK01_02_03_019: 4708676886860348628
+      BS10_EviternoSword_ATK01_02_03_020: 7069450420475364687
+      BS10_EviternoSword_ATK01_02_03_021: -5372657690675511645
+      BS10_EviternoSword_ATK01_02_03_022: -804845430315592272
+      BS10_EviternoSword_ATK01_02_03_023: -5324299910479393071
+      BS10_EviternoSword_ATK01_02_03_024: 2123104504832322076
+      BS10_EviternoSword_ATK01_02_03_025: 7417282400973737438
+      BS10_EviternoSword_ATK01_02_03_026: -834504306522192108
+      BS10_EviternoSword_ATK01_02_03_027: -2736987865665010952
+      BS10_EviternoSword_ATK01_02_03_028: 7210343800249537316
+      BS10_EviternoSword_ATK01_02_03_029: 8425036952809458917
+      BS10_EviternoSword_ATK01_02_03_030: 8352531536544087451
+      BS10_EviternoSword_ATK01_02_03_031: -596457938235417669
+      BS10_EviternoSword_ATK01_02_03_032: -4856775400342139303
+      BS10_EviternoSword_ATK01_02_03_033: 7760954473652787200
+      BS10_EviternoSword_ATK01_02_03_034: 2802486647228766538
+      BS10_EviternoSword_ATK01_02_03_035: -8986354851767576458
+      BS10_EviternoSword_ATK01_02_03_036: -3843989570779527041
+      BS10_EviternoSword_ATK01_02_03_037: -6498031434859822479
+      BS10_EviternoSword_ATK01_02_03_038: -3353210507998095225
+      BS10_EviternoSword_ATK01_02_03_039: -1143453698913186118
+      BS10_EviternoSword_ATK01_02_03_040: -2738141735838245214
+      BS10_EviternoSword_ATK01_02_03_041: -3949145813657283925
+      BS10_EviternoSword_ATK01_02_03_042: 3244452623116154009
+      BS10_EviternoSword_ATK01_02_03_043: -4305559975715098768
+      BS10_EviternoSword_ATK01_02_03_044: 8854046573510694228
+      BS10_EviternoSword_ATK01_02_03_045: -1308623528700437479
+      BS10_EviternoSword_ATK01_02_03_046: -7837996349116350395
+      BS10_EviternoSword_ATK01_02_03_047: -1653481110841594331
+      BS10_EviternoSword_ATK01_02_03_1: -7598872153757016609
+      BS10_EviternoSword_ATK01_02_03_10: -7647785908541849037
+      BS10_EviternoSword_ATK01_02_03_11: 8974021449828859981
+      BS10_EviternoSword_ATK01_02_03_12: -3867892528194369716
+      BS10_EviternoSword_ATK01_02_03_13: 5725073624852093484
+      BS10_EviternoSword_ATK01_02_03_14: -5941604896803162029
+      BS10_EviternoSword_ATK01_02_03_15: -5190070421688151021
+      BS10_EviternoSword_ATK01_02_03_16: -8220946793599821457
+      BS10_EviternoSword_ATK01_02_03_17: -7252320375589772217
+      BS10_EviternoSword_ATK01_02_03_18: 4278396985293435111
+      BS10_EviternoSword_ATK01_02_03_19: -479512531561240646
+      BS10_EviternoSword_ATK01_02_03_2: -8187180612921895778
+      BS10_EviternoSword_ATK01_02_03_20: -8234137757943514269
+      BS10_EviternoSword_ATK01_02_03_21: 1826303478435313993
+      BS10_EviternoSword_ATK01_02_03_22: 973319887894735550
+      BS10_EviternoSword_ATK01_02_03_23: -2961220158448801916
+      BS10_EviternoSword_ATK01_02_03_24: 1478187961648442256
+      BS10_EviternoSword_ATK01_02_03_25: -584345541096396237
+      BS10_EviternoSword_ATK01_02_03_26: 4705506610879302661
+      BS10_EviternoSword_ATK01_02_03_27: -6132392403146435512
+      BS10_EviternoSword_ATK01_02_03_28: 3077924407449406387
+      BS10_EviternoSword_ATK01_02_03_29: 8290302765162713024
+      BS10_EviternoSword_ATK01_02_03_3: 9037612749990323217
+      BS10_EviternoSword_ATK01_02_03_30: 5013402872333746532
+      BS10_EviternoSword_ATK01_02_03_31: 5246758671313045291
+      BS10_EviternoSword_ATK01_02_03_32: -3876350612004277171
+      BS10_EviternoSword_ATK01_02_03_33: 2329311013572931305
+      BS10_EviternoSword_ATK01_02_03_34: 4810566907637254093
+      BS10_EviternoSword_ATK01_02_03_35: 1218017267362676595
+      BS10_EviternoSword_ATK01_02_03_36: 9112491649561709788
+      BS10_EviternoSword_ATK01_02_03_37: 9045450803445897367
+      BS10_EviternoSword_ATK01_02_03_38: 1823494590485283600
+      BS10_EviternoSword_ATK01_02_03_39: -409434703269310886
+      BS10_EviternoSword_ATK01_02_03_4: -8414957806114822349
+      BS10_EviternoSword_ATK01_02_03_40: 2456074289696522793
+      BS10_EviternoSword_ATK01_02_03_41: -6345300266489914272
+      BS10_EviternoSword_ATK01_02_03_42: 8971796766531525885
+      BS10_EviternoSword_ATK01_02_03_43: 7334713736555050077
+      BS10_EviternoSword_ATK01_02_03_44: -8950878155450015362
+      BS10_EviternoSword_ATK01_02_03_45: 2903880239417880630
+      BS10_EviternoSword_ATK01_02_03_46: 6605374907540270653
+      BS10_EviternoSword_ATK01_02_03_47: -7184310155178123040
+      BS10_EviternoSword_ATK01_02_03_48: 8115839830852756885
+      BS10_EviternoSword_ATK01_02_03_49: -848750332258721790
+      BS10_EviternoSword_ATK01_02_03_5: -2508930690974440283
+      BS10_EviternoSword_ATK01_02_03_50: 7798835565130773858
+      BS10_EviternoSword_ATK01_02_03_51: 732997765999010345
+      BS10_EviternoSword_ATK01_02_03_52: -3296923524676259944
+      BS10_EviternoSword_ATK01_02_03_53: -1460549546127235141
+      BS10_EviternoSword_ATK01_02_03_54: -4363044491750470194
+      BS10_EviternoSword_ATK01_02_03_55: 2372633209492105960
+      BS10_EviternoSword_ATK01_02_03_56: -6698550853088443653
+      BS10_EviternoSword_ATK01_02_03_57: 4247697260637507327
+      BS10_EviternoSword_ATK01_02_03_58: -2450571706142242958
+      BS10_EviternoSword_ATK01_02_03_59: -349307773770118388
+      BS10_EviternoSword_ATK01_02_03_6: -7355995866904240708
+      BS10_EviternoSword_ATK01_02_03_60: -7562729697751637310
+      BS10_EviternoSword_ATK01_02_03_61: 2568822704379094946
+      BS10_EviternoSword_ATK01_02_03_62: -4167074296004792916
+      BS10_EviternoSword_ATK01_02_03_63: 7733670860770695922
+      BS10_EviternoSword_ATK01_02_03_64: -2313996569779425271
+      BS10_EviternoSword_ATK01_02_03_65: -3099346206275670701
+      BS10_EviternoSword_ATK01_02_03_66: 7325844092350624123
+      BS10_EviternoSword_ATK01_02_03_67: -8042024359174718417
+      BS10_EviternoSword_ATK01_02_03_68: -1382974081505524291
+      BS10_EviternoSword_ATK01_02_03_69: -5083565864429668685
+      BS10_EviternoSword_ATK01_02_03_7: 3780460482678353783
+      BS10_EviternoSword_ATK01_02_03_70: 6827052647028246825
+      BS10_EviternoSword_ATK01_02_03_71: 9041634383798883808
+      BS10_EviternoSword_ATK01_02_03_72: -7664158982012323645
+      BS10_EviternoSword_ATK01_02_03_73: -1885025798057957455
+      BS10_EviternoSword_ATK01_02_03_74: 6585692282475920496
+      BS10_EviternoSword_ATK01_02_03_75: 1644301016046583777
+      BS10_EviternoSword_ATK01_02_03_76: 2573833487946161574
+      BS10_EviternoSword_ATK01_02_03_77: -8293846657582183591
+      BS10_EviternoSword_ATK01_02_03_78: -4203459404956539630
+      BS10_EviternoSword_ATK01_02_03_8: 7760913081693521269
+      BS10_EviternoSword_ATK01_02_03_9: -4373774782509742693
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -475,9 +475,9 @@ public class PlayerTelemetry : MonoBehaviour
     {
         if (labelStyle == null)
         {
-            labelStyle = new GUIStyle(GUI.skin.label) { fontSize = 13, wordWrap = true };
+            labelStyle = new GUIStyle(GUI.skin.label) { font = MenuUi.BodyFont, fontSize = 13, wordWrap = true };
             labelStyle.normal.textColor = Color.white;
-            hintStyle = new GUIStyle(GUI.skin.label) { fontSize = 12 };
+            hintStyle = new GUIStyle(GUI.skin.label) { font = MenuUi.BodyFont, fontSize = 12 };
             hintStyle.normal.textColor = new Color(1f, 1f, 1f, 0.8f);
 
             bgTexture = new Texture2D(1, 1);

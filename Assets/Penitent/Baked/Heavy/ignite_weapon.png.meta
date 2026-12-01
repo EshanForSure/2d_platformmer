@@ -1,0 +1,1591 @@
+fileFormatVersion: 2
+guid: 990aca018a26e734a99d0a8854dcb02c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2679123516120016680
+    second: ignite_weapon_0
+  - first:
+      213: -6856995987235439981
+    second: ignite_weapon_1
+  - first:
+      213: -167977101463779299
+    second: ignite_weapon_2
+  - first:
+      213: -3795527872439004222
+    second: ignite_weapon_3
+  - first:
+      213: 2443780262271177375
+    second: ignite_weapon_4
+  - first:
+      213: 3489125542563728635
+    second: ignite_weapon_5
+  - first:
+      213: -7378512258279913798
+    second: ignite_weapon_6
+  - first:
+      213: 3552849451035281892
+    second: ignite_weapon_7
+  - first:
+      213: -2820919998304690989
+    second: ignite_weapon_8
+  - first:
+      213: 1022202327650774619
+    second: ignite_weapon_9
+  - first:
+      213: -2171698951288842024
+    second: ignite_weapon_10
+  - first:
+      213: -6450504041153528758
+    second: ignite_weapon_11
+  - first:
+      213: 7289723536682812539
+    second: ignite_weapon_12
+  - first:
+      213: 117975895956991545
+    second: ignite_weapon_13
+  - first:
+      213: 3733065633116139866
+    second: ignite_weapon_14
+  - first:
+      213: 2571974583494914272
+    second: ignite_weapon_15
+  - first:
+      213: -7460811849686247012
+    second: ignite_weapon_16
+  - first:
+      213: -3679458308420413079
+    second: ignite_weapon_17
+  - first:
+      213: -2368609521869730058
+    second: ignite_weapon_18
+  - first:
+      213: -3646682468172669992
+    second: ignite_weapon_19
+  - first:
+      213: -3930628570615086429
+    second: ignite_weapon_20
+  - first:
+      213: -2832324736849306622
+    second: ignite_weapon_21
+  - first:
+      213: 528054389976266575
+    second: ignite_weapon_22
+  - first:
+      213: 3053986619002006780
+    second: ignite_weapon_23
+  - first:
+      213: 3922521842776684586
+    second: ignite_weapon_24
+  - first:
+      213: -6927305476871812948
+    second: ignite_weapon_25
+  - first:
+      213: -6461339532423678606
+    second: ignite_weapon_26
+  - first:
+      213: 6333405865733342156
+    second: ignite_weapon_27
+  - first:
+      213: 6961389025234532432
+    second: ignite_weapon_28
+  - first:
+      213: 5925394776652776235
+    second: ignite_weapon_29
+  - first:
+      213: -614535744735534616
+    second: ignite_weapon_30
+  - first:
+      213: -261448884362802933
+    second: ignite_weapon_31
+  - first:
+      213: 7704369871244811922
+    second: ignite_weapon_32
+  - first:
+      213: -4126350111363191279
+    second: ignite_weapon_33
+  - first:
+      213: 5011907646583829002
+    second: ignite_weapon_34
+  - first:
+      213: 1318940562057053959
+    second: ignite_weapon_35
+  - first:
+      213: -5679161120199638257
+    second: ignite_weapon_36
+  - first:
+      213: -8311897564643640277
+    second: ignite_weapon_37
+  - first:
+      213: 7845341752392557193
+    second: ignite_weapon_38
+  - first:
+      213: 712206525588539225
+    second: ignite_weapon_39
+  - first:
+      213: -2916481090713339135
+    second: ignite_weapon_40
+  - first:
+      213: 3135372306962252651
+    second: ignite_weapon_41
+  - first:
+      213: -8486616964077229786
+    second: ignite_weapon_42
+  - first:
+      213: -8726762982315855936
+    second: ignite_weapon_43
+  - first:
+      213: 2865409907967936065
+    second: ignite_weapon_44
+  - first:
+      213: -3571042732360421893
+    second: ignite_weapon_45
+  - first:
+      213: -4603421068642947381
+    second: ignite_weapon_46
+  - first:
+      213: 8760980294689956067
+    second: ignite_weapon_47
+  - first:
+      213: -2019869091049566512
+    second: ignite_weapon_48
+  - first:
+      213: 5704322190603895329
+    second: ignite_weapon_49
+  - first:
+      213: -636710346432521930
+    second: ignite_weapon_50
+  - first:
+      213: 2061635693297725862
+    second: ignite_weapon_51
+  - first:
+      213: 7922314935564174574
+    second: ignite_weapon_52
+  - first:
+      213: 3595761020504630208
+    second: ignite_weapon_53
+  - first:
+      213: -7302374541035121108
+    second: ignite_weapon_54
+  - first:
+      213: 2070512959554573525
+    second: ignite_weapon_55
+  - first:
+      213: -1512914997034034386
+    second: ignite_weapon_56
+  - first:
+      213: 1579983286038622705
+    second: ignite_weapon_57
+  - first:
+      213: 7322125425979790656
+    second: ignite_weapon_58
+  - first:
+      213: -1367599746464889389
+    second: ignite_weapon_59
+  - first:
+      213: -8462808890528208740
+    second: ignite_weapon_60
+  - first:
+      213: 7915262066487565537
+    second: ignite_weapon_61
+  - first:
+      213: -2934314073208401060
+    second: ignite_weapon_62
+  - first:
+      213: -4328012473219232898
+    second: ignite_weapon_63
+  - first:
+      213: -7119996549688851368
+    second: ignite_weapon_64
+  - first:
+      213: 7397046316887136048
+    second: ignite_weapon_65
+  - first:
+      213: -768276858854252516
+    second: ignite_weapon_66
+  - first:
+      213: -468386305523125879
+    second: ignite_weapon_67
+  - first:
+      213: -397745837588789751
+    second: ignite_weapon_68
+  - first:
+      213: 3345360955407568492
+    second: ignite_weapon_69
+  - first:
+      213: 2948207920752443309
+    second: ignite_weapon_70
+  - first:
+      213: 8558344023455041595
+    second: ignite_weapon_71
+  - first:
+      213: -6788673770976145355
+    second: ignite_weapon_72
+  - first:
+      213: 6267506836859631421
+    second: ignite_weapon_73
+  - first:
+      213: 6003821191820837843
+    second: ignite_weapon_74
+  - first:
+      213: 4430233085943112589
+    second: ignite_weapon_75
+  - first:
+      213: 3032475613001975680
+    second: ignite_weapon_76
+  - first:
+      213: -7578113999472671840
+    second: ignite_weapon_77
+  - first:
+      213: -1841102146469257356
+    second: ignite_weapon_78
+  - first:
+      213: -2772486305353615415
+    second: ignite_weapon_79
+  - first:
+      213: 407862340274535689
+    second: ignite_weapon_80
+  - first:
+      213: -2783466126380927068
+    second: ignite_weapon_81
+  - first:
+      213: -500861890480873906
+    second: ignite_weapon_82
+  - first:
+      213: 4145202225621236646
+    second: ignite_weapon_83
+  - first:
+      213: -8402405316913647269
+    second: ignite_weapon_84
+  - first:
+      213: -3326551674317385398
+    second: ignite_weapon_85
+  - first:
+      213: -3849403500721821067
+    second: ignite_weapon_86
+  - first:
+      213: -6254246714093094988
+    second: ignite_weapon_87
+  - first:
+      213: -5946607382266387586
+    second: ignite_weapon_88
+  - first:
+      213: -170315814601440238
+    second: ignite_weapon_89
+  - first:
+      213: 5683255965615783630
+    second: ignite_weapon_90
+  - first:
+      213: -7375762847518849595
+    second: ignite_weapon_91
+  - first:
+      213: -8959717503787016512
+    second: ignite_weapon_92
+  - first:
+      213: -1340155195603025523
+    second: ignite_weapon_93
+  - first:
+      213: -2927741914261419638
+    second: ignite_weapon_94
+  - first:
+      213: 2231658598733098374
+    second: ignite_weapon_95
+  - first:
+      213: -3399352485696182509
+    second: ignite_weapon_96
+  - first:
+      213: 3914629417921919982
+    second: ignite_weapon_97
+  - first:
+      213: -5025216807991068592
+    second: ignite_weapon_98
+  - first:
+      213: 6955536905381376598
+    second: ignite_weapon_99
+  - first:
+      213: -7676653272755340029
+    second: ignite_weapon_100
+  - first:
+      213: 7367435113607144223
+    second: ignite_weapon_101
+  - first:
+      213: -755994204469636919
+    second: ignite_weapon_102
+  - first:
+      213: -510302317383713296
+    second: ignite_weapon_103
+  - first:
+      213: 4562883941753495297
+    second: ignite_weapon_104
+  - first:
+      213: 2646297519111909493
+    second: ignite_weapon_105
+  - first:
+      213: 993280277429499257
+    second: ignite_weapon_106
+  - first:
+      213: -9125467063394354747
+    second: ignite_weapon_107
+  - first:
+      213: 5345696565496082967
+    second: ignite_weapon_108
+  - first:
+      213: 3932686023922118636
+    second: ignite_weapon_109
+  - first:
+      213: 5300265435861361984
+    second: ignite_weapon_110
+  - first:
+      213: -5642223116597949946
+    second: ignite_weapon_111
+  - first:
+      213: 3439428538590885118
+    second: ignite_weapon_112
+  - first:
+      213: -5461558848792307658
+    second: ignite_weapon_113
+  - first:
+      213: 8118508227369030567
+    second: ignite_weapon_114
+  - first:
+      213: -3449812006631323622
+    second: ignite_weapon_115
+  - first:
+      213: 3224889674866038859
+    second: ignite_weapon_116
+  - first:
+      213: -4565477448823200748
+    second: ignite_weapon_117
+  - first:
+      213: -2422190486313460502
+    second: ignite_weapon_118
+  - first:
+      213: 4794123019552761345
+    second: ignite_weapon_119
+  - first:
+      213: 541881425644098649
+    second: ignite_weapon_120
+  - first:
+      213: -1758343059293997954
+    second: ignite_weapon_121
+  - first:
+      213: -1295519975794200194
+    second: ignite_weapon_122
+  - first:
+      213: 6935898568678486109
+    second: ignite_weapon_123
+  - first:
+      213: -1296442090819096807
+    second: ignite_weapon_124
+  - first:
+      213: 7033469933498749262
+    second: ignite_weapon_125
+  - first:
+      213: 7126206511476109564
+    second: ignite_weapon_126
+  - first:
+      213: -2924759785690524202
+    second: ignite_weapon_127
+  - first:
+      213: -5699886561787654480
+    second: ignite_weapon_128
+  - first:
+      213: 1577224471290135791
+    second: ignite_weapon_129
+  - first:
+      213: 1741178211708059622
+    second: ignite_weapon_130
+  - first:
+      213: -5165011934101110937
+    second: ignite_weapon_131
+  - first:
+      213: 4090664271727694009
+    second: ignite_weapon_132
+  - first:
+      213: -7228569037654849464
+    second: ignite_weapon_133
+  - first:
+      213: 1973604500491359527
+    second: ignite_weapon_134
+  - first:
+      213: 7045045133872077181
+    second: ignite_weapon_135
+  - first:
+      213: -7304447376758259496
+    second: ignite_weapon_136
+  - first:
+      213: 6748280620360942084
+    second: ignite_weapon_137
+  - first:
+      213: -2763709817334043093
+    second: ignite_weapon_138
+  - first:
+      213: -7937774516568895525
+    second: ignite_weapon_139
+  - first:
+      213: 8402639969120383395
+    second: ignite_weapon_140
+  - first:
+      213: -433820860470787379
+    second: ignite_weapon_141
+  - first:
+      213: 5080919376264181080
+    second: ignite_weapon_142
+  - first:
+      213: 6837775154693688074
+    second: ignite_weapon_143
+  - first:
+      213: 5371009158070852550
+    second: ignite_weapon_144
+  - first:
+      213: -1543556885365103198
+    second: ignite_weapon_145
+  - first:
+      213: -3087401616363259505
+    second: ignite_weapon_146
+  - first:
+      213: -1107310512354106701
+    second: ignite_weapon_147
+  - first:
+      213: -1844654046069232418
+    second: ignite_weapon_148
+  - first:
+      213: 209537264263224330
+    second: ignite_weapon_149
+  - first:
+      213: 6898819758774937824
+    second: ignite_weapon_150
+  - first:
+      213: -8823488367649146336
+    second: ignite_weapon_151
+  - first:
+      213: -3631082519066783553
+    second: ignite_weapon_152
+  - first:
+      213: 9077679574030026533
+    second: ignite_weapon_153
+  - first:
+      213: 8062447915595279790
+    second: ignite_weapon_154
+  - first:
+      213: -2833864642833329242
+    second: ignite_weapon_155
+  - first:
+      213: -8162199030971412110
+    second: ignite_weapon_156
+  - first:
+      213: 4070574657747126589
+    second: ignite_weapon_157
+  - first:
+      213: -1059302146898956293
+    second: ignite_weapon_158
+  - first:
+      213: -4337500331853940495
+    second: ignite_weapon_159
+  - first:
+      213: 102455513807593208
+    second: ignite_weapon_000
+  - first:
+      213: 4292095131945809397
+    second: ignite_weapon_001
+  - first:
+      213: -2139777899116478851
+    second: ignite_weapon_002
+  - first:
+      213: -9059365662158175267
+    second: ignite_weapon_003
+  - first:
+      213: 8112412408049626408
+    second: ignite_weapon_004
+  - first:
+      213: -1291204726502315993
+    second: ignite_weapon_005
+  - first:
+      213: 3223216621052081601
+    second: ignite_weapon_006
+  - first:
+      213: -1095310849002772859
+    second: ignite_weapon_007
+  - first:
+      213: 6772401549017683809
+    second: ignite_weapon_008
+  - first:
+      213: 5770593035497044609
+    second: ignite_weapon_009
+  - first:
+      213: -6383037493124130004
+    second: ignite_weapon_010
+  - first:
+      213: 6736226040902394979
+    second: ignite_weapon_011
+  - first:
+      213: -4849683877763576273
+    second: ignite_weapon_012
+  - first:
+      213: -6352117622997564274
+    second: ignite_weapon_013
+  - first:
+      213: -5661969577473816505
+    second: ignite_weapon_014
+  - first:
+      213: -8391569113393955487
+    second: ignite_weapon_015
+  - first:
+      213: -3508479053407369397
+    second: ignite_weapon_016
+  - first:
+      213: -5335771423440427251
+    second: ignite_weapon_017
+  - first:
+      213: 3134429596085631813
+    second: ignite_weapon_018
+  - first:
+      213: -1740556695775259866
+    second: ignite_weapon_019
+  - first:
+      213: -1221620899793056109
+    second: ignite_weapon_020
+  - first:
+      213: 4911225054417633814
+    second: ignite_weapon_021
+  - first:
+      213: 3679180823092929993
+    second: ignite_weapon_022
+  - first:
+      213: -8942583850910831940
+    second: ignite_weapon_023
+  - first:
+      213: 8391580844041938458
+    second: ignite_weapon_024
+  - first:
+      213: 7072184115294935588
+    second: ignite_weapon_025
+  - first:
+      213: 226532143149999310
+    second: ignite_weapon_026
+  - first:
+      213: 5002594145502344948
+    second: ignite_weapon_027
+  - first:
+      213: 1787103685434013534
+    second: ignite_weapon_028
+  - first:
+      213: -4663720545512015895
+    second: ignite_weapon_029
+  - first:
+      213: -1155822752888513340
+    second: ignite_weapon_030
+  - first:
+      213: -2682614448471113880
+    second: ignite_weapon_031
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ignite_weapon_000
+      rect:
+        serializedVersion: 2
+        x: 58.012913
+        y: 807.05133
+        width: 57.96034
+        height: 37.921936
+      alignment: 9
+      pivot: {x: 0.55187887, y: -0.7935073}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe18c93fbefb6100800000000000000
+      internalID: 102455513807593208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_001
+      rect:
+        serializedVersion: 2
+        x: 247.07611
+        y: 806.0761
+        width: 39.897133
+        height: 45.869747
+      alignment: 9
+      pivot: {x: 0.5745748, y: -0.6347563}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f530d138c5909b30800000000000000
+      internalID: 4292095131945809397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_002
+      rect:
+        serializedVersion: 2
+        x: 427.0477
+        y: 801.05133
+        width: 30.925545
+        height: 56.921936
+      alignment: 9
+      pivot: {x: 0.74217933, y: -0.42323458}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e3ee8765bfd42e0800000000000000
+      internalID: -2139777899116478851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_003
+      rect:
+        serializedVersion: 2
+        x: 601.0761
+        y: 806.0761
+        width: 30.89713
+        height: 32.89713
+      alignment: 9
+      pivot: {x: 0.9361352, y: -0.88506544}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3c0b8cdeaa64280800000000000000
+      internalID: -9059365662158175267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_004
+      rect:
+        serializedVersion: 2
+        x: 778.0761
+        y: 778.02673
+        width: 31.84776
+        height: 43.897125
+      alignment: 9
+      pivot: {x: 1.0023904, y: -0.024300756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82de44d8a14159070800000000000000
+      internalID: 8112412408049626408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_005
+      rect:
+        serializedVersion: 2
+        x: 47.054127
+        y: 647.02673
+        width: 41.869755
+        height: 41.897125
+      alignment: 9
+      pivot: {x: 1.0257015, y: 0.04614318}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72826807428b41ee0800000000000000
+      internalID: -1291204726502315993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_006
+      rect:
+        serializedVersion: 2
+        x: 231.02675
+        y: 659.02673
+        width: 36.89713
+        height: 28.921934
+      alignment: 9
+      pivot: {x: 1.0562679, y: -0.3480657}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5b1f3807a2bbc20800000000000000
+      internalID: 3223216621052081601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_007
+      rect:
+        serializedVersion: 2
+        x: 416.02676
+        y: 665.0761
+        width: 30.89713
+        height: 30.91984
+      alignment: 9
+      pivot: {x: 1.0995597, y: -0.52122235}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586ee86069cacc0f0800000000000000
+      internalID: -1095310849002772859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_008
+      rect:
+        serializedVersion: 2
+        x: 576.02673
+        y: 662.0761
+        width: 55.96034
+        height: 30.847757
+      alignment: 9
+      pivot: {x: 0.9644914, y: -0.42518848}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167118db3576cfd50800000000000000
+      internalID: 6772401549017683809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_009
+      rect:
+        serializedVersion: 2
+        x: 757.01294
+        y: 663.02673
+        width: 50.97418
+        height: 30.925547
+      alignment: 9
+      pivot: {x: 1.0394883, y: -0.45485803}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18af428bac3451050800000000000000
+      internalID: 5770593035497044609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_010
+      rect:
+        serializedVersion: 2
+        x: 50.012913
+        y: 540.05133
+        width: 87.96034
+        height: 34.92193
+      alignment: 9
+      pivot: {x: 0.45460358, y: -0.54668605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b16520835ea67a0800000000000000
+      internalID: -6383037493124130004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_011
+      rect:
+        serializedVersion: 2
+        x: 256.0129
+        y: 536.01294
+        width: 60.974182
+        height: 75.910965
+      alignment: 9
+      pivot: {x: 0.22939366, y: -0.1982973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36429b6e4e1eb7d50800000000000000
+      internalID: 6736226040902394979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_012
+      rect:
+        serializedVersion: 2
+        x: 434.0761
+        y: 537.01294
+        width: 71.87257
+        height: 79.935776
+      alignment: 9
+      pivot: {x: 0.22155726, y: -0.20082298}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e86f8353672bcb0800000000000000
+      internalID: -4849683877763576273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_013
+      rect:
+        serializedVersion: 2
+        x: 609.01294
+        y: 536.01294
+        width: 80.935776
+        height: 84.910965
+      alignment: 9
+      pivot: {x: 0.25930512, y: -0.1772791}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e844bb54daeb8d7a0800000000000000
+      internalID: -6352117622997564274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_014
+      rect:
+        serializedVersion: 2
+        x: 788.01294
+        y: 536.01294
+        width: 80.935776
+        height: 84.83774
+      alignment: 9
+      pivot: {x: 0.2716606, y: -0.17743212}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748ca9deaa4ac61b0800000000000000
+      internalID: -5661969577473816505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_015
+      rect:
+        serializedVersion: 2
+        x: 67.00404
+        y: 409.0129
+        width: 79.8466
+        height: 83.881516
+      alignment: 9
+      pivot: {x: 0.2880017, y: -0.19137602}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d73001a582b8b80800000000000000
+      internalID: -8391569113393955487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_016
+      rect:
+        serializedVersion: 2
+        x: 247.00404
+        y: 408.0129
+        width: 79.8466
+        height: 84.881516
+      alignment: 9
+      pivot: {x: 0.2880017, y: -0.17734024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4741cfb3e06f4fc0800000000000000
+      internalID: -3508479053407369397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_017
+      rect:
+        serializedVersion: 2
+        x: 422.0129
+        y: 406.0129
+        width: 87.83774
+        height: 90.935776
+      alignment: 9
+      pivot: {x: 0.31862262, y: -0.14353986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d072727192883f5b0800000000000000
+      internalID: -5335771423440427251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_018
+      rect:
+        serializedVersion: 2
+        x: 616.01294
+        y: 402.05133
+        width: 53.910965
+        height: 75.87257
+      alignment: 9
+      pivot: {x: 0.25944743, y: -0.11982369}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bb7285c1bbf7b20800000000000000
+      internalID: 3134429596085631813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_019
+      rect:
+        serializedVersion: 2
+        x: 793.0761
+        y: 412.05133
+        width: 68.89713
+        height: 66.90098
+      alignment: 9
+      pivot: {x: 0.24563996, y: -0.285367}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62353e438ec48d7e0800000000000000
+      internalID: -1740556695775259866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_020
+      rect:
+        serializedVersion: 2
+        x: 58.026752
+        y: 272.02676
+        width: 102.9465
+        height: 79.89713
+      alignment: 9
+      pivot: {x: 0.31058118, y: -0.08844828}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e44a9934eeb0fe0800000000000000
+      internalID: -1221620899793056109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_021
+      rect:
+        serializedVersion: 2
+        x: 209.05132
+        y: 263.0761
+        width: 121.900986
+        height: 88.87257
+      alignment: 9
+      pivot: {x: 0.49998516, y: 0.021197647}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612cf8c8a2d282440800000000000000
+      internalID: 4911225054417633814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_022
+      rect:
+        serializedVersion: 2
+        x: 388.05133
+        y: 267.0399
+        width: 123.935776
+        height: 85.94721
+      alignment: 9
+      pivot: {x: 0.49984494, y: -0.02419958}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c522e827731f0330800000000000000
+      internalID: 3679180823092929993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_023
+      rect:
+        serializedVersion: 2
+        x: 566.02673
+        y: 269.02676
+        width: 126.9465
+        height: 83.89713
+      alignment: 9
+      pivot: {x: 0.5039388, y: -0.048473217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbaa0501e5f85e380800000000000000
+      internalID: -8942583850910831940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_024
+      rect:
+        serializedVersion: 2
+        x: 746.0761
+        y: 266.0761
+        width: 127.847755
+        height: 86.84776
+      alignment: 9
+      pivot: {x: 0.5000001, y: -0.012851348}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16a7113152e47470800000000000000
+      internalID: 8391580844041938458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_025
+      rect:
+        serializedVersion: 2
+        x: 26.042908
+        y: 138.12823
+        width: 128.88097
+        height: 77.79565
+      alignment: 9
+      pivot: {x: 0.49624932, y: -0.015016712}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a905a9bf1752260800000000000000
+      internalID: 7072184115294935588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_026
+      rect:
+        serializedVersion: 2
+        x: 206.07613
+        y: 135.04291
+        width: 128.84775
+        height: 80.880974
+      alignment: 9
+      pivot: {x: 0.49611944, y: 0.023702636}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4e9a2b8cdc42300800000000000000
+      internalID: 226532143149999310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_027
+      rect:
+        serializedVersion: 2
+        x: 387.0761
+        y: 134.0335
+        width: 127.89713
+        height: 69.89038
+      alignment: 9
+      pivot: {x: 0.49198827, y: 0.041872814}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6bd16ded8cc6540800000000000000
+      internalID: 5002594145502344948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_028
+      rect:
+        serializedVersion: 2
+        x: 567.01465
+        y: 135.07613
+        width: 121.9092
+        height: 63.887596
+      alignment: 9
+      pivot: {x: 0.5166579, y: 0.02948732}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57f51b55511dc810800000000000000
+      internalID: 1787103685434013534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_029
+      rect:
+        serializedVersion: 2
+        x: 748.0761
+        y: 137.07613
+        width: 76.77453
+        height: 87.84776
+      alignment: 9
+      pivot: {x: 0.80656815, y: -0.0013219012}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7b0119fd2274fb0800000000000000
+      internalID: -4663720545512015895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_030
+      rect:
+        serializedVersion: 2
+        x: 31.07612
+        y: 10.07612
+        width: 78.84776
+        height: 79.84776
+      alignment: 9
+      pivot: {x: 0.747312, y: -0.013978104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc14ce7451b5ffe0800000000000000
+      internalID: -1155822752888513340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_weapon_031
+      rect:
+        serializedVersion: 2
+        x: 212.07613
+        y: 12.07612
+        width: 80.88097
+        height: 77.89713
+      alignment: 9
+      pivot: {x: 0.71616197, y: -0.040003017}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f7c894f5075cad0800000000000000
+      internalID: -2682614448471113880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ignite_weapon_0: -2679123516120016680
+      ignite_weapon_000: 102455513807593208
+      ignite_weapon_001: 4292095131945809397
+      ignite_weapon_002: -2139777899116478851
+      ignite_weapon_003: -9059365662158175267
+      ignite_weapon_004: 8112412408049626408
+      ignite_weapon_005: -1291204726502315993
+      ignite_weapon_006: 3223216621052081601
+      ignite_weapon_007: -1095310849002772859
+      ignite_weapon_008: 6772401549017683809
+      ignite_weapon_009: 5770593035497044609
+      ignite_weapon_010: -6383037493124130004
+      ignite_weapon_011: 6736226040902394979
+      ignite_weapon_012: -4849683877763576273
+      ignite_weapon_013: -6352117622997564274
+      ignite_weapon_014: -5661969577473816505
+      ignite_weapon_015: -8391569113393955487
+      ignite_weapon_016: -3508479053407369397
+      ignite_weapon_017: -5335771423440427251
+      ignite_weapon_018: 3134429596085631813
+      ignite_weapon_019: -1740556695775259866
+      ignite_weapon_020: -1221620899793056109
+      ignite_weapon_021: 4911225054417633814
+      ignite_weapon_022: 3679180823092929993
+      ignite_weapon_023: -8942583850910831940
+      ignite_weapon_024: 8391580844041938458
+      ignite_weapon_025: 7072184115294935588
+      ignite_weapon_026: 226532143149999310
+      ignite_weapon_027: 5002594145502344948
+      ignite_weapon_028: 1787103685434013534
+      ignite_weapon_029: -4663720545512015895
+      ignite_weapon_030: -1155822752888513340
+      ignite_weapon_031: -2682614448471113880
+      ignite_weapon_1: -6856995987235439981
+      ignite_weapon_10: -2171698951288842024
+      ignite_weapon_100: -7676653272755340029
+      ignite_weapon_101: 7367435113607144223
+      ignite_weapon_102: -755994204469636919
+      ignite_weapon_103: -510302317383713296
+      ignite_weapon_104: 4562883941753495297
+      ignite_weapon_105: 2646297519111909493
+      ignite_weapon_106: 993280277429499257
+      ignite_weapon_107: -9125467063394354747
+      ignite_weapon_108: 5345696565496082967
+      ignite_weapon_109: 3932686023922118636
+      ignite_weapon_11: -6450504041153528758
+      ignite_weapon_110: 5300265435861361984
+      ignite_weapon_111: -5642223116597949946
+      ignite_weapon_112: 3439428538590885118
+      ignite_weapon_113: -5461558848792307658
+      ignite_weapon_114: 8118508227369030567
+      ignite_weapon_115: -3449812006631323622
+      ignite_weapon_116: 3224889674866038859
+      ignite_weapon_117: -4565477448823200748
+      ignite_weapon_118: -2422190486313460502
+      ignite_weapon_119: 4794123019552761345
+      ignite_weapon_12: 7289723536682812539
+      ignite_weapon_120: 541881425644098649
+      ignite_weapon_121: -1758343059293997954
+      ignite_weapon_122: -1295519975794200194
+      ignite_weapon_123: 6935898568678486109
+      ignite_weapon_124: -1296442090819096807
+      ignite_weapon_125: 7033469933498749262
+      ignite_weapon_126: 7126206511476109564
+      ignite_weapon_127: -2924759785690524202
+      ignite_weapon_128: -5699886561787654480
+      ignite_weapon_129: 1577224471290135791
+      ignite_weapon_13: 117975895956991545
+      ignite_weapon_130: 1741178211708059622
+      ignite_weapon_131: -5165011934101110937
+      ignite_weapon_132: 4090664271727694009
+      ignite_weapon_133: -7228569037654849464
+      ignite_weapon_134: 1973604500491359527
+      ignite_weapon_135: 7045045133872077181
+      ignite_weapon_136: -7304447376758259496
+      ignite_weapon_137: 6748280620360942084
+      ignite_weapon_138: -2763709817334043093
+      ignite_weapon_139: -7937774516568895525
+      ignite_weapon_14: 3733065633116139866
+      ignite_weapon_140: 8402639969120383395
+      ignite_weapon_141: -433820860470787379
+      ignite_weapon_142: 5080919376264181080
+      ignite_weapon_143: 6837775154693688074
+      ignite_weapon_144: 5371009158070852550
+      ignite_weapon_145: -1543556885365103198
+      ignite_weapon_146: -3087401616363259505
+      ignite_weapon_147: -1107310512354106701
+      ignite_weapon_148: -1844654046069232418
+      ignite_weapon_149: 209537264263224330
+      ignite_weapon_15: 2571974583494914272
+      ignite_weapon_150: 6898819758774937824
+      ignite_weapon_151: -8823488367649146336
+      ignite_weapon_152: -3631082519066783553
+      ignite_weapon_153: 9077679574030026533
+      ignite_weapon_154: 8062447915595279790
+      ignite_weapon_155: -2833864642833329242
+      ignite_weapon_156: -8162199030971412110
+      ignite_weapon_157: 4070574657747126589
+      ignite_weapon_158: -1059302146898956293
+      ignite_weapon_159: -4337500331853940495
+      ignite_weapon_16: -7460811849686247012
+      ignite_weapon_17: -3679458308420413079
+      ignite_weapon_18: -2368609521869730058
+      ignite_weapon_19: -3646682468172669992
+      ignite_weapon_2: -167977101463779299
+      ignite_weapon_20: -3930628570615086429
+      ignite_weapon_21: -2832324736849306622
+      ignite_weapon_22: 528054389976266575
+      ignite_weapon_23: 3053986619002006780
+      ignite_weapon_24: 3922521842776684586
+      ignite_weapon_25: -6927305476871812948
+      ignite_weapon_26: -6461339532423678606
+      ignite_weapon_27: 6333405865733342156
+      ignite_weapon_28: 6961389025234532432
+      ignite_weapon_29: 5925394776652776235
+      ignite_weapon_3: -3795527872439004222
+      ignite_weapon_30: -614535744735534616
+      ignite_weapon_31: -261448884362802933
+      ignite_weapon_32: 7704369871244811922
+      ignite_weapon_33: -4126350111363191279
+      ignite_weapon_34: 5011907646583829002
+      ignite_weapon_35: 1318940562057053959
+      ignite_weapon_36: -5679161120199638257
+      ignite_weapon_37: -8311897564643640277
+      ignite_weapon_38: 7845341752392557193
+      ignite_weapon_39: 712206525588539225
+      ignite_weapon_4: 2443780262271177375
+      ignite_weapon_40: -2916481090713339135
+      ignite_weapon_41: 3135372306962252651
+      ignite_weapon_42: -8486616964077229786
+      ignite_weapon_43: -8726762982315855936
+      ignite_weapon_44: 2865409907967936065
+      ignite_weapon_45: -3571042732360421893
+      ignite_weapon_46: -4603421068642947381
+      ignite_weapon_47: 8760980294689956067
+      ignite_weapon_48: -2019869091049566512
+      ignite_weapon_49: 5704322190603895329
+      ignite_weapon_5: 3489125542563728635
+      ignite_weapon_50: -636710346432521930
+      ignite_weapon_51: 2061635693297725862
+      ignite_weapon_52: 7922314935564174574
+      ignite_weapon_53: 3595761020504630208
+      ignite_weapon_54: -7302374541035121108
+      ignite_weapon_55: 2070512959554573525
+      ignite_weapon_56: -1512914997034034386
+      ignite_weapon_57: 1579983286038622705
+      ignite_weapon_58: 7322125425979790656
+      ignite_weapon_59: -1367599746464889389
+      ignite_weapon_6: -7378512258279913798
+      ignite_weapon_60: -8462808890528208740
+      ignite_weapon_61: 7915262066487565537
+      ignite_weapon_62: -2934314073208401060
+      ignite_weapon_63: -4328012473219232898
+      ignite_weapon_64: -7119996549688851368
+      ignite_weapon_65: 7397046316887136048
+      ignite_weapon_66: -768276858854252516
+      ignite_weapon_67: -468386305523125879
+      ignite_weapon_68: -397745837588789751
+      ignite_weapon_69: 3345360955407568492
+      ignite_weapon_7: 3552849451035281892
+      ignite_weapon_70: 2948207920752443309
+      ignite_weapon_71: 8558344023455041595
+      ignite_weapon_72: -6788673770976145355
+      ignite_weapon_73: 6267506836859631421
+      ignite_weapon_74: 6003821191820837843
+      ignite_weapon_75: 4430233085943112589
+      ignite_weapon_76: 3032475613001975680
+      ignite_weapon_77: -7578113999472671840
+      ignite_weapon_78: -1841102146469257356
+      ignite_weapon_79: -2772486305353615415
+      ignite_weapon_8: -2820919998304690989
+      ignite_weapon_80: 407862340274535689
+      ignite_weapon_81: -2783466126380927068
+      ignite_weapon_82: -500861890480873906
+      ignite_weapon_83: 4145202225621236646
+      ignite_weapon_84: -8402405316913647269
+      ignite_weapon_85: -3326551674317385398
+      ignite_weapon_86: -3849403500721821067
+      ignite_weapon_87: -6254246714093094988
+      ignite_weapon_88: -5946607382266387586
+      ignite_weapon_89: -170315814601440238
+      ignite_weapon_9: 1022202327650774619
+      ignite_weapon_90: 5683255965615783630
+      ignite_weapon_91: -7375762847518849595
+      ignite_weapon_92: -8959717503787016512
+      ignite_weapon_93: -1340155195603025523
+      ignite_weapon_94: -2927741914261419638
+      ignite_weapon_95: 2231658598733098374
+      ignite_weapon_96: -3399352485696182509
+      ignite_weapon_97: 3914629417921919982
+      ignite_weapon_98: -5025216807991068592
+      ignite_weapon_99: 6955536905381376598
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

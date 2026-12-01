@@ -1,0 +1,589 @@
+fileFormatVersion: 2
+guid: 97292ce7e6724cb42b32ee20c6fa281f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4425988520121004546
+    second: airJumpSpiralDust_0
+  - first:
+      213: -862930968257132423
+    second: airJumpSpiralDust_1
+  - first:
+      213: 5482414831963345888
+    second: airJumpSpiralDust_2
+  - first:
+      213: -5607942656442963360
+    second: airJumpSpiralDust_3
+  - first:
+      213: -7377916911283001757
+    second: airJumpSpiralDust_4
+  - first:
+      213: -387863219217606241
+    second: airJumpSpiralDust_5
+  - first:
+      213: 8474833223983543937
+    second: airJumpSpiralDust_6
+  - first:
+      213: -8488258864198915368
+    second: airJumpSpiralDust_7
+  - first:
+      213: 5284486325653450659
+    second: airJumpSpiralDust_8
+  - first:
+      213: 8387586163805336944
+    second: airJumpSpiralDust_9
+  - first:
+      213: 648478968120970627
+    second: airJumpSpiralDust_10
+  - first:
+      213: -1009299803792006043
+    second: airJumpSpiralDust_11
+  - first:
+      213: -3921850185703546720
+    second: airJumpSpiralDust_12
+  - first:
+      213: -6007001823174426555
+    second: airJumpSpiralDust_13
+  - first:
+      213: 3376230384712419069
+    second: airJumpSpiralDust_14
+  - first:
+      213: -5918422507700536390
+    second: airJumpSpiralDust_15
+  - first:
+      213: -7085837428152882582
+    second: airJumpSpiralDust_16
+  - first:
+      213: 6019551359055960898
+    second: airJumpSpiralDust_17
+  - first:
+      213: 1681355609439379323
+    second: airJumpSpiralDust_18
+  - first:
+      213: -8408800398641409078
+    second: airJumpSpiralDust_19
+  - first:
+      213: 277876587881961677
+    second: airJumpSpiralDust_20
+  - first:
+      213: -2408265976679168778
+    second: airJumpSpiralDust_21
+  - first:
+      213: 6074444892467227509
+    second: airJumpSpiralDust_22
+  - first:
+      213: 7053166042628670891
+    second: airJumpSpiralDust_23
+  - first:
+      213: 1079043618131068364
+    second: airJumpSpiralDust_24
+  - first:
+      213: 2487118100732979073
+    second: airJumpSpiralDust_00
+  - first:
+      213: 7572474041220831455
+    second: airJumpSpiralDust_01
+  - first:
+      213: 2594859847789037436
+    second: airJumpSpiralDust_02
+  - first:
+      213: -6465832294774662794
+    second: airJumpSpiralDust_03
+  - first:
+      213: -5829722429662985834
+    second: airJumpSpiralDust_04
+  - first:
+      213: -8808530473246034144
+    second: airJumpSpiralDust_05
+  - first:
+      213: 3692059402069700970
+    second: airJumpSpiralDust_06
+  - first:
+      213: 7739373774715450924
+    second: airJumpSpiralDust_07
+  - first:
+      213: 1051482393544251445
+    second: airJumpSpiralDust_08
+  - first:
+      213: 6090684573049866410
+    second: airJumpSpiralDust_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: airJumpSpiralDust_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 60
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5833333, y: -0.049523808}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18722ac3cb4048220800000000000000
+      internalID: 2487118100732979073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_01
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 60
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5833333, y: -0.049523808}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd895d11505d61960800000000000000
+      internalID: 7572474041220831455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_02
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 21
+        width: 60
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5833333, y: -0.049523808}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77c36d884bc20420800000000000000
+      internalID: 2594859847789037436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_03
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 60
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5833333, y: -0.102}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67915bc09cfb446a0800000000000000
+      internalID: -6465832294774662794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_04
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 21
+        width: 60
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5833333, y: -0.09714285}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6918fc0665aa81fa0800000000000000
+      internalID: -5829722429662985834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 59
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5762712, y: -0.1447619}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02777f44430d1c580800000000000000
+      internalID: -8808530473246034144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 42
+        width: 60
+        height: 21
+      alignment: 9
+      pivot: {x: 0.56666666, y: -0.1447619}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61710ef674dc3330800000000000000
+      internalID: 3692059402069700970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 59
+        height: 20
+      alignment: 9
+      pivot: {x: 0.55932206, y: -0.20199999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2673e17177c76b60800000000000000
+      internalID: 7739373774715450924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_08
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 42
+        width: 56
+        height: 20
+      alignment: 9
+      pivot: {x: 0.53571427, y: -0.20199999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53858ca7aad979e00800000000000000
+      internalID: 1051482393544251445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_09
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 62
+        width: 44
+        height: 21
+      alignment: 9
+      pivot: {x: 0.65909094, y: -0.19238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8c69f6955768450800000000000000
+      internalID: 6090684573049866410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_10
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 104
+        width: 36
+        height: 20
+      alignment: 9
+      pivot: {x: 0.75, y: -0.252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d892b8f2cdff800800000000000000
+      internalID: 648478968120970627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_11
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 83
+        width: 36
+        height: 21
+      alignment: 9
+      pivot: {x: 0.8055556, y: -0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5642b1b0d2f3ef1f0800000000000000
+      internalID: -1009299803792006043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_12
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 62
+        width: 24
+        height: 20
+      alignment: 9
+      pivot: {x: 1.2083334, y: -0.302}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a027d2f80ac299c0800000000000000
+      internalID: -3921850185703546720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_13
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 101
+        width: 26
+        height: 17
+      alignment: 9
+      pivot: {x: 1.1538461, y: -0.5317647}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54080941ba7d2aca0800000000000000
+      internalID: -6007001823174426555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: airJumpSpiralDust_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 83
+        width: 27
+        height: 18
+      alignment: 9
+      pivot: {x: 1.1111112, y: -0.44666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df60aa895a7cade20800000000000000
+      internalID: 3376230384712419069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      airJumpSpiralDust_0: -4425988520121004546
+      airJumpSpiralDust_00: 2487118100732979073
+      airJumpSpiralDust_01: 7572474041220831455
+      airJumpSpiralDust_02: 2594859847789037436
+      airJumpSpiralDust_03: -6465832294774662794
+      airJumpSpiralDust_04: -5829722429662985834
+      airJumpSpiralDust_05: -8808530473246034144
+      airJumpSpiralDust_06: 3692059402069700970
+      airJumpSpiralDust_07: 7739373774715450924
+      airJumpSpiralDust_08: 1051482393544251445
+      airJumpSpiralDust_09: 6090684573049866410
+      airJumpSpiralDust_1: -862930968257132423
+      airJumpSpiralDust_10: 648478968120970627
+      airJumpSpiralDust_11: -1009299803792006043
+      airJumpSpiralDust_12: -3921850185703546720
+      airJumpSpiralDust_13: -6007001823174426555
+      airJumpSpiralDust_14: 3376230384712419069
+      airJumpSpiralDust_15: -5918422507700536390
+      airJumpSpiralDust_16: -7085837428152882582
+      airJumpSpiralDust_17: 6019551359055960898
+      airJumpSpiralDust_18: 1681355609439379323
+      airJumpSpiralDust_19: -8408800398641409078
+      airJumpSpiralDust_2: 5482414831963345888
+      airJumpSpiralDust_20: 277876587881961677
+      airJumpSpiralDust_21: -2408265976679168778
+      airJumpSpiralDust_22: 6074444892467227509
+      airJumpSpiralDust_23: 7053166042628670891
+      airJumpSpiralDust_24: 1079043618131068364
+      airJumpSpiralDust_3: -5607942656442963360
+      airJumpSpiralDust_4: -7377916911283001757
+      airJumpSpiralDust_5: -387863219217606241
+      airJumpSpiralDust_6: 8474833223983543937
+      airJumpSpiralDust_7: -8488258864198915368
+      airJumpSpiralDust_8: 5284486325653450659
+      airJumpSpiralDust_9: 8387586163805336944
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,479 @@
+fileFormatVersion: 2
+guid: 2b7e099b830c7ca4fba751c8272ce212
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1870832509185587305
+    second: BS10_EviternoSword_idle_0
+  - first:
+      213: -2008481271019542324
+    second: BS10_EviternoSword_idle_1
+  - first:
+      213: -6623935974286002899
+    second: BS10_EviternoSword_idle_2
+  - first:
+      213: 1785094930196823340
+    second: BS10_EviternoSword_idle_3
+  - first:
+      213: -1025230924947288999
+    second: BS10_EviternoSword_idle_4
+  - first:
+      213: 7899314596992130760
+    second: BS10_EviternoSword_idle_5
+  - first:
+      213: 7801881942799659805
+    second: BS10_EviternoSword_idle_6
+  - first:
+      213: 1024702539657572498
+    second: BS10_EviternoSword_idle_7
+  - first:
+      213: 2013310846018267303
+    second: BS10_EviternoSword_idle_8
+  - first:
+      213: 2388367137654198540
+    second: BS10_EviternoSword_idle_9
+  - first:
+      213: 564715113817610365
+    second: BS10_EviternoSword_idle_10
+  - first:
+      213: -6224793884405182883
+    second: BS10_EviternoSword_idle_11
+  - first:
+      213: -9078063644381419006
+    second: BS10_EviternoSword_idle_000
+  - first:
+      213: 3291271939360045747
+    second: BS10_EviternoSword_idle_001
+  - first:
+      213: 2119014707167619551
+    second: BS10_EviternoSword_idle_002
+  - first:
+      213: -6709500473513391558
+    second: BS10_EviternoSword_idle_003
+  - first:
+      213: 2314394083299715344
+    second: BS10_EviternoSword_idle_004
+  - first:
+      213: -3118138729932209947
+    second: BS10_EviternoSword_idle_005
+  - first:
+      213: 5332379252235255048
+    second: BS10_EviternoSword_idle_006
+  - first:
+      213: 6688721320318401952
+    second: BS10_EviternoSword_idle_007
+  - first:
+      213: -7674097991873952161
+    second: BS10_EviternoSword_idle_008
+  - first:
+      213: 6001792176052336514
+    second: BS10_EviternoSword_idle_009
+  - first:
+      213: -8209833613209334214
+    second: BS10_EviternoSword_idle_010
+  - first:
+      213: 7407398625450647152
+    second: BS10_EviternoSword_idle_011
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_000
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 70
+        width: 57
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.015384615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ae14c863d340280800000000000000
+      internalID: -9078063644381419006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_001
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 137
+        width: 57
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.015384615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba34c41462fcad20800000000000000
+      internalID: 3291271939360045747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 57
+        height: 67
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.014925373}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9ed8e26a0486d10800000000000000
+      internalID: 2119014707167619551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 138
+        width: 56
+        height: 68
+      alignment: 9
+      pivot: {x: 0.58928573, y: 0.014705882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a4be72ed013e2a0800000000000000
+      internalID: -6709500473513391558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_004
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 0
+        width: 56
+        height: 68
+      alignment: 9
+      pivot: {x: 0.58928573, y: 0.014705882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019685518216e1020800000000000000
+      internalID: 2314394083299715344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_005
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 0
+        width: 56
+        height: 68
+      alignment: 9
+      pivot: {x: 0.58928573, y: 0.014705882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0c00288552ab4d0800000000000000
+      internalID: -3118138729932209947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_006
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 0
+        width: 56
+        height: 68
+      alignment: 9
+      pivot: {x: 0.58928573, y: 0.014705882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d35218daa600a40800000000000000
+      internalID: 5332379252235255048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 69
+        width: 57
+        height: 67
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.014925373}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adf82b3a9c13dc50800000000000000
+      internalID: 6688721320318401952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_008
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 70
+        width: 57
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.015384615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5680d61980208590800000000000000
+      internalID: -7674097991873952161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_009
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 70
+        width: 57
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.015384615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287715d6f26aa4350800000000000000
+      internalID: 6001792176052336514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_010
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 137
+        width: 57
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.015384615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e889b83dfc01e80800000000000000
+      internalID: -8209833613209334214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_idle_011
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 137
+        width: 57
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.015384615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ed3b3cdcd5cc660800000000000000
+      internalID: 7407398625450647152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS10_EviternoSword_idle_0: 1870832509185587305
+      BS10_EviternoSword_idle_000: -9078063644381419006
+      BS10_EviternoSword_idle_001: 3291271939360045747
+      BS10_EviternoSword_idle_002: 2119014707167619551
+      BS10_EviternoSword_idle_003: -6709500473513391558
+      BS10_EviternoSword_idle_004: 2314394083299715344
+      BS10_EviternoSword_idle_005: -3118138729932209947
+      BS10_EviternoSword_idle_006: 5332379252235255048
+      BS10_EviternoSword_idle_007: 6688721320318401952
+      BS10_EviternoSword_idle_008: -7674097991873952161
+      BS10_EviternoSword_idle_009: 6001792176052336514
+      BS10_EviternoSword_idle_010: -8209833613209334214
+      BS10_EviternoSword_idle_011: 7407398625450647152
+      BS10_EviternoSword_idle_1: -2008481271019542324
+      BS10_EviternoSword_idle_10: 564715113817610365
+      BS10_EviternoSword_idle_11: -6224793884405182883
+      BS10_EviternoSword_idle_2: -6623935974286002899
+      BS10_EviternoSword_idle_3: 1785094930196823340
+      BS10_EviternoSword_idle_4: -1025230924947288999
+      BS10_EviternoSword_idle_5: 7899314596992130760
+      BS10_EviternoSword_idle_6: 7801881942799659805
+      BS10_EviternoSword_idle_7: 1024702539657572498
+      BS10_EviternoSword_idle_8: 2013310846018267303
+      BS10_EviternoSword_idle_9: 2388367137654198540
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

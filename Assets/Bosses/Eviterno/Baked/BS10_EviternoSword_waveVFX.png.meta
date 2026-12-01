@@ -1,0 +1,1593 @@
+fileFormatVersion: 2
+guid: 08b7721b7e9d88044b6aee3fedd2b30a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9066027261651521207
+    second: BS10_EviternoSword_waveVFX_0
+  - first:
+      213: 5973757756319398476
+    second: BS10_EviternoSword_waveVFX_1
+  - first:
+      213: 989373364827837423
+    second: BS10_EviternoSword_waveVFX_2
+  - first:
+      213: 1225166673402837491
+    second: BS10_EviternoSword_waveVFX_3
+  - first:
+      213: 586854462224170704
+    second: BS10_EviternoSword_waveVFX_4
+  - first:
+      213: -5690186164302920841
+    second: BS10_EviternoSword_waveVFX_5
+  - first:
+      213: -5260650768716593096
+    second: BS10_EviternoSword_waveVFX_6
+  - first:
+      213: 1506564723544370944
+    second: BS10_EviternoSword_waveVFX_7
+  - first:
+      213: 6238773338295697978
+    second: BS10_EviternoSword_waveVFX_8
+  - first:
+      213: 1929164727401410001
+    second: BS10_EviternoSword_waveVFX_9
+  - first:
+      213: -4057748863751660996
+    second: BS10_EviternoSword_waveVFX_10
+  - first:
+      213: -2491121199248720627
+    second: BS10_EviternoSword_waveVFX_11
+  - first:
+      213: -7392626115873103454
+    second: BS10_EviternoSword_waveVFX_12
+  - first:
+      213: 7881198368512201718
+    second: BS10_EviternoSword_waveVFX_13
+  - first:
+      213: -607514623214497804
+    second: BS10_EviternoSword_waveVFX_14
+  - first:
+      213: 279934690236395140
+    second: BS10_EviternoSword_waveVFX_15
+  - first:
+      213: -1564491749843929193
+    second: BS10_EviternoSword_waveVFX_16
+  - first:
+      213: -4557800556178295338
+    second: BS10_EviternoSword_waveVFX_17
+  - first:
+      213: -7927705984282443968
+    second: BS10_EviternoSword_waveVFX_18
+  - first:
+      213: -2883333379694728963
+    second: BS10_EviternoSword_waveVFX_19
+  - first:
+      213: -7765078980063425298
+    second: BS10_EviternoSword_waveVFX_20
+  - first:
+      213: -5156536553415983481
+    second: BS10_EviternoSword_waveVFX_21
+  - first:
+      213: -416075788155421135
+    second: BS10_EviternoSword_waveVFX_22
+  - first:
+      213: 5453981214765781658
+    second: BS10_EviternoSword_waveVFX_23
+  - first:
+      213: 5091672887122029827
+    second: BS10_EviternoSword_waveVFX_24
+  - first:
+      213: -3580235003255168365
+    second: BS10_EviternoSword_waveVFX_25
+  - first:
+      213: -3177150391404875460
+    second: BS10_EviternoSword_waveVFX_26
+  - first:
+      213: 6928306764931561377
+    second: BS10_EviternoSword_waveVFX_27
+  - first:
+      213: 1555557672800676261
+    second: BS10_EviternoSword_waveVFX_28
+  - first:
+      213: -7858055085612656122
+    second: BS10_EviternoSword_waveVFX_29
+  - first:
+      213: 1871978029223878237
+    second: BS10_EviternoSword_waveVFX_30
+  - first:
+      213: -969245588036630801
+    second: BS10_EviternoSword_waveVFX_31
+  - first:
+      213: -553148146758757675
+    second: BS10_EviternoSword_waveVFX_32
+  - first:
+      213: -7189209261745246861
+    second: BS10_EviternoSword_waveVFX_33
+  - first:
+      213: 6603710740368390651
+    second: BS10_EviternoSword_waveVFX_34
+  - first:
+      213: -7659474904189695308
+    second: BS10_EviternoSword_waveVFX_35
+  - first:
+      213: -2904005642552449483
+    second: BS10_EviternoSword_waveVFX_36
+  - first:
+      213: -3839987986655166873
+    second: BS10_EviternoSword_waveVFX_37
+  - first:
+      213: -6983647827860204849
+    second: BS10_EviternoSword_waveVFX_38
+  - first:
+      213: -3244016773236974483
+    second: BS10_EviternoSword_waveVFX_39
+  - first:
+      213: 6968561697688718045
+    second: BS10_EviternoSword_waveVFX_40
+  - first:
+      213: 992001125977724400
+    second: BS10_EviternoSword_waveVFX_41
+  - first:
+      213: 2875980458735353502
+    second: BS10_EviternoSword_waveVFX_42
+  - first:
+      213: -713861311139068183
+    second: BS10_EviternoSword_waveVFX_43
+  - first:
+      213: 373985880094815526
+    second: BS10_EviternoSword_waveVFX_44
+  - first:
+      213: -9216605062791633125
+    second: BS10_EviternoSword_waveVFX_45
+  - first:
+      213: 7093601994651621751
+    second: BS10_EviternoSword_waveVFX_46
+  - first:
+      213: -8886391058994894480
+    second: BS10_EviternoSword_waveVFX_47
+  - first:
+      213: -1037706547158691836
+    second: BS10_EviternoSword_waveVFX_48
+  - first:
+      213: 922315191941984158
+    second: BS10_EviternoSword_waveVFX_49
+  - first:
+      213: 5909620762410620359
+    second: BS10_EviternoSword_waveVFX_50
+  - first:
+      213: -8974501302670377210
+    second: BS10_EviternoSword_waveVFX_51
+  - first:
+      213: 8476152168972158012
+    second: BS10_EviternoSword_waveVFX_52
+  - first:
+      213: -6877885156534347849
+    second: BS10_EviternoSword_waveVFX_53
+  - first:
+      213: 8255603939140181329
+    second: BS10_EviternoSword_waveVFX_54
+  - first:
+      213: 3854758245621506703
+    second: BS10_EviternoSword_waveVFX_55
+  - first:
+      213: -7122658943111064905
+    second: BS10_EviternoSword_waveVFX_56
+  - first:
+      213: -1526614680921477445
+    second: BS10_EviternoSword_waveVFX_57
+  - first:
+      213: -3497638815585627337
+    second: BS10_EviternoSword_waveVFX_58
+  - first:
+      213: -1298528976264883427
+    second: BS10_EviternoSword_waveVFX_59
+  - first:
+      213: -4494352941847101186
+    second: BS10_EviternoSword_waveVFX_60
+  - first:
+      213: 2406483647325603114
+    second: BS10_EviternoSword_waveVFX_61
+  - first:
+      213: -574512873715396065
+    second: BS10_EviternoSword_waveVFX_62
+  - first:
+      213: 5431884506998946321
+    second: BS10_EviternoSword_waveVFX_63
+  - first:
+      213: -8670632260856995177
+    second: BS10_EviternoSword_waveVFX_64
+  - first:
+      213: 1170759124355736561
+    second: BS10_EviternoSword_waveVFX_65
+  - first:
+      213: 8985802305808203845
+    second: BS10_EviternoSword_waveVFX_66
+  - first:
+      213: -2013063071645295613
+    second: BS10_EviternoSword_waveVFX_67
+  - first:
+      213: -7057796709746248653
+    second: BS10_EviternoSword_waveVFX_68
+  - first:
+      213: 4564009695278394950
+    second: BS10_EviternoSword_waveVFX_69
+  - first:
+      213: 8108749522465443260
+    second: BS10_EviternoSword_waveVFX_70
+  - first:
+      213: -9133566690287978771
+    second: BS10_EviternoSword_waveVFX_71
+  - first:
+      213: 1926669516130205627
+    second: BS10_EviternoSword_waveVFX_72
+  - first:
+      213: 8501098005610065601
+    second: BS10_EviternoSword_waveVFX_73
+  - first:
+      213: -4824220087628533035
+    second: BS10_EviternoSword_waveVFX_74
+  - first:
+      213: -8372956485797013866
+    second: BS10_EviternoSword_waveVFX_75
+  - first:
+      213: -712297103128159589
+    second: BS10_EviternoSword_waveVFX_000
+  - first:
+      213: -2492206495484545487
+    second: BS10_EviternoSword_waveVFX_001
+  - first:
+      213: 3025672803592010745
+    second: BS10_EviternoSword_waveVFX_002
+  - first:
+      213: 8844936286033902077
+    second: BS10_EviternoSword_waveVFX_003
+  - first:
+      213: -7663689466535739163
+    second: BS10_EviternoSword_waveVFX_004
+  - first:
+      213: 7373259196528706307
+    second: BS10_EviternoSword_waveVFX_005
+  - first:
+      213: 6916744645320738344
+    second: BS10_EviternoSword_waveVFX_006
+  - first:
+      213: -253796575073711485
+    second: BS10_EviternoSword_waveVFX_007
+  - first:
+      213: 5169221722736305350
+    second: BS10_EviternoSword_waveVFX_008
+  - first:
+      213: -1961666315791558865
+    second: BS10_EviternoSword_waveVFX_009
+  - first:
+      213: -2881885034313864204
+    second: BS10_EviternoSword_waveVFX_010
+  - first:
+      213: -6988725332970270571
+    second: BS10_EviternoSword_waveVFX_011
+  - first:
+      213: -4898369341791809312
+    second: BS10_EviternoSword_waveVFX_012
+  - first:
+      213: -5636745104443594220
+    second: BS10_EviternoSword_waveVFX_013
+  - first:
+      213: 1854690257698129894
+    second: BS10_EviternoSword_waveVFX_014
+  - first:
+      213: -784613784488540639
+    second: BS10_EviternoSword_waveVFX_015
+  - first:
+      213: 6392738863573735540
+    second: BS10_EviternoSword_waveVFX_016
+  - first:
+      213: 8238018267767826201
+    second: BS10_EviternoSword_waveVFX_017
+  - first:
+      213: 6915481201797864875
+    second: BS10_EviternoSword_waveVFX_018
+  - first:
+      213: 7015230748260439457
+    second: BS10_EviternoSword_waveVFX_019
+  - first:
+      213: -4472438121631036951
+    second: BS10_EviternoSword_waveVFX_020
+  - first:
+      213: -3838861832814118564
+    second: BS10_EviternoSword_waveVFX_021
+  - first:
+      213: 5593308891430999955
+    second: BS10_EviternoSword_waveVFX_022
+  - first:
+      213: -8872308510368236746
+    second: BS10_EviternoSword_waveVFX_023
+  - first:
+      213: 8313559401321822787
+    second: BS10_EviternoSword_waveVFX_024
+  - first:
+      213: 6663212964552520191
+    second: BS10_EviternoSword_waveVFX_025
+  - first:
+      213: -6879903780577796814
+    second: BS10_EviternoSword_waveVFX_026
+  - first:
+      213: -5997694929561281802
+    second: BS10_EviternoSword_waveVFX_027
+  - first:
+      213: -3099950770466572075
+    second: BS10_EviternoSword_waveVFX_028
+  - first:
+      213: 2738077909413766276
+    second: BS10_EviternoSword_waveVFX_029
+  - first:
+      213: 2581093269439230077
+    second: BS10_EviternoSword_waveVFX_030
+  - first:
+      213: -2033009540315831931
+    second: BS10_EviternoSword_waveVFX_031
+  - first:
+      213: -4459494736430905634
+    second: BS10_EviternoSword_waveVFX_032
+  - first:
+      213: -1917954370144047160
+    second: BS10_EviternoSword_waveVFX_033
+  - first:
+      213: -1792298142554033700
+    second: BS10_EviternoSword_waveVFX_034
+  - first:
+      213: 2796930104652364499
+    second: BS10_EviternoSword_waveVFX_035
+  - first:
+      213: -8011755772182933687
+    second: BS10_EviternoSword_waveVFX_036
+  - first:
+      213: -7942444047970374829
+    second: BS10_EviternoSword_waveVFX_037
+  - first:
+      213: 1840232655853849647
+    second: BS10_EviternoSword_waveVFX_038
+  - first:
+      213: -5838885504553598440
+    second: BS10_EviternoSword_waveVFX_039
+  - first:
+      213: 732358459965130258
+    second: BS10_EviternoSword_waveVFX_040
+  - first:
+      213: -8337373653895428250
+    second: BS10_EviternoSword_waveVFX_041
+  - first:
+      213: -9017136854995016409
+    second: BS10_EviternoSword_waveVFX_042
+  - first:
+      213: -9197357888017701299
+    second: BS10_EviternoSword_waveVFX_043
+  - first:
+      213: -7441671110938252056
+    second: BS10_EviternoSword_waveVFX_044
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_000
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 388
+        width: 83
+        height: 70
+      alignment: 9
+      pivot: {x: 0.92771083, y: 0.042857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a91810f896d16f0800000000000000
+      internalID: -712297103128159589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 433
+        width: 83
+        height: 73
+      alignment: 9
+      pivot: {x: 0.9518072, y: 0.04109589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136f8b98567e96dd0800000000000000
+      internalID: -2492206495484545487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_002
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 396
+        width: 78
+        height: 77
+      alignment: 9
+      pivot: {x: 0.9230769, y: 0.051948052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb79a852695df920800000000000000
+      internalID: 3025672803592010745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_003
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 410
+        width: 83
+        height: 73
+      alignment: 9
+      pivot: {x: 0.90361446, y: 0.05479452}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9730e80b68fba70800000000000000
+      internalID: 8844936286033902077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_004
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 403
+        width: 83
+        height: 70
+      alignment: 9
+      pivot: {x: 0.91566265, y: 0.042857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e00c3eb80b15a590800000000000000
+      internalID: -7663689466535739163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_005
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 392
+        width: 73
+        height: 72
+      alignment: 9
+      pivot: {x: 0.94520545, y: 0.027777778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303c9fd8c24135660800000000000000
+      internalID: 7373259196528706307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_006
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 416
+        width: 74
+        height: 75
+      alignment: 9
+      pivot: {x: 0.9594595, y: 0.026666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8268d62cb963dff50800000000000000
+      internalID: 6916744645320738344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_007
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 384
+        width: 79
+        height: 71
+      alignment: 9
+      pivot: {x: 0.9113924, y: 0.028169014}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a45811c555a7cf0800000000000000
+      internalID: -253796575073711485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_008
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 190
+        width: 86
+        height: 54
+      alignment: 9
+      pivot: {x: 0.872093, y: 0.074074075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c42ee4e4c3ccb740800000000000000
+      internalID: 5169221722736305350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_009
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 134
+        width: 86
+        height: 56
+      alignment: 9
+      pivot: {x: 0.872093, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27156f01e2c6c4e0800000000000000
+      internalID: -1961666315791558865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_010
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 129
+        width: 86
+        height: 136
+      alignment: 9
+      pivot: {x: 0.88372093, y: 0.022058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb253684dc7108d0800000000000000
+      internalID: -2881885034313864204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_011
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 145
+        width: 87
+        height: 136
+      alignment: 9
+      pivot: {x: 0.87356323, y: 0.022058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5909887665f030f90800000000000000
+      internalID: -6988725332970270571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 290
+        width: 90
+        height: 143
+      alignment: 9
+      pivot: {x: 0.85555553, y: 0.013986014}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0d5db490f750cb0800000000000000
+      internalID: -4898369341791809312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 147
+        width: 92
+        height: 143
+      alignment: 9
+      pivot: {x: 0.84782606, y: 0.013986014}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41aa738313246c1b0800000000000000
+      internalID: -5636745104443594220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_014
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 0
+        width: 96
+        height: 145
+      alignment: 9
+      pivot: {x: 0.8645833, y: 0.013793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7897a76fe2db910800000000000000
+      internalID: 1854690257698129894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 95
+        height: 147
+      alignment: 9
+      pivot: {x: 0.8736842, y: 0.013605442}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1268fa98bed7c15f0800000000000000
+      internalID: -784613784488540639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_016
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 281
+        width: 91
+        height: 129
+      alignment: 9
+      pivot: {x: 0.8681319, y: 0.015503876}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4789521502297b850800000000000000
+      internalID: 6392738863573735540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_017
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 0
+        width: 91
+        height: 129
+      alignment: 9
+      pivot: {x: 0.8681319, y: 0.015503876}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917ea77b7f1535270800000000000000
+      internalID: 8238018267767826201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_018
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 260
+        width: 83
+        height: 128
+      alignment: 9
+      pivot: {x: 0.92771083, y: 0.0234375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad9d046389b8ff50800000000000000
+      internalID: 6915481201797864875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_019
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 256
+        width: 83
+        height: 128
+      alignment: 9
+      pivot: {x: 0.92771083, y: 0.0234375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5167f723b1b5160800000000000000
+      internalID: 7015230748260439457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_020
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 0
+        width: 83
+        height: 130
+      alignment: 9
+      pivot: {x: 0.9518072, y: 0.023076924}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e944407935bee1c0800000000000000
+      internalID: -4472438121631036951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_021
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 130
+        width: 83
+        height: 130
+      alignment: 9
+      pivot: {x: 0.9518072, y: 0.023076924}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c593f41908f99bac0800000000000000
+      internalID: -3838861832814118564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_022
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 282
+        width: 78
+        height: 134
+      alignment: 9
+      pivot: {x: 0.9230769, y: 0.029850746}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39757c85dcc6f9d40800000000000000
+      internalID: 5593308891430999955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_023
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 0
+        width: 78
+        height: 134
+      alignment: 9
+      pivot: {x: 0.9230769, y: 0.029850746}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b73d5da6a3fd480800000000000000
+      internalID: -8872308510368236746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_024
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 0
+        width: 86
+        height: 131
+      alignment: 9
+      pivot: {x: 0.872093, y: 0.030534351}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a75e67a32bf5370800000000000000
+      internalID: 8313559401321822787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_025
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 265
+        width: 86
+        height: 131
+      alignment: 9
+      pivot: {x: 0.872093, y: 0.030534351}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff13ee653ec787c50800000000000000
+      internalID: 6663212964552520191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_026
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 128
+        width: 84
+        height: 128
+      alignment: 9
+      pivot: {x: 0.9047619, y: 0.0234375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d1bcd76fba580a0800000000000000
+      internalID: -6879903780577796814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_027
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 0
+        width: 84
+        height: 128
+      alignment: 9
+      pivot: {x: 0.9047619, y: 0.0234375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa965c1d38e3cca0800000000000000
+      internalID: -5997694929561281802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_028
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 134
+        width: 74
+        height: 129
+      alignment: 9
+      pivot: {x: 0.9324324, y: 0.015503876}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d83421d233caf4d0800000000000000
+      internalID: -3099950770466572075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_029
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 263
+        width: 73
+        height: 129
+      alignment: 9
+      pivot: {x: 0.94520545, y: 0.015503876}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484a3f50a5b9ff520800000000000000
+      internalID: 2738077909413766276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_030
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 0
+        width: 74
+        height: 132
+      alignment: 9
+      pivot: {x: 0.9594595, y: 0.015151516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70b31147a2e1d320800000000000000
+      internalID: 2581093269439230077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_031
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 0
+        width: 74
+        height: 132
+      alignment: 9
+      pivot: {x: 0.9594595, y: 0.015151516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581ae7c289c49c3e0800000000000000
+      internalID: -2033009540315831931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_032
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 0
+        width: 79
+        height: 129
+      alignment: 9
+      pivot: {x: 0.9113924, y: 0.015503876}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6cf452a21bc12c0800000000000000
+      internalID: -4459494736430905634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_033
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 0
+        width: 79
+        height: 129
+      alignment: 9
+      pivot: {x: 0.9113924, y: 0.015503876}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfe72089ae0265e0800000000000000
+      internalID: -1917954370144047160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_034
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 131
+        width: 81
+        height: 136
+      alignment: 9
+      pivot: {x: 0.9506173, y: 0.022058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd17979d55a7027e0800000000000000
+      internalID: -1792298142554033700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_035
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 267
+        width: 81
+        height: 136
+      alignment: 9
+      pivot: {x: 0.9506173, y: 0.022058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da76658c11b0d620800000000000000
+      internalID: 2796930104652364499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_036
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 78
+        height: 141
+      alignment: 9
+      pivot: {x: 1.0128205, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fc9d3c29680d090800000000000000
+      internalID: -8011755772182933687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_037
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 141
+        width: 78
+        height: 141
+      alignment: 9
+      pivot: {x: 1.0128205, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b6f402835c6c190800000000000000
+      internalID: -7942444047970374829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_038
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 134
+        width: 69
+        height: 144
+      alignment: 9
+      pivot: {x: 1.1014493, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c0e3cb9d1d98910800000000000000
+      internalID: 1840232655853849647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_039
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 278
+        width: 54
+        height: 144
+      alignment: 9
+      pivot: {x: 1.4074074, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812c7e0c19c18fea0800000000000000
+      internalID: -5838885504553598440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_040
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 134
+        width: 46
+        height: 144
+      alignment: 9
+      pivot: {x: 1.8043479, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216497e932cd92a00800000000000000
+      internalID: 732358459965130258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_041
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 134
+        width: 46
+        height: 144
+      alignment: 9
+      pivot: {x: 1.8043479, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667ccd7c5d2bb4c80800000000000000
+      internalID: -8337373653895428250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_042
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 134
+        width: 30
+        height: 144
+      alignment: 9
+      pivot: {x: 2.8333333, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72560f22ec1bcd280800000000000000
+      internalID: -9017136854995016409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_043
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 134
+        width: 30
+        height: 144
+      alignment: 9
+      pivot: {x: 2.8333333, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4661940bbb6c5080800000000000000
+      internalID: -9197357888017701299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_waveVFX_044
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 147
+        width: 1
+        height: 1
+      alignment: 9
+      pivot: {x: 97, y: 11}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec2d316d8fd9b890800000000000000
+      internalID: -7441671110938252056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS10_EviternoSword_waveVFX_0: -9066027261651521207
+      BS10_EviternoSword_waveVFX_000: -712297103128159589
+      BS10_EviternoSword_waveVFX_001: -2492206495484545487
+      BS10_EviternoSword_waveVFX_002: 3025672803592010745
+      BS10_EviternoSword_waveVFX_003: 8844936286033902077
+      BS10_EviternoSword_waveVFX_004: -7663689466535739163
+      BS10_EviternoSword_waveVFX_005: 7373259196528706307
+      BS10_EviternoSword_waveVFX_006: 6916744645320738344
+      BS10_EviternoSword_waveVFX_007: -253796575073711485
+      BS10_EviternoSword_waveVFX_008: 5169221722736305350
+      BS10_EviternoSword_waveVFX_009: -1961666315791558865
+      BS10_EviternoSword_waveVFX_010: -2881885034313864204
+      BS10_EviternoSword_waveVFX_011: -6988725332970270571
+      BS10_EviternoSword_waveVFX_012: -4898369341791809312
+      BS10_EviternoSword_waveVFX_013: -5636745104443594220
+      BS10_EviternoSword_waveVFX_014: 1854690257698129894
+      BS10_EviternoSword_waveVFX_015: -784613784488540639
+      BS10_EviternoSword_waveVFX_016: 6392738863573735540
+      BS10_EviternoSword_waveVFX_017: 8238018267767826201
+      BS10_EviternoSword_waveVFX_018: 6915481201797864875
+      BS10_EviternoSword_waveVFX_019: 7015230748260439457
+      BS10_EviternoSword_waveVFX_020: -4472438121631036951
+      BS10_EviternoSword_waveVFX_021: -3838861832814118564
+      BS10_EviternoSword_waveVFX_022: 5593308891430999955
+      BS10_EviternoSword_waveVFX_023: -8872308510368236746
+      BS10_EviternoSword_waveVFX_024: 8313559401321822787
+      BS10_EviternoSword_waveVFX_025: 6663212964552520191
+      BS10_EviternoSword_waveVFX_026: -6879903780577796814
+      BS10_EviternoSword_waveVFX_027: -5997694929561281802
+      BS10_EviternoSword_waveVFX_028: -3099950770466572075
+      BS10_EviternoSword_waveVFX_029: 2738077909413766276
+      BS10_EviternoSword_waveVFX_030: 2581093269439230077
+      BS10_EviternoSword_waveVFX_031: -2033009540315831931
+      BS10_EviternoSword_waveVFX_032: -4459494736430905634
+      BS10_EviternoSword_waveVFX_033: -1917954370144047160
+      BS10_EviternoSword_waveVFX_034: -1792298142554033700
+      BS10_EviternoSword_waveVFX_035: 2796930104652364499
+      BS10_EviternoSword_waveVFX_036: -8011755772182933687
+      BS10_EviternoSword_waveVFX_037: -7942444047970374829
+      BS10_EviternoSword_waveVFX_038: 1840232655853849647
+      BS10_EviternoSword_waveVFX_039: -5838885504553598440
+      BS10_EviternoSword_waveVFX_040: 732358459965130258
+      BS10_EviternoSword_waveVFX_041: -8337373653895428250
+      BS10_EviternoSword_waveVFX_042: -9017136854995016409
+      BS10_EviternoSword_waveVFX_043: -9197357888017701299
+      BS10_EviternoSword_waveVFX_044: -7441671110938252056
+      BS10_EviternoSword_waveVFX_1: 5973757756319398476
+      BS10_EviternoSword_waveVFX_10: -4057748863751660996
+      BS10_EviternoSword_waveVFX_11: -2491121199248720627
+      BS10_EviternoSword_waveVFX_12: -7392626115873103454
+      BS10_EviternoSword_waveVFX_13: 7881198368512201718
+      BS10_EviternoSword_waveVFX_14: -607514623214497804
+      BS10_EviternoSword_waveVFX_15: 279934690236395140
+      BS10_EviternoSword_waveVFX_16: -1564491749843929193
+      BS10_EviternoSword_waveVFX_17: -4557800556178295338
+      BS10_EviternoSword_waveVFX_18: -7927705984282443968
+      BS10_EviternoSword_waveVFX_19: -2883333379694728963
+      BS10_EviternoSword_waveVFX_2: 989373364827837423
+      BS10_EviternoSword_waveVFX_20: -7765078980063425298
+      BS10_EviternoSword_waveVFX_21: -5156536553415983481
+      BS10_EviternoSword_waveVFX_22: -416075788155421135
+      BS10_EviternoSword_waveVFX_23: 5453981214765781658
+      BS10_EviternoSword_waveVFX_24: 5091672887122029827
+      BS10_EviternoSword_waveVFX_25: -3580235003255168365
+      BS10_EviternoSword_waveVFX_26: -3177150391404875460
+      BS10_EviternoSword_waveVFX_27: 6928306764931561377
+      BS10_EviternoSword_waveVFX_28: 1555557672800676261
+      BS10_EviternoSword_waveVFX_29: -7858055085612656122
+      BS10_EviternoSword_waveVFX_3: 1225166673402837491
+      BS10_EviternoSword_waveVFX_30: 1871978029223878237
+      BS10_EviternoSword_waveVFX_31: -969245588036630801
+      BS10_EviternoSword_waveVFX_32: -553148146758757675
+      BS10_EviternoSword_waveVFX_33: -7189209261745246861
+      BS10_EviternoSword_waveVFX_34: 6603710740368390651
+      BS10_EviternoSword_waveVFX_35: -7659474904189695308
+      BS10_EviternoSword_waveVFX_36: -2904005642552449483
+      BS10_EviternoSword_waveVFX_37: -3839987986655166873
+      BS10_EviternoSword_waveVFX_38: -6983647827860204849
+      BS10_EviternoSword_waveVFX_39: -3244016773236974483
+      BS10_EviternoSword_waveVFX_4: 586854462224170704
+      BS10_EviternoSword_waveVFX_40: 6968561697688718045
+      BS10_EviternoSword_waveVFX_41: 992001125977724400
+      BS10_EviternoSword_waveVFX_42: 2875980458735353502
+      BS10_EviternoSword_waveVFX_43: -713861311139068183
+      BS10_EviternoSword_waveVFX_44: 373985880094815526
+      BS10_EviternoSword_waveVFX_45: -9216605062791633125
+      BS10_EviternoSword_waveVFX_46: 7093601994651621751
+      BS10_EviternoSword_waveVFX_47: -8886391058994894480
+      BS10_EviternoSword_waveVFX_48: -1037706547158691836
+      BS10_EviternoSword_waveVFX_49: 922315191941984158
+      BS10_EviternoSword_waveVFX_5: -5690186164302920841
+      BS10_EviternoSword_waveVFX_50: 5909620762410620359
+      BS10_EviternoSword_waveVFX_51: -8974501302670377210
+      BS10_EviternoSword_waveVFX_52: 8476152168972158012
+      BS10_EviternoSword_waveVFX_53: -6877885156534347849
+      BS10_EviternoSword_waveVFX_54: 8255603939140181329
+      BS10_EviternoSword_waveVFX_55: 3854758245621506703
+      BS10_EviternoSword_waveVFX_56: -7122658943111064905
+      BS10_EviternoSword_waveVFX_57: -1526614680921477445
+      BS10_EviternoSword_waveVFX_58: -3497638815585627337
+      BS10_EviternoSword_waveVFX_59: -1298528976264883427
+      BS10_EviternoSword_waveVFX_6: -5260650768716593096
+      BS10_EviternoSword_waveVFX_60: -4494352941847101186
+      BS10_EviternoSword_waveVFX_61: 2406483647325603114
+      BS10_EviternoSword_waveVFX_62: -574512873715396065
+      BS10_EviternoSword_waveVFX_63: 5431884506998946321
+      BS10_EviternoSword_waveVFX_64: -8670632260856995177
+      BS10_EviternoSword_waveVFX_65: 1170759124355736561
+      BS10_EviternoSword_waveVFX_66: 8985802305808203845
+      BS10_EviternoSword_waveVFX_67: -2013063071645295613
+      BS10_EviternoSword_waveVFX_68: -7057796709746248653
+      BS10_EviternoSword_waveVFX_69: 4564009695278394950
+      BS10_EviternoSword_waveVFX_7: 1506564723544370944
+      BS10_EviternoSword_waveVFX_70: 8108749522465443260
+      BS10_EviternoSword_waveVFX_71: -9133566690287978771
+      BS10_EviternoSword_waveVFX_72: 1926669516130205627
+      BS10_EviternoSword_waveVFX_73: 8501098005610065601
+      BS10_EviternoSword_waveVFX_74: -4824220087628533035
+      BS10_EviternoSword_waveVFX_75: -8372956485797013866
+      BS10_EviternoSword_waveVFX_8: 6238773338295697978
+      BS10_EviternoSword_waveVFX_9: 1929164727401410001
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

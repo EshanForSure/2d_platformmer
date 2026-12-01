@@ -1,0 +1,419 @@
+fileFormatVersion: 2
+guid: 01346c995f3423d43afc6eab85d0c3d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8639708861331254762
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_0
+  - first:
+      213: -2612715498387963447
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_1
+  - first:
+      213: 8906115967637449468
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_2
+  - first:
+      213: 3369142529160972295
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_3
+  - first:
+      213: 5588320168925567473
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_4
+  - first:
+      213: 1718451978365913805
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_5
+  - first:
+      213: -5836931350614828668
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_6
+  - first:
+      213: 1721729669052488009
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_7
+  - first:
+      213: 4191387792319563094
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_8
+  - first:
+      213: 7192347616206971970
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_9
+  - first:
+      213: -7597454084282321214
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_00
+  - first:
+      213: 80099091252969596
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_01
+  - first:
+      213: -1340303299135476167
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_02
+  - first:
+      213: -3540334976732094262
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_03
+  - first:
+      213: -1840663724240120752
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_04
+  - first:
+      213: 8358985674432822438
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_05
+  - first:
+      213: 6644603304296465017
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_06
+  - first:
+      213: 6530017906526389327
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_07
+  - first:
+      213: 7326761600619160716
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_08
+  - first:
+      213: -3718814778825148996
+    second: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_00
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 25
+        width: 32
+        height: 9
+      alignment: 9
+      pivot: {x: 0.65625, y: 0.43777806}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6f20d63cb609690800000000000000
+      internalID: -7597454084282321214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_01
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 15
+        width: 32
+        height: 10
+      alignment: 9
+      pivot: {x: 0.65625, y: 0.49400026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7007f8f2b19c1100800000000000000
+      internalID: 80099091252969596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_02
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 0
+        width: 31
+        height: 12
+      alignment: 9
+      pivot: {x: 0.67741936, y: 0.66166687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93eeebb2049466de0800000000000000
+      internalID: -1340303299135476167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_03
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 29
+        height: 15
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.7293335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac02efd98143edec0800000000000000
+      internalID: -3540334976732094262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_04
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 39
+        width: 28
+        height: 16
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.74625015}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05458b55816a476e0800000000000000
+      internalID: -1840663724240120752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_05
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 0
+        width: 28
+        height: 19
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.7863159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acb52fde25110470800000000000000
+      internalID: 8358985674432822438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 21
+        width: 28
+        height: 20
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.7970001}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9724af9208f563c50800000000000000
+      internalID: 6644603304296465017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 41
+        width: 28
+        height: 20
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.94700015}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44027f30b84f9a50800000000000000
+      internalID: 6530017906526389327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 28
+        height: 21
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.997143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84a0ee5bd2eda560800000000000000
+      internalID: 7326761600619160716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_doubleJumpSequenceRevamp2_fixedPointVFX_09
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 19
+        width: 26
+        height: 20
+      alignment: 9
+      pivot: {x: 0.65384614, y: 1.0970001}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb577aa69ad146cc0800000000000000
+      internalID: -3718814778825148996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_0: 8639708861331254762
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_00: -7597454084282321214
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_01: 80099091252969596
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_02: -1340303299135476167
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_03: -3540334976732094262
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_04: -1840663724240120752
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_05: 8358985674432822438
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_06: 6644603304296465017
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_07: 6530017906526389327
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_08: 7326761600619160716
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_09: -3718814778825148996
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_1: -2612715498387963447
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_2: 8906115967637449468
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_3: 3369142529160972295
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_4: 5588320168925567473
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_5: 1718451978365913805
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_6: -5836931350614828668
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_7: 1721729669052488009
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_8: 4191387792319563094
+      TPO_doubleJumpSequenceRevamp2_fixedPointVFX_9: 7192347616206971970
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

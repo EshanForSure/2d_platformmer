@@ -1,0 +1,1971 @@
+fileFormatVersion: 2
+guid: 6f2b3142b7b97c148b35b52317b3111b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3274635182917777216
+    second: x_fxBolt_0
+  - first:
+      213: 5056931795864345186
+    second: x_fxBolt_1
+  - first:
+      213: 3208563332169276867
+    second: x_fxBolt_2
+  - first:
+      213: 7948965715655367088
+    second: x_fxBolt_3
+  - first:
+      213: 3236131868879376921
+    second: x_fxBolt_4
+  - first:
+      213: 1348245546749167548
+    second: x_fxBolt_5
+  - first:
+      213: -7364966313199541462
+    second: x_fxBolt_6
+  - first:
+      213: -137944756597739712
+    second: x_fxBolt_7
+  - first:
+      213: 2881436610631346390
+    second: x_fxBolt_8
+  - first:
+      213: 5735912255585670437
+    second: x_fxBolt_9
+  - first:
+      213: 6123929430384573094
+    second: x_fxBolt_10
+  - first:
+      213: 5779834162405986200
+    second: x_fxBolt_11
+  - first:
+      213: -3360829778646085437
+    second: x_fxBolt_12
+  - first:
+      213: -2200206185027362064
+    second: x_fxBolt_13
+  - first:
+      213: 3479373670415944339
+    second: x_fxBolt_14
+  - first:
+      213: -3587472161266926795
+    second: x_fxBolt_15
+  - first:
+      213: 3432941585148103701
+    second: x_fxBolt_16
+  - first:
+      213: -347605369067245471
+    second: x_fxBolt_17
+  - first:
+      213: 8792405908251093125
+    second: x_fxBolt_18
+  - first:
+      213: -4161125902875638874
+    second: x_fxBolt_19
+  - first:
+      213: 836800861167480706
+    second: x_fxBolt_20
+  - first:
+      213: -2526689053051423650
+    second: x_fxBolt_21
+  - first:
+      213: 5468134949793194331
+    second: x_fxBolt_22
+  - first:
+      213: 867993208569237297
+    second: x_fxBolt_23
+  - first:
+      213: 5969984062252513913
+    second: x_fxBolt_24
+  - first:
+      213: 4539380890585676773
+    second: x_fxBolt_25
+  - first:
+      213: 5293220762290334327
+    second: x_fxBolt_26
+  - first:
+      213: 7962094883783692280
+    second: x_fxBolt_27
+  - first:
+      213: 3316483982924888942
+    second: x_fxBolt_28
+  - first:
+      213: 5071100317725972373
+    second: x_fxBolt_29
+  - first:
+      213: 2457095383866936995
+    second: x_fxBolt_30
+  - first:
+      213: 4393793956703218673
+    second: x_fxBolt_31
+  - first:
+      213: -4745840809443396417
+    second: x_fxBolt_32
+  - first:
+      213: -6726395215424417039
+    second: x_fxBolt_33
+  - first:
+      213: -8393804918635496775
+    second: x_fxBolt_34
+  - first:
+      213: -6712235879859420293
+    second: x_fxBolt_35
+  - first:
+      213: -6550575064595278571
+    second: x_fxBolt_36
+  - first:
+      213: -8350861107513831494
+    second: x_fxBolt_37
+  - first:
+      213: -1835122342882592285
+    second: x_fxBolt_38
+  - first:
+      213: 8027358598166168481
+    second: x_fxBolt_39
+  - first:
+      213: -3441792761546515011
+    second: x_fxBolt_40
+  - first:
+      213: -4190846356014040081
+    second: x_fxBolt_41
+  - first:
+      213: -9151726990126770265
+    second: x_fxBolt_42
+  - first:
+      213: -7709647798287550078
+    second: x_fxBolt_43
+  - first:
+      213: -1719677274286147099
+    second: x_fxBolt_44
+  - first:
+      213: 6130251893708949702
+    second: x_fxBolt_45
+  - first:
+      213: -2556225377832203605
+    second: x_fxBolt_46
+  - first:
+      213: 4019107509728492291
+    second: x_fxBolt_000
+  - first:
+      213: -4327857064536178737
+    second: x_fxBolt_001
+  - first:
+      213: -2913895325460136618
+    second: x_fxBolt_002
+  - first:
+      213: 2848141706709509879
+    second: x_fxBolt_003
+  - first:
+      213: 6650101276300290945
+    second: x_fxBolt_004
+  - first:
+      213: 2889299634411592130
+    second: x_fxBolt_005
+  - first:
+      213: 4600989804460693382
+    second: x_fxBolt_006
+  - first:
+      213: -2573181752691560318
+    second: x_fxBolt_007
+  - first:
+      213: -433223311163666890
+    second: x_fxBolt_008
+  - first:
+      213: -6416357259675228712
+    second: x_fxBolt_009
+  - first:
+      213: -6800155970847828436
+    second: x_fxBolt_010
+  - first:
+      213: 5593399926653939318
+    second: x_fxBolt_011
+  - first:
+      213: 8502760687844004215
+    second: x_fxBolt_012
+  - first:
+      213: 3020047141866260959
+    second: x_fxBolt_013
+  - first:
+      213: 4799532533671636079
+    second: x_fxBolt_014
+  - first:
+      213: 3086192891678512330
+    second: x_fxBolt_015
+  - first:
+      213: -1352836406212835565
+    second: x_fxBolt_016
+  - first:
+      213: -542337463025290373
+    second: x_fxBolt_017
+  - first:
+      213: 4067892095177984871
+    second: x_fxBolt_018
+  - first:
+      213: 7396868091434937556
+    second: x_fxBolt_019
+  - first:
+      213: -2369858122539238681
+    second: x_fxBolt_020
+  - first:
+      213: 6293410470706628688
+    second: x_fxBolt_021
+  - first:
+      213: -2383322667956424378
+    second: x_fxBolt_022
+  - first:
+      213: -8503434701425843137
+    second: x_fxBolt_023
+  - first:
+      213: -3012464894891212752
+    second: x_fxBolt_024
+  - first:
+      213: -2187189902724246061
+    second: x_fxBolt_025
+  - first:
+      213: -5797861331488874109
+    second: x_fxBolt_026
+  - first:
+      213: 7786106755573945372
+    second: x_fxBolt_027
+  - first:
+      213: -8270873195051596356
+    second: x_fxBolt_028
+  - first:
+      213: 7434073011515910278
+    second: x_fxBolt_029
+  - first:
+      213: -551680843964053090
+    second: x_fxBolt_030
+  - first:
+      213: 6000641370427051426
+    second: x_fxBolt_031
+  - first:
+      213: 6339798394806291195
+    second: x_fxBolt_032
+  - first:
+      213: 7241210948131801201
+    second: x_fxBolt_033
+  - first:
+      213: -1061638260925040274
+    second: x_fxBolt_034
+  - first:
+      213: -7399360455953950033
+    second: x_fxBolt_035
+  - first:
+      213: 2884083415269995091
+    second: x_fxBolt_036
+  - first:
+      213: -3339615158521949557
+    second: x_fxBolt_037
+  - first:
+      213: -7132321387996886495
+    second: x_fxBolt_038
+  - first:
+      213: 3560502095504692995
+    second: x_fxBolt_039
+  - first:
+      213: -391501214085186463
+    second: x_fxBolt_040
+  - first:
+      213: 8938595994500799244
+    second: x_fxBolt_041
+  - first:
+      213: -8961252344029396408
+    second: x_fxBolt_042
+  - first:
+      213: -812737736189705539
+    second: x_fxBolt_043
+  - first:
+      213: 7531438915533625613
+    second: x_fxBolt_044
+  - first:
+      213: -257868644981827878
+    second: x_fxBolt_045
+  - first:
+      213: -4707166386233214644
+    second: x_fxBolt_046
+  - first:
+      213: -366474922176660160
+    second: x_fxBolt_047
+  - first:
+      213: -5471842845875519703
+    second: x_fxBolt_048
+  - first:
+      213: -3077194777335421559
+    second: x_fxBolt_049
+  - first:
+      213: -4069924606926929140
+    second: x_fxBolt_050
+  - first:
+      213: 8463142209045573942
+    second: x_fxBolt_051
+  - first:
+      213: 3497633714845842023
+    second: x_fxBolt_052
+  - first:
+      213: 4866926737586568545
+    second: x_fxBolt_053
+  - first:
+      213: 1703440332407347242
+    second: x_fxBolt_054
+  - first:
+      213: 3993849475984047904
+    second: x_fxBolt_055
+  - first:
+      213: -4522416529065162434
+    second: x_fxBolt_056
+  - first:
+      213: -3404301853196389795
+    second: x_fxBolt_057
+  - first:
+      213: -3342982029028558707
+    second: x_fxBolt_058
+  - first:
+      213: 6888375987674924640
+    second: x_fxBolt_059
+  - first:
+      213: -394757614355093602
+    second: x_fxBolt_060
+  - first:
+      213: 1346478771669838749
+    second: x_fxBolt_061
+  - first:
+      213: -4671064504889045571
+    second: x_fxBolt_062
+  - first:
+      213: 5648216126993351251
+    second: x_fxBolt_063
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: x_fxBolt_000
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 276
+        width: 14
+        height: 143
+      alignment: 9
+      pivot: {x: 0.58571434, y: -0.012587408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30bb8776cfcb6c730800000000000000
+      internalID: 4019107509728492291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_001
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 282
+        width: 13
+        height: 143
+      alignment: 9
+      pivot: {x: 0.55384624, y: 0.008391614}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcff7a50eec50f3c0800000000000000
+      internalID: -4327857064536178737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_002
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 288
+        width: 15
+        height: 159
+      alignment: 9
+      pivot: {x: 0.54666674, y: 0.026415098}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65df645d3a3cf87d0800000000000000
+      internalID: -2913895325460136618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_003
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 276
+        width: 15
+        height: 140
+      alignment: 9
+      pivot: {x: 0.54666674, y: -0.105714284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6256acac1a68720800000000000000
+      internalID: 2848141706709509879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_004
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 131
+        width: 15
+        height: 140
+      alignment: 9
+      pivot: {x: 0.54666674, y: -0.08428571}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b204680e7e94c50800000000000000
+      internalID: 6650101276300290945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_005
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 271
+        width: 16
+        height: 140
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.062857136}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9d4c695bad81820800000000000000
+      internalID: 2889299634411592130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_006
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 271
+        width: 16
+        height: 140
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.041428566}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687d21e99dff9df30800000000000000
+      internalID: 4600989804460693382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_007
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 131
+        width: 16
+        height: 140
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.019999994}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2807d4844d83a4cd0800000000000000
+      internalID: -2573181752691560318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_008
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 131
+        width: 16
+        height: 140
+      alignment: 9
+      pivot: {x: 0.57500005, y: 0.0014285769}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ecbad91b1ecf9f0800000000000000
+      internalID: -433223311163666890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_009
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 271
+        width: 15
+        height: 140
+      alignment: 9
+      pivot: {x: 0.6133334, y: 0.022857148}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d52f01511584f6a0800000000000000
+      internalID: -6416357259675228712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_010
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 131
+        width: 15
+        height: 148
+      alignment: 9
+      pivot: {x: 0.6133334, y: -0.045945942}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c261d5c5c2ef0a1a0800000000000000
+      internalID: -6800155970847828436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_011
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 0
+        width: 14
+        height: 119
+      alignment: 9
+      pivot: {x: 0.65714294, y: -0.2840336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e67e2299fbf9d40800000000000000
+      internalID: 5593399926653939318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_012
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 0
+        width: 13
+        height: 119
+      alignment: 9
+      pivot: {x: 0.6307693, y: -0.2588235}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7711919cbcfdff570800000000000000
+      internalID: 8502760687844004215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_013
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 0
+        width: 12
+        height: 119
+      alignment: 9
+      pivot: {x: 0.6833334, y: -0.23361345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd94fd7efdc59e920800000000000000
+      internalID: 3020047141866260959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_014
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 0
+        width: 11
+        height: 119
+      alignment: 9
+      pivot: {x: 0.65454555, y: -0.20840335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cad6d096d5b9240800000000000000
+      internalID: 4799532533671636079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_015
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 10
+        height: 119
+      alignment: 9
+      pivot: {x: 0.62000006, y: -0.18319327}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac455d8651c54da20800000000000000
+      internalID: 3086192891678512330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_016
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 0
+        width: 8
+        height: 119
+      alignment: 9
+      pivot: {x: 0.6500001, y: -0.15798318}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317c778c472c93de0800000000000000
+      internalID: -1352836406212835565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_017
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 0
+        width: 8
+        height: 119
+      alignment: 9
+      pivot: {x: 0.6500001, y: -0.1327731}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73bdf763fa3978f0800000000000000
+      internalID: -542337463025290373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_018
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 0
+        width: 10
+        height: 119
+      alignment: 9
+      pivot: {x: 0.62000006, y: -0.10756302}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b04b5de4e047830800000000000000
+      internalID: 4067892095177984871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_019
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 314
+        width: 11
+        height: 119
+      alignment: 9
+      pivot: {x: 0.65454555, y: -0.082352936}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dca660c654f6a660800000000000000
+      internalID: 7396868091434937556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_020
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 0
+        width: 12
+        height: 119
+      alignment: 9
+      pivot: {x: 0.6833334, y: -0.05714285}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea79f5f7929c1fd0800000000000000
+      internalID: -2369858122539238681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_021
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 270
+        width: 12
+        height: 151
+      alignment: 9
+      pivot: {x: 0.6833334, y: -0.025165558}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058413caa7fa65750800000000000000
+      internalID: 6293410470706628688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_022
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 270
+        width: 12
+        height: 151
+      alignment: 9
+      pivot: {x: 0.6833334, y: -0.005298008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641325f29acbceed0800000000000000
+      internalID: -2383322667956424378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_023
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 131
+        width: 13
+        height: 151
+      alignment: 9
+      pivot: {x: 0.7076924, y: 0.014569541}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3468c2313bbdf980800000000000000
+      internalID: -8503434701425843137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_024
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 131
+        width: 13
+        height: 137
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.129927}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030cca983239136d0800000000000000
+      internalID: -3012464894891212752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_025
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 131
+        width: 13
+        height: 137
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.08613138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d5dcc72f5a85a1e0800000000000000
+      internalID: -2187189902724246061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_026
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 131
+        width: 14
+        height: 137
+      alignment: 9
+      pivot: {x: 0.65714294, y: -0.06423357}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381e1af56dbd98fa0800000000000000
+      internalID: -5797861331488874109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_027
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 268
+        width: 15
+        height: 137
+      alignment: 9
+      pivot: {x: 0.6133334, y: -0.04233576}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14114577decd0c60800000000000000
+      internalID: 7786106755573945372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_028
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 131
+        width: 15
+        height: 137
+      alignment: 9
+      pivot: {x: 0.6133334, y: -0.02043795}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb546aa66a4f73d80800000000000000
+      internalID: -8270873195051596356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_029
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 131
+        width: 14
+        height: 137
+      alignment: 9
+      pivot: {x: 0.58571434, y: 0.0014598595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68869bd34022b2760800000000000000
+      internalID: 7434073011515910278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_030
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 131
+        width: 16
+        height: 157
+      alignment: 9
+      pivot: {x: 0.57500005, y: 0.02038217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99822202390858f0800000000000000
+      internalID: -551680843964053090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_031
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 131
+        width: 16
+        height: 144
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.06805555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad41dc988f864350800000000000000
+      internalID: 6000641370427051426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_032
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 275
+        width: 16
+        height: 144
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.047222216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa4506ec0d7bf750800000000000000
+      internalID: 6339798394806291195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_033
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 0
+        width: 16
+        height: 131
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.1664122}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178c013edf2fd7460800000000000000
+      internalID: 7241210948131801201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_034
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 0
+        width: 16
+        height: 131
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.14351144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69799160ad4441f0800000000000000
+      internalID: -1061638260925040274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_035
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 0
+        width: 16
+        height: 131
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.120610684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faadac96ed0305990800000000000000
+      internalID: -7399360455953950033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_036
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 0
+        width: 16
+        height: 131
+      alignment: 9
+      pivot: {x: 0.57500005, y: -0.09770992}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35273cde592560820800000000000000
+      internalID: 2884083415269995091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_037
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 0
+        width: 14
+        height: 131
+      alignment: 9
+      pivot: {x: 0.58571434, y: -0.07480916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b821ac515bd47a1d0800000000000000
+      internalID: -3339615158521949557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_038
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 0
+        width: 14
+        height: 131
+      alignment: 9
+      pivot: {x: 0.58571434, y: -0.051908392}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a468c7c77e40d90800000000000000
+      internalID: -7132321387996886495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_039
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 0
+        width: 13
+        height: 131
+      alignment: 9
+      pivot: {x: 0.6307693, y: -0.029007629}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3075790aac1796130800000000000000
+      internalID: 3560502095504692995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_040
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 0
+        width: 12
+        height: 131
+      alignment: 9
+      pivot: {x: 0.6833334, y: -0.006106864}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c715558bb119af0800000000000000
+      internalID: -391501214085186463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_041
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 0
+        width: 13
+        height: 131
+      alignment: 9
+      pivot: {x: 0.7076924, y: 0.0167939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b13f2c2b54c0c70800000000000000
+      internalID: 8938595994500799244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_042
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 131
+        width: 13
+        height: 139
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.11366906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842cd7bc87c33a380800000000000000
+      internalID: -8961252344029396408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_043
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 131
+        width: 13
+        height: 139
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.09208632}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db28bd2c55398b4f0800000000000000
+      internalID: -812737736189705539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_044
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 131
+        width: 13
+        height: 139
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.07050359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d095fe75acb058860800000000000000
+      internalID: 7531438915533625613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_045
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 131
+        width: 13
+        height: 138
+      alignment: 9
+      pivot: {x: 0.7076924, y: -0.049275357}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6952965dddb6cf0800000000000000
+      internalID: -257868644981827878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_046
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 131
+        width: 14
+        height: 138
+      alignment: 9
+      pivot: {x: 0.65714294, y: -0.027536226}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49f8e18c19ccaeb0800000000000000
+      internalID: -4707166386233214644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_047
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 131
+        width: 14
+        height: 138
+      alignment: 9
+      pivot: {x: 0.65714294, y: -0.005797096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d329cfff40aeaf0800000000000000
+      internalID: -366474922176660160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_048
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 131
+        width: 14
+        height: 139
+      alignment: 9
+      pivot: {x: 0.58571434, y: 0.023021588}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92fb3d83ceb1014b0800000000000000
+      internalID: -5471842845875519703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_049
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 131
+        width: 14
+        height: 145
+      alignment: 9
+      pivot: {x: 0.58571434, y: -0.0675862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9852c3857ab9b45d0800000000000000
+      internalID: -3077194777335421559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_050
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 131
+        width: 15
+        height: 145
+      alignment: 9
+      pivot: {x: 0.54666674, y: -0.046896547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03cf752229b487c0800000000000000
+      internalID: -4069924606926929140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_051
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 279
+        width: 15
+        height: 146
+      alignment: 9
+      pivot: {x: 0.54666674, y: -0.046575338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631b6cddffe137570800000000000000
+      internalID: 8463142209045573942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_052
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 0
+        width: 25
+        height: 65
+      alignment: 9
+      pivot: {x: 0.688, y: -1.3815385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76af0d715571a8030800000000000000
+      internalID: 3497633714845842023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_053
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 65
+        width: 25
+        height: 65
+      alignment: 9
+      pivot: {x: 0.688, y: -1.3815385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16db2bde41cca8340800000000000000
+      internalID: 4866926737586568545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_054
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 314
+        width: 43
+        height: 158
+      alignment: 9
+      pivot: {x: 0.49302328, y: 0.02025317}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28963505f5d3a710800000000000000
+      internalID: 1703440332407347242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 470
+        width: 45
+        height: 22
+      alignment: 9
+      pivot: {x: 0.49333334, y: 0.10000003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fb86620f00d6730800000000000000
+      internalID: 3993849475984047904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_056
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 156
+        width: 53
+        height: 158
+      alignment: 9
+      pivot: {x: 0.49433964, y: 0.02025317}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3947baa0262d31c0800000000000000
+      internalID: -4522416529065162434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_057
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 157
+        width: 56
+        height: 158
+      alignment: 9
+      pivot: {x: 0.46785715, y: 0.02025317}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d527604508d71c0d0800000000000000
+      internalID: -3404301853196389795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_058
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 0
+        width: 57
+        height: 131
+      alignment: 9
+      pivot: {x: 0.45964915, y: 0.0167939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88fc357e875b91d0800000000000000
+      internalID: -3342982029028558707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_059
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 57
+        height: 157
+      alignment: 9
+      pivot: {x: 0.45964915, y: 0.014012744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066c1b0f67d689f50800000000000000
+      internalID: 6888375987674924640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_060
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 0
+        width: 54
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5222222, y: 0.020512825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97ebff8a0a858af0800000000000000
+      internalID: -394757614355093602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_061
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 57
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5122807, y: 0.02709678}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b2cf21f47afa210800000000000000
+      internalID: 1346478771669838749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_062
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 49
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5755102, y: -0.038095232}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd0727c49b0d2fb0800000000000000
+      internalID: -4671064504889045571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxBolt_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 492
+        width: 28
+        height: 5
+      alignment: 9
+      pivot: {x: 0.54285717, y: -0.7599999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352421854ae726e40800000000000000
+      internalID: 5648216126993351251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      x_fxBolt_0: 3274635182917777216
+      x_fxBolt_000: 4019107509728492291
+      x_fxBolt_001: -4327857064536178737
+      x_fxBolt_002: -2913895325460136618
+      x_fxBolt_003: 2848141706709509879
+      x_fxBolt_004: 6650101276300290945
+      x_fxBolt_005: 2889299634411592130
+      x_fxBolt_006: 4600989804460693382
+      x_fxBolt_007: -2573181752691560318
+      x_fxBolt_008: -433223311163666890
+      x_fxBolt_009: -6416357259675228712
+      x_fxBolt_010: -6800155970847828436
+      x_fxBolt_011: 5593399926653939318
+      x_fxBolt_012: 8502760687844004215
+      x_fxBolt_013: 3020047141866260959
+      x_fxBolt_014: 4799532533671636079
+      x_fxBolt_015: 3086192891678512330
+      x_fxBolt_016: -1352836406212835565
+      x_fxBolt_017: -542337463025290373
+      x_fxBolt_018: 4067892095177984871
+      x_fxBolt_019: 7396868091434937556
+      x_fxBolt_020: -2369858122539238681
+      x_fxBolt_021: 6293410470706628688
+      x_fxBolt_022: -2383322667956424378
+      x_fxBolt_023: -8503434701425843137
+      x_fxBolt_024: -3012464894891212752
+      x_fxBolt_025: -2187189902724246061
+      x_fxBolt_026: -5797861331488874109
+      x_fxBolt_027: 7786106755573945372
+      x_fxBolt_028: -8270873195051596356
+      x_fxBolt_029: 7434073011515910278
+      x_fxBolt_030: -551680843964053090
+      x_fxBolt_031: 6000641370427051426
+      x_fxBolt_032: 6339798394806291195
+      x_fxBolt_033: 7241210948131801201
+      x_fxBolt_034: -1061638260925040274
+      x_fxBolt_035: -7399360455953950033
+      x_fxBolt_036: 2884083415269995091
+      x_fxBolt_037: -3339615158521949557
+      x_fxBolt_038: -7132321387996886495
+      x_fxBolt_039: 3560502095504692995
+      x_fxBolt_040: -391501214085186463
+      x_fxBolt_041: 8938595994500799244
+      x_fxBolt_042: -8961252344029396408
+      x_fxBolt_043: -812737736189705539
+      x_fxBolt_044: 7531438915533625613
+      x_fxBolt_045: -257868644981827878
+      x_fxBolt_046: -4707166386233214644
+      x_fxBolt_047: -366474922176660160
+      x_fxBolt_048: -5471842845875519703
+      x_fxBolt_049: -3077194777335421559
+      x_fxBolt_050: -4069924606926929140
+      x_fxBolt_051: 8463142209045573942
+      x_fxBolt_052: 3497633714845842023
+      x_fxBolt_053: 4866926737586568545
+      x_fxBolt_054: 1703440332407347242
+      x_fxBolt_055: 3993849475984047904
+      x_fxBolt_056: -4522416529065162434
+      x_fxBolt_057: -3404301853196389795
+      x_fxBolt_058: -3342982029028558707
+      x_fxBolt_059: 6888375987674924640
+      x_fxBolt_060: -394757614355093602
+      x_fxBolt_061: 1346478771669838749
+      x_fxBolt_062: -4671064504889045571
+      x_fxBolt_063: 5648216126993351251
+      x_fxBolt_1: 5056931795864345186
+      x_fxBolt_10: 6123929430384573094
+      x_fxBolt_11: 5779834162405986200
+      x_fxBolt_12: -3360829778646085437
+      x_fxBolt_13: -2200206185027362064
+      x_fxBolt_14: 3479373670415944339
+      x_fxBolt_15: -3587472161266926795
+      x_fxBolt_16: 3432941585148103701
+      x_fxBolt_17: -347605369067245471
+      x_fxBolt_18: 8792405908251093125
+      x_fxBolt_19: -4161125902875638874
+      x_fxBolt_2: 3208563332169276867
+      x_fxBolt_20: 836800861167480706
+      x_fxBolt_21: -2526689053051423650
+      x_fxBolt_22: 5468134949793194331
+      x_fxBolt_23: 867993208569237297
+      x_fxBolt_24: 5969984062252513913
+      x_fxBolt_25: 4539380890585676773
+      x_fxBolt_26: 5293220762290334327
+      x_fxBolt_27: 7962094883783692280
+      x_fxBolt_28: 3316483982924888942
+      x_fxBolt_29: 5071100317725972373
+      x_fxBolt_3: 7948965715655367088
+      x_fxBolt_30: 2457095383866936995
+      x_fxBolt_31: 4393793956703218673
+      x_fxBolt_32: -4745840809443396417
+      x_fxBolt_33: -6726395215424417039
+      x_fxBolt_34: -8393804918635496775
+      x_fxBolt_35: -6712235879859420293
+      x_fxBolt_36: -6550575064595278571
+      x_fxBolt_37: -8350861107513831494
+      x_fxBolt_38: -1835122342882592285
+      x_fxBolt_39: 8027358598166168481
+      x_fxBolt_4: 3236131868879376921
+      x_fxBolt_40: -3441792761546515011
+      x_fxBolt_41: -4190846356014040081
+      x_fxBolt_42: -9151726990126770265
+      x_fxBolt_43: -7709647798287550078
+      x_fxBolt_44: -1719677274286147099
+      x_fxBolt_45: 6130251893708949702
+      x_fxBolt_46: -2556225377832203605
+      x_fxBolt_5: 1348245546749167548
+      x_fxBolt_6: -7364966313199541462
+      x_fxBolt_7: -137944756597739712
+      x_fxBolt_8: 2881436610631346390
+      x_fxBolt_9: 5735912255585670437
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: c081aa2ba9908584cb5b02abcbc1af85
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7457199168351651420
+    second: BS10_EviternoSword_teleportVFX_0
+  - first:
+      213: 7052714921525962964
+    second: BS10_EviternoSword_teleportVFX_1
+  - first:
+      213: -1965491912060495503
+    second: BS10_EviternoSword_teleportVFX_2
+  - first:
+      213: 2811279164381283786
+    second: BS10_EviternoSword_teleportVFX_3
+  - first:
+      213: -5203850028938305797
+    second: BS10_EviternoSword_teleportVFX_4
+  - first:
+      213: -4101235126937769800
+    second: BS10_EviternoSword_teleportVFX_5
+  - first:
+      213: -2351427267345095327
+    second: BS10_EviternoSword_teleportVFX_6
+  - first:
+      213: -2223201295488332986
+    second: BS10_EviternoSword_teleportVFX_7
+  - first:
+      213: -7981135635737952546
+    second: BS10_EviternoSword_teleportVFX_8
+  - first:
+      213: 7781579156414264239
+    second: BS10_EviternoSword_teleportVFX_9
+  - first:
+      213: -6142230238637683594
+    second: BS10_EviternoSword_teleportVFX_10
+  - first:
+      213: -1384806439850145900
+    second: BS10_EviternoSword_teleportVFX_11
+  - first:
+      213: 5085730636295240168
+    second: BS10_EviternoSword_teleportVFX_12
+  - first:
+      213: 1857122815041237179
+    second: BS10_EviternoSword_teleportVFX_13
+  - first:
+      213: -7718619929803714698
+    second: BS10_EviternoSword_teleportVFX_14
+  - first:
+      213: 676343765133395154
+    second: BS10_EviternoSword_teleportVFX_15
+  - first:
+      213: -1692766339874811827
+    second: BS10_EviternoSword_teleportVFX_16
+  - first:
+      213: 6147279316852366867
+    second: BS10_EviternoSword_teleportVFX_17
+  - first:
+      213: 777058841548934692
+    second: BS10_EviternoSword_teleportVFX_18
+  - first:
+      213: 3430008730004022948
+    second: BS10_EviternoSword_teleportVFX_19
+  - first:
+      213: -6466465060662000545
+    second: BS10_EviternoSword_teleportVFX_20
+  - first:
+      213: 9189840883728620786
+    second: BS10_EviternoSword_teleportVFX_21
+  - first:
+      213: -2357341071703693008
+    second: BS10_EviternoSword_teleportVFX_22
+  - first:
+      213: 7272796631913922076
+    second: BS10_EviternoSword_teleportVFX_23
+  - first:
+      213: 2353209872776931849
+    second: BS10_EviternoSword_teleportVFX_24
+  - first:
+      213: -7831663159569286587
+    second: BS10_EviternoSword_teleportVFX_25
+  - first:
+      213: -2161446336421136418
+    second: BS10_EviternoSword_teleportVFX_26
+  - first:
+      213: -433917912020804006
+    second: BS10_EviternoSword_teleportVFX_27
+  - first:
+      213: 8202316618785933040
+    second: BS10_EviternoSword_teleportVFX_28
+  - first:
+      213: 738076114278403449
+    second: BS10_EviternoSword_teleportVFX_29
+  - first:
+      213: -7780873390063885028
+    second: BS10_EviternoSword_teleportVFX_30
+  - first:
+      213: 8176037216136347472
+    second: BS10_EviternoSword_teleportVFX_31
+  - first:
+      213: -3598505652247106882
+    second: BS10_EviternoSword_teleportVFX_000
+  - first:
+      213: -7633235853695039661
+    second: BS10_EviternoSword_teleportVFX_001
+  - first:
+      213: 4663540133081171508
+    second: BS10_EviternoSword_teleportVFX_002
+  - first:
+      213: 468340527251076182
+    second: BS10_EviternoSword_teleportVFX_003
+  - first:
+      213: 6833105018565723079
+    second: BS10_EviternoSword_teleportVFX_004
+  - first:
+      213: 9184134706269821766
+    second: BS10_EviternoSword_teleportVFX_005
+  - first:
+      213: -6381799456737932658
+    second: BS10_EviternoSword_teleportVFX_006
+  - first:
+      213: 5536950821709955048
+    second: BS10_EviternoSword_teleportVFX_007
+  - first:
+      213: -854265468405395162
+    second: BS10_EviternoSword_teleportVFX_008
+  - first:
+      213: -270775676939617662
+    second: BS10_EviternoSword_teleportVFX_009
+  - first:
+      213: -6041212283869938885
+    second: BS10_EviternoSword_teleportVFX_010
+  - first:
+      213: -7633229381572520669
+    second: BS10_EviternoSword_teleportVFX_011
+  - first:
+      213: 4939733610284587141
+    second: BS10_EviternoSword_teleportVFX_012
+  - first:
+      213: 1135854781891811070
+    second: BS10_EviternoSword_teleportVFX_013
+  - first:
+      213: 3169180923066909132
+    second: BS10_EviternoSword_teleportVFX_014
+  - first:
+      213: -3843008017231005398
+    second: BS10_EviternoSword_teleportVFX_015
+  - first:
+      213: -8046347165741907570
+    second: BS10_EviternoSword_teleportVFX_016
+  - first:
+      213: -8933294880617702671
+    second: BS10_EviternoSword_teleportVFX_017
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_000
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 157
+        width: 57
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.015384608}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba639bcc2a8f0ec0800000000000000
+      internalID: -3598505652247106882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 57
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5964912, y: 0.015384608}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3574bb50f6c411690800000000000000
+      internalID: -7633235853695039661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_002
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 157
+        width: 59
+        height: 66
+      alignment: 9
+      pivot: {x: 0.59322035, y: 0.015151508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436c414ea0938b040800000000000000
+      internalID: 4663540133081171508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_003
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 83
+        width: 63
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5873016, y: 0.014705875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65438b86a31ef7600800000000000000
+      internalID: 468340527251076182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_004
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 83
+        width: 63
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5873016, y: 0.014705875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c38c80afc014de50800000000000000
+      internalID: 6833105018565723079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 157
+        width: 61
+        height: 67
+      alignment: 9
+      pivot: {x: 0.59016395, y: 0.014925366}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b9c801bd9947f70800000000000000
+      internalID: 9184134706269821766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_006
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 157
+        width: 59
+        height: 66
+      alignment: 9
+      pivot: {x: 0.59322035, y: 0.015151508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8aca51d43b4f67a0800000000000000
+      internalID: -6381799456737932658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_007
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 83
+        width: 38
+        height: 34
+      alignment: 9
+      pivot: {x: 0.6052632, y: -1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef34d2bf6337dc40800000000000000
+      internalID: 5536950821709955048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_008
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 117
+        width: 36
+        height: 32
+      alignment: 9
+      pivot: {x: 0.6111111, y: -1.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62150d3251a0524f0800000000000000
+      internalID: -854265468405395162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_009
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 224
+        width: 33
+        height: 33
+      alignment: 9
+      pivot: {x: 0.6666667, y: -1.1818181}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ab23ad4f20e3cf0800000000000000
+      internalID: -270775676939617662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_010
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 257
+        width: 26
+        height: 29
+      alignment: 9
+      pivot: {x: 0.84615386, y: -1.5517242}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bb43f7f6d492ca0800000000000000
+      internalID: -6041212283869938885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_011
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 224
+        width: 22
+        height: 27
+      alignment: 9
+      pivot: {x: 0.8181818, y: -1.7777778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3259b4ee152511690800000000000000
+      internalID: -7633229381572520669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_012
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 0
+        width: 5
+        height: 8
+      alignment: 9
+      pivot: {x: 0.2, y: -8.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5881216fb857d8440800000000000000
+      internalID: 4939733610284587141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 83
+        width: 81
+        height: 74
+      alignment: 9
+      pivot: {x: 0.6913581, y: -0.054054055}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef61717f7ed53cf00800000000000000
+      internalID: 1135854781891811070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_014
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 83
+        height: 80
+      alignment: 9
+      pivot: {x: 0.686747, y: -0.0375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1095c22413bfb20800000000000000
+      internalID: 3169180923066909132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 85
+        height: 83
+      alignment: 9
+      pivot: {x: 0.68235296, y: -0.024096385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29b7f7c194eaaac0800000000000000
+      internalID: -3843008017231005398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_016
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 0
+        width: 83
+        height: 83
+      alignment: 9
+      pivot: {x: 0.686747, y: -0.036144577}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e818b7652e1a55090800000000000000
+      internalID: -8046347165741907570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoSword_teleportVFX_017
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 8
+        width: 5
+        height: 8
+      alignment: 9
+      pivot: {x: 5.8, y: -9.875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa57fef2af860480800000000000000
+      internalID: -8933294880617702671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS10_EviternoSword_teleportVFX_0: 7457199168351651420
+      BS10_EviternoSword_teleportVFX_000: -3598505652247106882
+      BS10_EviternoSword_teleportVFX_001: -7633235853695039661
+      BS10_EviternoSword_teleportVFX_002: 4663540133081171508
+      BS10_EviternoSword_teleportVFX_003: 468340527251076182
+      BS10_EviternoSword_teleportVFX_004: 6833105018565723079
+      BS10_EviternoSword_teleportVFX_005: 9184134706269821766
+      BS10_EviternoSword_teleportVFX_006: -6381799456737932658
+      BS10_EviternoSword_teleportVFX_007: 5536950821709955048
+      BS10_EviternoSword_teleportVFX_008: -854265468405395162
+      BS10_EviternoSword_teleportVFX_009: -270775676939617662
+      BS10_EviternoSword_teleportVFX_010: -6041212283869938885
+      BS10_EviternoSword_teleportVFX_011: -7633229381572520669
+      BS10_EviternoSword_teleportVFX_012: 4939733610284587141
+      BS10_EviternoSword_teleportVFX_013: 1135854781891811070
+      BS10_EviternoSword_teleportVFX_014: 3169180923066909132
+      BS10_EviternoSword_teleportVFX_015: -3843008017231005398
+      BS10_EviternoSword_teleportVFX_016: -8046347165741907570
+      BS10_EviternoSword_teleportVFX_017: -8933294880617702671
+      BS10_EviternoSword_teleportVFX_1: 7052714921525962964
+      BS10_EviternoSword_teleportVFX_10: -6142230238637683594
+      BS10_EviternoSword_teleportVFX_11: -1384806439850145900
+      BS10_EviternoSword_teleportVFX_12: 5085730636295240168
+      BS10_EviternoSword_teleportVFX_13: 1857122815041237179
+      BS10_EviternoSword_teleportVFX_14: -7718619929803714698
+      BS10_EviternoSword_teleportVFX_15: 676343765133395154
+      BS10_EviternoSword_teleportVFX_16: -1692766339874811827
+      BS10_EviternoSword_teleportVFX_17: 6147279316852366867
+      BS10_EviternoSword_teleportVFX_18: 777058841548934692
+      BS10_EviternoSword_teleportVFX_19: 3430008730004022948
+      BS10_EviternoSword_teleportVFX_2: -1965491912060495503
+      BS10_EviternoSword_teleportVFX_20: -6466465060662000545
+      BS10_EviternoSword_teleportVFX_21: 9189840883728620786
+      BS10_EviternoSword_teleportVFX_22: -2357341071703693008
+      BS10_EviternoSword_teleportVFX_23: 7272796631913922076
+      BS10_EviternoSword_teleportVFX_24: 2353209872776931849
+      BS10_EviternoSword_teleportVFX_25: -7831663159569286587
+      BS10_EviternoSword_teleportVFX_26: -2161446336421136418
+      BS10_EviternoSword_teleportVFX_27: -433917912020804006
+      BS10_EviternoSword_teleportVFX_28: 8202316618785933040
+      BS10_EviternoSword_teleportVFX_29: 738076114278403449
+      BS10_EviternoSword_teleportVFX_3: 2811279164381283786
+      BS10_EviternoSword_teleportVFX_30: -7780873390063885028
+      BS10_EviternoSword_teleportVFX_31: 8176037216136347472
+      BS10_EviternoSword_teleportVFX_4: -5203850028938305797
+      BS10_EviternoSword_teleportVFX_5: -4101235126937769800
+      BS10_EviternoSword_teleportVFX_6: -2351427267345095327
+      BS10_EviternoSword_teleportVFX_7: -2223201295488332986
+      BS10_EviternoSword_teleportVFX_8: -7981135635737952546
+      BS10_EviternoSword_teleportVFX_9: 7781579156414264239
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

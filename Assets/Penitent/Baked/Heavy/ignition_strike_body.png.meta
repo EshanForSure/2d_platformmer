@@ -1,0 +1,721 @@
+fileFormatVersion: 2
+guid: 3bb6cc87bbf580f4f86e2315189c7b97
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 337369343099412280
+    second: ignition_strike_body_0
+  - first:
+      213: 6793763470465090897
+    second: ignition_strike_body_1
+  - first:
+      213: 533739620356147654
+    second: ignition_strike_body_2
+  - first:
+      213: -1803109231871406327
+    second: ignition_strike_body_3
+  - first:
+      213: 6845467955026422392
+    second: ignition_strike_body_4
+  - first:
+      213: -3933220681549960483
+    second: ignition_strike_body_5
+  - first:
+      213: 1596804407682712102
+    second: ignition_strike_body_6
+  - first:
+      213: 1729352888305062862
+    second: ignition_strike_body_7
+  - first:
+      213: 4811140763113978732
+    second: ignition_strike_body_8
+  - first:
+      213: -3317914340118023316
+    second: ignition_strike_body_9
+  - first:
+      213: -3079848090854154312
+    second: ignition_strike_body_10
+  - first:
+      213: -2405644649698497306
+    second: ignition_strike_body_11
+  - first:
+      213: 5743688841946709474
+    second: ignition_strike_body_12
+  - first:
+      213: 1396804685664631777
+    second: ignition_strike_body_13
+  - first:
+      213: 5010357835645109723
+    second: ignition_strike_body_000
+  - first:
+      213: -2176459263831775855
+    second: ignition_strike_body_001
+  - first:
+      213: 2797003763510244260
+    second: ignition_strike_body_002
+  - first:
+      213: 7998470762189289654
+    second: ignition_strike_body_003
+  - first:
+      213: 3701327707808239060
+    second: ignition_strike_body_004
+  - first:
+      213: 4404116082365748015
+    second: ignition_strike_body_005
+  - first:
+      213: 4161711822640351636
+    second: ignition_strike_body_006
+  - first:
+      213: -8771798711972902777
+    second: ignition_strike_body_007
+  - first:
+      213: -3841868356052203632
+    second: ignition_strike_body_008
+  - first:
+      213: 244550876824245142
+    second: ignition_strike_body_009
+  - first:
+      213: -9028015787837562417
+    second: ignition_strike_body_010
+  - first:
+      213: 8672648780353181673
+    second: ignition_strike_body_011
+  - first:
+      213: 6898115896571347573
+    second: ignition_strike_body_012
+  - first:
+      213: -7114146881196234143
+    second: ignition_strike_body_013
+  - first:
+      213: 6628183666482043228
+    second: ignition_strike_body_014
+  - first:
+      213: -5948676458821288736
+    second: ignition_strike_body_015
+  - first:
+      213: -5242975656215181241
+    second: ignition_strike_body_016
+  - first:
+      213: -4877853542430369945
+    second: ignition_strike_body_017
+  - first:
+      213: -5516436944387040813
+    second: ignition_strike_body_018
+  - first:
+      213: 3574914579707321719
+    second: ignition_strike_body_019
+  - first:
+      213: 1742638729773220548
+    second: ignition_strike_body_020
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ignition_strike_body_000
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 143
+        width: 40
+        height: 67
+      alignment: 9
+      pivot: {x: 0.325, y: -0.0005970144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5c83fc7ed588540800000000000000
+      internalID: 5010357835645109723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_001
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 0
+        width: 42
+        height: 68
+      alignment: 9
+      pivot: {x: 0.30952382, y: -0.00058823475}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195e237b4d9abc1e0800000000000000
+      internalID: -2176459263831775855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_002
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 140
+        width: 32
+        height: 76
+      alignment: 9
+      pivot: {x: 0.0625, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3757f8a14f0d620800000000000000
+      internalID: 2797003763510244260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_003
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 144
+        width: 42
+        height: 75
+      alignment: 9
+      pivot: {x: 0.023809524, y: -0.040533334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8f3aec7c6400f60800000000000000
+      internalID: 7998470762189289654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_004
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 64
+        width: 40
+        height: 77
+      alignment: 9
+      pivot: {x: -0.15, y: -0.052467532}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd883590f1cd5330800000000000000
+      internalID: 3701327707808239060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_005
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 141
+        width: 40
+        height: 77
+      alignment: 9
+      pivot: {x: -0.15, y: -0.052467532}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23defe2e309e1d30800000000000000
+      internalID: 4404116082365748015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_006
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 0
+        width: 43
+        height: 64
+      alignment: 9
+      pivot: {x: -0.23255815, y: -0.1725}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499850e5ade51c930800000000000000
+      internalID: 4161711822640351636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_007
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 49
+        height: 64
+      alignment: 9
+      pivot: {x: -0.08163265, y: -0.1725}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78840a3eb8f444680800000000000000
+      internalID: -8771798711972902777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 60
+        height: 69
+      alignment: 9
+      pivot: {x: 0.033333335, y: -0.0005797096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097c1b3d511feaac0800000000000000
+      internalID: -3841868356052203632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 69
+        width: 60
+        height: 69
+      alignment: 9
+      pivot: {x: 0.033333335, y: -0.0005797096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6939e9e0ab1d46300800000000000000
+      internalID: 244550876824245142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_010
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 0
+        width: 48
+        height: 71
+      alignment: 9
+      pivot: {x: 0.020833334, y: -0.0005633797}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1e253397b06b280800000000000000
+      internalID: -9028015787837562417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_011
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 71
+        width: 44
+        height: 73
+      alignment: 9
+      pivot: {x: 0.022727273, y: -0.0005479447}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e71da6bd107b5870800000000000000
+      internalID: 8672648780353181673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 138
+        width: 49
+        height: 73
+      alignment: 9
+      pivot: {x: 0.2857143, y: -0.0005479447}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5724c923cd70bbf50800000000000000
+      internalID: 6898115896571347573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_013
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 75
+        width: 45
+        height: 76
+      alignment: 9
+      pivot: {x: 0.31111112, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a685a9a19754d90800000000000000
+      internalID: -7114146881196234143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_014
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 151
+        width: 42
+        height: 77
+      alignment: 9
+      pivot: {x: 0.30952382, y: -0.00051948003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5955b25de90cfb50800000000000000
+      internalID: 6628183666482043228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_015
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 68
+        width: 37
+        height: 75
+      alignment: 9
+      pivot: {x: 0.1891892, y: -0.0005333328}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec7a34374e027da0800000000000000
+      internalID: -5948676458821288736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_016
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 0
+        width: 40
+        height: 76
+      alignment: 9
+      pivot: {x: 0.375, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748064d4b653d37b0800000000000000
+      internalID: -5242975656215181241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_017
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 47
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5531915, y: -0.0005333328}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7679e011c026e4cb0800000000000000
+      internalID: -4877853542430369945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_018
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 64
+        width: 34
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5294118, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d918ff83dda173b0800000000000000
+      internalID: -5516436944387040813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_019
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 76
+        width: 40
+        height: 76
+      alignment: 9
+      pivot: {x: 0.55, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dd1d99ed5ac9130800000000000000
+      internalID: 3574914579707321719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_body_020
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 152
+        width: 37
+        height: 76
+      alignment: 9
+      pivot: {x: 0.6486486, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c288fb11b81f2810800000000000000
+      internalID: 1742638729773220548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ignition_strike_body_0: 337369343099412280
+      ignition_strike_body_000: 5010357835645109723
+      ignition_strike_body_001: -2176459263831775855
+      ignition_strike_body_002: 2797003763510244260
+      ignition_strike_body_003: 7998470762189289654
+      ignition_strike_body_004: 3701327707808239060
+      ignition_strike_body_005: 4404116082365748015
+      ignition_strike_body_006: 4161711822640351636
+      ignition_strike_body_007: -8771798711972902777
+      ignition_strike_body_008: -3841868356052203632
+      ignition_strike_body_009: 244550876824245142
+      ignition_strike_body_010: -9028015787837562417
+      ignition_strike_body_011: 8672648780353181673
+      ignition_strike_body_012: 6898115896571347573
+      ignition_strike_body_013: -7114146881196234143
+      ignition_strike_body_014: 6628183666482043228
+      ignition_strike_body_015: -5948676458821288736
+      ignition_strike_body_016: -5242975656215181241
+      ignition_strike_body_017: -4877853542430369945
+      ignition_strike_body_018: -5516436944387040813
+      ignition_strike_body_019: 3574914579707321719
+      ignition_strike_body_020: 1742638729773220548
+      ignition_strike_body_1: 6793763470465090897
+      ignition_strike_body_10: -3079848090854154312
+      ignition_strike_body_11: -2405644649698497306
+      ignition_strike_body_12: 5743688841946709474
+      ignition_strike_body_13: 1396804685664631777
+      ignition_strike_body_2: 533739620356147654
+      ignition_strike_body_3: -1803109231871406327
+      ignition_strike_body_4: 6845467955026422392
+      ignition_strike_body_5: -3933220681549960483
+      ignition_strike_body_6: 1596804407682712102
+      ignition_strike_body_7: 1729352888305062862
+      ignition_strike_body_8: 4811140763113978732
+      ignition_strike_body_9: -3317914340118023316
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

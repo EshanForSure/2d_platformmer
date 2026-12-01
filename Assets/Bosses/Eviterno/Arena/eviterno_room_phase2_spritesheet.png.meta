@@ -1,0 +1,295 @@
+fileFormatVersion: 2
+guid: 6e5dbd61aa953244990db14fd7cf76e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3757077845511225822
+    second: eviterno_room_phase2_spritesheet_0
+  - first:
+      213: 2603459492377086854
+    second: eviterno_room_phase2_spritesheet_1
+  - first:
+      213: -3505617781234408940
+    second: eviterno_room_phase2_spritesheet_2
+  - first:
+      213: -5958610384814393804
+    second: eviterno_room_phase2_spritesheet_3
+  - first:
+      213: 7142176843970933601
+    second: eviterno_room_phase2_spritesheet_4
+  - first:
+      213: -3582572055053142601
+    second: eviterno_room_phase2_bg_1
+  - first:
+      213: -263518296445033558
+    second: eviterno_room_phase2_bg_2
+  - first:
+      213: 6587573469809324900
+    second: eviterno_room_phase2_floor
+  - first:
+      213: -1947016101903365867
+    second: eviterno_room_phase2_floor_filler
+  - first:
+      213: -5527724900134461535
+    second: eviterno_room_phase2_sky
+  - first:
+      213: 1387344043886955536
+    second: eviterno_room_phase2_throne
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: eviterno_room_phase2_bg_1
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 316
+        width: 268
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5f05c72b5284ec0800000000000000
+      internalID: -3582572055053142601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_phase2_bg_2
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 174
+        width: 186
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3e39c618bc75cf0800000000000000
+      internalID: -263518296445033558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_phase2_floor
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 437
+        width: 384
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463b5c71b23cb6b50800000000000000
+      internalID: 6587573469809324900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_phase2_floor_filler
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 437
+        width: 14
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519851acb2fcaf4e0800000000000000
+      internalID: -1947016101903365867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_phase2_sky
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 73
+        width: 688
+        height: 362
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af576f8d739943b0800000000000000
+      internalID: -5527724900134461535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eviterno_room_phase2_throne
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 171
+        width: 88
+        height: 86
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cc225be06d04310800000000000000
+      internalID: 1387344043886955536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      eviterno_room_phase2_bg_1: -3582572055053142601
+      eviterno_room_phase2_bg_2: -263518296445033558
+      eviterno_room_phase2_floor: 6587573469809324900
+      eviterno_room_phase2_floor_filler: -1947016101903365867
+      eviterno_room_phase2_sky: -5527724900134461535
+      eviterno_room_phase2_spritesheet_0: 3757077845511225822
+      eviterno_room_phase2_spritesheet_1: 2603459492377086854
+      eviterno_room_phase2_spritesheet_2: -3505617781234408940
+      eviterno_room_phase2_spritesheet_3: -5958610384814393804
+      eviterno_room_phase2_spritesheet_4: 7142176843970933601
+      eviterno_room_phase2_throne: 1387344043886955536
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

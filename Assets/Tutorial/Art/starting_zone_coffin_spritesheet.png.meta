@@ -1,0 +1,287 @@
+fileFormatVersion: 2
+guid: 2a1867629707a664faa84b488e22a236
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7408035495248113769
+    second: starting_zone_coffin_spritesheet_0
+  - first:
+      213: 8658623777649341169
+    second: starting_zone_coffin_spritesheet_1
+  - first:
+      213: -7728196161077802410
+    second: starting_zone_coffin_spritesheet_2
+  - first:
+      213: 6667268314309073370
+    second: starting_zone_coffin_spritesheet_3
+  - first:
+      213: -7769998976806421830
+    second: starting_zone_coffin_spritesheet_4
+  - first:
+      213: -4543527287020230104
+    second: starting_zone_coffin_spritesheet_5
+  - first:
+      213: -7318799235703264596
+    second: starting_zone_coffin_spritesheet_6
+  - first:
+      213: 3790944991452646496
+    second: starting_zone_coffin_spritesheet_7
+  - first:
+      213: 6190469381283429389
+    second: starting_zone_coffin_spritesheet_8
+  - first:
+      213: 8714959969831641235
+    second: starting_zone_coffin_spritesheet_9
+  - first:
+      213: -2022361686310418753
+    second: starting_zone_coffin_spritesheet_10
+  - first:
+      213: -5196433637009734056
+    second: starting_zone_coffin_spritesheet_11
+  - first:
+      213: 1507762581714002859
+    second: starting_zone_coffin_spritesheet_12
+  - first:
+      213: -6169161097104522326
+    second: starting_zone_coffin_spritesheet_13
+  - first:
+      213: -6936434683636340767
+    second: starting_zone_coffin_spritesheet_14
+  - first:
+      213: -6598928693173258531
+    second: starting_zone_coffin_spritesheet_15
+  - first:
+      213: -1031594024365789525
+    second: starting_zone_coffin_bg
+  - first:
+      213: -2588478900889620854
+    second: starting_zone_coffin_door
+  - first:
+      213: 9173874512436678088
+    second: starting_zone_coffin_filler
+  - first:
+      213: 492557497607121449
+    second: starting_zone_coffin_floor
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: starting_zone_coffin_bg
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 412
+        width: 418
+        height: 610
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baee24153ba0fa1f0800000000000000
+      internalID: -1031594024365789525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_coffin_door
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 256
+        width: 106
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e61eb6720e31cd0800000000000000
+      internalID: -2588478900889620854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_coffin_filler
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 964
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd4cc78346205f70800000000000000
+      internalID: 9173874512436678088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_coffin_floor
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 412
+        width: 58
+        height: 592
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ae3543f6ae5d600800000000000000
+      internalID: 492557497607121449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      starting_zone_coffin_bg: -1031594024365789525
+      starting_zone_coffin_door: -2588478900889620854
+      starting_zone_coffin_filler: 9173874512436678088
+      starting_zone_coffin_floor: 492557497607121449
+      starting_zone_coffin_spritesheet_0: 7408035495248113769
+      starting_zone_coffin_spritesheet_1: 8658623777649341169
+      starting_zone_coffin_spritesheet_10: -2022361686310418753
+      starting_zone_coffin_spritesheet_11: -5196433637009734056
+      starting_zone_coffin_spritesheet_12: 1507762581714002859
+      starting_zone_coffin_spritesheet_13: -6169161097104522326
+      starting_zone_coffin_spritesheet_14: -6936434683636340767
+      starting_zone_coffin_spritesheet_15: -6598928693173258531
+      starting_zone_coffin_spritesheet_2: -7728196161077802410
+      starting_zone_coffin_spritesheet_3: 6667268314309073370
+      starting_zone_coffin_spritesheet_4: -7769998976806421830
+      starting_zone_coffin_spritesheet_5: -4543527287020230104
+      starting_zone_coffin_spritesheet_6: -7318799235703264596
+      starting_zone_coffin_spritesheet_7: 3790944991452646496
+      starting_zone_coffin_spritesheet_8: 6190469381283429389
+      starting_zone_coffin_spritesheet_9: 8714959969831641235
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

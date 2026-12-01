@@ -3,21 +3,23 @@ using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.Serialization;
 
-// Controls: A/D or arrows = move, Space = jump, Left click = sword slash, Right click = overhead attack,
-// Shift = dash, E = teleport. Gamepad: left stick, South = jump, West = slash, North = overhead, East = dash, Right shoulder = teleport.
+// Controls: A/D or arrows = move, Space = jump, Left click = sword slash, Right click = overhead power swing,
+// Shift = dash, E = teleport, R = heal, Q = ignite mode (teal flame), F = parry.
+// Gamepad: left stick / D-pad = move, South (A) = jump, West (X) = slash, North (Y) = overhead power swing,
+// East (B) = dash (in the air: teleport), Right shoulder = teleport, Left shoulder = heal, Right trigger = ignite, Left trigger = parry.
 //
 // Animations are designed to merge into each other:
-//  - you keep running while you swing (slower, see the move multipliers) instead of freezing
+//  - you stop dead to swing on the ground, but can still move through a swing in the air (see the move multipliers)
 //  - every change of animation is a short cross-dissolve, never a snap
 //  - from the "cancel frame" of an attack / dash / teleport you can flow into running, jumping or the next action,
 //    and presses made a little early are remembered (input buffer)
 //  - speed changes smoothly (acceleration), so dash -> run and attack -> run hand over without a jolt
 [RequireComponent(typeof(Rigidbody2D))]
 [RequireComponent(typeof(BoxCollider2D))]
-public class PlayerController : MonoBehaviour
+public partial class PlayerController : MonoBehaviour
 {
-    private enum State { Normal, Slash, Overhead, Dash, Teleport, Damage, Dead }
-    private enum Buffered { None, Slash, Overhead, Dash, Teleport }
+    private enum State { Normal, Slash, Overhead, Dash, Teleport, Damage, Heal, Parry, Ignite, Dead }
+    private enum Buffered { None, Slash, Overhead, Dash, Teleport, Parry }
 
     // One animated action: which frames of which clip, how long it lasts, and the frames that matter.
     [System.Serializable]
@@ -49,7 +51,10 @@ public class PlayerController : MonoBehaviour
             this.blendIn = blendIn;
         }
 
-        public float FrameTime => duration / Mathf.Max(1, endFrame - startFrame + 1);
+        // Set at runtime by Attack Speed (1 = as configured above, 2 = twice as long). Not saved.
+        [System.NonSerialized] public float lengthScale = 1f;
+        public float Duration => duration * lengthScale;
+        public float FrameTime => Duration / Mathf.Max(1, endFrame - startFrame + 1);
         public float TimeOfFrame(int frame) => Mathf.Max(0, frame - startFrame) * FrameTime;
     }
 
@@ -62,6 +67,9 @@ public class PlayerController : MonoBehaviour
 
     [Header("Jump")]
     [SerializeField] private float jumpForce = 15f;
+    [Tooltip("Press jump once more in the air for a second jump (leaves a puff of dust and smoke).")]
+    [SerializeField] private bool doubleJumpEnabled = true;
+    [SerializeField] private float doubleJumpForce = 13.5f;
 
     [Header("Ground Check")]
     [SerializeField] private float groundCheckDistance = 0.1f;
@@ -71,9 +79,11 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float stickDeadzone = 0.2f;
 
     [Header("Blending")]
-    [Tooltip("Fraction of run speed kept while swinging (1 = full speed).")]
-    [SerializeField, Range(0f, 1f)] private float slashMoveMultiplier = 0.75f;
-    [SerializeField, Range(0f, 1f)] private float overheadMoveMultiplier = 0.5f;
+    [Tooltip("Fraction of run speed you keep while swinging ON THE GROUND: 0 = you stop dead to attack, 1 = full speed.")]
+    [SerializeField, Range(0f, 1f)] private float slashMoveMultiplier = 0f;
+    [SerializeField, Range(0f, 1f)] private float overheadMoveMultiplier = 0f;
+    [Tooltip("Fraction of run speed you keep while swinging IN THE AIR: 1 = move freely, 0 = frozen sideways.")]
+    [SerializeField, Range(0f, 1f)] private float airAttackMoveMultiplier = 1f;
     [Tooltip("An attack / dash / teleport / jump pressed up to this long before it can start is remembered and fired as soon as possible.")]
     [SerializeField] private float inputBufferTime = 0.35f;
     [Tooltip("Cross-dissolve when switching between idle, run and the air poses.")]
@@ -84,6 +94,10 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float landMinSpeed = 4f;
     [Tooltip("Moving cuts the landing animation short after this many seconds.")]
     [SerializeField] private float landCancelAfter = 0.06f;
+
+    [Header("Attack Speed")]
+    [Tooltip("How fast every attack plays (slash, overhead and air attack): 1 = as set in the clips below, 0.75 = a third slower, 0.5 = twice as long. The swing, the moment the blow lands and when you can cancel all slow down together.")]
+    [SerializeField, Range(0.3f, 1.5f)] private float attackSpeed = 0.75f;
 
     [Header("Sword Slash (left click)")]
     [SerializeField] private ActionClip slash = new ActionClip("sword_slash", 2, 15, 0.42f, 8, 12, 0.05f);
@@ -100,6 +114,11 @@ public class PlayerController : MonoBehaviour
 
     [Header("Heavy Weapon Impact Effects")]
     [SerializeField] private bool impactEffects = true;
+    [Tooltip("Off = the normal sword slash (left click) has no sparks, dust, screen shake or hit-stop. The overhead and air attacks keep theirs.")]
+    [SerializeField] private bool slashEffects = false;
+    [Tooltip("Off = a left click in the air plays the plain slash, with no flame, smoke or sparks. On = it plays the heavy flaming air attack.")]
+    [SerializeField] private bool heavyEffectsOnAirSlash = false;
+
     [Tooltip("Screen shake on the key frame of every swing, even one that hits nothing (strength, seconds).")]
     [SerializeField] private float swingShake = 0.06f;
     [SerializeField] private float swingShakeTime = 0.12f;
@@ -111,17 +130,47 @@ public class PlayerController : MonoBehaviour
     [Tooltip("The overhead attack's shake, hit-stop and sparks are this much stronger.")]
     [SerializeField] private float overheadImpactBoost = 1.5f;
 
+    [Header("Sword damage (testing)")]
+    [Tooltip("The normal damage of a slash (left click). Kept here so it can be switched back.")]
+    [SerializeField] private int slashDamage = 1;
+    [Tooltip("The normal damage of the overhead swing (right click) and the air attack.")]
+    [SerializeField] private int overheadDamage = 2;
+    [Tooltip("TESTING: on = every hit does One Shot Damage, so everything dies in one blow. Untick it to go back to Slash Damage / Overhead Damage above.")]
+    [SerializeField] private bool oneShotMode = true;
+    [SerializeField] private int oneShotDamage = 999999;
+    [Tooltip("Eviterno only: each hit takes this fraction of HIS max health (0.75 = three quarters). Set to 0 to use the normal / one-shot damage above.")]
+    [SerializeField, Range(0f, 1f)] private float eviternoDamageFraction = 0.75f;
+
     [Header("Power and Healing (shown on the HUD)")]
     [SerializeField] private float maxPower = 100f;
     [Tooltip("Power you start with.")]
     [SerializeField] private float power = 34f;
     [Tooltip("Power spent on one heal. Max Power / Heal Cost = the heals you can hold.")]
     [SerializeField] private float healCost = 33f;
-    [SerializeField] private int healAmount = 2;
+    [SerializeField] private int healAmount = 400;
     [Tooltip("Power gained when a swing hits the boss.")]
     [SerializeField] private float powerPerHit = 10f;
     [SerializeField] private float powerPerOverheadHit = 18f;
     [SerializeField] private float healCooldown = 0.6f;
+
+    [Header("Heal Animation (R / left shoulder)")]
+    [Tooltip("The heal plays this clip. Its Key Frame is the instant he crushes the flask: the health arrives, the power is spent and the red effect bursts out then. Build the clip with Tools > Penitent > Attach Heal Animation.")]
+    [SerializeField] private ActionClip healAnim = new ActionClip("heal", 0, 29, 1.1f, 9, 24, 0.06f);
+    [Tooltip("Screen shake (strength, seconds) at the crush.")]
+    [SerializeField] private float healShake = 0.14f;
+    [SerializeField] private float healShakeTime = 0.22f;
+    [Tooltip("Real-time seconds the game freezes for at the crush.")]
+    [SerializeField] private float healHitStop = 0.05f;
+
+    [Header("Audio - Heal")]
+    [Tooltip("Played at the moment of the crush. One is picked at random if there are several.")]
+    [SerializeField] private AudioClip[] healSounds;
+    [SerializeField, Range(0f, 1f)] private float healSoundVolume = 0.9f;
+    [Tooltip("Played from the first frame of the heal animation until the crush (the charge-up). Cut off if the heal is interrupted.")]
+    [SerializeField] private AudioClip[] healChargeSounds;
+    [SerializeField, Range(0f, 1f)] private float healChargeVolume = 0.8f;
+    [Tooltip("Seconds the charge-up fades out over when the crush lands.")]
+    [SerializeField] private float healChargeFade = 0.08f;
 
     [Header("Dash (Shift)")]
     [SerializeField] private ActionClip dash = new ActionClip("dash", 3, 15, 0.40f, 4, 12, 0.05f);
@@ -129,6 +178,8 @@ public class PlayerController : MonoBehaviour
     [Tooltip("Frame at which the burst of speed is over and the dash slides to a stop.")]
     [SerializeField] private int dashMoveEndFrame = 11;
     [SerializeField] private float dashCooldown = 0.6f;
+    [Tooltip("How fast the dash (slide) plays: 1 = the original speed, 0.8 = slightly slower and a touch longer. The distance covered stays about the same.")]
+    [SerializeField, Range(0.4f, 1.2f)] private float dashTempo = 0.8f;
     [Tooltip("The dash only starts on the ground, and is cancelled if the ground disappears for longer than this (seconds). Prevents sliding through the air.")]
     [SerializeField] private float dashGroundGrace = 0.06f;
 
@@ -140,7 +191,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float teleportCooldown = 1f;
 
     [Header("Health, damage and death")]
-    [SerializeField] private int maxHealth = 5;
+    [SerializeField] private int maxHealth = 1000;
     [SerializeField] private ActionClip damage = new ActionClip("damage", 0, 15, 0.5f, 0, 10, 0.05f);
     [SerializeField] private float invulnerableTime = 1f;
     [SerializeField] private Vector2 knockback = new Vector2(4f, 3f);
@@ -182,6 +233,8 @@ public class PlayerController : MonoBehaviour
     private SpriteRenderer spriteRenderer;
     private SpriteAnimator spriteAnimator;
     private AudioSource audioSource;      // one-shot effects (destroying decorations)
+    private AudioSource healSource;       // the heal charge-up, so it can be cut when the crush lands or the heal is interrupted
+    private float healFadeStart = -1f;
     private AudioSource swordSource;      // sword swings, so a new swing can cut off the previous tail
     private float[] swordStartOffsets;    // seconds of leading silence to skip in each sword clip
     private int nextSwordSoundIndex;
@@ -191,12 +244,14 @@ public class PlayerController : MonoBehaviour
     private State state = State.Normal;
     private float moveInput;
     private bool jumpRequested;
+    private bool airJumpRequested, airJumpUsed;
+    private float lastGroundedTime;
     private bool isGrounded;
     private bool wasGrounded = true;
     private bool facingRight = true;
 
     // This frame's button presses
-    private bool pJump, pSlash, pOverhead, pDash, pTeleport, pHeal;
+    private bool pJump, pSlash, pOverhead, pDash, pTeleport, pHeal, pParry, pIgnite;
     private Buffered buffered = Buffered.None;
     private float bufferedUntil;
     private bool jumpBuffered;
@@ -207,6 +262,8 @@ public class PlayerController : MonoBehaviour
     private bool attackHitApplied;
     private float attackReach;
     private float healReadyTime;
+    private bool healApplied;
+    private bool healFree;               // true when this heal was started at full health: it costs nothing
     private ActionClip attackClip;       // the clip the current attack plays (slash, overhead or the air version)
     private float dashDirection = 1f;
     private float dashReadyTime;
@@ -230,6 +287,7 @@ public class PlayerController : MonoBehaviour
 
     private readonly RaycastHit2D[] wallHits = new RaycastHit2D[8];
     private ContactFilter2D wallFilter;
+    private DashTrail dashTrail;
 
     public float FacingDirection => facingRight ? 1f : -1f;
 
@@ -306,6 +364,7 @@ public class PlayerController : MonoBehaviour
     public float MaxPower => maxPower;
     public float HealCost => healCost;
     public int HealAmount => healAmount;
+    public bool IsHealing => state == State.Heal;
     // How many heals the current power pays for / the most it can ever hold.
     public int HealCharges => Mathf.FloorToInt(power / Mathf.Max(1f, healCost) + 0.001f);
     public int MaxHealCharges => Mathf.FloorToInt(maxPower / Mathf.Max(1f, healCost) + 0.001f);
@@ -317,6 +376,11 @@ public class PlayerController : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         spriteAnimator = GetComponent<SpriteAnimator>();
         defaultGravity = rb.gravityScale;
+        dashTrail = GetComponent<DashTrail>();
+        if (dashTrail == null)
+        {
+            dashTrail = gameObject.AddComponent<DashTrail>();
+        }
         defaultInterpolation = rb.interpolation;
         health = maxHealth;
 
@@ -339,6 +403,14 @@ public class PlayerController : MonoBehaviour
         if (autoAddTelemetry && GetComponent<PlayerTelemetry>() == null)
         {
             gameObject.AddComponent<PlayerTelemetry>();
+        }
+        if (GetComponent<IgniteFx>() == null)
+        {
+            gameObject.AddComponent<IgniteFx>();
+        }
+        if (GetComponent<IgniteFlames>() == null)
+        {
+            gameObject.AddComponent<IgniteFlames>();
         }
     }
 
@@ -385,6 +457,8 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        if (PauseMenu.BlocksGameplayInput) return;   // paused (or the frame the pause menu closed)
+
         float move = ReadInput();
 
         if (InputPressed != null)
@@ -394,6 +468,8 @@ public class PlayerController : MonoBehaviour
             if (pOverhead) InputPressed("overhead");
             if (pDash) InputPressed("dash");
             if (pTeleport) InputPressed("teleport");
+            if (pParry) InputPressed("parry");
+            if (pIgnite) InputPressed("ignite");
         }
 
         StepFrame(Time.deltaTime, move);
@@ -403,6 +479,8 @@ public class PlayerController : MonoBehaviour
     private void StepFrame(float dt, float move)
     {
         clock += dt;
+        UpdateIgnite(dt);
+        if (state != State.Normal) wallClinging = false;
 
         if (landedFlag)
         {
@@ -437,6 +515,17 @@ public class PlayerController : MonoBehaviour
                 ProcessAction(move, dash);
                 break;
 
+            case State.Heal:
+                moveInput = 0f;
+                actionElapsed += dt;
+                if (!healApplied && actionElapsed >= healAnim.TimeOfFrame(healAnim.keyFrame))
+                {
+                    healApplied = true;
+                    ApplyHeal();
+                }
+                ProcessAction(move, healAnim);
+                break;
+
             case State.Teleport:
                 moveInput = 0f;
                 actionElapsed += dt;
@@ -448,10 +537,19 @@ public class PlayerController : MonoBehaviour
                 ProcessAction(move, teleport);
                 break;
 
+            case State.Parry:
+                UpdateParry(dt, move);
+                break;
+
+            case State.Ignite:
+                UpdateIgniteAction(dt, move);
+                break;
+
             case State.Slash:
             case State.Overhead:
                 UpdateAttack(dt, move);
                 break;
+
 
             default:
                 UpdateNormal(move);
@@ -466,7 +564,7 @@ public class PlayerController : MonoBehaviour
     private float ReadInput()
     {
         float move = 0f;
-        pJump = pSlash = pOverhead = pDash = pTeleport = pHeal = false;
+        pJump = pSlash = pOverhead = pDash = pTeleport = pHeal = pParry = pIgnite = false;
 
         // Keyboard: A/D and Left/Right Arrow move, Space jumps, Shift dashes, E teleports.
         var keyboard = Keyboard.current;
@@ -484,12 +582,14 @@ public class PlayerController : MonoBehaviour
             pDash |= keyboard.leftShiftKey.wasPressedThisFrame || keyboard.rightShiftKey.wasPressedThisFrame;
             pTeleport |= keyboard.eKey.wasPressedThisFrame;
             pHeal |= keyboard.rKey.wasPressedThisFrame;
+            pIgnite |= keyboard.qKey.wasPressedThisFrame;
+            pParry |= keyboard.fKey.wasPressedThisFrame;
 
             if (enableDebugKeys)
             {
                 if (keyboard.hKey.wasPressedThisFrame)
                 {
-                    TakeDamage(1);
+                    TakeDamage(100);
                 }
                 if (keyboard.kKey.wasPressedThisFrame)
                 {
@@ -502,12 +602,17 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // Mouse: left click = sword slash, right click = overhead attack.
+        // Mouse: right click = parry. Left click = the attack: while the power (ignite mode) is ON it is the overhead power swing
+        // (what right click used to do), otherwise it is the normal sword slash.
         var mouse = Mouse.current;
         if (mouse != null)
         {
-            pSlash |= mouse.leftButton.wasPressedThisFrame;
-            pOverhead |= mouse.rightButton.wasPressedThisFrame;
+            if (mouse.leftButton.wasPressedThisFrame)
+            {
+                if (ignited) pOverhead = true;
+                else pSlash = true;
+            }
+            pParry |= mouse.rightButton.wasPressedThisFrame;
         }
 
         // Controller: left stick moves, South jumps, West = slash, North = overhead, East = dash, Right shoulder = teleport.
@@ -519,9 +624,15 @@ public class PlayerController : MonoBehaviour
             {
                 move = Mathf.Clamp(move + stickX, -1f, 1f);
             }
+            if (Mathf.Abs(gamepad.dpad.x.value) > 0.5f)
+            {
+                move = Mathf.Clamp(move + gamepad.dpad.x.value, -1f, 1f);
+            }
             pJump |= gamepad.buttonSouth.wasPressedThisFrame;
             pSlash |= gamepad.buttonWest.wasPressedThisFrame;
             pOverhead |= gamepad.buttonNorth.wasPressedThisFrame;
+            pParry |= gamepad.leftTrigger.wasPressedThisFrame;
+            pIgnite |= gamepad.rightTrigger.wasPressedThisFrame;
             pDash |= gamepad.buttonEast.wasPressedThisFrame;
             pTeleport |= gamepad.rightShoulder.wasPressedThisFrame;
             pHeal |= gamepad.leftShoulder.wasPressedThisFrame;
@@ -534,13 +645,18 @@ public class PlayerController : MonoBehaviour
     {
         moveInput = Mathf.Clamp(move, -1f, 1f);
 
-        if (pHeal)
+        if (HandleWallClingInput())
         {
-            TryHeal();
+            return;   // the jump press kicked the player off the wall
+        }
+
+        if (pHeal && TryHeal())
+        {
+            return;   // the heal animation has taken over
         }
 
         // A press made a moment ago (during the previous action) counts as pressed now.
-        bool slashNow = pSlash, overheadNow = pOverhead, dashNow = pDash, teleportNow = pTeleport;
+        bool slashNow = pSlash, overheadNow = pOverhead, dashNow = pDash, teleportNow = pTeleport, parryNow = pParry;
         if (buffered != Buffered.None)
         {
             if (clock <= bufferedUntil)
@@ -549,6 +665,7 @@ public class PlayerController : MonoBehaviour
                 overheadNow |= buffered == Buffered.Overhead;
                 dashNow |= buffered == Buffered.Dash;
                 teleportNow |= buffered == Buffered.Teleport;
+                parryNow |= buffered == Buffered.Parry;
             }
             buffered = Buffered.None;
         }
@@ -573,6 +690,16 @@ public class PlayerController : MonoBehaviour
             // GROUND CHECK: the dash (slide) can only start while standing on the ground
             StartDash(move);
         }
+        else if (dashNow && !isGrounded && clock >= teleportReadyTime)
+        {
+            // Shift in the air = the same teleport as E, towards the direction held (or the way we face)
+            if (Mathf.Abs(move) > 0.1f) SetFacing(move > 0f);
+            StartTeleport();
+        }
+        else if (parryNow && clock >= parryReadyTime)
+        {
+            StartParry(move);
+        }
         else if (overheadNow)
         {
             StartAttack(State.Overhead, move);
@@ -587,6 +714,13 @@ public class PlayerController : MonoBehaviour
             jumpBuffered = false;
             landTimer = 0f;
         }
+        else if (pJump && DoubleJumpAvailable && !isGrounded && !airJumpUsed && Time.time - lastGroundedTime > 0.12f)
+        {
+            // second jump in mid-air
+            airJumpRequested = true;
+            airJumpUsed = true;
+            jumpBuffered = false;
+        }
     }
 
     // ----------------------------------------------------------- action timeline
@@ -598,6 +732,7 @@ public class PlayerController : MonoBehaviour
         if (pOverhead) Buffer(Buffered.Overhead);
         if (pDash) Buffer(Buffered.Dash);
         if (pTeleport) Buffer(Buffered.Teleport);
+        if (pParry) Buffer(Buffered.Parry);
         if (pJump)
         {
             jumpBuffered = true;
@@ -619,7 +754,7 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        if (actionElapsed >= clip.duration)
+        if (actionElapsed >= clip.Duration)
         {
             ExitAction();
         }
@@ -655,8 +790,12 @@ public class PlayerController : MonoBehaviour
             case Buffered.Dash:
                 if (!isGrounded)
                 {
-                    buffered = Buffered.None; // GROUND CHECK: a dash buffered in the air is dropped
-                    return false;
+                    buffered = Buffered.None;
+                    if (clock < teleportReadyTime) return false;   // a dash pressed in the air becomes the teleport
+                    if (Mathf.Abs(move) > 0.1f) SetFacing(move > 0f);
+                    ExitAction();
+                    StartTeleport();
+                    return true;
                 }
                 if (clock < dashReadyTime)
                 {
@@ -665,6 +804,15 @@ public class PlayerController : MonoBehaviour
                 buffered = Buffered.None;
                 ExitAction();
                 StartDash(move);
+                return true;
+            case Buffered.Parry:
+                if (clock < parryReadyTime)
+                {
+                    return false;
+                }
+                buffered = Buffered.None;
+                ExitAction();
+                StartParry(move);
                 return true;
             case Buffered.Teleport:
                 if (clock < teleportReadyTime)
@@ -682,6 +830,20 @@ public class PlayerController : MonoBehaviour
 
     // Leaves the current action, putting gravity / interpolation back if it had changed them.
     private void ExitAction()
+    {
+        if (spriteAnimator != null)
+        {
+            spriteAnimator.HideEffects = false;
+            spriteAnimator.HideFire = false;
+        }
+        if (state == State.Dash && dashTrail != null)
+        {
+            dashTrail.End();
+        }
+        ExitActionCore();
+    }
+
+    private void ExitActionCore()
     {
         if (state == State.Dash)
         {
@@ -701,10 +863,18 @@ public class PlayerController : MonoBehaviour
 
     private void StartAttack(State kind, float move)
     {
+        if (ignited && kind == State.Slash) kind = State.Overhead;   // ignited: every attack is the flaming overhead power swing
         bool isOverhead = kind == State.Overhead;
-        bool inAir = !isGrounded && spriteAnimator != null && spriteAnimator.FrameCount(airSlash.clip) > 0;
+        bool inAir = !isGrounded && (isOverhead || heavyEffectsOnAirSlash) && spriteAnimator != null && spriteAnimator.FrameCount(airSlash.clip) > 0;
         ActionClip clip = inAir ? airSlash : (isOverhead ? overhead : slash);
         attackClip = clip;
+        clip.lengthScale = 1f / Mathf.Max(0.1f, attackSpeed);
+        if (clip == slash)
+        {
+            // Left click swings at exactly the right-click speed: same time per frame as the overhead swing.
+            float overheadFrameTime = overhead.duration / Mathf.Max(1, overhead.endFrame - overhead.startFrame + 1) / Mathf.Max(0.1f, attackSpeed);
+            clip.lengthScale = overheadFrameTime * (slash.endFrame - slash.startFrame + 1) / Mathf.Max(0.01f, slash.duration);
+        }   // Attack Speed slows the swing, the hit and the cancel window together
 
         // Running one way and swinging: turn to face the way you're running, so the swing goes where you're headed.
         if (Mathf.Abs(move) > 0.1f)
@@ -716,12 +886,20 @@ public class PlayerController : MonoBehaviour
         actionElapsed = 0f;
         attackHitApplied = false;
         attackReach = isOverhead ? overheadRange : attackRange;
+        // A rooted attack (move multiplier 0) stops you dead on the ground the moment the swing starts, instead of sliding on.
+        if (isGrounded && (isOverhead ? overheadMoveMultiplier : slashMoveMultiplier) <= 0.001f)
+        {
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+        }
         jumpRequested = false;
         landTimer = 0f;
 
         if (spriteAnimator != null)
         {
-            spriteAnimator.PlaySegment(clip.clip, clip.startFrame, clip.endFrame, clip.duration, clip.blendIn);
+            // Left click (slash) plays no flame or smoke. Overhead (right click) keeps them.
+            spriteAnimator.HideEffects = kind == State.Slash && clip != airSlash && !slashEffects;
+            spriteAnimator.HideFire = false;   // the orange flame always shows; ignite adds the teal miasma on top
+            spriteAnimator.PlaySegment(clip.clip, clip.startFrame, clip.endFrame, clip.Duration, clip.blendIn);
         }
         PlaySwordSwingSound();
         Raise(inAir ? PlayerAction.AirAttack : (isOverhead ? PlayerAction.Overhead : PlayerAction.Slash));
@@ -738,8 +916,9 @@ public class PlayerController : MonoBehaviour
             attackHitApplied = true;
         }
 
-        // You keep running through the swing, just slower.
-        moveInput = Mathf.Clamp(move, -1f, 1f) * (state == State.Overhead ? overheadMoveMultiplier : slashMoveMultiplier);
+        // How much you can still move while swinging: rooted on the ground (multiplier 0), free in the air.
+        float moveMultiplier = isGrounded ? (state == State.Overhead ? overheadMoveMultiplier : slashMoveMultiplier) : airAttackMoveMultiplier;
+        moveInput = Mathf.Clamp(move, -1f, 1f) * moveMultiplier;
 
         ProcessAction(move, clip);
     }
@@ -750,6 +929,7 @@ public class PlayerController : MonoBehaviour
     {
         dashDirection = Mathf.Abs(move) > 0.1f ? Mathf.Sign(move) : (facingRight ? 1f : -1f);
         SetFacing(dashDirection > 0f);
+        dash.lengthScale = 1f / Mathf.Max(0.1f, dashTempo);   // Dash Tempo slows the slide
 
         state = State.Dash;
         actionElapsed = 0f;
@@ -761,7 +941,11 @@ public class PlayerController : MonoBehaviour
 
         if (spriteAnimator != null)
         {
-            spriteAnimator.PlaySegment(dash.clip, dash.startFrame, dash.endFrame, dash.duration, dash.blendIn);
+            spriteAnimator.PlaySegment(dash.clip, dash.startFrame, dash.endFrame, dash.Duration, dash.blendIn);
+        }
+        if (dashTrail != null)
+        {
+            dashTrail.Begin(dashDirection);
         }
         Raise(PlayerAction.Dash);
     }
@@ -778,11 +962,11 @@ public class PlayerController : MonoBehaviour
         }
         else
         {
-            float u = Mathf.Clamp01((actionElapsed - burstEnd) / Mathf.Max(0.02f, dash.duration - burstEnd));
+            float u = Mathf.Clamp01((actionElapsed - burstEnd) / Mathf.Max(0.02f, dash.Duration - burstEnd));
             profile = 0.25f * (1f - u);
         }
 
-        return dashDirection * dashSpeed * profile;
+        return dashDirection * dashSpeed * dashTempo * profile;
     }
 
     // --------------------------------------------------------------- teleport
@@ -818,10 +1002,12 @@ public class PlayerController : MonoBehaviour
             distance = Mathf.Max(0f, wallDistance - 0.02f);
         }
 
+        Vector3 trailFrom = transform.position;
         Vector2 target = rb.position + new Vector2(direction * distance, 0f);
         rb.position = target;
         transform.position = new Vector3(target.x, target.y, transform.position.z);
         Physics2D.SyncTransforms();
+        if (dashTrail != null) dashTrail.Path(trailFrom, transform.position, 0.7f);   // blue trail, like the slide
     }
 
     // ------------------------------------------------------- damage and death
@@ -834,6 +1020,11 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
+        if (TryParryHit(amount, knockbackDirection))
+        {
+            return;
+        }
+
         ExitAction();
         health = Mathf.Max(0, health - amount);
         if (health <= 0)
@@ -842,6 +1033,7 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
+        StopHealCharge();
         state = State.Damage;
         actionElapsed = 0f;
         invulnerableUntil = clock + invulnerableTime;
@@ -868,6 +1060,7 @@ public class PlayerController : MonoBehaviour
 
         ExitAction();
         health = 0;
+        StopHealCharge();
         state = State.Dead;
         deathTimer = 0f;
         jumpRequested = false;
@@ -900,6 +1093,7 @@ public class PlayerController : MonoBehaviour
         }
         wasGrounded = nowGrounded;
         isGrounded = nowGrounded;
+        if (isGrounded) { airJumpUsed = false; lastGroundedTime = Time.time; }
 
         switch (state)
         {
@@ -963,15 +1157,37 @@ public class PlayerController : MonoBehaviour
                         rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
                         Raise(PlayerAction.Jump);
                     }
+                    if (airJumpRequested && state == State.Normal)
+                    {
+                        rb.linearVelocity = new Vector2(rb.linearVelocity.x, doubleJumpForce);
+                        Raise(PlayerAction.Jump);
+                        DoAirJumpEffect();
+                    }
+                    ApplyWallCling();   // hang + slow slide on the metal lattice walls
                     break;
                 }
         }
 
         jumpRequested = false;
+        airJumpRequested = false;
         lastVelocityY = rb.linearVelocity.y;
     }
 
     // ------------------------------------------------------- facing / animation
+
+    // Puff of dust where the second jump is kicked off, then a thin smoke trail left behind as the player rises.
+    private void DoAirJumpEffect()
+    {
+        var c = GetComponent<Collider2D>();
+        Vector3 feet = c != null ? new Vector3(c.bounds.center.x, c.bounds.min.y, 0f) : transform.position;
+        int order = 9;
+        var sprite = GetComponentInChildren<SpriteRenderer>();
+        if (sprite != null) order = sprite.sortingOrder - 1;
+        AirJumpSmoke.Burst(feet, order);
+        var smoke = GetComponent<AirJumpSmoke>();
+        if (smoke == null) smoke = gameObject.AddComponent<AirJumpSmoke>();
+        smoke.Begin(0.4f);
+    }
 
     private void UpdateFacing()
     {
@@ -1017,6 +1233,21 @@ public class PlayerController : MonoBehaviour
     {
         if (spriteAnimator == null || state != State.Normal)
         {
+            return;
+        }
+
+        if (wallClinging)
+        {
+            // Hanging on the wall: the wall-slide animation loops while sliding down (the old falling pose if the clip isn't built yet).
+            landTimer = 0f;
+            if (spriteAnimator.FrameCount("wall_slide") > 0)
+            {
+                spriteAnimator.PlayLoop("wall_slide", 1f, airBlend);
+            }
+            else
+            {
+                spriteAnimator.HoldFrame("jump", 10, airBlend);
+            }
             return;
         }
 
@@ -1120,8 +1351,39 @@ public class PlayerController : MonoBehaviour
             BossController boss = hit.GetComponentInParent<BossController>();
             if (boss != null)
             {
-                int dmg = (state == State.Overhead) ? 2 : 1;
+                int dmg = HitDamage();
                 boss.TakeDamage(dmg, direction.x);
+                hitBoss = true;
+                AddPower(state == State.Overhead ? powerPerOverheadHit : powerPerHit);
+            }
+
+            RadamesBoss radames = hit.GetComponentInParent<RadamesBoss>();
+            if (radames != null && !radames.IsDead)
+            {
+                radames.TakeDamage(HitDamage(), direction.x);
+                hitBoss = true;
+                AddPower(state == State.Overhead ? powerPerOverheadHit : powerPerHit);
+            }
+
+            EviternoProjectile evOrb = hit.GetComponentInParent<EviternoProjectile>();
+            if (evOrb != null && evOrb.hittable)
+            {
+                evOrb.Deflect();
+                hitBoss = true;
+            }
+
+            EviternoBoss eviterno = hit.GetComponentInParent<EviternoBoss>();
+            if (eviterno != null && !eviterno.IsDead)
+            {
+                eviterno.TakeDamage(EviternoHit(eviterno), direction.x);
+                hitBoss = true;
+                AddPower(state == State.Overhead ? powerPerOverheadHit : powerPerHit);
+            }
+
+            FlagellantEnemy flagellant = hit.GetComponentInParent<FlagellantEnemy>();
+            if (flagellant != null && !flagellant.IsDead)
+            {
+                flagellant.TakeDamage(HitDamage(), direction.x);
                 hitBoss = true;
                 AddPower(state == State.Overhead ? powerPerOverheadHit : powerPerHit);
             }
@@ -1177,12 +1439,12 @@ public class PlayerController : MonoBehaviour
     // connecting with the boss adds a hit-stop, a bigger shake and a second burst of sparks. The overhead hits harder.
     private void PlayImpactEffects(Vector2 origin, Vector2 direction, float reach, bool hitBoss, bool hitDecoration)
     {
-        if (!impactEffects)
+        if (!impactEffects || (state == State.Slash && attackClip != airSlash && !slashEffects))
         {
             return;
         }
 
-        float boost = state == State.Overhead ? overheadImpactBoost : 1f;
+        float boost = (state == State.Overhead) ? overheadImpactBoost : 1f;
         // On the ground the censer crashes into the floor just in front of the feet; in the air it meets the target at chest height.
         Vector2 contact = isGrounded
             ? (Vector2)transform.position + Vector2.up * 0.3f + direction * (reach * 0.65f)
@@ -1208,6 +1470,18 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    private int EviternoHit(EviternoBoss e)
+    {
+        if (eviternoDamageFraction <= 0f) return HitDamage();
+        return Mathf.Max(1, Mathf.RoundToInt(e.maxHealth * eviternoDamageFraction));
+    }
+
+    private int HitDamage()
+    {
+        if (oneShotMode) return oneShotDamage;
+        return state == State.Overhead ? overheadDamage : slashDamage;
+    }
+
     public void AddPower(float amount)
     {
         power = Mathf.Clamp(power + amount, 0f, maxPower);
@@ -1216,16 +1490,83 @@ public class PlayerController : MonoBehaviour
     // Spends one heal's worth of power to restore health. Only on solid ground, only when hurt, never when dead.
     public bool TryHeal()
     {
-        if (state == State.Dead || !isGrounded || clock < healReadyTime || health >= maxHealth || power + 0.001f < healCost)
+        // At full health the heal can still be used (animation and effect play), but it needs no charge and costs nothing.
+        bool atFullHealth = health >= maxHealth;
+        if (state != State.Normal || !isGrounded || clock < healReadyTime || (!atFullHealth && power + 0.001f < healCost))
         {
             return false;
         }
 
-        power -= healCost;
+        healFree = atFullHealth;
+        healReadyTime = clock + healCooldown;
+
+        // No heal clip built yet: heal at once, as before.
+        if (spriteAnimator == null || spriteAnimator.FrameCount(healAnim.clip) == 0)
+        {
+            ApplyHeal();
+            return true;
+        }
+
+        state = State.Heal;
+        actionElapsed = 0f;
+        healApplied = false;
+        buffered = Buffered.None;
+        jumpRequested = false;
+        landTimer = 0f;
+        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+        spriteAnimator.HideEffects = false;
+        spriteAnimator.PlaySegment(healAnim.clip, healAnim.startFrame, healAnim.endFrame, healAnim.Duration, healAnim.blendIn);
+        StartHealCharge();
+        return true;
+    }
+
+    // The moment of the crush: the health arrives, the power is spent and the red effect bursts out.
+    private void ApplyHeal()
+    {
+        if (!healFree) power = Mathf.Max(0f, power - healCost);   // a heal used at full health costs nothing
         health = Mathf.Min(maxHealth, health + healAmount);
         healReadyTime = clock + healCooldown;
-        HeavyAttackFx.HealGlow(transform.position + Vector3.up * 1.0f);
-        return true;
+
+        Vector2 chest = (Vector2)transform.position + Vector2.up * 0.9f;
+        HeavyAttackFx.HealBurst(chest);
+        CameraFollow.Shake(healShake, healShakeTime);
+        HeavyAttackFx.HitStop(healHitStop);
+        StopHealCharge(true);
+        PlayRandomOneShot(healSounds, healSoundVolume);
+    }
+
+    private void StartHealCharge()
+    {
+        if (healChargeSounds == null || healChargeSounds.Length == 0) return;
+        AudioClip clip = healChargeSounds[Random.Range(0, healChargeSounds.Length)];
+        if (clip == null) return;
+        if (healSource == null)
+        {
+            healSource = gameObject.AddComponent<AudioSource>();
+            ConfigureSfxSource(healSource);
+        }
+        healFadeStart = -1f;
+        healSource.clip = clip;
+        healSource.volume = healChargeVolume;
+        healSource.pitch = 1f;
+        healSource.loop = false;
+        healSource.Play();
+    }
+
+    // fade = true: a short fade when the crush lands; false: cut at once (hit or killed mid-heal).
+    private void StopHealCharge(bool fade = false)
+    {
+        if (healSource == null || !healSource.isPlaying) return;
+        if (fade && healChargeFade > 0f) healFadeStart = Time.unscaledTime;
+        else { healSource.Stop(); healFadeStart = -1f; }
+    }
+
+    private void LateUpdate()
+    {
+        if (healSource == null || healFadeStart < 0f) return;
+        float t = (Time.unscaledTime - healFadeStart) / Mathf.Max(0.01f, healChargeFade);
+        if (t >= 1f) { healSource.Stop(); healFadeStart = -1f; return; }
+        healSource.volume = healChargeVolume * (1f - t);
     }
 
     private static bool MatchesAnyKeyword(string objectName, string[] keywords)
@@ -1248,7 +1589,7 @@ public class PlayerController : MonoBehaviour
     }
 
     // Plays on the Player's own AudioSource (not on the decoration, which is being destroyed).
-    private void PlayRandomOneShot(AudioClip[] clips)
+    private void PlayRandomOneShot(AudioClip[] clips, float volume = -1f)
     {
         if (audioSource == null || clips == null || clips.Length == 0)
         {
@@ -1278,7 +1619,7 @@ public class PlayerController : MonoBehaviour
             }
             if (pick == 0)
             {
-                audioSource.PlayOneShot(clip, foliageDestroyVolume);
+                audioSource.PlayOneShot(clip, volume >= 0f ? volume : foliageDestroyVolume);
                 return;
             }
             pick--;

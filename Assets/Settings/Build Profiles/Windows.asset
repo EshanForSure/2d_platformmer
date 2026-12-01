@@ -26,8 +26,14 @@ MonoBehaviour:
     m_path: Assets/Scenes/MainMenu.unity
     m_guid: 0dfedd6e293f0564fae8c89c79373144
   - m_enabled: 1
+    m_path: Assets/Scenes/IntroCoffin.unity
+    m_guid: 3c7980b4e1047bb45b2830c18a4b5e4b
+  - m_enabled: 1
     m_path: Assets/Scenes/SampleScene.unity
     m_guid: 8c9cfa26abfee488c85f1582747f6a02
+  - m_enabled: 1
+    m_path: Assets/Scenes/TutorialMap.unity
+    m_guid: 2567949573f9f4f47a108b7054232792
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:

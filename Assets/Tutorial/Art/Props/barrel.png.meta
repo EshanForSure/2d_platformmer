@@ -1,0 +1,439 @@
+fileFormatVersion: 2
+guid: aa074d7bfb3aaeb42ad9846d0c968fb5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8568042794190644651
+    second: barrel_0
+  - first:
+      213: -1209127185579228243
+    second: barrel_1
+  - first:
+      213: -7921435704551551082
+    second: barrel_2
+  - first:
+      213: 8562160663626781718
+    second: barrel_3
+  - first:
+      213: -3316199573581197735
+    second: barrel_4
+  - first:
+      213: -2153456015311763747
+    second: barrel_5
+  - first:
+      213: 7667723535512224273
+    second: barrel_6
+  - first:
+      213: -4303049689130013014
+    second: barrel_7
+  - first:
+      213: 7311890376923463442
+    second: barrel_8
+  - first:
+      213: -3274501380954587083
+    second: barrel_9
+  - first:
+      213: -780480280253916968
+    second: barrel_10
+  - first:
+      213: 7938319812401303625
+    second: barrel_11
+  - first:
+      213: 3405657958906957870
+    second: barrel_12
+  - first:
+      213: -8965206289362134117
+    second: barrel_13
+  - first:
+      213: 4449178806454505867
+    second: barrel_14
+  - first:
+      213: -3095525303637956430
+    second: barrel_15
+  - first:
+      213: 5308092960335208869
+    second: barrel_16
+  - first:
+      213: -924226915016544779
+    second: barrel_17
+  - first:
+      213: 114562250273205611
+    second: barrel_18
+  - first:
+      213: 6996504188069129321
+    second: barrel_19
+  - first:
+      213: 4784075338201685002
+    second: barrel_20
+  - first:
+      213: -7443941358943929982
+    second: barrel_21
+  - first:
+      213: 6694248997304119975
+    second: barrel_22
+  - first:
+      213: -8159966998955190488
+    second: barrel_23
+  - first:
+      213: -5301347860734885119
+    second: barrel_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: barrel_0
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 49
+        width: 34
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55adbef5972381980800000000000000
+      internalID: -8568042794190644651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barrel_1
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 49
+        width: 35
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3484f1b31583fe0800000000000000
+      internalID: -1209127185579228243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barrel_2
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 0
+        width: 37
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69fcb1f3238611290800000000000000
+      internalID: -7921435704551551082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barrel_3
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 0
+        width: 48
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6141c4162c7e2d670800000000000000
+      internalID: 8562160663626781718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barrel_4
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 56
+        width: 54
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e046cce0e7af1d0800000000000000
+      internalID: -3316199573581197735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barrel_5
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 0
+        width: 57
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd60aefd9236d12e0800000000000000
+      internalID: -2153456015311763747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barrel_6
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 57
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112cb122ee9396a60800000000000000
+      internalID: 7667723535512224273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barrel_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 56
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaeec843b1f7844c0800000000000000
+      internalID: -4303049689130013014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barrel_8
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 60
+        width: 50
+        height: 67
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fbe19ce8d097560800000000000000
+      internalID: 7311890376923463442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barrel_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 65
+        width: 48
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5300da3d752ae82d0800000000000000
+      internalID: -3274501380954587083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      barrel_0: -8568042794190644651
+      barrel_1: -1209127185579228243
+      barrel_10: -780480280253916968
+      barrel_11: 7938319812401303625
+      barrel_12: 3405657958906957870
+      barrel_13: -8965206289362134117
+      barrel_14: 4449178806454505867
+      barrel_15: -3095525303637956430
+      barrel_16: 5308092960335208869
+      barrel_17: -924226915016544779
+      barrel_18: 114562250273205611
+      barrel_19: 6996504188069129321
+      barrel_2: -7921435704551551082
+      barrel_20: 4784075338201685002
+      barrel_21: -7443941358943929982
+      barrel_22: 6694248997304119975
+      barrel_23: -8159966998955190488
+      barrel_24: -5301347860734885119
+      barrel_3: 8562160663626781718
+      barrel_4: -3316199573581197735
+      barrel_5: -2153456015311763747
+      barrel_6: 7667723535512224273
+      barrel_7: -4303049689130013014
+      barrel_8: 7311890376923463442
+      barrel_9: -3274501380954587083
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

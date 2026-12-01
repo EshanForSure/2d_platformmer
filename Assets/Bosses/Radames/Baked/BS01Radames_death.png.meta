@@ -1,0 +1,2011 @@
+fileFormatVersion: 2
+guid: 50cc14f6f407cfd4bbe8337a99b4aca2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4066781318430420326
+    second: BS01Radames_death_0
+  - first:
+      213: 244499878092455173
+    second: BS01Radames_death_1
+  - first:
+      213: 8721435230811646292
+    second: BS01Radames_death_2
+  - first:
+      213: 335986979036505407
+    second: BS01Radames_death_3
+  - first:
+      213: -3577304587915741604
+    second: BS01Radames_death_4
+  - first:
+      213: 1497002374171565178
+    second: BS01Radames_death_5
+  - first:
+      213: 1759574161946349695
+    second: BS01Radames_death_6
+  - first:
+      213: 3544852814316325879
+    second: BS01Radames_death_7
+  - first:
+      213: -575907725344828637
+    second: BS01Radames_death_8
+  - first:
+      213: -1314820199696364688
+    second: BS01Radames_death_9
+  - first:
+      213: -1989669636487342044
+    second: BS01Radames_death_10
+  - first:
+      213: -5011288424703131188
+    second: BS01Radames_death_11
+  - first:
+      213: -2827969801992499671
+    second: BS01Radames_death_12
+  - first:
+      213: 5910881423161073660
+    second: BS01Radames_death_13
+  - first:
+      213: 3359600655040186756
+    second: BS01Radames_death_14
+  - first:
+      213: -1512519191036206958
+    second: BS01Radames_death_15
+  - first:
+      213: 4360570833601611906
+    second: BS01Radames_death_16
+  - first:
+      213: -607672157471974569
+    second: BS01Radames_death_17
+  - first:
+      213: 7051467939457063574
+    second: BS01Radames_death_18
+  - first:
+      213: 2986821434003863289
+    second: BS01Radames_death_19
+  - first:
+      213: 1327749780939062248
+    second: BS01Radames_death_20
+  - first:
+      213: -4967322819180791070
+    second: BS01Radames_death_21
+  - first:
+      213: -2624371913309801831
+    second: BS01Radames_death_22
+  - first:
+      213: -6686785175338080790
+    second: BS01Radames_death_23
+  - first:
+      213: -6368397894358245148
+    second: BS01Radames_death_24
+  - first:
+      213: 5267911675649027630
+    second: BS01Radames_death_25
+  - first:
+      213: 5302789699735704409
+    second: BS01Radames_death_26
+  - first:
+      213: -1259093743039776814
+    second: BS01Radames_death_27
+  - first:
+      213: -1962410036913247387
+    second: BS01Radames_death_28
+  - first:
+      213: -8381532025836677875
+    second: BS01Radames_death_29
+  - first:
+      213: 4219306324117296195
+    second: BS01Radames_death_30
+  - first:
+      213: -127330712863670816
+    second: BS01Radames_death_31
+  - first:
+      213: -1999544019309207806
+    second: BS01Radames_death_32
+  - first:
+      213: -6680683419443330900
+    second: BS01Radames_death_33
+  - first:
+      213: -7849802452040722404
+    second: BS01Radames_death_34
+  - first:
+      213: -7356247111019670359
+    second: BS01Radames_death_35
+  - first:
+      213: 8984326491857625281
+    second: BS01Radames_death_36
+  - first:
+      213: 3886600694641210024
+    second: BS01Radames_death_37
+  - first:
+      213: -991763401473791481
+    second: BS01Radames_death_38
+  - first:
+      213: -3937501678914776418
+    second: BS01Radames_death_39
+  - first:
+      213: 8154557829220156893
+    second: BS01Radames_death_40
+  - first:
+      213: -2420736895209736649
+    second: BS01Radames_death_41
+  - first:
+      213: 1336127841898216657
+    second: BS01Radames_death_42
+  - first:
+      213: 432124976242434873
+    second: BS01Radames_death_43
+  - first:
+      213: 3864005692875674194
+    second: BS01Radames_death_44
+  - first:
+      213: 3607906645813527112
+    second: BS01Radames_death_45
+  - first:
+      213: 3132342363790916350
+    second: BS01Radames_death_46
+  - first:
+      213: -3848213979550151770
+    second: BS01Radames_death_47
+  - first:
+      213: -1599429399771707654
+    second: BS01Radames_death_48
+  - first:
+      213: 6170960429017515154
+    second: BS01Radames_death_49
+  - first:
+      213: -2215999968421649201
+    second: BS01Radames_death_50
+  - first:
+      213: 927462559202673433
+    second: BS01Radames_death_51
+  - first:
+      213: -8242191012336872270
+    second: BS01Radames_death_52
+  - first:
+      213: 6696059355264319391
+    second: BS01Radames_death_53
+  - first:
+      213: 1341874438929995963
+    second: BS01Radames_death_54
+  - first:
+      213: 37049455027464848
+    second: BS01Radames_death_55
+  - first:
+      213: -9067534872934038557
+    second: BS01Radames_death_56
+  - first:
+      213: 2421296218420662517
+    second: BS01Radames_death_57
+  - first:
+      213: 3906011444259439439
+    second: BS01Radames_death_58
+  - first:
+      213: -7201227777802718858
+    second: BS01Radames_death_59
+  - first:
+      213: -6316613518178244045
+    second: BS01Radames_death_60
+  - first:
+      213: -4712533001657230189
+    second: BS01Radames_death_61
+  - first:
+      213: -476860565109356319
+    second: BS01Radames_death_62
+  - first:
+      213: 6190039082187914920
+    second: BS01Radames_death_63
+  - first:
+      213: -7257917933209414742
+    second: BS01Radames_death_64
+  - first:
+      213: -1434710953910224755
+    second: BS01Radames_death_65
+  - first:
+      213: 6246948541703866967
+    second: BS01Radames_death_66
+  - first:
+      213: 8594060101563713936
+    second: BS01Radames_death_67
+  - first:
+      213: 3851996025801027777
+    second: BS01Radames_death_68
+  - first:
+      213: -8851673852031245787
+    second: BS01Radames_death_69
+  - first:
+      213: 873113565780067014
+    second: BS01Radames_death_70
+  - first:
+      213: -8992823464698212861
+    second: BS01Radames_death_71
+  - first:
+      213: -4312736315145343341
+    second: BS01Radames_death_72
+  - first:
+      213: 1748635813980225911
+    second: BS01Radames_death_73
+  - first:
+      213: -6017133910554941277
+    second: BS01Radames_death_74
+  - first:
+      213: -3790187042086501409
+    second: BS01Radames_death_75
+  - first:
+      213: 8752583682649646527
+    second: BS01Radames_death_76
+  - first:
+      213: 8976441874996360519
+    second: BS01Radames_death_77
+  - first:
+      213: 6046481680858770710
+    second: BS01Radames_death_78
+  - first:
+      213: -1400722458733171917
+    second: BS01Radames_death_79
+  - first:
+      213: -7920209662022326751
+    second: BS01Radames_death_80
+  - first:
+      213: 6771865918111914352
+    second: BS01Radames_death_81
+  - first:
+      213: -5973917935321518349
+    second: BS01Radames_death_82
+  - first:
+      213: -1680212435633689424
+    second: BS01Radames_death_83
+  - first:
+      213: -2005910010340560450
+    second: BS01Radames_death_84
+  - first:
+      213: 6503863896463731449
+    second: BS01Radames_death_85
+  - first:
+      213: 1933359191538812120
+    second: BS01Radames_death_86
+  - first:
+      213: -4374458931598977866
+    second: BS01Radames_death_87
+  - first:
+      213: -6474910492528614331
+    second: BS01Radames_death_88
+  - first:
+      213: -9072922770151624317
+    second: BS01Radames_death_89
+  - first:
+      213: -7974027759814908665
+    second: BS01Radames_death_90
+  - first:
+      213: 375531698836584199
+    second: BS01Radames_death_91
+  - first:
+      213: 6835072527669737767
+    second: BS01Radames_death_92
+  - first:
+      213: 4464655817006605427
+    second: BS01Radames_death_93
+  - first:
+      213: 3818030717727021517
+    second: BS01Radames_death_94
+  - first:
+      213: 36400080529076657
+    second: BS01Radames_death_95
+  - first:
+      213: -4602856715712331479
+    second: BS01Radames_death_96
+  - first:
+      213: 579122195205077893
+    second: BS01Radames_death_97
+  - first:
+      213: -8982749581126362345
+    second: BS01Radames_death_98
+  - first:
+      213: -9189200244992976946
+    second: BS01Radames_death_99
+  - first:
+      213: 110468949126900103
+    second: BS01Radames_death_100
+  - first:
+      213: 2599791132826423238
+    second: BS01Radames_death_101
+  - first:
+      213: -4687977445103432343
+    second: BS01Radames_death_102
+  - first:
+      213: 3688859504541060009
+    second: BS01Radames_death_103
+  - first:
+      213: 5060434560954561797
+    second: BS01Radames_death_104
+  - first:
+      213: -7959561162483532981
+    second: BS01Radames_death_105
+  - first:
+      213: 7331737787480721973
+    second: BS01Radames_death_106
+  - first:
+      213: 8660457555481362725
+    second: BS01Radames_death_107
+  - first:
+      213: 7474239902255328311
+    second: BS01Radames_death_108
+  - first:
+      213: -2549345315718028056
+    second: BS01Radames_death_109
+  - first:
+      213: -4647295401082681943
+    second: BS01Radames_death_110
+  - first:
+      213: -399725917137357044
+    second: BS01Radames_death_111
+  - first:
+      213: 7577752953011624287
+    second: BS01Radames_death_112
+  - first:
+      213: 747713845002532676
+    second: BS01Radames_death_113
+  - first:
+      213: -8240064557281681909
+    second: BS01Radames_death_114
+  - first:
+      213: 8585870033068624846
+    second: BS01Radames_death_115
+  - first:
+      213: 2732352972688117340
+    second: BS01Radames_death_116
+  - first:
+      213: -1908636061951458323
+    second: BS01Radames_death_117
+  - first:
+      213: -3448045856935045194
+    second: BS01Radames_death_118
+  - first:
+      213: -4514610191329169781
+    second: BS01Radames_death_119
+  - first:
+      213: -4488286038721247637
+    second: BS01Radames_death_120
+  - first:
+      213: -2114800477601114028
+    second: BS01Radames_death_121
+  - first:
+      213: -4882012023189097227
+    second: BS01Radames_death_122
+  - first:
+      213: -2047204830944127753
+    second: BS01Radames_death_123
+  - first:
+      213: -7855478921792386205
+    second: BS01Radames_death_124
+  - first:
+      213: 520368343919326358
+    second: BS01Radames_death_125
+  - first:
+      213: -559208623543458866
+    second: BS01Radames_death_126
+  - first:
+      213: -2476833713179296599
+    second: BS01Radames_death_127
+  - first:
+      213: -6848159716995507022
+    second: BS01Radames_death_128
+  - first:
+      213: -1880635816682201867
+    second: BS01Radames_death_129
+  - first:
+      213: -9209996510126996164
+    second: BS01Radames_death_130
+  - first:
+      213: 2288071040485754066
+    second: BS01Radames_death_131
+  - first:
+      213: 5043542994463683865
+    second: BS01Radames_death_132
+  - first:
+      213: 6134284301414572263
+    second: BS01Radames_death_133
+  - first:
+      213: 1829595511052606996
+    second: BS01Radames_death_134
+  - first:
+      213: -2931000180690682538
+    second: BS01Radames_death_135
+  - first:
+      213: -7802876633762648566
+    second: BS01Radames_death_136
+  - first:
+      213: 2077872971624073745
+    second: BS01Radames_death_137
+  - first:
+      213: -8602156392643278632
+    second: BS01Radames_death_138
+  - first:
+      213: -6019967912168842096
+    second: BS01Radames_death_139
+  - first:
+      213: -1592642892407293409
+    second: BS01Radames_death_140
+  - first:
+      213: -8807734015416543280
+    second: BS01Radames_death_141
+  - first:
+      213: 4768732732819654589
+    second: BS01Radames_death_142
+  - first:
+      213: -679675491322410482
+    second: BS01Radames_death_143
+  - first:
+      213: 1143702999058707498
+    second: BS01Radames_death_144
+  - first:
+      213: -763615367421971553
+    second: BS01Radames_death_145
+  - first:
+      213: -6228659721571292515
+    second: BS01Radames_death_146
+  - first:
+      213: -1088114373208542617
+    second: BS01Radames_death_147
+  - first:
+      213: -5486362984668769658
+    second: BS01Radames_death_148
+  - first:
+      213: -6597678506040719596
+    second: BS01Radames_death_149
+  - first:
+      213: 1277568327253915984
+    second: BS01Radames_death_150
+  - first:
+      213: -2980592981994957483
+    second: BS01Radames_death_151
+  - first:
+      213: -3554357814696021334
+    second: BS01Radames_death_152
+  - first:
+      213: 3366552028960163720
+    second: BS01Radames_death_153
+  - first:
+      213: -1889891094813526054
+    second: BS01Radames_death_154
+  - first:
+      213: 5890999255246167612
+    second: BS01Radames_death_155
+  - first:
+      213: 2859355403815338585
+    second: BS01Radames_death_156
+  - first:
+      213: -3644503129425470112
+    second: BS01Radames_death_157
+  - first:
+      213: 7981576151679879284
+    second: BS01Radames_death_158
+  - first:
+      213: -1290672692964482883
+    second: BS01Radames_death_159
+  - first:
+      213: -4223517025972331251
+    second: BS01Radames_death_160
+  - first:
+      213: 6980454073698469680
+    second: BS01Radames_death_161
+  - first:
+      213: -388789764335995713
+    second: BS01Radames_death_162
+  - first:
+      213: -411512298799258502
+    second: BS01Radames_death_163
+  - first:
+      213: -7399427538852221321
+    second: BS01Radames_death_164
+  - first:
+      213: 3289403815607412095
+    second: BS01Radames_death_165
+  - first:
+      213: 3181553680456720842
+    second: BS01Radames_death_166
+  - first:
+      213: 6194766764741625418
+    second: BS01Radames_death_167
+  - first:
+      213: -1926924946357589926
+    second: BS01Radames_death_168
+  - first:
+      213: 6975353474973549985
+    second: BS01Radames_death_169
+  - first:
+      213: 4752705678098227056
+    second: BS01Radames_death_170
+  - first:
+      213: -6881515945744275931
+    second: BS01Radames_death_171
+  - first:
+      213: 5819051759051277840
+    second: BS01Radames_death_172
+  - first:
+      213: 3678705278262685430
+    second: BS01Radames_death_173
+  - first:
+      213: -5088882396211004499
+    second: BS01Radames_death_000
+  - first:
+      213: -6066502897663429551
+    second: BS01Radames_death_001
+  - first:
+      213: 2845802140338210959
+    second: BS01Radames_death_002
+  - first:
+      213: 802050316455300477
+    second: BS01Radames_death_003
+  - first:
+      213: 1225861967211547942
+    second: BS01Radames_death_004
+  - first:
+      213: -2259548051576992937
+    second: BS01Radames_death_005
+  - first:
+      213: 4947136603250491952
+    second: BS01Radames_death_006
+  - first:
+      213: -8906743318538933926
+    second: BS01Radames_death_007
+  - first:
+      213: 7940119230940209976
+    second: BS01Radames_death_008
+  - first:
+      213: -4032806701421570333
+    second: BS01Radames_death_009
+  - first:
+      213: -7750954195668581649
+    second: BS01Radames_death_010
+  - first:
+      213: 2136922644337255126
+    second: BS01Radames_death_011
+  - first:
+      213: -3738979045200880433
+    second: BS01Radames_death_012
+  - first:
+      213: -4112983560245683120
+    second: BS01Radames_death_013
+  - first:
+      213: -3847934156060776970
+    second: BS01Radames_death_014
+  - first:
+      213: -4064058092029532553
+    second: BS01Radames_death_015
+  - first:
+      213: -2303674747447051297
+    second: BS01Radames_death_016
+  - first:
+      213: -1427563475224969785
+    second: BS01Radames_death_017
+  - first:
+      213: 4492618845604930986
+    second: BS01Radames_death_018
+  - first:
+      213: -2376650143150353721
+    second: BS01Radames_death_019
+  - first:
+      213: 5859525312526785617
+    second: BS01Radames_death_020
+  - first:
+      213: -8725723485841438133
+    second: BS01Radames_death_021
+  - first:
+      213: -2690025785773886903
+    second: BS01Radames_death_022
+  - first:
+      213: 1632219980710086253
+    second: BS01Radames_death_023
+  - first:
+      213: -1481069931830313170
+    second: BS01Radames_death_024
+  - first:
+      213: -7737056805552084876
+    second: BS01Radames_death_025
+  - first:
+      213: 3793544446706502583
+    second: BS01Radames_death_026
+  - first:
+      213: 1540910061013268416
+    second: BS01Radames_death_027
+  - first:
+      213: -9174910641915726378
+    second: BS01Radames_death_028
+  - first:
+      213: 3705576128637025421
+    second: BS01Radames_death_029
+  - first:
+      213: 7037901528613969001
+    second: BS01Radames_death_030
+  - first:
+      213: 3822415340404973190
+    second: BS01Radames_death_031
+  - first:
+      213: -8265977116369569739
+    second: BS01Radames_death_032
+  - first:
+      213: -3399472830408431440
+    second: BS01Radames_death_033
+  - first:
+      213: -7808999021970969168
+    second: BS01Radames_death_034
+  - first:
+      213: 8697830122620365374
+    second: BS01Radames_death_035
+  - first:
+      213: -828690434708690406
+    second: BS01Radames_death_036
+  - first:
+      213: 8669594934298497746
+    second: BS01Radames_death_037
+  - first:
+      213: 1156834130665505602
+    second: BS01Radames_death_038
+  - first:
+      213: 7040708404918334049
+    second: BS01Radames_death_039
+  - first:
+      213: 7216881096953007610
+    second: BS01Radames_death_040
+  - first:
+      213: -1946983731848415744
+    second: BS01Radames_death_041
+  - first:
+      213: 3974001873258303132
+    second: BS01Radames_death_042
+  - first:
+      213: 8826065964032335688
+    second: BS01Radames_death_043
+  - first:
+      213: -4303372927112836380
+    second: BS01Radames_death_044
+  - first:
+      213: -4921845907369267910
+    second: BS01Radames_death_045
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS01Radames_death_000
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 780
+        width: 176
+        height: 200
+      alignment: 9
+      pivot: {x: 0.47727272, y: -0.0000000047683715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabba163c68a069b0800000000000000
+      internalID: -5088882396211004499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_001
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 403
+        width: 170
+        height: 197
+      alignment: 9
+      pivot: {x: 0.49411765, y: -0.0000000048409863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154b4eb91c37fcba0800000000000000
+      internalID: -6066502897663429551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_002
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 0
+        width: 169
+        height: 197
+      alignment: 9
+      pivot: {x: 0.49704143, y: -0.0000000048409863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88c7eb08f15e7720800000000000000
+      internalID: 2845802140338210959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_003
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 398
+        width: 163
+        height: 204
+      alignment: 9
+      pivot: {x: 0.5030675, y: -0.0000000046748743}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7dce4c6384712b00800000000000000
+      internalID: 802050316455300477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_004
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 0
+        width: 171
+        height: 202
+      alignment: 9
+      pivot: {x: 0.49122807, y: -0.00000000472116}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d4e4bd6f2230110800000000000000
+      internalID: 1225861967211547942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_005
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 170
+        width: 176
+        height: 202
+      alignment: 9
+      pivot: {x: 0.47727272, y: -0.00000000472116}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bc3d8c40974a0e0800000000000000
+      internalID: -2259548051576992937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_006
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 374
+        width: 176
+        height: 201
+      alignment: 9
+      pivot: {x: 0.47727272, y: -0.0000000047446482}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03204149782c7a440800000000000000
+      internalID: 4947136603250491952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_007
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 577
+        width: 176
+        height: 201
+      alignment: 9
+      pivot: {x: 0.47727272, y: -0.0000000047446482}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5927e84424e46480800000000000000
+      internalID: -8906743318538933926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_008
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 204
+        width: 171
+        height: 197
+      alignment: 9
+      pivot: {x: 0.49122807, y: -0.0000000048409863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833607a3f58f03e60800000000000000
+      internalID: 7940119230940209976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_009
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 199
+        width: 169
+        height: 197
+      alignment: 9
+      pivot: {x: 0.49704143, y: -0.0000000048409863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6d3f9fba79808c0800000000000000
+      internalID: -4032806701421570333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_010
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 483
+        width: 155
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5225806, y: -0.0000000043746526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2c9d0b9341f6490800000000000000
+      internalID: -7750954195668581649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_011
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 703
+        width: 145
+        height: 231
+      alignment: 9
+      pivot: {x: 0.56551725, y: -0.0000000041284602}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2e538b2dfd7ad10800000000000000
+      internalID: 2136922644337255126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_012
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 711
+        width: 137
+        height: 235
+      alignment: 9
+      pivot: {x: 0.5985401, y: -0.0000000040581885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc1c2c4e5a7c1cc0800000000000000
+      internalID: -3738979045200880433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_013
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 0
+        width: 137
+        height: 235
+      alignment: 9
+      pivot: {x: 0.5985401, y: -0.0000000040581885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05cd8845e3fbbe6c0800000000000000
+      internalID: -4112983560245683120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_014
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 237
+        width: 137
+        height: 235
+      alignment: 9
+      pivot: {x: 0.5985401, y: -0.0000000040581885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5a7e4b544699ac0800000000000000
+      internalID: -3847934156060776970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_015
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 474
+        width: 137
+        height: 235
+      alignment: 9
+      pivot: {x: 0.5985401, y: -0.0000000040581885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776270692b09997c0800000000000000
+      internalID: -4064058092029532553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_016
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 711
+        width: 137
+        height: 235
+      alignment: 9
+      pivot: {x: 0.5985401, y: -0.0000000040581885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb7168c504b700e0800000000000000
+      internalID: -2303674747447051297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_017
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 604
+        width: 137
+        height: 235
+      alignment: 9
+      pivot: {x: 0.5985401, y: -0.0000000040581885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdb4e43596403ce0800000000000000
+      internalID: -1427563475224969785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_018
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 474
+        width: 137
+        height: 235
+      alignment: 9
+      pivot: {x: 0.5985401, y: -0.0000000040581885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5e183890df85e30800000000000000
+      internalID: 4492618845604930986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_019
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 0
+        width: 137
+        height: 235
+      alignment: 9
+      pivot: {x: 0.5985401, y: -0.0000000040581885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2542e6941740fd0800000000000000
+      internalID: -2376650143150353721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_020
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 237
+        width: 137
+        height: 235
+      alignment: 9
+      pivot: {x: 0.5985401, y: -0.0000000040581885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c91950a37315150800000000000000
+      internalID: 5859525312526785617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_021
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 602
+        width: 140
+        height: 238
+      alignment: 9
+      pivot: {x: 0.60714287, y: 0.0126050385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a432278b008e680800000000000000
+      internalID: -8725723485841438133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_022
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 242
+        width: 152
+        height: 239
+      alignment: 9
+      pivot: {x: 0.6381579, y: 0.020920498}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9427e4adccb1baad0800000000000000
+      internalID: -2690025785773886903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_023
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 0
+        width: 156
+        height: 240
+      alignment: 9
+      pivot: {x: 0.6474359, y: 0.029166663}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d660581bc6fc6a610800000000000000
+      internalID: 1632219980710086253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 188
+        width: 158
+        height: 243
+      alignment: 9
+      pivot: {x: 0.65189874, y: 0.049382713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ffdb97ebe227be0800000000000000
+      internalID: -1481069931830313170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 433
+        width: 159
+        height: 240
+      alignment: 9
+      pivot: {x: 0.6540881, y: 0.054166663}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478ac0af3d370a490800000000000000
+      internalID: -7737056805552084876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_026
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 675
+        width: 163
+        height: 232
+      alignment: 9
+      pivot: {x: 0.6625767, y: 0.05603448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbc891439065a430800000000000000
+      internalID: 3793544446706502583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_027
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 193
+        width: 162
+        height: 192
+      alignment: 9
+      pivot: {x: 0.66049385, y: 0.062499996}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c775815989626510800000000000000
+      internalID: 1540910061013268416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_028
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 0
+        width: 167
+        height: 191
+      alignment: 9
+      pivot: {x: 0.6886228, y: 0.057591617}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d579a6c16b2ca080800000000000000
+      internalID: -9174910641915726378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_029
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 0
+        width: 152
+        height: 185
+      alignment: 9
+      pivot: {x: 0.7565789, y: 0.021621617}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cb3932bd9dc6330800000000000000
+      internalID: 3705576128637025421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 186
+      alignment: 9
+      pivot: {x: 0.6339286, y: 0.02150537}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cd631e626aba160800000000000000
+      internalID: 7037901528613969001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_031
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 218
+        height: 168
+      alignment: 9
+      pivot: {x: 0.6055046, y: 0.0297619}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e97d40082fb0530800000000000000
+      internalID: 3822415340404973190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_032
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 0
+        width: 226
+        height: 107
+      alignment: 9
+      pivot: {x: 0.6106195, y: 0.046728965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538b8419b99594d80800000000000000
+      internalID: -8265977116369569739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_033
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 73
+        width: 230
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6130435, y: 0.044117633}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8e9efc875a2d0d0800000000000000
+      internalID: -3399472830408431440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_034
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 0
+        width: 229
+        height: 71
+      alignment: 9
+      pivot: {x: 0.6157205, y: 0.084507026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd2c0c63ccd0a390800000000000000
+      internalID: -7808999021970969168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 909
+        width: 152
+        height: 53
+      alignment: 9
+      pivot: {x: 0.92763156, y: 0.11320753}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3aaa77d966e4b870800000000000000
+      internalID: 8697830122620365374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 964
+        width: 130
+        height: 25
+      alignment: 9
+      pivot: {x: 1.0846153, y: 0.03999996}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1aac62b076ef74f0800000000000000
+      internalID: -828690434708690406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_037
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 991
+        width: 131
+        height: 24
+      alignment: 9
+      pivot: {x: 1.0763359, y: 0.08333329}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d25365c8a6905870800000000000000
+      internalID: 8669594934298497746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_038
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 936
+        width: 129
+        height: 21
+      alignment: 9
+      pivot: {x: 1.0852714, y: 0.09523805}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2438d5e3386ed0010800000000000000
+      internalID: 1156834130665505602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_039
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 909
+        width: 66
+        height: 12
+      alignment: 9
+      pivot: {x: 1.1969697, y: 0.16666658}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162b342bdfe95b160800000000000000
+      internalID: 7040708404918334049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_040
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 923
+        width: 66
+        height: 11
+      alignment: 9
+      pivot: {x: 1.1969697, y: 0.1818181}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd8d1afe13872460800000000000000
+      internalID: 7216881096953007610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_041
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1017
+        width: 74
+        height: 6
+      alignment: 9
+      pivot: {x: 1.1216216, y: 0.33333316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006f5b78c9ceaf4e0800000000000000
+      internalID: -1946983731848415744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_042
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 971
+        width: 78
+        height: 2
+      alignment: 9
+      pivot: {x: 1.0897436, y: 0.9999995}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e4c4806ad762730800000000000000
+      internalID: 3974001873258303132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_043
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 967
+        width: 80
+        height: 2
+      alignment: 9
+      pivot: {x: 1.075, y: 0.9999995}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f10565b3c7c7a70800000000000000
+      internalID: 8826065964032335688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_044
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 963
+        width: 82
+        height: 2
+      alignment: 9
+      pivot: {x: 1.0609756, y: 0.9999995}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea086f7f195744c0800000000000000
+      internalID: -4303372927112836380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_death_045
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 959
+        width: 83
+        height: 2
+      alignment: 9
+      pivot: {x: 1.060241, y: 0.9999995}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d6b0c693712bbb0800000000000000
+      internalID: -4921845907369267910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS01Radames_death_0: 4066781318430420326
+      BS01Radames_death_000: -5088882396211004499
+      BS01Radames_death_001: -6066502897663429551
+      BS01Radames_death_002: 2845802140338210959
+      BS01Radames_death_003: 802050316455300477
+      BS01Radames_death_004: 1225861967211547942
+      BS01Radames_death_005: -2259548051576992937
+      BS01Radames_death_006: 4947136603250491952
+      BS01Radames_death_007: -8906743318538933926
+      BS01Radames_death_008: 7940119230940209976
+      BS01Radames_death_009: -4032806701421570333
+      BS01Radames_death_010: -7750954195668581649
+      BS01Radames_death_011: 2136922644337255126
+      BS01Radames_death_012: -3738979045200880433
+      BS01Radames_death_013: -4112983560245683120
+      BS01Radames_death_014: -3847934156060776970
+      BS01Radames_death_015: -4064058092029532553
+      BS01Radames_death_016: -2303674747447051297
+      BS01Radames_death_017: -1427563475224969785
+      BS01Radames_death_018: 4492618845604930986
+      BS01Radames_death_019: -2376650143150353721
+      BS01Radames_death_020: 5859525312526785617
+      BS01Radames_death_021: -8725723485841438133
+      BS01Radames_death_022: -2690025785773886903
+      BS01Radames_death_023: 1632219980710086253
+      BS01Radames_death_024: -1481069931830313170
+      BS01Radames_death_025: -7737056805552084876
+      BS01Radames_death_026: 3793544446706502583
+      BS01Radames_death_027: 1540910061013268416
+      BS01Radames_death_028: -9174910641915726378
+      BS01Radames_death_029: 3705576128637025421
+      BS01Radames_death_030: 7037901528613969001
+      BS01Radames_death_031: 3822415340404973190
+      BS01Radames_death_032: -8265977116369569739
+      BS01Radames_death_033: -3399472830408431440
+      BS01Radames_death_034: -7808999021970969168
+      BS01Radames_death_035: 8697830122620365374
+      BS01Radames_death_036: -828690434708690406
+      BS01Radames_death_037: 8669594934298497746
+      BS01Radames_death_038: 1156834130665505602
+      BS01Radames_death_039: 7040708404918334049
+      BS01Radames_death_040: 7216881096953007610
+      BS01Radames_death_041: -1946983731848415744
+      BS01Radames_death_042: 3974001873258303132
+      BS01Radames_death_043: 8826065964032335688
+      BS01Radames_death_044: -4303372927112836380
+      BS01Radames_death_045: -4921845907369267910
+      BS01Radames_death_1: 244499878092455173
+      BS01Radames_death_10: -1989669636487342044
+      BS01Radames_death_100: 110468949126900103
+      BS01Radames_death_101: 2599791132826423238
+      BS01Radames_death_102: -4687977445103432343
+      BS01Radames_death_103: 3688859504541060009
+      BS01Radames_death_104: 5060434560954561797
+      BS01Radames_death_105: -7959561162483532981
+      BS01Radames_death_106: 7331737787480721973
+      BS01Radames_death_107: 8660457555481362725
+      BS01Radames_death_108: 7474239902255328311
+      BS01Radames_death_109: -2549345315718028056
+      BS01Radames_death_11: -5011288424703131188
+      BS01Radames_death_110: -4647295401082681943
+      BS01Radames_death_111: -399725917137357044
+      BS01Radames_death_112: 7577752953011624287
+      BS01Radames_death_113: 747713845002532676
+      BS01Radames_death_114: -8240064557281681909
+      BS01Radames_death_115: 8585870033068624846
+      BS01Radames_death_116: 2732352972688117340
+      BS01Radames_death_117: -1908636061951458323
+      BS01Radames_death_118: -3448045856935045194
+      BS01Radames_death_119: -4514610191329169781
+      BS01Radames_death_12: -2827969801992499671
+      BS01Radames_death_120: -4488286038721247637
+      BS01Radames_death_121: -2114800477601114028
+      BS01Radames_death_122: -4882012023189097227
+      BS01Radames_death_123: -2047204830944127753
+      BS01Radames_death_124: -7855478921792386205
+      BS01Radames_death_125: 520368343919326358
+      BS01Radames_death_126: -559208623543458866
+      BS01Radames_death_127: -2476833713179296599
+      BS01Radames_death_128: -6848159716995507022
+      BS01Radames_death_129: -1880635816682201867
+      BS01Radames_death_13: 5910881423161073660
+      BS01Radames_death_130: -9209996510126996164
+      BS01Radames_death_131: 2288071040485754066
+      BS01Radames_death_132: 5043542994463683865
+      BS01Radames_death_133: 6134284301414572263
+      BS01Radames_death_134: 1829595511052606996
+      BS01Radames_death_135: -2931000180690682538
+      BS01Radames_death_136: -7802876633762648566
+      BS01Radames_death_137: 2077872971624073745
+      BS01Radames_death_138: -8602156392643278632
+      BS01Radames_death_139: -6019967912168842096
+      BS01Radames_death_14: 3359600655040186756
+      BS01Radames_death_140: -1592642892407293409
+      BS01Radames_death_141: -8807734015416543280
+      BS01Radames_death_142: 4768732732819654589
+      BS01Radames_death_143: -679675491322410482
+      BS01Radames_death_144: 1143702999058707498
+      BS01Radames_death_145: -763615367421971553
+      BS01Radames_death_146: -6228659721571292515
+      BS01Radames_death_147: -1088114373208542617
+      BS01Radames_death_148: -5486362984668769658
+      BS01Radames_death_149: -6597678506040719596
+      BS01Radames_death_15: -1512519191036206958
+      BS01Radames_death_150: 1277568327253915984
+      BS01Radames_death_151: -2980592981994957483
+      BS01Radames_death_152: -3554357814696021334
+      BS01Radames_death_153: 3366552028960163720
+      BS01Radames_death_154: -1889891094813526054
+      BS01Radames_death_155: 5890999255246167612
+      BS01Radames_death_156: 2859355403815338585
+      BS01Radames_death_157: -3644503129425470112
+      BS01Radames_death_158: 7981576151679879284
+      BS01Radames_death_159: -1290672692964482883
+      BS01Radames_death_16: 4360570833601611906
+      BS01Radames_death_160: -4223517025972331251
+      BS01Radames_death_161: 6980454073698469680
+      BS01Radames_death_162: -388789764335995713
+      BS01Radames_death_163: -411512298799258502
+      BS01Radames_death_164: -7399427538852221321
+      BS01Radames_death_165: 3289403815607412095
+      BS01Radames_death_166: 3181553680456720842
+      BS01Radames_death_167: 6194766764741625418
+      BS01Radames_death_168: -1926924946357589926
+      BS01Radames_death_169: 6975353474973549985
+      BS01Radames_death_17: -607672157471974569
+      BS01Radames_death_170: 4752705678098227056
+      BS01Radames_death_171: -6881515945744275931
+      BS01Radames_death_172: 5819051759051277840
+      BS01Radames_death_173: 3678705278262685430
+      BS01Radames_death_18: 7051467939457063574
+      BS01Radames_death_19: 2986821434003863289
+      BS01Radames_death_2: 8721435230811646292
+      BS01Radames_death_20: 1327749780939062248
+      BS01Radames_death_21: -4967322819180791070
+      BS01Radames_death_22: -2624371913309801831
+      BS01Radames_death_23: -6686785175338080790
+      BS01Radames_death_24: -6368397894358245148
+      BS01Radames_death_25: 5267911675649027630
+      BS01Radames_death_26: 5302789699735704409
+      BS01Radames_death_27: -1259093743039776814
+      BS01Radames_death_28: -1962410036913247387
+      BS01Radames_death_29: -8381532025836677875
+      BS01Radames_death_3: 335986979036505407
+      BS01Radames_death_30: 4219306324117296195
+      BS01Radames_death_31: -127330712863670816
+      BS01Radames_death_32: -1999544019309207806
+      BS01Radames_death_33: -6680683419443330900
+      BS01Radames_death_34: -7849802452040722404
+      BS01Radames_death_35: -7356247111019670359
+      BS01Radames_death_36: 8984326491857625281
+      BS01Radames_death_37: 3886600694641210024
+      BS01Radames_death_38: -991763401473791481
+      BS01Radames_death_39: -3937501678914776418
+      BS01Radames_death_4: -3577304587915741604
+      BS01Radames_death_40: 8154557829220156893
+      BS01Radames_death_41: -2420736895209736649
+      BS01Radames_death_42: 1336127841898216657
+      BS01Radames_death_43: 432124976242434873
+      BS01Radames_death_44: 3864005692875674194
+      BS01Radames_death_45: 3607906645813527112
+      BS01Radames_death_46: 3132342363790916350
+      BS01Radames_death_47: -3848213979550151770
+      BS01Radames_death_48: -1599429399771707654
+      BS01Radames_death_49: 6170960429017515154
+      BS01Radames_death_5: 1497002374171565178
+      BS01Radames_death_50: -2215999968421649201
+      BS01Radames_death_51: 927462559202673433
+      BS01Radames_death_52: -8242191012336872270
+      BS01Radames_death_53: 6696059355264319391
+      BS01Radames_death_54: 1341874438929995963
+      BS01Radames_death_55: 37049455027464848
+      BS01Radames_death_56: -9067534872934038557
+      BS01Radames_death_57: 2421296218420662517
+      BS01Radames_death_58: 3906011444259439439
+      BS01Radames_death_59: -7201227777802718858
+      BS01Radames_death_6: 1759574161946349695
+      BS01Radames_death_60: -6316613518178244045
+      BS01Radames_death_61: -4712533001657230189
+      BS01Radames_death_62: -476860565109356319
+      BS01Radames_death_63: 6190039082187914920
+      BS01Radames_death_64: -7257917933209414742
+      BS01Radames_death_65: -1434710953910224755
+      BS01Radames_death_66: 6246948541703866967
+      BS01Radames_death_67: 8594060101563713936
+      BS01Radames_death_68: 3851996025801027777
+      BS01Radames_death_69: -8851673852031245787
+      BS01Radames_death_7: 3544852814316325879
+      BS01Radames_death_70: 873113565780067014
+      BS01Radames_death_71: -8992823464698212861
+      BS01Radames_death_72: -4312736315145343341
+      BS01Radames_death_73: 1748635813980225911
+      BS01Radames_death_74: -6017133910554941277
+      BS01Radames_death_75: -3790187042086501409
+      BS01Radames_death_76: 8752583682649646527
+      BS01Radames_death_77: 8976441874996360519
+      BS01Radames_death_78: 6046481680858770710
+      BS01Radames_death_79: -1400722458733171917
+      BS01Radames_death_8: -575907725344828637
+      BS01Radames_death_80: -7920209662022326751
+      BS01Radames_death_81: 6771865918111914352
+      BS01Radames_death_82: -5973917935321518349
+      BS01Radames_death_83: -1680212435633689424
+      BS01Radames_death_84: -2005910010340560450
+      BS01Radames_death_85: 6503863896463731449
+      BS01Radames_death_86: 1933359191538812120
+      BS01Radames_death_87: -4374458931598977866
+      BS01Radames_death_88: -6474910492528614331
+      BS01Radames_death_89: -9072922770151624317
+      BS01Radames_death_9: -1314820199696364688
+      BS01Radames_death_90: -7974027759814908665
+      BS01Radames_death_91: 375531698836584199
+      BS01Radames_death_92: 6835072527669737767
+      BS01Radames_death_93: 4464655817006605427
+      BS01Radames_death_94: 3818030717727021517
+      BS01Radames_death_95: 36400080529076657
+      BS01Radames_death_96: -4602856715712331479
+      BS01Radames_death_97: 579122195205077893
+      BS01Radames_death_98: -8982749581126362345
+      BS01Radames_death_99: -9189200244992976946
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

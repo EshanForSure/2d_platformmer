@@ -1,0 +1,4413 @@
+fileFormatVersion: 2
+guid: cc0b82c5971b2004987475d825ab6801
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3143623020357835950
+    second: starting_zone_spritesheet_0
+  - first:
+      213: 2575547571235393940
+    second: starting_zone_spritesheet_1
+  - first:
+      213: 1167128481600963444
+    second: starting_zone_spritesheet_2
+  - first:
+      213: 358653874669392911
+    second: starting_zone_spritesheet_3
+  - first:
+      213: -4308004974349066167
+    second: starting_zone_spritesheet_4
+  - first:
+      213: -7223760524739106264
+    second: starting_zone_spritesheet_5
+  - first:
+      213: -3541908003590408566
+    second: starting_zone_spritesheet_6
+  - first:
+      213: 6521243601467734199
+    second: starting_zone_spritesheet_7
+  - first:
+      213: 7872691381325013382
+    second: starting_zone_spritesheet_8
+  - first:
+      213: -7150511282299685147
+    second: starting_zone_spritesheet_9
+  - first:
+      213: -5991098208709407240
+    second: starting_zone_spritesheet_10
+  - first:
+      213: 8642730108007048094
+    second: starting_zone_spritesheet_11
+  - first:
+      213: -6470218906967169043
+    second: starting_zone_spritesheet_12
+  - first:
+      213: 188294763982881607
+    second: starting_zone_spritesheet_13
+  - first:
+      213: 2603794719510254921
+    second: starting_zone_spritesheet_14
+  - first:
+      213: 402796829769239564
+    second: starting_zone_spritesheet_15
+  - first:
+      213: -5153466095421024962
+    second: starting_zone_spritesheet_16
+  - first:
+      213: 7794470790825178623
+    second: starting_zone_spritesheet_17
+  - first:
+      213: -2549892822903733330
+    second: starting_zone_spritesheet_18
+  - first:
+      213: -1985898594436611847
+    second: starting_zone_spritesheet_19
+  - first:
+      213: -3755726521119478785
+    second: starting_zone_spritesheet_20
+  - first:
+      213: -176039317650022276
+    second: starting_zone_spritesheet_21
+  - first:
+      213: -5856646838745457018
+    second: starting_zone_spritesheet_22
+  - first:
+      213: -7271937856518359684
+    second: starting_zone_spritesheet_23
+  - first:
+      213: 15800570165934774
+    second: starting_zone_spritesheet_24
+  - first:
+      213: 6032887102316341476
+    second: starting_zone_spritesheet_25
+  - first:
+      213: -6143696961038823015
+    second: starting_zone_spritesheet_26
+  - first:
+      213: 7255784592788900650
+    second: starting_zone_spritesheet_27
+  - first:
+      213: 5142100352006605099
+    second: starting_zone_spritesheet_28
+  - first:
+      213: -6847739379736713803
+    second: starting_zone_spritesheet_29
+  - first:
+      213: -1062275716715114587
+    second: starting_zone_spritesheet_30
+  - first:
+      213: -5749562414932497151
+    second: starting_zone_spritesheet_31
+  - first:
+      213: 1877419124102373383
+    second: starting_zone_spritesheet_32
+  - first:
+      213: -6941663396980909011
+    second: starting_zone_spritesheet_33
+  - first:
+      213: 5509872694018880745
+    second: starting_zone_spritesheet_34
+  - first:
+      213: 1055656139920417111
+    second: starting_zone_spritesheet_35
+  - first:
+      213: 1642599574526111540
+    second: starting_zone_spritesheet_36
+  - first:
+      213: -4531890500280741268
+    second: starting_zone_spritesheet_37
+  - first:
+      213: 2747710808320622774
+    second: starting_zone_spritesheet_38
+  - first:
+      213: 8382606005693426832
+    second: starting_zone_spritesheet_39
+  - first:
+      213: -1760466287803438790
+    second: starting_zone_spritesheet_40
+  - first:
+      213: -2951795537782454584
+    second: starting_zone_spritesheet_41
+  - first:
+      213: -4294907848658420956
+    second: starting_zone_spritesheet_42
+  - first:
+      213: -3386791329507436048
+    second: starting_zone_spritesheet_43
+  - first:
+      213: 2841425539959711260
+    second: starting_zone_spritesheet_44
+  - first:
+      213: -1238148022395459808
+    second: starting_zone_spritesheet_45
+  - first:
+      213: -7561304500193776544
+    second: starting_zone_spritesheet_46
+  - first:
+      213: 2917028227264615005
+    second: starting_zone_spritesheet_47
+  - first:
+      213: 2000894795184519184
+    second: starting_zone_spritesheet_48
+  - first:
+      213: 1923870517807557135
+    second: starting_zone_spritesheet_49
+  - first:
+      213: 1998799875394172993
+    second: starting_zone_spritesheet_50
+  - first:
+      213: 2246420653988878844
+    second: starting_zone_spritesheet_51
+  - first:
+      213: 2203466655252568959
+    second: starting_zone_spritesheet_52
+  - first:
+      213: -7798394701637893010
+    second: starting_zone_spritesheet_53
+  - first:
+      213: -1207408603774525503
+    second: starting_zone_spritesheet_54
+  - first:
+      213: -1371908407336609568
+    second: starting_zone_spritesheet_55
+  - first:
+      213: -8629235189605606310
+    second: starting_zone_spritesheet_56
+  - first:
+      213: 4521759638023601435
+    second: starting_zone_spritesheet_57
+  - first:
+      213: -2927237395810044816
+    second: starting_zone_spritesheet_58
+  - first:
+      213: -2758938408018079732
+    second: starting_zone_spritesheet_59
+  - first:
+      213: -1250376460307580490
+    second: starting_zone_spritesheet_60
+  - first:
+      213: -5611014054403581836
+    second: starting_zone_spritesheet_61
+  - first:
+      213: -6442738125680470035
+    second: starting_zone_spritesheet_62
+  - first:
+      213: -2810299139151789945
+    second: starting_zone_spritesheet_63
+  - first:
+      213: -3206628170069126202
+    second: starting_zone_spritesheet_64
+  - first:
+      213: 9175523715586887606
+    second: starting_zone_spritesheet_65
+  - first:
+      213: 9184415002649516803
+    second: starting_zone_spritesheet_66
+  - first:
+      213: 3742599616033319282
+    second: starting_zone_spritesheet_67
+  - first:
+      213: 6268480107247201354
+    second: starting_zone_spritesheet_68
+  - first:
+      213: -8163091601414480836
+    second: starting_zone_spritesheet_69
+  - first:
+      213: -2781538756158931249
+    second: starting_zone_spritesheet_70
+  - first:
+      213: -3447974006745732192
+    second: starting_zone_spritesheet_71
+  - first:
+      213: -877921579393952607
+    second: starting_zone_spritesheet_72
+  - first:
+      213: 3869036775669262160
+    second: starting_zone_spritesheet_73
+  - first:
+      213: 5155946891436963217
+    second: starting_zone_spritesheet_74
+  - first:
+      213: -3064178630836637816
+    second: starting_zone_spritesheet_75
+  - first:
+      213: -5708685411680680140
+    second: starting_zone_spritesheet_76
+  - first:
+      213: -961344950322167924
+    second: starting_zone_spritesheet_77
+  - first:
+      213: 7790654002233679952
+    second: starting_zone_spritesheet_78
+  - first:
+      213: -7663935394081459065
+    second: starting_zone_spritesheet_79
+  - first:
+      213: -6146616485706326151
+    second: starting_zone_spritesheet_80
+  - first:
+      213: 4581704190717529934
+    second: starting_zone_spritesheet_81
+  - first:
+      213: -2170593095230193201
+    second: starting_zone_spritesheet_82
+  - first:
+      213: 4169304172661492365
+    second: starting_zone_spritesheet_83
+  - first:
+      213: -2804501503382216332
+    second: starting_zone_spritesheet_84
+  - first:
+      213: -7347100700670602252
+    second: starting_zone_spritesheet_85
+  - first:
+      213: -8457873275746210072
+    second: starting_zone_spritesheet_86
+  - first:
+      213: 695108958302282698
+    second: starting_zone_spritesheet_87
+  - first:
+      213: -6782728752727743156
+    second: starting_zone_spritesheet_88
+  - first:
+      213: -1293893429912416836
+    second: starting_zone_spritesheet_89
+  - first:
+      213: -4548613947472142625
+    second: starting_zone_spritesheet_90
+  - first:
+      213: -3312414500197813537
+    second: starting_zone_spritesheet_91
+  - first:
+      213: -2800224032000365740
+    second: starting_zone_spritesheet_92
+  - first:
+      213: -2163947704237340396
+    second: starting_zone_spritesheet_93
+  - first:
+      213: 5426665751330821571
+    second: starting_zone_spritesheet_94
+  - first:
+      213: 9171475085668030071
+    second: starting_zone_spritesheet_95
+  - first:
+      213: 2815277598966537657
+    second: starting_zone_spritesheet_96
+  - first:
+      213: 4511298323492990747
+    second: starting_zone_spritesheet_97
+  - first:
+      213: -5552872814128079596
+    second: starting_zone_spritesheet_98
+  - first:
+      213: -6229493749105110613
+    second: starting_zone_spritesheet_99
+  - first:
+      213: 7600131995196562168
+    second: starting_zone_spritesheet_100
+  - first:
+      213: -6553654269906626473
+    second: starting_zone_spritesheet_101
+  - first:
+      213: 640546122073101862
+    second: starting_zone_spritesheet_102
+  - first:
+      213: -380230743134621699
+    second: starting_zone_spritesheet_103
+  - first:
+      213: 2612205417273787712
+    second: starting_zone_spritesheet_104
+  - first:
+      213: -4598542024696069966
+    second: starting_zone_spritesheet_105
+  - first:
+      213: -3698650596352150
+    second: starting_zone_spritesheet_106
+  - first:
+      213: -5613262800282519080
+    second: starting_zone_spritesheet_107
+  - first:
+      213: -4981055093055301405
+    second: starting_zone_spritesheet_108
+  - first:
+      213: 622562790770277945
+    second: starting_zone_spritesheet_109
+  - first:
+      213: -8048480121707207481
+    second: starting_zone_spritesheet_110
+  - first:
+      213: 4676343514497037411
+    second: starting_zone_spritesheet_111
+  - first:
+      213: 6124597108764076101
+    second: starting_zone_spritesheet_112
+  - first:
+      213: -4592055223899282602
+    second: starting_zone_spritesheet_113
+  - first:
+      213: 2320227199490909791
+    second: starting_zone_spritesheet_114
+  - first:
+      213: 2075982838402861299
+    second: starting_zone_spritesheet_115
+  - first:
+      213: -2634020509370488092
+    second: starting_zone_spritesheet_116
+  - first:
+      213: -2917261322120317031
+    second: starting_zone_spritesheet_117
+  - first:
+      213: -3202048809339641320
+    second: New-plus-altar-penitences
+  - first:
+      213: 8726627237951719325
+    second: starting_zone_bg_1
+  - first:
+      213: -3139727341287736223
+    second: starting_zone_bg_2
+  - first:
+      213: 6220135831413923021
+    second: starting_zone_bg_3
+  - first:
+      213: -6929474072936356481
+    second: starting_zone_bg_4
+  - first:
+      213: -889208609218179927
+    second: starting_zone_ceiling_1
+  - first:
+      213: -3425266125128254604
+    second: starting_zone_ceiling_10
+  - first:
+      213: -8003717644877613113
+    second: starting_zone_ceiling_11
+  - first:
+      213: -8793308296571958886
+    second: starting_zone_ceiling_12
+  - first:
+      213: 6731410119714707991
+    second: starting_zone_ceiling_13
+  - first:
+      213: 1205170144713317459
+    second: starting_zone_ceiling_14
+  - first:
+      213: 2099023093788928712
+    second: starting_zone_ceiling_15
+  - first:
+      213: 3617328231139905027
+    second: starting_zone_ceiling_16
+  - first:
+      213: -1628362931667878898
+    second: starting_zone_ceiling_2
+  - first:
+      213: -7847791411601105806
+    second: starting_zone_ceiling_3
+  - first:
+      213: -6385426645613316888
+    second: starting_zone_ceiling_4
+  - first:
+      213: 1286286722234786779
+    second: starting_zone_ceiling_6
+  - first:
+      213: -2755612644326359541
+    second: starting_zone_ceiling_7
+  - first:
+      213: 2762260520310947181
+    second: starting_zone_ceiling_8
+  - first:
+      213: 8660052146317031918
+    second: starting_zone_ceiling_9
+  - first:
+      213: 1498939113494703002
+    second: starting_zone_ceiling_deco_1
+  - first:
+      213: -6970300921460012787
+    second: starting_zone_ceiling_deco_2
+  - first:
+      213: -4457076068776370273
+    second: starting_zone_ceiling_deco_3
+  - first:
+      213: -1279198065467577104
+    second: starting_zone_door_frontwall
+  - first:
+      213: -8769072146786192426
+    second: starting_zone_extra_ceiling_1
+  - first:
+      213: -5104098913796336288
+    second: starting_zone_extra_ceiling_10
+  - first:
+      213: -7287288208434769240
+    second: starting_zone_extra_ceiling_11
+  - first:
+      213: -7200483825281088784
+    second: starting_zone_extra_ceiling_12
+  - first:
+      213: 4136186193410703021
+    second: starting_zone_extra_ceiling_2
+  - first:
+      213: -3706027893559606681
+    second: starting_zone_extra_ceiling_4
+  - first:
+      213: 5028807960170537696
+    second: starting_zone_extra_ceiling_5
+  - first:
+      213: -2915572012604976475
+    second: starting_zone_extra_ceiling_6
+  - first:
+      213: -2860964267854875391
+    second: starting_zone_extra_ceiling_7
+  - first:
+      213: -2603743498026541272
+    second: starting_zone_extra_ceiling_8
+  - first:
+      213: -1124607254008339168
+    second: starting_zone_extra_ceiling_9
+  - first:
+      213: 2698422609622973607
+    second: starting_zone_fg_1
+  - first:
+      213: -143111652418588194
+    second: starting_zone_fg_2
+  - first:
+      213: -7561096238261434145
+    second: starting_zone_filler_1
+  - first:
+      213: 2028669221705711535
+    second: starting_zone_filler_2
+  - first:
+      213: 8708649956492357281
+    second: starting_zone_filler_3
+  - first:
+      213: 6544715940480399733
+    second: starting_zone_floor_1
+  - first:
+      213: -4977042815236601097
+    second: starting_zone_floor_10
+  - first:
+      213: 5956347992115779713
+    second: starting_zone_floor_10_0
+  - first:
+      213: -1964186565970443223
+    second: starting_zone_floor_11
+  - first:
+      213: -7884001052689660395
+    second: starting_zone_floor_11_0
+  - first:
+      213: 2767514135752557151
+    second: starting_zone_floor_12
+  - first:
+      213: -638427281070324852
+    second: starting_zone_floor_12_0
+  - first:
+      213: 1480949910867030347
+    second: starting_zone_floor_13
+  - first:
+      213: -3071624733231847789
+    second: starting_zone_floor_13_0
+  - first:
+      213: 6389190560868649204
+    second: starting_zone_floor_14
+  - first:
+      213: 343573727256132106
+    second: starting_zone_floor_14_0
+  - first:
+      213: 2245625794322268963
+    second: starting_zone_floor_15
+  - first:
+      213: -5510839516514702952
+    second: starting_zone_floor_15_0
+  - first:
+      213: -2520304601465922842
+    second: starting_zone_floor_16
+  - first:
+      213: 2489814118290605765
+    second: starting_zone_floor_16_0
+  - first:
+      213: 776032917359508735
+    second: starting_zone_floor_1_0
+  - first:
+      213: -3681054234347216028
+    second: starting_zone_floor_2
+  - first:
+      213: -268776425509680559
+    second: starting_zone_floor_2_0
+  - first:
+      213: -3788823047444946229
+    second: starting_zone_floor_3
+  - first:
+      213: 1451728168373057865
+    second: starting_zone_floor_3_0
+  - first:
+      213: -5119022679913926932
+    second: starting_zone_floor_4
+  - first:
+      213: 8756576524459452212
+    second: starting_zone_floor_4_0
+  - first:
+      213: -5036293749345757650
+    second: starting_zone_floor_5
+  - first:
+      213: 118213903500767714
+    second: starting_zone_floor_5_0
+  - first:
+      213: 5143432679882137574
+    second: starting_zone_floor_6
+  - first:
+      213: -2732750826319433276
+    second: starting_zone_floor_6_0
+  - first:
+      213: -849611406869381865
+    second: starting_zone_floor_7
+  - first:
+      213: 6156440256607811699
+    second: starting_zone_floor_7_0
+  - first:
+      213: 7074254343235410094
+    second: starting_zone_floor_8
+  - first:
+      213: -878460681421080464
+    second: starting_zone_floor_8_0
+  - first:
+      213: 1975935953304219513
+    second: starting_zone_floor_9
+  - first:
+      213: 5254274624430597517
+    second: starting_zone_floor_9_0
+  - first:
+      213: -2374144031266050345
+    second: starting_zone_floor_deco_1
+  - first:
+      213: 3832710050806639830
+    second: starting_zone_floor_deco_2
+  - first:
+      213: -7537157481881146825
+    second: starting_zone_floor_deco_3
+  - first:
+      213: -3853288400103169266
+    second: starting_zone_floor_deco_4
+  - first:
+      213: 4276147146648423745
+    second: starting_zone_floor_fix
+  - first:
+      213: -2620721334846371251
+    second: starting_zone_floor_fix_0
+  - first:
+      213: -1040337028025565088
+    second: starting_zone_frontwall_deco_1
+  - first:
+      213: 2771077949047769132
+    second: starting_zone_frontwall_deco_2
+  - first:
+      213: 6189015320556335688
+    second: starting_zone_frontwall_deco_3
+  - first:
+      213: 7802989660766636937
+    second: starting_zone_frontwall_deco_4
+  - first:
+      213: -2019784931292696222
+    second: starting_zone_frontwall_deco_5
+  - first:
+      213: 5060263316706023230
+    second: starting_zone_grass_1
+  - first:
+      213: 6060667021603617624
+    second: starting_zone_grass_2
+  - first:
+      213: 7845902277033077546
+    second: starting_zone_grass_3
+  - first:
+      213: 7160351463680528225
+    second: starting_zone_grass_4
+  - first:
+      213: 8247746674415550142
+    second: starting_zone_ladder_1
+  - first:
+      213: 3186843767813738137
+    second: starting_zone_ladder_2
+  - first:
+      213: 3524576612342141945
+    second: starting_zone_ladder_3
+  - first:
+      213: -1428155456584804747
+    second: starting_zone_ladder_4
+  - first:
+      213: 8357354243979227078
+    second: starting_zone_plants_1
+  - first:
+      213: -2213886723300480316
+    second: starting_zone_plants_2
+  - first:
+      213: 3109291675490252950
+    second: starting_zone_plants_3
+  - first:
+      213: 3489774128165597336
+    second: starting_zone_plants_4
+  - first:
+      213: -544877289268685609
+    second: starting_zone_plants_5
+  - first:
+      213: -2275456797108899784
+    second: starting_zone_plants_6
+  - first:
+      213: -3475940093962615997
+    second: starting_zone_plants_7
+  - first:
+      213: -5483199356663597615
+    second: starting_zone_plants_8
+  - first:
+      213: -4092239881658416454
+    second: starting_zone_platform
+  - first:
+      213: -4743581726880620118
+    second: starting_zone_platform_0
+  - first:
+      213: 4703668717636487093
+    second: starting_zone_platform_1
+  - first:
+      213: -3091742577356418224
+    second: starting_zone_platform_1_0
+  - first:
+      213: 5110847653196897144
+    second: starting_zone_platform_2
+  - first:
+      213: 6454591191528505705
+    second: starting_zone_platform_2_0
+  - first:
+      213: -5202044580896031762
+    second: starting_zone_platform_4
+  - first:
+      213: -7458434419276433142
+    second: starting_zone_platform_4_0
+  - first:
+      213: -6787071499972652615
+    second: starting_zone_platform_5
+  - first:
+      213: -632876532573394647
+    second: starting_zone_platform_5_0
+  - first:
+      213: -2440663662112401748
+    second: starting_zone_platform_fixer
+  - first:
+      213: 4769419906653297256
+    second: starting_zone_platform_fixer_0
+  - first:
+      213: -6110329950046859441
+    second: starting_zone_stairs_1
+  - first:
+      213: 5139900978886883664
+    second: starting_zone_stairs_1_0
+  - first:
+      213: -7128839079235139866
+    second: starting_zone_stairs_2
+  - first:
+      213: 8697963779522650737
+    second: starting_zone_stairs_2_0
+  - first:
+      213: 8135368482878084308
+    second: starting_zone_stairs_3
+  - first:
+      213: -3885251931863599213
+    second: starting_zone_stairs_3_0
+  - first:
+      213: 3569548608032863692
+    second: starting_zone_statue_1
+  - first:
+      213: 6783415274661095569
+    second: starting_zone_statue_10
+  - first:
+      213: 1401741472228914439
+    second: starting_zone_statue_11
+  - first:
+      213: 6695824619472431597
+    second: starting_zone_statue_12
+  - first:
+      213: -7896472719170910204
+    second: starting_zone_statue_13
+  - first:
+      213: 5261685309261560961
+    second: starting_zone_statue_14
+  - first:
+      213: 8219530203886995833
+    second: starting_zone_statue_15
+  - first:
+      213: 6757968699381846821
+    second: starting_zone_statue_16
+  - first:
+      213: 8897539198686569802
+    second: starting_zone_statue_17
+  - first:
+      213: -5064670237315653826
+    second: starting_zone_statue_2
+  - first:
+      213: -1350267612026020661
+    second: starting_zone_statue_3
+  - first:
+      213: -8825060121806705929
+    second: starting_zone_statue_4
+  - first:
+      213: 1711433192688063141
+    second: starting_zone_statue_5
+  - first:
+      213: 830438249033766429
+    second: starting_zone_statue_6
+  - first:
+      213: 5982291929214201327
+    second: starting_zone_statue_7
+  - first:
+      213: -2234010853328669237
+    second: starting_zone_statue_8
+  - first:
+      213: -1106452032170590483
+    second: starting_zone_statue_9
+  - first:
+      213: 9192583402361372137
+    second: starting_zone_stone_1
+  - first:
+      213: -3762702379578559514
+    second: starting_zone_stone_2
+  - first:
+      213: -3309270952827578155
+    second: starting_zone_stone_3
+  - first:
+      213: 6375175835865659015
+    second: starting_zone_transition_z0106_deco_1
+  - first:
+      213: 9200122793018542766
+    second: starting_zone_transition_z0106_deco_2
+  - first:
+      213: -6399393496004602782
+    second: starting_zone_transition_z0106_deco_3
+  - first:
+      213: -4741160753350906735
+    second: starting_zone_transition_z0106_deco_4
+  - first:
+      213: 1922754403125586467
+    second: starting_zone_transition_z0106_deco_5
+  - first:
+      213: -3035118993352925708
+    second: starting_zone_transition_z0106_door
+  - first:
+      213: 3708107551601448026
+    second: SY01_on
+  - first:
+      213: -8069208915088879208
+    second: tarting_zone_frontwall_deco_6
+  - first:
+      213: 5187842733660874225
+    second: tarting_zone_frontwall_deco_7
+  - first:
+      213: -6586818329001965181
+    second: tarting_zone_frontwall_deco_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: New-plus-altar-penitences
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 3
+        width: 100
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81229d5b2990093d0800000000000000
+      internalID: -3202048809339641320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_bg_1
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 2
+        width: 524
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d974c5dbc353b1970800000000000000
+      internalID: 8726627237951719325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_bg_2
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 364
+        width: 180
+        height: 258
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c76fa3e927d64d0800000000000000
+      internalID: -3139727341287736223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_bg_3
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 324
+        width: 128
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc1b1e359c525650800000000000000
+      internalID: 6220135831413923021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_bg_4
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 407
+        width: 150
+        height: 194
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75695a6b0095df90800000000000000
+      internalID: -6929474072936356481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 877
+        width: 64
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acc45c2b75e8a3f0800000000000000
+      internalID: -889208609218179927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_10
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 725
+        width: 72
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b3d866b920770d0800000000000000
+      internalID: -3425266125128254604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_11
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 731
+        width: 70
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c73b8e15351de090800000000000000
+      internalID: -8003717644877613113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_12
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 731
+        width: 66
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99455671b4e7f580800000000000000
+      internalID: -8793308296571958886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_13
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 731
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a901fd6d5ca6d50800000000000000
+      internalID: 6731410119714707991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_14
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 731
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c1b818cdf99b010800000000000000
+      internalID: 1205170144713317459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_15
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 665
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca61a8f16a312d10800000000000000
+      internalID: 2099023093788928712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_16
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 645
+        width: 64
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e061d5cd4533230800000000000000
+      internalID: 3617328231139905027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 877
+        width: 64
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cb5848a84e669e0800000000000000
+      internalID: -1628362931667878898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_3
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 881
+        width: 64
+        height: 66
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c97206a4b071390800000000000000
+      internalID: -7847791411601105806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_4
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 877
+        width: 70
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e477e81c486267a0800000000000000
+      internalID: -6385426645613316888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_6
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 883
+        width: 70
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd32b1675fec9d110800000000000000
+      internalID: 1286286722234786779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_7
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 883
+        width: 66
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e3a5c56e812c9d0800000000000000
+      internalID: -2755612644326359541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 731
+        width: 72
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d3832ee45855620800000000000000
+      internalID: 2762260520310947181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_9
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 731
+        width: 70
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9f59d4b8fae2870800000000000000
+      internalID: 8660052146317031918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_deco_1
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 974
+        width: 30
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b6ac79e2d4dc410800000000000000
+      internalID: 1498939113494703002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_deco_2
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 979
+        width: 22
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d094ccefd34844f90800000000000000
+      internalID: -6970300921460012787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ceiling_deco_3
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 990
+        width: 20
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f90b71ee84522c0800000000000000
+      internalID: -4457076068776370273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_door_frontwall
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 777
+        width: 106
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc207e03206f3ee0800000000000000
+      internalID: -1279198065467577104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_extra_ceiling_1
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 649
+        width: 46
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d37901d75ffd4680800000000000000
+      internalID: -8769072146786192426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_extra_ceiling_10
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 200
+        width: 154
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06556b0a4199a29b0800000000000000
+      internalID: -5104098913796336288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_extra_ceiling_11
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 217
+        width: 118
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a25a50fbf95eda90800000000000000
+      internalID: -7287288208434769240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_extra_ceiling_12
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 315
+        width: 100
+        height: 86
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2cc275c1eb21c90800000000000000
+      internalID: -7200483825281088784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_extra_ceiling_2
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 639
+        width: 62
+        height: 90
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daebe1fad6fa66930800000000000000
+      internalID: 4136186193410703021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_extra_ceiling_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 488
+        width: 84
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762c0b4244b819cc0800000000000000
+      internalID: -3706027893559606681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_extra_ceiling_5
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 499
+        width: 136
+        height: 90
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e22f9d223ae9c540800000000000000
+      internalID: 5028807960170537696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_extra_ceiling_6
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 514
+        width: 224
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a21c9fa3bec987d0800000000000000
+      internalID: -2915572012604976475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_extra_ceiling_7
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 354
+        width: 134
+        height: 134
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105bc6b0820db48d0800000000000000
+      internalID: -2860964267854875391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_extra_ceiling_8
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 387
+        width: 108
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f15e17515addbd0800000000000000
+      internalID: -2603743498026541272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_extra_ceiling_9
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 403
+        width: 194
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025610139a79460f0800000000000000
+      internalID: -1124607254008339168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_fg_1
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 609
+        width: 84
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acb57c0119b27520800000000000000
+      internalID: 2698422609622973607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_fg_2
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 607
+        width: 80
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1fe5ad5b0930ef0800000000000000
+      internalID: -143111652418588194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_filler_1
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 990
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd882ed1807911790800000000000000
+      internalID: -7561096238261434145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_filler_2
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 990
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf7986a8e7472c10800000000000000
+      internalID: 2028669221705711535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_filler_3
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 956
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aea2f9bef65bd870800000000000000
+      internalID: 8708649956492357281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 949
+        width: 66
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579bb24f87083da50800000000000000
+      internalID: 6544715940480399733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_10
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 797
+        width: 66
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa89e5ddedfdeab0800000000000000
+      internalID: -4977042815236601097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_10_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 215
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1881ca4d0f239a250800000000000000
+      internalID: 5956347992115779713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_11
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 803
+        width: 66
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924ccb699becdb4e0800000000000000
+      internalID: -1964186565970443223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_11_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 190
+        width: 64
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51680a550d6669290800000000000000
+      internalID: -7884001052689660395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 647
+        width: 192
+        height: 78
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52476c817f286620800000000000000
+      internalID: 2767514135752557151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_12_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 83
+        width: 192
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8382e835c9d327f0800000000000000
+      internalID: -638427281070324852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 591
+        width: 66
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b413067f8146d8410800000000000000
+      internalID: 1480949910867030347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_13_0
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 215
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396696c44956f55d0800000000000000
+      internalID: -3071624733231847789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_14
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 591
+        width: 64
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8cad6b6f6faa850800000000000000
+      internalID: 6389190560868649204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_14_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 239
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a324f0c7e94c400800000000000000
+      internalID: 343573727256132106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_15
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 595
+        width: 64
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323880913c01a2f10800000000000000
+      internalID: 2245625794322268963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_15_0
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 263
+        width: 64
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899a4fb48a09583b0800000000000000
+      internalID: -5510839516514702952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_16
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 589
+        width: 66
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea57df6154160dd0800000000000000
+      internalID: -2520304601465922842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_16_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 239
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6c67dbfb89d8220800000000000000
+      internalID: 2489814118290605765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_1_0
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 166
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc3935a3d505ca00800000000000000
+      internalID: 776032917359508735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 949
+        width: 64
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46369ca4da44aecc0800000000000000
+      internalID: -3681054234347216028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_2_0
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 166
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a0f79d34d154cf0800000000000000
+      internalID: -268776425509680559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_3
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 143
+        width: 64
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc22b3c23856b6bc0800000000000000
+      internalID: -3788823047444946229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_3_0
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 949
+        width: 64
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949fd4ad313952410800000000000000
+      internalID: 1451728168373057865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_4
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 949
+        width: 64
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceeef8e8ef395f8b0800000000000000
+      internalID: -5119022679913926932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_4_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 117
+        width: 64
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4372ee464fb958970800000000000000
+      internalID: 8756576524459452212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_5
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 949
+        width: 66
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26d9b5b48d7b1ab0800000000000000
+      internalID: -5036293749345757650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_5_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 190
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1fcad3beaf3a100800000000000000
+      internalID: 118213903500767714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 797
+        width: 66
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef928275c4216740800000000000000
+      internalID: 5143432679882137574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_6_0
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 190
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c133992a91531ad0800000000000000
+      internalID: -2732750826319433276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_7
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 798
+        width: 64
+        height: 78
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d3e684de29534f0800000000000000
+      internalID: -849611406869381865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_7_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 215
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378f5009bc1107550800000000000000
+      internalID: 6156440256607811699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_8
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 143
+        width: 64
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea89f4b18dccc2260800000000000000
+      internalID: 7074254343235410094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_8_0
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 802
+        width: 64
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078bfbe1aa41fc3f0800000000000000
+      internalID: -878460681421080464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_9
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 117
+        width: 64
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fee93d74feb6b10800000000000000
+      internalID: 1975935953304219513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_9_0
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 798
+        width: 64
+        height: 78
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85e88dbeeeeae840800000000000000
+      internalID: 5254274624430597517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_deco_1
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 940
+        width: 34
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dee5c215985d0fd0800000000000000
+      internalID: -2374144031266050345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_deco_2
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 927
+        width: 40
+        height: 44
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc26611c75803530800000000000000
+      internalID: 3832710050806639830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_deco_3
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 935
+        width: 58
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aeb4c2433a66790800000000000000
+      internalID: -7537157481881146825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_deco_4
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 940
+        width: 62
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03a7be9d9e568ac0800000000000000
+      internalID: -3853288400103169266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_fix
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 688
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d87438c2de75b30800000000000000
+      internalID: 4276147146648423745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_floor_fix_0
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 62
+        width: 21
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ac135c4d351abd0800000000000000
+      internalID: -2620721334846371251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_frontwall_deco_1
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 313
+        width: 78
+        height: 82
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060c9d52cfaff81f0800000000000000
+      internalID: -1040337028025565088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_frontwall_deco_2
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 249
+        width: 36
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2809ed76b8d47620800000000000000
+      internalID: 2771077949047769132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_frontwall_deco_3
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 237
+        width: 34
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842f53ba4acc3e550800000000000000
+      internalID: 6189015320556335688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_frontwall_deco_4
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 166
+        width: 56
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b8a0421c9c94c60800000000000000
+      internalID: 7802989660766636937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_frontwall_deco_5
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 164
+        width: 40
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261bc976e4848f3e0800000000000000
+      internalID: -2019784931292696222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_grass_1
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 939
+        width: 22
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37d3361daaa93640800000000000000
+      internalID: 5060263316706023230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_grass_2
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 938
+        width: 30
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bbb9c9b80db1450800000000000000
+      internalID: 6060667021603617624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_grass_3
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 940
+        width: 22
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b2cf43d8e32ec60800000000000000
+      internalID: 7845902277033077546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_grass_4
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 938
+        width: 46
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f40a318bdae5360800000000000000
+      internalID: 7160351463680528225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ladder_1
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 886
+        width: 30
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebeb2f5e6e1e57270800000000000000
+      internalID: 8247746674415550142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ladder_2
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 847
+        width: 30
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e843fa581f93c20800000000000000
+      internalID: 3186843767813738137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ladder_3
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 807
+        width: 30
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f39d4241cfc9e030800000000000000
+      internalID: 3524576612342141945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_ladder_4
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 772
+        width: 30
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5761a3ecd2c2e2ce0800000000000000
+      internalID: -1428155456584804747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_plants_1
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 991
+        width: 44
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf2c7ed7694bf370800000000000000
+      internalID: 8357354243979227078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_plants_2
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1000
+        width: 42
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4caa8bc31c1b641e0800000000000000
+      internalID: -2213886723300480316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_plants_3
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 994
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698fcac1e4c662b20800000000000000
+      internalID: 3109291675490252950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_plants_4
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 998
+        width: 26
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890b8a7741b2e6030800000000000000
+      internalID: 3489774128165597336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_plants_5
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 957
+        width: 44
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d456f60ef43078f0800000000000000
+      internalID: -544877289268685609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_plants_6
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 966
+        width: 42
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83073925914fb60e0800000000000000
+      internalID: -2275456797108899784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_plants_7
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 961
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34302de96eaf2cfc0800000000000000
+      internalID: -3475940093962615997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_plants_8
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 967
+        width: 26
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d57a618c33c7e3b0800000000000000
+      internalID: -5483199356663597615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 166
+        width: 67
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2401e52817537c0800000000000000
+      internalID: -4092239881658416454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform_0
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 982
+        width: 68
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa12f3e4d896b2eb0800000000000000
+      internalID: -4743581726880620118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform_1
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 239
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b707df07c9c64140800000000000000
+      internalID: 4703668717636487093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform_1_0
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 696
+        width: 64
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05358b3b18ce715d0800000000000000
+      internalID: -3091742577356418224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform_2
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 694
+        width: 64
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b90f5bcd06de640800000000000000
+      internalID: 5110847653196897144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 263
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9610c65ad70539950800000000000000
+      internalID: 6454591191528505705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 64
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb32f9e300aec7b0800000000000000
+      internalID: -5202044580896031762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform_4_0
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 696
+        width: 64
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a093b7289615e7890800000000000000
+      internalID: -7458434419276433142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform_5
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 263
+        width: 64
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1d3f22e6a7fc1a0800000000000000
+      internalID: -6787071499972652615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform_5_0
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 692
+        width: 64
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929284195229737f0800000000000000
+      internalID: -632876532573394647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform_fixer
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 286
+        width: 65
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6169b9455012ed0800000000000000
+      internalID: -2440663662112401748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_platform_fixer_0
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 656
+        width: 64
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a1fb8b222603240800000000000000
+      internalID: 4769419906653297256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_stairs_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 81
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fc60bc84fb33ba0800000000000000
+      internalID: -6110329950046859441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_stairs_1_0
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 885
+        width: 128
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0593c3b35b8945740800000000000000
+      internalID: 5139900978886883664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_stairs_2
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 799
+        width: 64
+        height: 82
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6444da0a6411d90800000000000000
+      internalID: -7128839079235139866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_stairs_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 117
+        width: 64
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17269a349ff55b870800000000000000
+      internalID: 8697963779522650737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_stairs_3
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 0
+        width: 64
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d45bda3882a6e070800000000000000
+      internalID: 8135368482878084308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_stairs_3_0
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 799
+        width: 64
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397be52f3ffc41ac0800000000000000
+      internalID: -3885251931863599213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_1
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 898
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5f946fb85998130800000000000000
+      internalID: 3569548608032863692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_10
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 784
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19822229048832e50800000000000000
+      internalID: 6783415274661095569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_11
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 782
+        width: 34
+        height: 44
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7053327317cf37310800000000000000
+      internalID: 1401741472228914439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_12
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 791
+        width: 30
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de928f1f3095cec50800000000000000
+      internalID: 6695824619472431597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_13
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 790
+        width: 42
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408414336e71a6290800000000000000
+      internalID: -7896472719170910204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_14
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 736
+        width: 38
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c3d6249e2450940800000000000000
+      internalID: 5261685309261560961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_15
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 733
+        width: 46
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9794747eb23a11270800000000000000
+      internalID: 8219530203886995833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_16
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 738
+        width: 48
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5231dd11ab029cd50800000000000000
+      internalID: 6757968699381846821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_17
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 750
+        width: 46
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45a3d092c86a7b70800000000000000
+      internalID: 8897539198686569802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_2
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 868
+        width: 26
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f9e40c04da6b9b0800000000000000
+      internalID: -5064670237315653826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_3
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 885
+        width: 20
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc5979c2c2e24de0800000000000000
+      internalID: -1350267612026020661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_4
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 880
+        width: 54
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7faee3e8396178580800000000000000
+      internalID: -8825060121806705929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_5
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 874
+        width: 30
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a21cf2db6b30c710800000000000000
+      internalID: 1711433192688063141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_6
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 828
+        width: 48
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d161e89003f468b00800000000000000
+      internalID: 830438249033766429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_7
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 839
+        width: 46
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedaf7760de550350800000000000000
+      internalID: 5982291929214201327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_8
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 818
+        width: 46
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc53af617f23ff0e0800000000000000
+      internalID: -2234010853328669237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_statue_9
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 786
+        width: 42
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee767d2db715a0f0800000000000000
+      internalID: -1106452032170590483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_stone_1
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 978
+        width: 58
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edb6e966ed929f70800000000000000
+      internalID: 9192583402361372137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_stone_2
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 991
+        width: 54
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3f3b51f1238cbc0800000000000000
+      internalID: -3762702379578559514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_stone_3
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 983
+        width: 42
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d891370a9b1312d0800000000000000
+      internalID: -3309270952827578155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_transition_z0106_deco_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 8
+        width: 54
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7863d6545ac297850800000000000000
+      internalID: 6375175835865659015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_transition_z0106_deco_2
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 42
+        width: 82
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa48d79fe66daf70800000000000000
+      internalID: 9200122793018542766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_transition_z0106_deco_3
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2
+        width: 64
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26453b45589c037a0800000000000000
+      internalID: -6399393496004602782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_transition_z0106_deco_4
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2
+        width: 82
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cee712a63043eb0800000000000000
+      internalID: -4741160753350906735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_transition_z0106_deco_5
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 2
+        width: 30
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a6e9441fefeaa10800000000000000
+      internalID: 1922754403125586467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: starting_zone_transition_z0106_door
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 62
+        width: 106
+        height: 186
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd58263b5711e5d0800000000000000
+      internalID: -3035118993352925708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SY01_on
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 380
+        width: 18
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54d52afb28d57330800000000000000
+      internalID: 3708107551601448026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tarting_zone_frontwall_deco_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 252
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89156b58e39640090800000000000000
+      internalID: -8069208915088879208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tarting_zone_frontwall_deco_7
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 92
+        width: 130
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5a27ada7beef740800000000000000
+      internalID: 5187842733660874225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tarting_zone_frontwall_deco_8
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 3
+        width: 232
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3894ec3d0abe694a0800000000000000
+      internalID: -6586818329001965181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      New-plus-altar-penitences: -3202048809339641320
+      SY01_on: 3708107551601448026
+      starting_zone_bg_1: 8726627237951719325
+      starting_zone_bg_2: -3139727341287736223
+      starting_zone_bg_3: 6220135831413923021
+      starting_zone_bg_4: -6929474072936356481
+      starting_zone_ceiling_1: -889208609218179927
+      starting_zone_ceiling_10: -3425266125128254604
+      starting_zone_ceiling_11: -8003717644877613113
+      starting_zone_ceiling_12: -8793308296571958886
+      starting_zone_ceiling_13: 6731410119714707991
+      starting_zone_ceiling_14: 1205170144713317459
+      starting_zone_ceiling_15: 2099023093788928712
+      starting_zone_ceiling_16: 3617328231139905027
+      starting_zone_ceiling_2: -1628362931667878898
+      starting_zone_ceiling_3: -7847791411601105806
+      starting_zone_ceiling_4: -6385426645613316888
+      starting_zone_ceiling_6: 1286286722234786779
+      starting_zone_ceiling_7: -2755612644326359541
+      starting_zone_ceiling_8: 2762260520310947181
+      starting_zone_ceiling_9: 8660052146317031918
+      starting_zone_ceiling_deco_1: 1498939113494703002
+      starting_zone_ceiling_deco_2: -6970300921460012787
+      starting_zone_ceiling_deco_3: -4457076068776370273
+      starting_zone_door_frontwall: -1279198065467577104
+      starting_zone_extra_ceiling_1: -8769072146786192426
+      starting_zone_extra_ceiling_10: -5104098913796336288
+      starting_zone_extra_ceiling_11: -7287288208434769240
+      starting_zone_extra_ceiling_12: -7200483825281088784
+      starting_zone_extra_ceiling_2: 4136186193410703021
+      starting_zone_extra_ceiling_4: -3706027893559606681
+      starting_zone_extra_ceiling_5: 5028807960170537696
+      starting_zone_extra_ceiling_6: -2915572012604976475
+      starting_zone_extra_ceiling_7: -2860964267854875391
+      starting_zone_extra_ceiling_8: -2603743498026541272
+      starting_zone_extra_ceiling_9: -1124607254008339168
+      starting_zone_fg_1: 2698422609622973607
+      starting_zone_fg_2: -143111652418588194
+      starting_zone_filler_1: -7561096238261434145
+      starting_zone_filler_2: 2028669221705711535
+      starting_zone_filler_3: 8708649956492357281
+      starting_zone_floor_1: 6544715940480399733
+      starting_zone_floor_10: -4977042815236601097
+      starting_zone_floor_10_0: 5956347992115779713
+      starting_zone_floor_11: -1964186565970443223
+      starting_zone_floor_11_0: -7884001052689660395
+      starting_zone_floor_12: 2767514135752557151
+      starting_zone_floor_12_0: -638427281070324852
+      starting_zone_floor_13: 1480949910867030347
+      starting_zone_floor_13_0: -3071624733231847789
+      starting_zone_floor_14: 6389190560868649204
+      starting_zone_floor_14_0: 343573727256132106
+      starting_zone_floor_15: 2245625794322268963
+      starting_zone_floor_15_0: -5510839516514702952
+      starting_zone_floor_16: -2520304601465922842
+      starting_zone_floor_16_0: 2489814118290605765
+      starting_zone_floor_1_0: 776032917359508735
+      starting_zone_floor_2: -3681054234347216028
+      starting_zone_floor_2_0: -268776425509680559
+      starting_zone_floor_3: -3788823047444946229
+      starting_zone_floor_3_0: 1451728168373057865
+      starting_zone_floor_4: -5119022679913926932
+      starting_zone_floor_4_0: 8756576524459452212
+      starting_zone_floor_5: -5036293749345757650
+      starting_zone_floor_5_0: 118213903500767714
+      starting_zone_floor_6: 5143432679882137574
+      starting_zone_floor_6_0: -2732750826319433276
+      starting_zone_floor_7: -849611406869381865
+      starting_zone_floor_7_0: 6156440256607811699
+      starting_zone_floor_8: 7074254343235410094
+      starting_zone_floor_8_0: -878460681421080464
+      starting_zone_floor_9: 1975935953304219513
+      starting_zone_floor_9_0: 5254274624430597517
+      starting_zone_floor_deco_1: -2374144031266050345
+      starting_zone_floor_deco_2: 3832710050806639830
+      starting_zone_floor_deco_3: -7537157481881146825
+      starting_zone_floor_deco_4: -3853288400103169266
+      starting_zone_floor_fix: 4276147146648423745
+      starting_zone_floor_fix_0: -2620721334846371251
+      starting_zone_frontwall_deco_1: -1040337028025565088
+      starting_zone_frontwall_deco_2: 2771077949047769132
+      starting_zone_frontwall_deco_3: 6189015320556335688
+      starting_zone_frontwall_deco_4: 7802989660766636937
+      starting_zone_frontwall_deco_5: -2019784931292696222
+      starting_zone_grass_1: 5060263316706023230
+      starting_zone_grass_2: 6060667021603617624
+      starting_zone_grass_3: 7845902277033077546
+      starting_zone_grass_4: 7160351463680528225
+      starting_zone_ladder_1: 8247746674415550142
+      starting_zone_ladder_2: 3186843767813738137
+      starting_zone_ladder_3: 3524576612342141945
+      starting_zone_ladder_4: -1428155456584804747
+      starting_zone_plants_1: 8357354243979227078
+      starting_zone_plants_2: -2213886723300480316
+      starting_zone_plants_3: 3109291675490252950
+      starting_zone_plants_4: 3489774128165597336
+      starting_zone_plants_5: -544877289268685609
+      starting_zone_plants_6: -2275456797108899784
+      starting_zone_plants_7: -3475940093962615997
+      starting_zone_plants_8: -5483199356663597615
+      starting_zone_platform: -4092239881658416454
+      starting_zone_platform_0: -4743581726880620118
+      starting_zone_platform_1: 4703668717636487093
+      starting_zone_platform_1_0: -3091742577356418224
+      starting_zone_platform_2: 5110847653196897144
+      starting_zone_platform_2_0: 6454591191528505705
+      starting_zone_platform_4: -5202044580896031762
+      starting_zone_platform_4_0: -7458434419276433142
+      starting_zone_platform_5: -6787071499972652615
+      starting_zone_platform_5_0: -632876532573394647
+      starting_zone_platform_fixer: -2440663662112401748
+      starting_zone_platform_fixer_0: 4769419906653297256
+      starting_zone_spritesheet_0: 3143623020357835950
+      starting_zone_spritesheet_1: 2575547571235393940
+      starting_zone_spritesheet_10: -5991098208709407240
+      starting_zone_spritesheet_100: 7600131995196562168
+      starting_zone_spritesheet_101: -6553654269906626473
+      starting_zone_spritesheet_102: 640546122073101862
+      starting_zone_spritesheet_103: -380230743134621699
+      starting_zone_spritesheet_104: 2612205417273787712
+      starting_zone_spritesheet_105: -4598542024696069966
+      starting_zone_spritesheet_106: -3698650596352150
+      starting_zone_spritesheet_107: -5613262800282519080
+      starting_zone_spritesheet_108: -4981055093055301405
+      starting_zone_spritesheet_109: 622562790770277945
+      starting_zone_spritesheet_11: 8642730108007048094
+      starting_zone_spritesheet_110: -8048480121707207481
+      starting_zone_spritesheet_111: 4676343514497037411
+      starting_zone_spritesheet_112: 6124597108764076101
+      starting_zone_spritesheet_113: -4592055223899282602
+      starting_zone_spritesheet_114: 2320227199490909791
+      starting_zone_spritesheet_115: 2075982838402861299
+      starting_zone_spritesheet_116: -2634020509370488092
+      starting_zone_spritesheet_117: -2917261322120317031
+      starting_zone_spritesheet_12: -6470218906967169043
+      starting_zone_spritesheet_13: 188294763982881607
+      starting_zone_spritesheet_14: 2603794719510254921
+      starting_zone_spritesheet_15: 402796829769239564
+      starting_zone_spritesheet_16: -5153466095421024962
+      starting_zone_spritesheet_17: 7794470790825178623
+      starting_zone_spritesheet_18: -2549892822903733330
+      starting_zone_spritesheet_19: -1985898594436611847
+      starting_zone_spritesheet_2: 1167128481600963444
+      starting_zone_spritesheet_20: -3755726521119478785
+      starting_zone_spritesheet_21: -176039317650022276
+      starting_zone_spritesheet_22: -5856646838745457018
+      starting_zone_spritesheet_23: -7271937856518359684
+      starting_zone_spritesheet_24: 15800570165934774
+      starting_zone_spritesheet_25: 6032887102316341476
+      starting_zone_spritesheet_26: -6143696961038823015
+      starting_zone_spritesheet_27: 7255784592788900650
+      starting_zone_spritesheet_28: 5142100352006605099
+      starting_zone_spritesheet_29: -6847739379736713803
+      starting_zone_spritesheet_3: 358653874669392911
+      starting_zone_spritesheet_30: -1062275716715114587
+      starting_zone_spritesheet_31: -5749562414932497151
+      starting_zone_spritesheet_32: 1877419124102373383
+      starting_zone_spritesheet_33: -6941663396980909011
+      starting_zone_spritesheet_34: 5509872694018880745
+      starting_zone_spritesheet_35: 1055656139920417111
+      starting_zone_spritesheet_36: 1642599574526111540
+      starting_zone_spritesheet_37: -4531890500280741268
+      starting_zone_spritesheet_38: 2747710808320622774
+      starting_zone_spritesheet_39: 8382606005693426832
+      starting_zone_spritesheet_4: -4308004974349066167
+      starting_zone_spritesheet_40: -1760466287803438790
+      starting_zone_spritesheet_41: -2951795537782454584
+      starting_zone_spritesheet_42: -4294907848658420956
+      starting_zone_spritesheet_43: -3386791329507436048
+      starting_zone_spritesheet_44: 2841425539959711260
+      starting_zone_spritesheet_45: -1238148022395459808
+      starting_zone_spritesheet_46: -7561304500193776544
+      starting_zone_spritesheet_47: 2917028227264615005
+      starting_zone_spritesheet_48: 2000894795184519184
+      starting_zone_spritesheet_49: 1923870517807557135
+      starting_zone_spritesheet_5: -7223760524739106264
+      starting_zone_spritesheet_50: 1998799875394172993
+      starting_zone_spritesheet_51: 2246420653988878844
+      starting_zone_spritesheet_52: 2203466655252568959
+      starting_zone_spritesheet_53: -7798394701637893010
+      starting_zone_spritesheet_54: -1207408603774525503
+      starting_zone_spritesheet_55: -1371908407336609568
+      starting_zone_spritesheet_56: -8629235189605606310
+      starting_zone_spritesheet_57: 4521759638023601435
+      starting_zone_spritesheet_58: -2927237395810044816
+      starting_zone_spritesheet_59: -2758938408018079732
+      starting_zone_spritesheet_6: -3541908003590408566
+      starting_zone_spritesheet_60: -1250376460307580490
+      starting_zone_spritesheet_61: -5611014054403581836
+      starting_zone_spritesheet_62: -6442738125680470035
+      starting_zone_spritesheet_63: -2810299139151789945
+      starting_zone_spritesheet_64: -3206628170069126202
+      starting_zone_spritesheet_65: 9175523715586887606
+      starting_zone_spritesheet_66: 9184415002649516803
+      starting_zone_spritesheet_67: 3742599616033319282
+      starting_zone_spritesheet_68: 6268480107247201354
+      starting_zone_spritesheet_69: -8163091601414480836
+      starting_zone_spritesheet_7: 6521243601467734199
+      starting_zone_spritesheet_70: -2781538756158931249
+      starting_zone_spritesheet_71: -3447974006745732192
+      starting_zone_spritesheet_72: -877921579393952607
+      starting_zone_spritesheet_73: 3869036775669262160
+      starting_zone_spritesheet_74: 5155946891436963217
+      starting_zone_spritesheet_75: -3064178630836637816
+      starting_zone_spritesheet_76: -5708685411680680140
+      starting_zone_spritesheet_77: -961344950322167924
+      starting_zone_spritesheet_78: 7790654002233679952
+      starting_zone_spritesheet_79: -7663935394081459065
+      starting_zone_spritesheet_8: 7872691381325013382
+      starting_zone_spritesheet_80: -6146616485706326151
+      starting_zone_spritesheet_81: 4581704190717529934
+      starting_zone_spritesheet_82: -2170593095230193201
+      starting_zone_spritesheet_83: 4169304172661492365
+      starting_zone_spritesheet_84: -2804501503382216332
+      starting_zone_spritesheet_85: -7347100700670602252
+      starting_zone_spritesheet_86: -8457873275746210072
+      starting_zone_spritesheet_87: 695108958302282698
+      starting_zone_spritesheet_88: -6782728752727743156
+      starting_zone_spritesheet_89: -1293893429912416836
+      starting_zone_spritesheet_9: -7150511282299685147
+      starting_zone_spritesheet_90: -4548613947472142625
+      starting_zone_spritesheet_91: -3312414500197813537
+      starting_zone_spritesheet_92: -2800224032000365740
+      starting_zone_spritesheet_93: -2163947704237340396
+      starting_zone_spritesheet_94: 5426665751330821571
+      starting_zone_spritesheet_95: 9171475085668030071
+      starting_zone_spritesheet_96: 2815277598966537657
+      starting_zone_spritesheet_97: 4511298323492990747
+      starting_zone_spritesheet_98: -5552872814128079596
+      starting_zone_spritesheet_99: -6229493749105110613
+      starting_zone_stairs_1: -6110329950046859441
+      starting_zone_stairs_1_0: 5139900978886883664
+      starting_zone_stairs_2: -7128839079235139866
+      starting_zone_stairs_2_0: 8697963779522650737
+      starting_zone_stairs_3: 8135368482878084308
+      starting_zone_stairs_3_0: -3885251931863599213
+      starting_zone_statue_1: 3569548608032863692
+      starting_zone_statue_10: 6783415274661095569
+      starting_zone_statue_11: 1401741472228914439
+      starting_zone_statue_12: 6695824619472431597
+      starting_zone_statue_13: -7896472719170910204
+      starting_zone_statue_14: 5261685309261560961
+      starting_zone_statue_15: 8219530203886995833
+      starting_zone_statue_16: 6757968699381846821
+      starting_zone_statue_17: 8897539198686569802
+      starting_zone_statue_2: -5064670237315653826
+      starting_zone_statue_3: -1350267612026020661
+      starting_zone_statue_4: -8825060121806705929
+      starting_zone_statue_5: 1711433192688063141
+      starting_zone_statue_6: 830438249033766429
+      starting_zone_statue_7: 5982291929214201327
+      starting_zone_statue_8: -2234010853328669237
+      starting_zone_statue_9: -1106452032170590483
+      starting_zone_stone_1: 9192583402361372137
+      starting_zone_stone_2: -3762702379578559514
+      starting_zone_stone_3: -3309270952827578155
+      starting_zone_transition_z0106_deco_1: 6375175835865659015
+      starting_zone_transition_z0106_deco_2: 9200122793018542766
+      starting_zone_transition_z0106_deco_3: -6399393496004602782
+      starting_zone_transition_z0106_deco_4: -4741160753350906735
+      starting_zone_transition_z0106_deco_5: 1922754403125586467
+      starting_zone_transition_z0106_door: -3035118993352925708
+      tarting_zone_frontwall_deco_6: -8069208915088879208
+      tarting_zone_frontwall_deco_7: 5187842733660874225
+      tarting_zone_frontwall_deco_8: -6586818329001965181
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

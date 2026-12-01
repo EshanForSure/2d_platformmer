@@ -1,0 +1,1045 @@
+fileFormatVersion: 2
+guid: 75d68069198f9134d925e99a7a603c44
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -942079968895112620
+    second: BS10_EviternoMage_ATK03_0
+  - first:
+      213: 5025141616939933923
+    second: BS10_EviternoMage_ATK03_1
+  - first:
+      213: -2594009440316121208
+    second: BS10_EviternoMage_ATK03_2
+  - first:
+      213: 637498644769663533
+    second: BS10_EviternoMage_ATK03_3
+  - first:
+      213: -8155538722521430521
+    second: BS10_EviternoMage_ATK03_4
+  - first:
+      213: -143216641812968895
+    second: BS10_EviternoMage_ATK03_5
+  - first:
+      213: 7773188996361437521
+    second: BS10_EviternoMage_ATK03_6
+  - first:
+      213: -1870974592572537137
+    second: BS10_EviternoMage_ATK03_7
+  - first:
+      213: -2761690101106439490
+    second: BS10_EviternoMage_ATK03_8
+  - first:
+      213: -5266608092486257259
+    second: BS10_EviternoMage_ATK03_9
+  - first:
+      213: -2712745014175893751
+    second: BS10_EviternoMage_ATK03_10
+  - first:
+      213: 3156339783096090176
+    second: BS10_EviternoMage_ATK03_11
+  - first:
+      213: 2234620968024515180
+    second: BS10_EviternoMage_ATK03_12
+  - first:
+      213: 5807873403161152424
+    second: BS10_EviternoMage_ATK03_13
+  - first:
+      213: -4136144522528701809
+    second: BS10_EviternoMage_ATK03_14
+  - first:
+      213: -3259613691161527462
+    second: BS10_EviternoMage_ATK03_15
+  - first:
+      213: 8408856573478517955
+    second: BS10_EviternoMage_ATK03_16
+  - first:
+      213: 7358668712307891478
+    second: BS10_EviternoMage_ATK03_17
+  - first:
+      213: -7090323449822424078
+    second: BS10_EviternoMage_ATK03_18
+  - first:
+      213: -8365908740553019618
+    second: BS10_EviternoMage_ATK03_19
+  - first:
+      213: -4787848632343396130
+    second: BS10_EviternoMage_ATK03_20
+  - first:
+      213: -8387921191499651881
+    second: BS10_EviternoMage_ATK03_21
+  - first:
+      213: -8451938089184033448
+    second: BS10_EviternoMage_ATK03_22
+  - first:
+      213: 4048573640595515322
+    second: BS10_EviternoMage_ATK03_23
+  - first:
+      213: -3954465200024827660
+    second: BS10_EviternoMage_ATK03_24
+  - first:
+      213: -5939422366277564273
+    second: BS10_EviternoMage_ATK03_25
+  - first:
+      213: -2213834884939130624
+    second: BS10_EviternoMage_ATK03_26
+  - first:
+      213: 8275522401195616314
+    second: BS10_EviternoMage_ATK03_27
+  - first:
+      213: 3974622870366180587
+    second: BS10_EviternoMage_ATK03_28
+  - first:
+      213: -5442614889907952349
+    second: BS10_EviternoMage_ATK03_29
+  - first:
+      213: 7733839765092904689
+    second: BS10_EviternoMage_ATK03_000
+  - first:
+      213: 6643602916326038401
+    second: BS10_EviternoMage_ATK03_001
+  - first:
+      213: 5175530553500917556
+    second: BS10_EviternoMage_ATK03_002
+  - first:
+      213: -4494502144309491793
+    second: BS10_EviternoMage_ATK03_003
+  - first:
+      213: 6270983482790501708
+    second: BS10_EviternoMage_ATK03_004
+  - first:
+      213: 3225180913503683510
+    second: BS10_EviternoMage_ATK03_005
+  - first:
+      213: -8272438522633212007
+    second: BS10_EviternoMage_ATK03_006
+  - first:
+      213: -4797720942161439486
+    second: BS10_EviternoMage_ATK03_007
+  - first:
+      213: 5669272792054953110
+    second: BS10_EviternoMage_ATK03_008
+  - first:
+      213: -4785006460304592417
+    second: BS10_EviternoMage_ATK03_009
+  - first:
+      213: 342044441234042141
+    second: BS10_EviternoMage_ATK03_010
+  - first:
+      213: -3494201041820330252
+    second: BS10_EviternoMage_ATK03_011
+  - first:
+      213: -1820690230068271040
+    second: BS10_EviternoMage_ATK03_012
+  - first:
+      213: -2224434196231334027
+    second: BS10_EviternoMage_ATK03_013
+  - first:
+      213: -7596592554386197373
+    second: BS10_EviternoMage_ATK03_014
+  - first:
+      213: 5424869210660428911
+    second: BS10_EviternoMage_ATK03_015
+  - first:
+      213: -3667050807269372735
+    second: BS10_EviternoMage_ATK03_016
+  - first:
+      213: -8534551369040580520
+    second: BS10_EviternoMage_ATK03_017
+  - first:
+      213: -5305157801495976821
+    second: BS10_EviternoMage_ATK03_018
+  - first:
+      213: 5165871913267332268
+    second: BS10_EviternoMage_ATK03_019
+  - first:
+      213: 7743114965641436078
+    second: BS10_EviternoMage_ATK03_020
+  - first:
+      213: -6046752061394165725
+    second: BS10_EviternoMage_ATK03_021
+  - first:
+      213: -597556597671977654
+    second: BS10_EviternoMage_ATK03_022
+  - first:
+      213: 2724097022333725510
+    second: BS10_EviternoMage_ATK03_023
+  - first:
+      213: -9145875423624321986
+    second: BS10_EviternoMage_ATK03_024
+  - first:
+      213: 2626559396464015306
+    second: BS10_EviternoMage_ATK03_025
+  - first:
+      213: 7498749528202082627
+    second: BS10_EviternoMage_ATK03_026
+  - first:
+      213: -3896762355012738742
+    second: BS10_EviternoMage_ATK03_027
+  - first:
+      213: -3680406807329605361
+    second: BS10_EviternoMage_ATK03_028
+  - first:
+      213: -156172518757322360
+    second: BS10_EviternoMage_ATK03_029
+  - first:
+      213: -2600240381401173243
+    second: BS10_EviternoMage_ATK03_030
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_000
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 0
+        width: 40
+        height: 57
+      alignment: 9
+      pivot: {x: 0.325, y: -0.0877193}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe272c6a4e145b60800000000000000
+      internalID: 7733839765092904689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_001
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 115
+        width: 42
+        height: 53
+      alignment: 9
+      pivot: {x: 0.33333334, y: -0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18bdc5037a1d23c50800000000000000
+      internalID: 6643602916326038401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_002
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 63
+        width: 42
+        height: 51
+      alignment: 9
+      pivot: {x: 0.33333334, y: -0.19607843}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f5a950e9d23d740800000000000000
+      internalID: 5175530553500917556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_003
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 116
+        width: 42
+        height: 47
+      alignment: 9
+      pivot: {x: 0.33333334, y: -0.27659574}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa78336dc1250a1c0800000000000000
+      internalID: -4494502144309491793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_004
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 0
+        width: 47
+        height: 88
+      alignment: 9
+      pivot: {x: 0.7659575, y: 0.07954545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4dd114a042070750800000000000000
+      internalID: 6270983482790501708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 51
+        height: 93
+      alignment: 9
+      pivot: {x: 0.78431374, y: 0.06451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3c1cdf3f422cc20800000000000000
+      internalID: 3225180913503683510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 54
+        height: 90
+      alignment: 9
+      pivot: {x: 0.7777778, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99fa0303ef4623d80800000000000000
+      internalID: -8272438522633212007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_007
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 0
+        width: 51
+        height: 90
+      alignment: 9
+      pivot: {x: 0.7647059, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205d307f8321b6db0800000000000000
+      internalID: -4797720942161439486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_008
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 90
+        width: 46
+        height: 90
+      alignment: 9
+      pivot: {x: 0.73913044, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694f839319d4dae40800000000000000
+      internalID: 5669272792054953110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_009
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 87
+        width: 35
+        height: 90
+      alignment: 9
+      pivot: {x: 0.6571429, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd17895f9fd389db0800000000000000
+      internalID: -4785006460304592417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_010
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 0
+        width: 35
+        height: 90
+      alignment: 9
+      pivot: {x: 0.6571429, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1de6296b9f2fb400800000000000000
+      internalID: 342044441234042141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_011
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 90
+        width: 35
+        height: 90
+      alignment: 9
+      pivot: {x: 0.6571429, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6df706aaa128fc0800000000000000
+      internalID: -3494201041820330252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_012
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 35
+        height: 90
+      alignment: 9
+      pivot: {x: 0.6571429, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048a1c6d1eb9bb6e0800000000000000
+      internalID: -1820690230068271040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_013
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 90
+        width: 35
+        height: 90
+      alignment: 9
+      pivot: {x: 0.6571429, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577566352e83121e0800000000000000
+      internalID: -2224434196231334027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_014
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 0
+        width: 35
+        height: 90
+      alignment: 9
+      pivot: {x: 0.6571429, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384fe6cf15b739690800000000000000
+      internalID: -7596592554386197373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_015
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 88
+        width: 36
+        height: 94
+      alignment: 9
+      pivot: {x: 0.6666667, y: 0.05319149}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c5e5e0ec1094b40800000000000000
+      internalID: 5424869210660428911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_016
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 90
+        width: 32
+        height: 97
+      alignment: 9
+      pivot: {x: 0.65625, y: 0.072164945}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc466b38b40c1dc0800000000000000
+      internalID: -3667050807269372735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_017
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 182
+        width: 39
+        height: 70
+      alignment: 9
+      pivot: {x: 0.64102566, y: -0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85033037fbe2f8980800000000000000
+      internalID: -8534551369040580520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_018
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 0
+        width: 41
+        height: 63
+      alignment: 9
+      pivot: {x: 0.6097561, y: -0.1904762}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84a074661b4066b0800000000000000
+      internalID: -5305157801495976821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_019
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 63
+        width: 41
+        height: 53
+      alignment: 9
+      pivot: {x: 0.6097561, y: -0.2264151}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca48779922dd0b740800000000000000
+      internalID: 5165871913267332268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_020
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 40
+        height: 62
+      alignment: 9
+      pivot: {x: 0.65, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab91165902157b60800000000000000
+      internalID: 7743114965641436078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_021
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 177
+        width: 31
+        height: 69
+      alignment: 9
+      pivot: {x: 0.67741936, y: 0.057971016}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3206db7890f951ca0800000000000000
+      internalID: -6046752061394165725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_022
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 0
+        width: 37
+        height: 87
+      alignment: 9
+      pivot: {x: 0.2972973, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d129eb07d05b7f0800000000000000
+      internalID: -597556597671977654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_023
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 0
+        width: 33
+        height: 91
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.07692308}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ba6e51fcfedc520800000000000000
+      internalID: 2724097022333725510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_024
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 91
+        width: 30
+        height: 92
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.07608695}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34a5e652c2531180800000000000000
+      internalID: -9145875423624321986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_025
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 63
+        width: 42
+        height: 49
+      alignment: 9
+      pivot: {x: 0.30952382, y: -0.24489796}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7b3bfdad9637420800000000000000
+      internalID: 2626559396464015306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_026
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 168
+        width: 42
+        height: 52
+      alignment: 9
+      pivot: {x: 0.30952382, y: -0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349fc1047f8e01860800000000000000
+      internalID: 7498749528202082627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_027
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 63
+        width: 43
+        height: 52
+      alignment: 9
+      pivot: {x: 0.30232558, y: -0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41e957b84bebe9c0800000000000000
+      internalID: -3896762355012738742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_028
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 43
+        height: 56
+      alignment: 9
+      pivot: {x: 0.30232558, y: -0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09703422819cecc0800000000000000
+      internalID: -3680406807329605361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_029
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 180
+        width: 45
+        height: 67
+      alignment: 9
+      pivot: {x: 0.35555556, y: 0.029850746}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881bacfebe925ddf0800000000000000
+      internalID: -156172518757322360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_ATK03_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 183
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.39583334, y: 0.014705882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503f4f756271aebd0800000000000000
+      internalID: -2600240381401173243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS10_EviternoMage_ATK03_0: -942079968895112620
+      BS10_EviternoMage_ATK03_000: 7733839765092904689
+      BS10_EviternoMage_ATK03_001: 6643602916326038401
+      BS10_EviternoMage_ATK03_002: 5175530553500917556
+      BS10_EviternoMage_ATK03_003: -4494502144309491793
+      BS10_EviternoMage_ATK03_004: 6270983482790501708
+      BS10_EviternoMage_ATK03_005: 3225180913503683510
+      BS10_EviternoMage_ATK03_006: -8272438522633212007
+      BS10_EviternoMage_ATK03_007: -4797720942161439486
+      BS10_EviternoMage_ATK03_008: 5669272792054953110
+      BS10_EviternoMage_ATK03_009: -4785006460304592417
+      BS10_EviternoMage_ATK03_010: 342044441234042141
+      BS10_EviternoMage_ATK03_011: -3494201041820330252
+      BS10_EviternoMage_ATK03_012: -1820690230068271040
+      BS10_EviternoMage_ATK03_013: -2224434196231334027
+      BS10_EviternoMage_ATK03_014: -7596592554386197373
+      BS10_EviternoMage_ATK03_015: 5424869210660428911
+      BS10_EviternoMage_ATK03_016: -3667050807269372735
+      BS10_EviternoMage_ATK03_017: -8534551369040580520
+      BS10_EviternoMage_ATK03_018: -5305157801495976821
+      BS10_EviternoMage_ATK03_019: 5165871913267332268
+      BS10_EviternoMage_ATK03_020: 7743114965641436078
+      BS10_EviternoMage_ATK03_021: -6046752061394165725
+      BS10_EviternoMage_ATK03_022: -597556597671977654
+      BS10_EviternoMage_ATK03_023: 2724097022333725510
+      BS10_EviternoMage_ATK03_024: -9145875423624321986
+      BS10_EviternoMage_ATK03_025: 2626559396464015306
+      BS10_EviternoMage_ATK03_026: 7498749528202082627
+      BS10_EviternoMage_ATK03_027: -3896762355012738742
+      BS10_EviternoMage_ATK03_028: -3680406807329605361
+      BS10_EviternoMage_ATK03_029: -156172518757322360
+      BS10_EviternoMage_ATK03_030: -2600240381401173243
+      BS10_EviternoMage_ATK03_1: 5025141616939933923
+      BS10_EviternoMage_ATK03_10: -2712745014175893751
+      BS10_EviternoMage_ATK03_11: 3156339783096090176
+      BS10_EviternoMage_ATK03_12: 2234620968024515180
+      BS10_EviternoMage_ATK03_13: 5807873403161152424
+      BS10_EviternoMage_ATK03_14: -4136144522528701809
+      BS10_EviternoMage_ATK03_15: -3259613691161527462
+      BS10_EviternoMage_ATK03_16: 8408856573478517955
+      BS10_EviternoMage_ATK03_17: 7358668712307891478
+      BS10_EviternoMage_ATK03_18: -7090323449822424078
+      BS10_EviternoMage_ATK03_19: -8365908740553019618
+      BS10_EviternoMage_ATK03_2: -2594009440316121208
+      BS10_EviternoMage_ATK03_20: -4787848632343396130
+      BS10_EviternoMage_ATK03_21: -8387921191499651881
+      BS10_EviternoMage_ATK03_22: -8451938089184033448
+      BS10_EviternoMage_ATK03_23: 4048573640595515322
+      BS10_EviternoMage_ATK03_24: -3954465200024827660
+      BS10_EviternoMage_ATK03_25: -5939422366277564273
+      BS10_EviternoMage_ATK03_26: -2213834884939130624
+      BS10_EviternoMage_ATK03_27: 8275522401195616314
+      BS10_EviternoMage_ATK03_28: 3974622870366180587
+      BS10_EviternoMage_ATK03_29: -5442614889907952349
+      BS10_EviternoMage_ATK03_3: 637498644769663533
+      BS10_EviternoMage_ATK03_4: -8155538722521430521
+      BS10_EviternoMage_ATK03_5: -143216641812968895
+      BS10_EviternoMage_ATK03_6: 7773188996361437521
+      BS10_EviternoMage_ATK03_7: -1870974592572537137
+      BS10_EviternoMage_ATK03_8: -2761690101106439490
+      BS10_EviternoMage_ATK03_9: -5266608092486257259
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,599 @@
+fileFormatVersion: 2
+guid: 149d973cb1cc7344581173b049c30e81
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6955042265436282765
+    second: ignite_air_body_0
+  - first:
+      213: -435638076250230926
+    second: ignite_air_body_1
+  - first:
+      213: 7766822220477488716
+    second: ignite_air_body_2
+  - first:
+      213: -6520668608055198565
+    second: ignite_air_body_3
+  - first:
+      213: 1247608455021421025
+    second: ignite_air_body_4
+  - first:
+      213: -6888813448367379172
+    second: ignite_air_body_5
+  - first:
+      213: 2603714660179012429
+    second: ignite_air_body_6
+  - first:
+      213: 5908380381320708289
+    second: ignite_air_body_7
+  - first:
+      213: -8070269459845123439
+    second: ignite_air_body_8
+  - first:
+      213: 7526004606483073165
+    second: ignite_air_body_9
+  - first:
+      213: 8871388173152403133
+    second: ignite_air_body_10
+  - first:
+      213: -8018441494224038239
+    second: ignite_air_body_11
+  - first:
+      213: 7564828219382129535
+    second: ignite_air_body_12
+  - first:
+      213: 7334055258089374
+    second: ignite_air_body_13
+  - first:
+      213: -3642426504795599575
+    second: ignite_air_body_14
+  - first:
+      213: 4798946568920556006
+    second: ignite_air_body_15
+  - first:
+      213: 555059317248383660
+    second: ignite_air_body_000
+  - first:
+      213: -4256816821439016951
+    second: ignite_air_body_001
+  - first:
+      213: -5428417974947464405
+    second: ignite_air_body_002
+  - first:
+      213: -3904473355705160319
+    second: ignite_air_body_003
+  - first:
+      213: 7410173301206848203
+    second: ignite_air_body_004
+  - first:
+      213: -7369887255793828366
+    second: ignite_air_body_005
+  - first:
+      213: 7993991453177150549
+    second: ignite_air_body_006
+  - first:
+      213: -6070790564439025997
+    second: ignite_air_body_007
+  - first:
+      213: -8230782288949370408
+    second: ignite_air_body_008
+  - first:
+      213: -8563575962820603664
+    second: ignite_air_body_009
+  - first:
+      213: -3214360335448567043
+    second: ignite_air_body_010
+  - first:
+      213: -4605086133696604466
+    second: ignite_air_body_011
+  - first:
+      213: -7741360396154503868
+    second: ignite_air_body_012
+  - first:
+      213: 8091463543812817931
+    second: ignite_air_body_013
+  - first:
+      213: -7621831861786160518
+    second: ignite_air_body_014
+  - first:
+      213: -1631534259793641111
+    second: ignite_air_body_015
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ignite_air_body_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 44
+        height: 79
+      alignment: 9
+      pivot: {x: 0.6136364, y: 0.001518998}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa5cd91287f3b700800000000000000
+      internalID: 555059317248383660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 142
+        width: 50
+        height: 74
+      alignment: 9
+      pivot: {x: 0.62, y: -0.011891881}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900583c87afbce4c0800000000000000
+      internalID: -4256816821439016951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_002
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 142
+        width: 52
+        height: 63
+      alignment: 9
+      pivot: {x: 0.53846157, y: -0.12507935}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b39eedc926aa4b0800000000000000
+      internalID: -5428417974947464405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_003
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 216
+        width: 52
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5192308, y: -0.14799999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d67367b2680d9c0800000000000000
+      internalID: -3904473355705160319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_004
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 216
+        width: 52
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5192308, y: -0.14799999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2948e4b5936d660800000000000000
+      internalID: 7410173301206848203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_005
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 216
+        width: 52
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5192308, y: -0.14799999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdfab39696e8b990800000000000000
+      internalID: -7369887255793828366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_006
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 142
+        width: 54
+        height: 65
+      alignment: 9
+      pivot: {x: 0.6296296, y: -0.12123076}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cf1286fdc50fe60800000000000000
+      internalID: 7993991453177150549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_007
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 0
+        width: 55
+        height: 70
+      alignment: 9
+      pivot: {x: 0.38181818, y: -0.012571417}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b691d4652830cba0800000000000000
+      internalID: -6070790564439025997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_008
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 70
+        width: 52
+        height: 70
+      alignment: 9
+      pivot: {x: 0.3653846, y: -0.012571417}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1a893ed1366cd80800000000000000
+      internalID: -8230782288949370408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_009
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 0
+        width: 55
+        height: 70
+      alignment: 9
+      pivot: {x: 0.38181818, y: -0.012571417}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f011099801182980800000000000000
+      internalID: -8563575962820603664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_010
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 70
+        width: 52
+        height: 70
+      alignment: 9
+      pivot: {x: 0.3653846, y: -0.012571417}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df29b792e4c4463d0800000000000000
+      internalID: -3214360335448567043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_011
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 55
+        height: 70
+      alignment: 9
+      pivot: {x: 0.38181818, y: -0.012571417}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6dfe86f827710c0800000000000000
+      internalID: -4605086133696604466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_012
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 70
+        width: 52
+        height: 70
+      alignment: 9
+      pivot: {x: 0.3653846, y: -0.012571417}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44dfee43cb9219490800000000000000
+      internalID: -7741360396154503868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_013
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 142
+        width: 52
+        height: 69
+      alignment: 9
+      pivot: {x: 0.40384614, y: -0.012753611}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b048cf10937aa4070800000000000000
+      internalID: 8091463543812817931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 58
+        height: 70
+      alignment: 9
+      pivot: {x: 0.51724136, y: 0.0017142977}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a725b7ccd40d93690800000000000000
+      internalID: -7621831861786160518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_body_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 70
+        width: 52
+        height: 72
+      alignment: 9
+      pivot: {x: 0.53846157, y: 0.0016666783}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961ce162c30ab59e0800000000000000
+      internalID: -1631534259793641111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ignite_air_body_0: -6955042265436282765
+      ignite_air_body_000: 555059317248383660
+      ignite_air_body_001: -4256816821439016951
+      ignite_air_body_002: -5428417974947464405
+      ignite_air_body_003: -3904473355705160319
+      ignite_air_body_004: 7410173301206848203
+      ignite_air_body_005: -7369887255793828366
+      ignite_air_body_006: 7993991453177150549
+      ignite_air_body_007: -6070790564439025997
+      ignite_air_body_008: -8230782288949370408
+      ignite_air_body_009: -8563575962820603664
+      ignite_air_body_010: -3214360335448567043
+      ignite_air_body_011: -4605086133696604466
+      ignite_air_body_012: -7741360396154503868
+      ignite_air_body_013: 8091463543812817931
+      ignite_air_body_014: -7621831861786160518
+      ignite_air_body_015: -1631534259793641111
+      ignite_air_body_1: -435638076250230926
+      ignite_air_body_10: 8871388173152403133
+      ignite_air_body_11: -8018441494224038239
+      ignite_air_body_12: 7564828219382129535
+      ignite_air_body_13: 7334055258089374
+      ignite_air_body_14: -3642426504795599575
+      ignite_air_body_15: 4798946568920556006
+      ignite_air_body_2: 7766822220477488716
+      ignite_air_body_3: -6520668608055198565
+      ignite_air_body_4: 1247608455021421025
+      ignite_air_body_5: -6888813448367379172
+      ignite_air_body_6: 2603714660179012429
+      ignite_air_body_7: 5908380381320708289
+      ignite_air_body_8: -8070269459845123439
+      ignite_air_body_9: 7526004606483073165
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

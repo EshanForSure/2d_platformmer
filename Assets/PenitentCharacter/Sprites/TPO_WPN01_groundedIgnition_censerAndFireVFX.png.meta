@@ -1,0 +1,855 @@
+fileFormatVersion: 2
+guid: 6442024a3beaadc8cbcdd32bfc40ce3a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_0
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 50
+        width: 54
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5555556, y: -0.94235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3547e856e4ab8c0f248d6cb544593d62
+      internalID: 6597828297285562289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 213
+        width: 36
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5833333, y: -0.73904765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 248b93dcaaf82fca703ba9c5aa2396f2
+      internalID: -5560063440344394376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_2
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 187
+        width: 27
+        height: 53
+      alignment: 9
+      pivot: {x: 0.7777778, y: -0.49132076}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1dea407cee90904897359e3597eaf7c
+      internalID: -8909588910971211758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_3
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 223
+        width: 27
+        height: 29
+      alignment: 9
+      pivot: {x: 1, y: -1.0703448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92d666481ed33efcc5ddaed1bd7ef64d
+      internalID: -8233886347897472697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_4
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 100
+        width: 28
+        height: 40
+      alignment: 9
+      pivot: {x: 1.0714285, y: -0.076}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1edde4ba1414a02f3d7b1778a9e283cb
+      internalID: -6116403705880818493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_5
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 100
+        width: 38
+        height: 38
+      alignment: 9
+      pivot: {x: 1.0789474, y: -0.0010526306}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f6eb9204ed68f694d0654c08f448bb
+      internalID: -6835765629821164351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_6
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 198
+        width: 33
+        height: 25
+      alignment: 9
+      pivot: {x: 1.1212121, y: -0.4816}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db66e4e161680f21079cc2f87722f19a
+      internalID: -3386565746526926023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_7
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 198
+        width: 27
+        height: 27
+      alignment: 9
+      pivot: {x: 1.1851852, y: -0.66814816}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d7928950da52228386442c073ea4ead
+      internalID: 4244050713472729977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_8
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 229
+        width: 52
+        height: 27
+      alignment: 9
+      pivot: {x: 1, y: -0.55703706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f64d3db1cacaae5d4c74dc8c168018c6
+      internalID: 8923952932958085347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_9
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 171
+        width: 47
+        height: 27
+      alignment: 9
+      pivot: {x: 1.0851064, y: -0.59407413}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 695ffdd9510f3459169a9508cae4c8d6
+      internalID: -3738290377253888258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_10
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 140
+        width: 84
+        height: 31
+      alignment: 9
+      pivot: {x: 0.45238096, y: -0.6787097}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3979c8a953e1421cc4e5453f8beb6dcc
+      internalID: -6054650878316210180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_11
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 116
+        width: 57
+        height: 72
+      alignment: 9
+      pivot: {x: 0.21052632, y: -0.23666668}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8b3e07dd8e55372d5acd9a6471eab3e
+      internalID: 8269708279493409998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_12
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 161
+        width: 68
+        height: 76
+      alignment: 9
+      pivot: {x: 0.20588236, y: -0.23736843}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b31985ac74548f861985d758cc92b02c
+      internalID: 5829973584953512890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 165
+        width: 77
+        height: 81
+      alignment: 9
+      pivot: {x: 0.24675325, y: -0.21037038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a053bb8c9e6b4ef82d402bbc27428a80
+      internalID: -3482370630085187094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_14
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 116
+        width: 77
+        height: 81
+      alignment: 9
+      pivot: {x: 0.25974026, y: -0.21037038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fb9b18143f2ce27bcba102fcb6859a9
+      internalID: 369886050696258336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_15
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 81
+        width: 76
+        height: 80
+      alignment: 9
+      pivot: {x: 0.27631578, y: -0.22550002}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b95626e2baebd5a9b220fb5a7cf3635d
+      internalID: 7687448183256556677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_16
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 0
+        width: 76
+        height: 81
+      alignment: 9
+      pivot: {x: 0.27631578, y: -0.21037038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 180b6e2cfa6173d8e34d7e4af4c08447
+      internalID: 1017212151707209912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 78
+        width: 84
+        height: 87
+      alignment: 9
+      pivot: {x: 0.30952382, y: -0.17287356}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 343936fb1ccced9128d5d71fcebdf74c
+      internalID: 6240733491860814324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_18
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 188
+        width: 50
+        height: 66
+      alignment: 9
+      pivot: {x: 0.24, y: -0.16727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14812994ee4fb3169379277e841b13a8
+      internalID: 7094946702633899702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_19
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 197
+        width: 64
+        height: 50
+      alignment: 9
+      pivot: {x: 0.234375, y: -0.42080003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa3f325b3ae6832b2d9e66883ffb7a53
+      internalID: -8681688135514954777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_20
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 50
+        width: 103
+        height: 50
+      alignment: 9
+      pivot: {x: 0.29126215, y: -0.1808}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c61b89075341d44d5a1d1abc6131fd39
+      internalID: 5160198531056016190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 120
+        height: 78
+      alignment: 9
+      pivot: {x: 0.49166667, y: -0.00051282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be93274a0578ec16dd978092de4559ed
+      internalID: -2375647175814919414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_22
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 57
+        width: 132
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5, y: -0.068474576}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5a82def47699b6778db7a732f5508b5
+      internalID: 7526773729228553234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_23
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 139
+        height: 57
+      alignment: 9
+      pivot: {x: 0.51079136, y: -0.105964914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 489f2a3df71c9442488bdb053c009304
+      internalID: -162390885196637221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_24
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 100
+        width: 107
+        height: 40
+      alignment: 9
+      pivot: {x: 0.682243, y: -0.201}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f3896c44ffe417511c18731e1496b04
+      internalID: 3434757002387221341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_25
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 0
+        width: 111
+        height: 50
+      alignment: 9
+      pivot: {x: 0.6846847, y: 0.0592}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb9784b3153f2c284862ddaf5b82cee2
+      internalID: 2125020891754642261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_26
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 140
+        width: 82
+        height: 47
+      alignment: 9
+      pivot: {x: 0.74390244, y: -0.000851063}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f92e238d154db076a4d63fd65716910d
+      internalID: -5737293203842240421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_27
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 171
+        width: 37
+        height: 26
+      alignment: 9
+      pivot: {x: 1.1081082, y: -0.11692308}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fced9c0a71d4af4bbdd4ccbf777ebc75
+      internalID: 6514227487543890680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_28
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 187
+        width: 34
+        height: 42
+      alignment: 9
+      pivot: {x: 0.9705882, y: -0.4057143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4291d456f0905de9bd53b92b6c2cb496
+      internalID: 1524435992914094170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_29
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 78
+        width: 29
+        height: 71
+      alignment: 9
+      pivot: {x: 0.79310346, y: -0.36676058}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97ff1ce10164c8f4820f878d1ddac27c
+      internalID: -4565710588070318864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_30
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 165
+        width: 39
+        height: 48
+      alignment: 9
+      pivot: {x: 0.53846157, y: -0.6466667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29659b0a616eb0e666262f7d91094d89
+      internalID: 439557179313860896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_censerAndFireVFX_31
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 0
+        width: 51
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5882353, y: -0.74}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73c37ca9579521aa9eb13a5198598b63
+      internalID: 2149932834218086157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6442024a3beaadc8cbcdd32bfc40ce3a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_0: 6597828297285562289
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_1: -5560063440344394376
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_10: -6054650878316210180
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_11: 8269708279493409998
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_12: 5829973584953512890
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_13: -3482370630085187094
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_14: 369886050696258336
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_15: 7687448183256556677
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_16: 1017212151707209912
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_17: 6240733491860814324
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_18: 7094946702633899702
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_19: -8681688135514954777
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_2: -8909588910971211758
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_20: 5160198531056016190
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_21: -2375647175814919414
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_22: 7526773729228553234
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_23: -162390885196637221
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_24: 3434757002387221341
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_25: 2125020891754642261
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_26: -5737293203842240421
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_27: 6514227487543890680
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_28: 1524435992914094170
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_29: -4565710588070318864
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_3: -8233886347897472697
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_30: 439557179313860896
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_31: 2149932834218086157
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_4: -6116403705880818493
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_5: -6835765629821164351
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_6: -3386565746526926023
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_7: 4244050713472729977
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_8: 8923952932958085347
+      TPO_WPN01_groundedIgnition_censerAndFireVFX_9: -3738290377253888258
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

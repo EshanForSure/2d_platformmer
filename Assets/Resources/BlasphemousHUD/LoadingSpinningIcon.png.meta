@@ -1,0 +1,769 @@
+fileFormatVersion: 2
+guid: cfa2bfb6e3621c342900e054872afdf5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3124047647601253612
+    second: LoadingSpinningIcon_0
+  - first:
+      213: -2611363859604793938
+    second: LoadingSpinningIcon_1
+  - first:
+      213: 3350579616231852846
+    second: LoadingSpinningIcon_2
+  - first:
+      213: 452767156951470980
+    second: LoadingSpinningIcon_3
+  - first:
+      213: 9140865866828982198
+    second: LoadingSpinningIcon_4
+  - first:
+      213: 6239253032342939702
+    second: LoadingSpinningIcon_5
+  - first:
+      213: 1807883741661302851
+    second: LoadingSpinningIcon_6
+  - first:
+      213: -2716158966386883502
+    second: LoadingSpinningIcon_7
+  - first:
+      213: -6416865066271406018
+    second: LoadingSpinningIcon_8
+  - first:
+      213: 3665763060469195387
+    second: LoadingSpinningIcon_9
+  - first:
+      213: 9035485593240548868
+    second: LoadingSpinningIcon_10
+  - first:
+      213: -4516608343808271703
+    second: LoadingSpinningIcon_11
+  - first:
+      213: -8317534508891873206
+    second: LoadingSpinningIcon_12
+  - first:
+      213: 5832613549249702730
+    second: LoadingSpinningIcon_13
+  - first:
+      213: 3022181351666674144
+    second: LoadingSpinningIcon_14
+  - first:
+      213: 3790114035739532085
+    second: LoadingSpinningIcon_15
+  - first:
+      213: 4468667432112815497
+    second: LoadingSpinningIcon_16
+  - first:
+      213: -7644660673335556551
+    second: LoadingSpinningIcon_17
+  - first:
+      213: 4074265995346207991
+    second: LoadingSpinningIcon_18
+  - first:
+      213: 4704190950359080683
+    second: LoadingSpinningIcon_19
+  - first:
+      213: 1440980780987268356
+    second: LoadingSpinningIcon_20
+  - first:
+      213: 8759394560874295030
+    second: LoadingSpinningIcon_21
+  - first:
+      213: -330543771455096745
+    second: LoadingSpinningIcon_22
+  - first:
+      213: -6065430141332995370
+    second: LoadingSpinningIcon_23
+  - first:
+      213: -1252207792000276524
+    second: LoadingSpinningIcon_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 202
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecdaa898c8da5b20800000000000000
+      internalID: 3124047647601253612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 202
+        width: 22
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea596f0c76292cbd0800000000000000
+      internalID: -2611363859604793938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 202
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b0a29a866af7e20800000000000000
+      internalID: 3350579616231852846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_3
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 202
+        width: 13
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4835e04945d884600800000000000000
+      internalID: 452767156951470980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_4
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 202
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7a5d35311eade70800000000000000
+      internalID: 9140865866828982198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_5
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 202
+        width: 6
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63864907397469650800000000000000
+      internalID: 6239253032342939702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_6
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 202
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3401de83fa4e61910800000000000000
+      internalID: 1807883741661302851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_7
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 202
+        width: 13
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25484079fc34e4ad0800000000000000
+      internalID: -2716158966386883502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 138
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3887416837b2f6a0800000000000000
+      internalID: -6416865066271406018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_9
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 138
+        width: 22
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72e30ad4186fd230800000000000000
+      internalID: 3665763060469195387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_10
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 138
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4063346664e746d70800000000000000
+      internalID: 9035485593240548868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_11
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 138
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa1ebd24a8c151c0800000000000000
+      internalID: -4516608343808271703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_12
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 138
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40627eae6e229c80800000000000000
+      internalID: -8317534508891873206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_13
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 138
+        width: 13
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ba82bde1b91f050800000000000000
+      internalID: 5832613549249702730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_14
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 138
+        width: 9
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9e6e85de1f0f920800000000000000
+      internalID: 3022181351666674144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_15
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 138
+        width: 6
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b1a7672a0399430800000000000000
+      internalID: 3790114035739532085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 74
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98df07e7a55e30e30800000000000000
+      internalID: 4468667432112815497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_17
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 74
+        width: 13
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9368f69ee95b8e590800000000000000
+      internalID: -7644660673335556551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_18
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 74
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4601d1653ba8830800000000000000
+      internalID: 4074265995346207991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_19
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 74
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee92c7deb4a84140800000000000000
+      internalID: 4704190950359080683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_20
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 74
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d39eab2646ff310800000000000000
+      internalID: 1440980780987268356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_21
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 74
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fea660a1fe9f8970800000000000000
+      internalID: 8759394560874295030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_22
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 74
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75873bfe03ca96bf0800000000000000
+      internalID: -330543771455096745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_23
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 74
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d246e72c6343dba0800000000000000
+      internalID: -6065430141332995370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LoadingSpinningIcon_24
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 10
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7e8dcc5a34f9ee0800000000000000
+      internalID: -1252207792000276524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LoadingSpinningIcon_0: 3124047647601253612
+      LoadingSpinningIcon_1: -2611363859604793938
+      LoadingSpinningIcon_10: 9035485593240548868
+      LoadingSpinningIcon_11: -4516608343808271703
+      LoadingSpinningIcon_12: -8317534508891873206
+      LoadingSpinningIcon_13: 5832613549249702730
+      LoadingSpinningIcon_14: 3022181351666674144
+      LoadingSpinningIcon_15: 3790114035739532085
+      LoadingSpinningIcon_16: 4468667432112815497
+      LoadingSpinningIcon_17: -7644660673335556551
+      LoadingSpinningIcon_18: 4074265995346207991
+      LoadingSpinningIcon_19: 4704190950359080683
+      LoadingSpinningIcon_2: 3350579616231852846
+      LoadingSpinningIcon_20: 1440980780987268356
+      LoadingSpinningIcon_21: 8759394560874295030
+      LoadingSpinningIcon_22: -330543771455096745
+      LoadingSpinningIcon_23: -6065430141332995370
+      LoadingSpinningIcon_24: -1252207792000276524
+      LoadingSpinningIcon_3: 452767156951470980
+      LoadingSpinningIcon_4: 9140865866828982198
+      LoadingSpinningIcon_5: 6239253032342939702
+      LoadingSpinningIcon_6: 1807883741661302851
+      LoadingSpinningIcon_7: -2716158966386883502
+      LoadingSpinningIcon_8: -6416865066271406018
+      LoadingSpinningIcon_9: 3665763060469195387
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -38,6 +38,9 @@ public static class PenitentBuilder
         ("death",           "deathanticipationsequence",                0.08f),
     };
 
+    private const int RunLoopFirst = 8;
+    private const int RunLoopLength = 16;
+
     private static Color32[] palette;
 
     [MenuItem("Tools/Penitent/Build Player")]
@@ -54,6 +57,11 @@ public static class PenitentBuilder
             if (png == null) { log.Add("MISSING " + m.clip + " <- " + m.key); continue; }
             Sprite[] sprites = BakeSheet(png, m.clip, log);
             if (sprites == null || sprites.Length == 0) { log.Add("NO FRAMES " + m.clip); continue; }
+            // The source run cycle also holds the start-up and stopping poses. Frames 8-23 are one clean stride (24 repeats 8), so only those loop.
+            if (m.clip == "walk" && sprites.Length > RunLoopFirst + RunLoopLength)
+            {
+                sprites = sprites.Skip(RunLoopFirst).Take(RunLoopLength).ToArray();
+            }
             clips.Add((m.clip, sprites, m.frameTime));
             log.Add(m.clip + " <- " + Path.GetFileName(png) + " frames=" + sprites.Length);
         }
@@ -159,10 +167,12 @@ public static class PenitentBuilder
     private static void BuildPlayer(List<(string name, Sprite[] sprites, float ft)> clips, List<string> log)
     {
         // remove any old / missing Player
+        var toDestroy = new List<GameObject>();
         foreach (var go in Object.FindObjectsByType<GameObject>(FindObjectsInactive.Include, FindObjectsSortMode.None))
         {
-            if (go.transform.parent == null && go.name.StartsWith("Player")) Object.DestroyImmediate(go);
+            if (go.transform.parent == null && go.name == "Player") toDestroy.Add(go);
         }
+        foreach (var go in toDestroy) { if (go != null) Object.DestroyImmediate(go); }
 
         var player = new GameObject("Player");
         player.transform.position = new Vector3(-6f, -3.32f, 0f);

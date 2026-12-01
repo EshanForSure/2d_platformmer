@@ -1,0 +1,855 @@
+fileFormatVersion: 2
+guid: 5ad1e1c53a85ca09b96574cf44cf73fa
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_0
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 139
+        width: 36
+        height: 76
+      alignment: 9
+      pivot: {x: 0.6388889, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f51aa3692e3a5fbec57daf6d35aa09
+      internalID: -3961697881573311987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_1
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 366
+        width: 37
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5135135, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e7968605cf362877f8917ecf0b3fde6
+      internalID: 3891570573402621764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_2
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 298
+        width: 39
+        height: 76
+      alignment: 9
+      pivot: {x: 0.4871795, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95bcbf09745bd7eb6592827719152554
+      internalID: 7200122609858701382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_3
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 374
+        width: 39
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5641026, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d5d3bcb82fe029d4936afb4171e44a5
+      internalID: 625401444827823613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_4
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 139
+        width: 36
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5555556, y: -0.0005333328}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9eba78ad027a7d82585229be89d5f64
+      internalID: 1145991567438403907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_5
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 291
+        width: 38
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5, y: -0.0005333328}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e308df64ffac16cc10a8c69c6ca670f5
+      internalID: -3920036490944938970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_6
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 382
+        width: 43
+        height: 75
+      alignment: 9
+      pivot: {x: 0.44186047, y: -0.0005333328}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 052ee25bb91574e8475a2973b67f9553
+      internalID: 4301085300004070659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_7
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 306
+        width: 43
+        height: 76
+      alignment: 9
+      pivot: {x: 0.3488372, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baca08224683de44ed8ad4f1998fd102
+      internalID: 7563911447737473068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 55
+        height: 74
+      alignment: 9
+      pivot: {x: 0.38181818, y: -0.00054054003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc141853cb97b626b15380af854ddead
+      internalID: -3817243365216453994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_9
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 0
+        width: 49
+        height: 74
+      alignment: 9
+      pivot: {x: 0.3265306, y: -0.00054054003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99b7d4cfc3a8a6467e8859ed3d752c9a
+      internalID: 2291248524937791064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_10
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 0
+        width: 44
+        height: 72
+      alignment: 9
+      pivot: {x: 0.36363637, y: -0.00055555505}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3242b606b951f71a866378ebf069c766
+      internalID: 4261112833697898627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_11
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 0
+        width: 49
+        height: 65
+      alignment: 9
+      pivot: {x: 0.3469388, y: -0.000615384}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6870e9fb1656af2b24c18f5494a9fde6
+      internalID: 8364883502630748285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_12
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 49
+        height: 66
+      alignment: 9
+      pivot: {x: 0.3469388, y: -0.00060606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd36375d2db255daf7219d1187cd048d
+      internalID: -3947605423660222627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_13
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 0
+        width: 49
+        height: 65
+      alignment: 9
+      pivot: {x: 0.3469388, y: -0.000615384}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 177cdec4ca14a5612a3378a0ca364207
+      internalID: 5880256122682784447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_14
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 0
+        width: 49
+        height: 65
+      alignment: 9
+      pivot: {x: 0.3469388, y: -0.000615384}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd182f6f920d51ffef8e00e7370d8f3
+      internalID: 2375555963915052695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_15
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 0
+        width: 49
+        height: 66
+      alignment: 9
+      pivot: {x: 0.3469388, y: -0.00060606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dc67aca004cac8325c3f134954a9864
+      internalID: 6136920234546832944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_16
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 49
+        height: 65
+      alignment: 9
+      pivot: {x: 0.3469388, y: -0.000615384}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75b06de9ec8ef28700ecd8807a04ef16
+      internalID: 2302648429495715728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_17
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 51
+        height: 65
+      alignment: 9
+      pivot: {x: 0.3529412, y: -0.000615384}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5b41bd6ca05a6a65907e27a9d4cf594
+      internalID: 8224026083707621818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_18
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 74
+        width: 47
+        height: 65
+      alignment: 9
+      pivot: {x: 0.27659574, y: -0.000615384}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f1130de9e164df7ea26a19c4fc8fc1a
+      internalID: -4401918083897262514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_19
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 74
+        width: 44
+        height: 72
+      alignment: 9
+      pivot: {x: 0.36363637, y: -0.00055555505}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17b62c45307c7e62f3ba46d71232facb
+      internalID: -2281956780038182800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 74
+        width: 55
+        height: 74
+      alignment: 9
+      pivot: {x: 0.4, y: -0.00054054003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 093265a4c351863906de343029d826b6
+      internalID: -411871056307717906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 148
+        width: 52
+        height: 78
+      alignment: 9
+      pivot: {x: 0.5, y: -0.00051282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c07f64a1d623bc9dfe819308ca925c1e
+      internalID: -864977949094257732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 226
+        width: 49
+        height: 78
+      alignment: 9
+      pivot: {x: 0.46938777, y: -0.00051282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 876cfef7261d3befe22b95adc9756258
+      internalID: -1600464795598284588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 48
+        height: 78
+      alignment: 9
+      pivot: {x: 0.45833334, y: -0.00051282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5494658cdb750e731595b1599965141
+      internalID: -2404077530052545138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 382
+        width: 48
+        height: 78
+      alignment: 9
+      pivot: {x: 0.5208333, y: -0.00051282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ec306766e6d719bf7e605fb4b364d42
+      internalID: -8412578058924365042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_25
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 74
+        width: 46
+        height: 78
+      alignment: 9
+      pivot: {x: 0.54347825, y: -0.00051282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b856ce6c437daf1a29d66658e7b9f042
+      internalID: -2107436891794273191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_26
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 152
+        width: 45
+        height: 77
+      alignment: 9
+      pivot: {x: 0.5777778, y: -0.00051948003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b2b2dfbf3d7ecc52c99495195d8eec
+      internalID: 8830869160637004454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_27
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 229
+        width: 45
+        height: 77
+      alignment: 9
+      pivot: {x: 0.62222224, y: -0.00051948003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2c605fd3474efccac263732517da140
+      internalID: -3133749124882872565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_28
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 139
+        width: 39
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5641026, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1fdb0143f7509c34af05e2d8fca0f80
+      internalID: 3743163316929679097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_29
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 146
+        width: 41
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5121951, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8e8f28dc33a9cbe0991f52161722b2e
+      internalID: -3616406061598432121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_30
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 222
+        width: 40
+        height: 76
+      alignment: 9
+      pivot: {x: 0.55, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bed9f2cdc3de958408805938013266b
+      internalID: -2969741258717042177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TPO_WPN01_groundedIgnition_armor00_31
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 215
+        width: 38
+        height: 76
+      alignment: 9
+      pivot: {x: 0.6052632, y: -0.0005263153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b35aba04eeb9fa4e4125927299340f5
+      internalID: -2707698582248902032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5ad1e1c53a85ca09b96574cf44cf73fa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TPO_WPN01_groundedIgnition_armor00_0: -3961697881573311987
+      TPO_WPN01_groundedIgnition_armor00_1: 3891570573402621764
+      TPO_WPN01_groundedIgnition_armor00_10: 4261112833697898627
+      TPO_WPN01_groundedIgnition_armor00_11: 8364883502630748285
+      TPO_WPN01_groundedIgnition_armor00_12: -3947605423660222627
+      TPO_WPN01_groundedIgnition_armor00_13: 5880256122682784447
+      TPO_WPN01_groundedIgnition_armor00_14: 2375555963915052695
+      TPO_WPN01_groundedIgnition_armor00_15: 6136920234546832944
+      TPO_WPN01_groundedIgnition_armor00_16: 2302648429495715728
+      TPO_WPN01_groundedIgnition_armor00_17: 8224026083707621818
+      TPO_WPN01_groundedIgnition_armor00_18: -4401918083897262514
+      TPO_WPN01_groundedIgnition_armor00_19: -2281956780038182800
+      TPO_WPN01_groundedIgnition_armor00_2: 7200122609858701382
+      TPO_WPN01_groundedIgnition_armor00_20: -411871056307717906
+      TPO_WPN01_groundedIgnition_armor00_21: -864977949094257732
+      TPO_WPN01_groundedIgnition_armor00_22: -1600464795598284588
+      TPO_WPN01_groundedIgnition_armor00_23: -2404077530052545138
+      TPO_WPN01_groundedIgnition_armor00_24: -8412578058924365042
+      TPO_WPN01_groundedIgnition_armor00_25: -2107436891794273191
+      TPO_WPN01_groundedIgnition_armor00_26: 8830869160637004454
+      TPO_WPN01_groundedIgnition_armor00_27: -3133749124882872565
+      TPO_WPN01_groundedIgnition_armor00_28: 3743163316929679097
+      TPO_WPN01_groundedIgnition_armor00_29: -3616406061598432121
+      TPO_WPN01_groundedIgnition_armor00_3: 625401444827823613
+      TPO_WPN01_groundedIgnition_armor00_30: -2969741258717042177
+      TPO_WPN01_groundedIgnition_armor00_31: -2707698582248902032
+      TPO_WPN01_groundedIgnition_armor00_4: 1145991567438403907
+      TPO_WPN01_groundedIgnition_armor00_5: -3920036490944938970
+      TPO_WPN01_groundedIgnition_armor00_6: 4301085300004070659
+      TPO_WPN01_groundedIgnition_armor00_7: 7563911447737473068
+      TPO_WPN01_groundedIgnition_armor00_8: -3817243365216453994
+      TPO_WPN01_groundedIgnition_armor00_9: 2291248524937791064
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

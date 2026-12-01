@@ -82,6 +82,11 @@ public class HeavyAttackFx : MonoBehaviour
             return;
         }
 
+        if (PauseMenu.IsPaused)
+        {
+            return;
+        }
+
         HeavyAttackFx fx = Instance;
         fx.stopUntil = Mathf.Max(fx.stopUntil, Time.unscaledTime + seconds);
         fx.stopping = true;
@@ -90,6 +95,12 @@ public class HeavyAttackFx : MonoBehaviour
 
     private void Update()
     {
+        if (PauseMenu.IsPaused)
+        {
+            stopping = false;   // the pause menu owns time while it is open, and gives it back at full speed
+            return;
+        }
+
         if (stopping && Time.unscaledTime >= stopUntil)
         {
             stopping = false;
@@ -171,28 +182,82 @@ public class HeavyAttackFx : MonoBehaviour
         ps.Play();
     }
 
-    // Soft green-gold motes that float up around the player when they heal.
-    public static void HealGlow(Vector2 position)
+    // ------------------------------------------------------------ red heal effect
+
+    private Color flashColor;
+    private float flashStart = -999f;
+    private float flashLength = 0.4f;
+
+    // A red wash over the whole screen that fades out. Uses real time, so it still fades during the hit-stop.
+    public static void ScreenFlash(Color colour, float seconds)
     {
-        ParticleSystem ps = CreateSystem("HealGlow", position, 1f);
-        ps.GetComponent<ParticleSystemRenderer>().sharedMaterial = DustMaterial;
-        var main = ps.main;
-        main.duration = 0.5f;
-        main.loop = false;
-        main.startLifetime = new ParticleSystem.MinMaxCurve(0.6f, 1.1f);
-        main.startSpeed = new ParticleSystem.MinMaxCurve(0.4f, 1.4f);
-        main.startSize = new ParticleSystem.MinMaxCurve(0.12f, 0.28f);
-        main.startColor = new ParticleSystem.MinMaxGradient(new Color(0.3f, 1f, 0.5f, 0.9f), new Color(1f, 0.95f, 0.5f, 0.9f));
-        main.gravityModifier = -0.15f;
-        var emission = ps.emission;
-        emission.rateOverTime = 0f;
-        emission.SetBursts(new[] { new ParticleSystem.Burst(0f, (short)26) });
-        var shape = ps.shape;
-        shape.shapeType = ParticleSystemShapeType.Circle;
-        shape.radius = 0.55f;
-        shape.rotation = new Vector3(90f, 0f, 0f);
-        FadeAndShrink(ps, 1f, 0.2f);
-        ps.Play();
+        HeavyAttackFx fx = Instance;
+        fx.flashColor = colour;
+        fx.flashLength = Mathf.Max(0.05f, seconds);
+        fx.flashStart = Time.unscaledTime;
+    }
+
+    private void OnGUI()
+    {
+        if (Event.current.type != EventType.Repaint)
+        {
+            return;
+        }
+
+        float t = (Time.unscaledTime - flashStart) / flashLength;
+        if (t < 0f || t >= 1f)
+        {
+            return;
+        }
+
+        float fade = 1f - t;
+        Color old = GUI.color;
+        GUI.color = new Color(flashColor.r, flashColor.g, flashColor.b, flashColor.a * fade * fade);
+        GUI.DrawTexture(new Rect(0f, 0f, Screen.width, Screen.height), Texture2D.whiteTexture);
+        GUI.color = old;
+    }
+
+    // The red heal: blood-red droplets thrown out where the flask is crushed, a soft red flash of light that pops
+    // and fades, and red motes rising off the body.
+    public static void HealBurst(Vector2 position)
+    {
+        ParticleSystem drops = CreateSystem("HealDrops", position, 1f);
+        var d = drops.main;
+        d.duration = 0.3f;
+        d.loop = false;
+        d.startLifetime = new ParticleSystem.MinMaxCurve(0.35f, 0.8f);
+        d.startSpeed = new ParticleSystem.MinMaxCurve(2f, 7f);
+        d.startSize = new ParticleSystem.MinMaxCurve(0.06f, 0.16f);
+        d.startColor = new ParticleSystem.MinMaxGradient(new Color(0.55f, 0.02f, 0.04f, 1f), new Color(1f, 0.12f, 0.1f, 1f));
+        d.gravityModifier = 0.9f;
+        var de = drops.emission;
+        de.rateOverTime = 0f;
+        de.SetBursts(new[] { new ParticleSystem.Burst(0f, (short)34) });
+        var ds = drops.shape;
+        ds.shapeType = ParticleSystemShapeType.Circle;
+        ds.radius = 0.12f;
+        FadeAndShrink(drops, 1f, 0f);
+
+        ParticleSystem motes = CreateSystem("HealMotes", position, 1f);
+        motes.GetComponent<ParticleSystemRenderer>().sharedMaterial = DustMaterial;
+        var m = motes.main;
+        m.duration = 0.6f;
+        m.loop = false;
+        m.startLifetime = new ParticleSystem.MinMaxCurve(0.7f, 1.2f);
+        m.startSpeed = new ParticleSystem.MinMaxCurve(0.2f, 0.8f);
+        m.startSize = new ParticleSystem.MinMaxCurve(0.1f, 0.26f);
+        m.startColor = new ParticleSystem.MinMaxGradient(new Color(0.9f, 0.05f, 0.08f, 0.9f), new Color(1f, 0.35f, 0.3f, 0.8f));
+        m.gravityModifier = -0.25f;
+        var me = motes.emission;
+        me.rateOverTime = 0f;
+        me.SetBursts(new[] { new ParticleSystem.Burst(0f, (short)24) });
+        var ms = motes.shape;
+        ms.shapeType = ParticleSystemShapeType.Circle;
+        ms.radius = 0.5f;
+        FadeAndShrink(motes, 1f, 0.2f);
+
+        drops.Play();
+        motes.Play();
     }
 
     private static ParticleSystem CreateSystem(string label, Vector2 position, float side)

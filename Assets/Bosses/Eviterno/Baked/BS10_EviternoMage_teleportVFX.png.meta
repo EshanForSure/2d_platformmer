@@ -1,0 +1,565 @@
+fileFormatVersion: 2
+guid: cbb1d3aa5fed35449a544bfb073bec02
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1124577340351940603
+    second: BS10_EviternoMage_teleportVFX_0
+  - first:
+      213: -7812422843622562656
+    second: BS10_EviternoMage_teleportVFX_1
+  - first:
+      213: 8422876669569861281
+    second: BS10_EviternoMage_teleportVFX_2
+  - first:
+      213: -2062939765875699847
+    second: BS10_EviternoMage_teleportVFX_3
+  - first:
+      213: 3340185542913884789
+    second: BS10_EviternoMage_teleportVFX_4
+  - first:
+      213: 328755432117697240
+    second: BS10_EviternoMage_teleportVFX_5
+  - first:
+      213: -8967818072301032355
+    second: BS10_EviternoMage_teleportVFX_6
+  - first:
+      213: -2556022830572378464
+    second: BS10_EviternoMage_teleportVFX_7
+  - first:
+      213: 4165647055310665760
+    second: BS10_EviternoMage_teleportVFX_8
+  - first:
+      213: 331403332268820788
+    second: BS10_EviternoMage_teleportVFX_9
+  - first:
+      213: -3292251014230684272
+    second: BS10_EviternoMage_teleportVFX_10
+  - first:
+      213: -8094653423374846607
+    second: BS10_EviternoMage_teleportVFX_11
+  - first:
+      213: 7655041588894194528
+    second: BS10_EviternoMage_teleportVFX_12
+  - first:
+      213: 1630486875975515097
+    second: BS10_EviternoMage_teleportVFX_13
+  - first:
+      213: 3089491563788510302
+    second: BS10_EviternoMage_teleportVFX_000
+  - first:
+      213: -3078153644471464043
+    second: BS10_EviternoMage_teleportVFX_001
+  - first:
+      213: -2283400963261225809
+    second: BS10_EviternoMage_teleportVFX_002
+  - first:
+      213: -266828152735528850
+    second: BS10_EviternoMage_teleportVFX_003
+  - first:
+      213: -3816616653277553478
+    second: BS10_EviternoMage_teleportVFX_004
+  - first:
+      213: 1836210299527883875
+    second: BS10_EviternoMage_teleportVFX_005
+  - first:
+      213: -808044142115136279
+    second: BS10_EviternoMage_teleportVFX_006
+  - first:
+      213: -8713685860718221755
+    second: BS10_EviternoMage_teleportVFX_007
+  - first:
+      213: 2241285265768425368
+    second: BS10_EviternoMage_teleportVFX_008
+  - first:
+      213: 7214551686588667982
+    second: BS10_EviternoMage_teleportVFX_009
+  - first:
+      213: 977129495704478152
+    second: BS10_EviternoMage_teleportVFX_010
+  - first:
+      213: -787713997363765963
+    second: BS10_EviternoMage_teleportVFX_011
+  - first:
+      213: -6445851343211869206
+    second: BS10_EviternoMage_teleportVFX_012
+  - first:
+      213: 5084852588705157299
+    second: BS10_EviternoMage_teleportVFX_013
+  - first:
+      213: -1956277118889004395
+    second: BS10_EviternoMage_teleportVFX_014
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_000
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 13
+        height: 13
+      alignment: 9
+      pivot: {x: 0, y: -1.9230769}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e542e2c553410ea20800000000000000
+      internalID: 3089491563788510302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_001
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 69
+        width: 17
+        height: 18
+      alignment: 9
+      pivot: {x: 0.05882353, y: -1.3333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f4431b1933845d0800000000000000
+      internalID: -3078153644471464043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_002
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 69
+        width: 38
+        height: 28
+      alignment: 9
+      pivot: {x: 0.18421052, y: -0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4a7010ceabf40e0800000000000000
+      internalID: -2283400963261225809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 66
+        height: 39
+      alignment: 9
+      pivot: {x: 0.16666667, y: -0.5897436}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68002475390c4cf0800000000000000
+      internalID: -266828152735528850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_004
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 0
+        width: 86
+        height: 69
+      alignment: 9
+      pivot: {x: 0.20930232, y: -0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc1d890067a80bc0800000000000000
+      internalID: -3816616653277553478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_005
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 0
+        width: 76
+        height: 102
+      alignment: 9
+      pivot: {x: 0.3026316, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ce54ce9878b7910800000000000000
+      internalID: 1836210299527883875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 78
+        height: 108
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.06481481}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec546a422049c4f0800000000000000
+      internalID: -808044142115136279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 108
+        width: 76
+        height: 108
+      alignment: 9
+      pivot: {x: 0.7105263, y: 0.09259259}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546eb8370e4c21780800000000000000
+      internalID: -8713685860718221755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_008
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 102
+        width: 67
+        height: 105
+      alignment: 9
+      pivot: {x: 0.80597013, y: 0.104761906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897a17a0315aa1f10800000000000000
+      internalID: 2241285265768425368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_009
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 102
+        width: 51
+        height: 74
+      alignment: 9
+      pivot: {x: 1.0392157, y: 0.16216215}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4810dcd88c3f1460800000000000000
+      internalID: 7214551686588667982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_010
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 207
+        width: 33
+        height: 48
+      alignment: 9
+      pivot: {x: 1.6060606, y: -0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1a50b69167f8d00800000000000000
+      internalID: 977129495704478152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_011
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 207
+        width: 30
+        height: 41
+      alignment: 9
+      pivot: {x: 1.6333333, y: -0.2195122}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d978afa4a7115f0800000000000000
+      internalID: -787713997363765963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_012
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 102
+        width: 29
+        height: 42
+      alignment: 9
+      pivot: {x: 1.5172414, y: -0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebc1ecda5cbb86a0800000000000000
+      internalID: -6445851343211869206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_013
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 102
+        width: 27
+        height: 38
+      alignment: 9
+      pivot: {x: 1.4074074, y: -0.15789473}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b01ffc1d76019640800000000000000
+      internalID: 5084852588705157299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS10_EviternoMage_teleportVFX_014
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 69
+        width: 21
+        height: 33
+      alignment: 9
+      pivot: {x: 1.4761904, y: -0.15151516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592756e3358e9d4e0800000000000000
+      internalID: -1956277118889004395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS10_EviternoMage_teleportVFX_0: 1124577340351940603
+      BS10_EviternoMage_teleportVFX_000: 3089491563788510302
+      BS10_EviternoMage_teleportVFX_001: -3078153644471464043
+      BS10_EviternoMage_teleportVFX_002: -2283400963261225809
+      BS10_EviternoMage_teleportVFX_003: -266828152735528850
+      BS10_EviternoMage_teleportVFX_004: -3816616653277553478
+      BS10_EviternoMage_teleportVFX_005: 1836210299527883875
+      BS10_EviternoMage_teleportVFX_006: -808044142115136279
+      BS10_EviternoMage_teleportVFX_007: -8713685860718221755
+      BS10_EviternoMage_teleportVFX_008: 2241285265768425368
+      BS10_EviternoMage_teleportVFX_009: 7214551686588667982
+      BS10_EviternoMage_teleportVFX_010: 977129495704478152
+      BS10_EviternoMage_teleportVFX_011: -787713997363765963
+      BS10_EviternoMage_teleportVFX_012: -6445851343211869206
+      BS10_EviternoMage_teleportVFX_013: 5084852588705157299
+      BS10_EviternoMage_teleportVFX_014: -1956277118889004395
+      BS10_EviternoMage_teleportVFX_1: -7812422843622562656
+      BS10_EviternoMage_teleportVFX_10: -3292251014230684272
+      BS10_EviternoMage_teleportVFX_11: -8094653423374846607
+      BS10_EviternoMage_teleportVFX_12: 7655041588894194528
+      BS10_EviternoMage_teleportVFX_13: 1630486875975515097
+      BS10_EviternoMage_teleportVFX_2: 8422876669569861281
+      BS10_EviternoMage_teleportVFX_3: -2062939765875699847
+      BS10_EviternoMage_teleportVFX_4: 3340185542913884789
+      BS10_EviternoMage_teleportVFX_5: 328755432117697240
+      BS10_EviternoMage_teleportVFX_6: -8967818072301032355
+      BS10_EviternoMage_teleportVFX_7: -2556022830572378464
+      BS10_EviternoMage_teleportVFX_8: 4165647055310665760
+      BS10_EviternoMage_teleportVFX_9: 331403332268820788
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

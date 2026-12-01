@@ -1,0 +1,809 @@
+fileFormatVersion: 2
+guid: c8ab546b579d421489cb1580f874dc2a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -309184306517103530
+    second: BS01Radames_fasechange_0
+  - first:
+      213: 8386376832225949112
+    second: BS01Radames_fasechange_1
+  - first:
+      213: -6632788139778636410
+    second: BS01Radames_fasechange_2
+  - first:
+      213: 2375048715535746982
+    second: BS01Radames_fasechange_3
+  - first:
+      213: -8589879485899549921
+    second: BS01Radames_fasechange_4
+  - first:
+      213: -7620485831270200029
+    second: BS01Radames_fasechange_5
+  - first:
+      213: -2149043179672026829
+    second: BS01Radames_fasechange_6
+  - first:
+      213: -5184171300099649677
+    second: BS01Radames_fasechange_7
+  - first:
+      213: -8188427076511425593
+    second: BS01Radames_fasechange_8
+  - first:
+      213: -7513899466327260780
+    second: BS01Radames_fasechange_9
+  - first:
+      213: 4395383953147897574
+    second: BS01Radames_fasechange_10
+  - first:
+      213: 8066430328514507183
+    second: BS01Radames_fasechange_11
+  - first:
+      213: -5916286065628740761
+    second: BS01Radames_fasechange_12
+  - first:
+      213: 3666059665244804716
+    second: BS01Radames_fasechange_13
+  - first:
+      213: 7630916867547965068
+    second: BS01Radames_fasechange_14
+  - first:
+      213: -5622186970593315668
+    second: BS01Radames_fasechange_15
+  - first:
+      213: 7861925550758073423
+    second: BS01Radames_fasechange_16
+  - first:
+      213: -8671420975249594243
+    second: BS01Radames_fasechange_17
+  - first:
+      213: 1517667423453447109
+    second: BS01Radames_fasechange_18
+  - first:
+      213: 804106529644930176
+    second: BS01Radames_fasechange_19
+  - first:
+      213: 4996915593573872820
+    second: BS01Radames_fasechange_20
+  - first:
+      213: -1129360962497194872
+    second: BS01Radames_fasechange_21
+  - first:
+      213: 835832535129724766
+    second: BS01Radames_fasechange_22
+  - first:
+      213: 7149654761971052430
+    second: BS01Radames_fasechange_000
+  - first:
+      213: 2293127438476954134
+    second: BS01Radames_fasechange_001
+  - first:
+      213: 7950813606820109652
+    second: BS01Radames_fasechange_002
+  - first:
+      213: 2220115563360269431
+    second: BS01Radames_fasechange_003
+  - first:
+      213: -4190900192861179404
+    second: BS01Radames_fasechange_004
+  - first:
+      213: -422975283614244901
+    second: BS01Radames_fasechange_005
+  - first:
+      213: 847333808159091345
+    second: BS01Radames_fasechange_006
+  - first:
+      213: 6901786768874494354
+    second: BS01Radames_fasechange_007
+  - first:
+      213: 3515267537675141298
+    second: BS01Radames_fasechange_008
+  - first:
+      213: -2927616051130228826
+    second: BS01Radames_fasechange_009
+  - first:
+      213: -3498077114094488300
+    second: BS01Radames_fasechange_010
+  - first:
+      213: -2058264444203711254
+    second: BS01Radames_fasechange_011
+  - first:
+      213: 657070822151398435
+    second: BS01Radames_fasechange_012
+  - first:
+      213: 2462899890929846918
+    second: BS01Radames_fasechange_013
+  - first:
+      213: -5211487318933145693
+    second: BS01Radames_fasechange_014
+  - first:
+      213: -1565821208874938175
+    second: BS01Radames_fasechange_015
+  - first:
+      213: -3218750085907300898
+    second: BS01Radames_fasechange_016
+  - first:
+      213: 9165887354038290849
+    second: BS01Radames_fasechange_017
+  - first:
+      213: -1442815441364382602
+    second: BS01Radames_fasechange_018
+  - first:
+      213: -8859585934613919084
+    second: BS01Radames_fasechange_019
+  - first:
+      213: -1363397601211963324
+    second: BS01Radames_fasechange_020
+  - first:
+      213: -8154065763063929662
+    second: BS01Radames_fasechange_021
+  - first:
+      213: 7414334227795543021
+    second: BS01Radames_fasechange_022
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_000
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 153
+        height: 149
+      alignment: 9
+      pivot: {x: 0.39869282, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8fe6f1202da83360800000000000000
+      internalID: 7149654761971052430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_001
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 797
+        width: 143
+        height: 129
+      alignment: 9
+      pivot: {x: 0.42657343, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ace1b7143d2df10800000000000000
+      internalID: 2293127438476954134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_002
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 433
+        width: 143
+        height: 120
+      alignment: 9
+      pivot: {x: 0.42657343, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ddad5a9d6f65e60800000000000000
+      internalID: 7950813606820109652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_003
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 680
+        width: 161
+        height: 115
+      alignment: 9
+      pivot: {x: 0.44720498, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774b76a975f6fce10800000000000000
+      internalID: 2220115563360269431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_004
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 318
+        width: 163
+        height: 114
+      alignment: 9
+      pivot: {x: 0.4601227, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1b46b9a7ee6d5c0800000000000000
+      internalID: -4190900192861179404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_005
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 318
+        width: 162
+        height: 113
+      alignment: 9
+      pivot: {x: 0.46296296, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf1767783a412af0800000000000000
+      internalID: -422975283614244901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_006
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 434
+        width: 163
+        height: 114
+      alignment: 9
+      pivot: {x: 0.4601227, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a6081fb9552cb00800000000000000
+      internalID: 847333808159091345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_007
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 318
+        width: 162
+        height: 113
+      alignment: 9
+      pivot: {x: 0.46296296, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2995142cf7218cf50800000000000000
+      internalID: 6901786768874494354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_008
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 171
+        width: 155
+        height: 121
+      alignment: 9
+      pivot: {x: 0.4516129, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0c699633db8c030800000000000000
+      internalID: 3515267537675141298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_009
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 550
+        width: 145
+        height: 128
+      alignment: 9
+      pivot: {x: 0.45517242, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af96a176b40f57d0800000000000000
+      internalID: -2927616051130228826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_010
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 171
+        width: 145
+        height: 135
+      alignment: 9
+      pivot: {x: 0.4827586, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4157979f565547fc0800000000000000
+      internalID: -3498077114094488300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_011
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 171
+        width: 147
+        height: 145
+      alignment: 9
+      pivot: {x: 0.49659863, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4cb65a4639f63e0800000000000000
+      internalID: -2058264444203711254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_012
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 171
+        width: 147
+        height: 145
+      alignment: 9
+      pivot: {x: 0.49659863, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324ab927e626e1900800000000000000
+      internalID: 657070822151398435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_013
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 171
+        width: 146
+        height: 144
+      alignment: 9
+      pivot: {x: 0.49315068, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ac83cd66afd2220800000000000000
+      internalID: 2462899890929846918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_014
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 0
+        width: 149
+        height: 147
+      alignment: 9
+      pivot: {x: 0.48322147, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7798325e31da7b0800000000000000
+      internalID: -5211487318933145693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_015
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 0
+        width: 156
+        height: 152
+      alignment: 9
+      pivot: {x: 0.4551282, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c09c3718e5154ae0800000000000000
+      internalID: -1565821208874938175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_016
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 0
+        width: 157
+        height: 151
+      alignment: 9
+      pivot: {x: 0.45859873, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddbcbcb9d3b453d0800000000000000
+      internalID: -3218750085907300898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_017
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 0
+        width: 151
+        height: 169
+      alignment: 9
+      pivot: {x: 0.47019866, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a982bc4cf5c33f70800000000000000
+      internalID: 9165887354038290849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 831
+        width: 145
+        height: 178
+      alignment: 9
+      pivot: {x: 0.45517242, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c070d10071afbe0800000000000000
+      internalID: -1442815441364382602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_019
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 641
+        width: 157
+        height: 188
+      alignment: 9
+      pivot: {x: 0.4522293, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a4a46588d6c0580800000000000000
+      internalID: -8859585934613919084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 436
+        width: 165
+        height: 203
+      alignment: 9
+      pivot: {x: 0.45454547, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4482424fa1d341de0800000000000000
+      internalID: -1363397601211963324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 219
+        width: 175
+        height: 215
+      alignment: 9
+      pivot: {x: 0.48, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4666df360f6de80800000000000000
+      internalID: -8154065763063929662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_fasechange_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 217
+      alignment: 9
+      pivot: {x: 0.47727272, y: -0.004608295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de306c582b105e660800000000000000
+      internalID: 7414334227795543021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS01Radames_fasechange_0: -309184306517103530
+      BS01Radames_fasechange_000: 7149654761971052430
+      BS01Radames_fasechange_001: 2293127438476954134
+      BS01Radames_fasechange_002: 7950813606820109652
+      BS01Radames_fasechange_003: 2220115563360269431
+      BS01Radames_fasechange_004: -4190900192861179404
+      BS01Radames_fasechange_005: -422975283614244901
+      BS01Radames_fasechange_006: 847333808159091345
+      BS01Radames_fasechange_007: 6901786768874494354
+      BS01Radames_fasechange_008: 3515267537675141298
+      BS01Radames_fasechange_009: -2927616051130228826
+      BS01Radames_fasechange_010: -3498077114094488300
+      BS01Radames_fasechange_011: -2058264444203711254
+      BS01Radames_fasechange_012: 657070822151398435
+      BS01Radames_fasechange_013: 2462899890929846918
+      BS01Radames_fasechange_014: -5211487318933145693
+      BS01Radames_fasechange_015: -1565821208874938175
+      BS01Radames_fasechange_016: -3218750085907300898
+      BS01Radames_fasechange_017: 9165887354038290849
+      BS01Radames_fasechange_018: -1442815441364382602
+      BS01Radames_fasechange_019: -8859585934613919084
+      BS01Radames_fasechange_020: -1363397601211963324
+      BS01Radames_fasechange_021: -8154065763063929662
+      BS01Radames_fasechange_022: 7414334227795543021
+      BS01Radames_fasechange_1: 8386376832225949112
+      BS01Radames_fasechange_10: 4395383953147897574
+      BS01Radames_fasechange_11: 8066430328514507183
+      BS01Radames_fasechange_12: -5916286065628740761
+      BS01Radames_fasechange_13: 3666059665244804716
+      BS01Radames_fasechange_14: 7630916867547965068
+      BS01Radames_fasechange_15: -5622186970593315668
+      BS01Radames_fasechange_16: 7861925550758073423
+      BS01Radames_fasechange_17: -8671420975249594243
+      BS01Radames_fasechange_18: 1517667423453447109
+      BS01Radames_fasechange_19: 804106529644930176
+      BS01Radames_fasechange_2: -6632788139778636410
+      BS01Radames_fasechange_20: 4996915593573872820
+      BS01Radames_fasechange_21: -1129360962497194872
+      BS01Radames_fasechange_22: 835832535129724766
+      BS01Radames_fasechange_3: 2375048715535746982
+      BS01Radames_fasechange_4: -8589879485899549921
+      BS01Radames_fasechange_5: -7620485831270200029
+      BS01Radames_fasechange_6: -2149043179672026829
+      BS01Radames_fasechange_7: -5184171300099649677
+      BS01Radames_fasechange_8: -8188427076511425593
+      BS01Radames_fasechange_9: -7513899466327260780
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

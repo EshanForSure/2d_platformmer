@@ -33,12 +33,25 @@ public class CameraFollow : MonoBehaviour
     [SerializeField] private float levelMaxX = 73.86f;
     [Tooltip("Lowest world Y the camera may show (the bottom edge of the ground).")]
     [SerializeField] private float levelMinY = -5.34f;
+    [Tooltip("Highest world Y the camera may show. Very large = no limit.")]
+    [SerializeField] private float levelMaxY = 10000f;
 
     private Camera cam;
     private Vector3 velocity = Vector3.zero;
     private float focusY;
     private float currentLookAheadX;
     private float lookAheadVelocity;
+
+    // The normal (open level) limits. The level generator keeps the X range current; Y comes from the inspector values.
+    private float generatorMinX, generatorMaxX;
+    private float defaultMinY, defaultMaxY;
+    // True while an area (boss arena, pathway...) has taken over the limits. The level generator must not overwrite those.
+    private bool areaOverride;
+    // After a fight the area limits stay until the player climbs back out, then the normal level limits return.
+    private bool releasePending;
+    private float releaseAboveY;
+    private bool easeMinY;
+    private const float MinYEaseSpeed = 8f;
 
     // Screen Shake state
     private float shakeIntensity;
@@ -49,6 +62,10 @@ public class CameraFollow : MonoBehaviour
     {
         instance = this;
         cam = GetComponent<Camera>();
+        generatorMinX = levelMinX;
+        generatorMaxX = levelMaxX;
+        defaultMinY = levelMinY;
+        defaultMaxY = levelMaxY;
     }
 
     private void Start()
@@ -75,6 +92,19 @@ public class CameraFollow : MonoBehaviour
             var p = GameObject.Find("Player");
             if (p != null) target = p.transform;
             if (target == null) return;
+        }
+
+        // Fight over and the player is back above the arena: hand the camera back to the normal level limits.
+        if (releasePending && target.position.y > releaseAboveY)
+        {
+            releasePending = false;
+            ReleaseBounds();
+        }
+        if (easeMinY)
+        {
+            // Slide the lower limit back up instead of snapping it, so the view never pops.
+            levelMinY = Mathf.MoveTowards(levelMinY, defaultMinY, MinYEaseSpeed * Time.unscaledDeltaTime);
+            if (Mathf.Approximately(levelMinY, defaultMinY)) easeMinY = false;
         }
 
         // 1. Calculate dynamic horizontal lookahead
@@ -132,11 +162,49 @@ public class CameraFollow : MonoBehaviour
     }
 
     // Called by the level generator as the ground grows ahead of the player and is trimmed behind them.
+    // While an area (arena, pathway) owns the limits the new range is only remembered, and applied when the area lets go.
     public void SetLevelBounds(float minX, float maxX)
     {
+        generatorMinX = minX;
+        generatorMaxX = maxX;
+        if (areaOverride) return;
         levelMinX = minX;
         levelMaxX = maxX;
     }
+
+    // Switch the camera to a new area (used when the player drops into the boss arena).
+    public void SetBounds(float minX, float maxX, float minY, float maxY)
+    {
+        areaOverride = true;
+        releasePending = false;
+        easeMinY = false;
+        levelMinX = minX; levelMaxX = maxX; levelMinY = minY; levelMaxY = maxY;
+        focusY = Mathf.Min(focusY, maxY);
+    }
+
+    // Like SetBounds, but the normal level limits come back by themselves once the player is higher than releaseAboveY.
+    // Used after the first boss: the camera can follow the climb out of the arena, then the level takes over again.
+    public void SetBoundsUntilAbove(float minX, float maxX, float minY, float maxY, float releaseAboveWorldY)
+    {
+        SetBounds(minX, maxX, minY, maxY);
+        releasePending = true;
+        releaseAboveY = releaseAboveWorldY;
+    }
+
+    // Back to the open level: X from the level generator, Y from the inspector values (the lower limit eases back).
+    public void ReleaseBounds()
+    {
+        areaOverride = false;
+        releasePending = false;
+        levelMinX = generatorMinX;
+        levelMaxX = generatorMaxX;
+        levelMaxY = defaultMaxY;
+        easeMinY = levelMinY < defaultMinY;
+        if (!easeMinY) levelMinY = defaultMinY;
+    }
+
+    // World Y above which the player counts as being back on the open level (just above the bottom edge of the ground).
+    public float DefaultMinY => defaultMinY;
 
     private Vector3 ClampToLevel(Vector3 position)
     {
@@ -152,7 +220,9 @@ public class CameraFollow : MonoBehaviour
         float maxX = levelMaxX - halfWidth;
         // If the window is wider than the level, just centre on it.
         position.x = minX > maxX ? (levelMinX + levelMaxX) * 0.5f : Mathf.Clamp(position.x, minX, maxX);
-        position.y = Mathf.Max(position.y, levelMinY + halfHeight);
+        float minY = levelMinY + halfHeight;
+        float maxY = levelMaxY - halfHeight;
+        position.y = minY > maxY ? (levelMinY + levelMaxY) * 0.5f : Mathf.Clamp(position.y, minY, maxY);
         return position;
     }
 }

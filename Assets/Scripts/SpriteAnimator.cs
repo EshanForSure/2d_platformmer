@@ -49,6 +49,8 @@ public class SpriteAnimator : MonoBehaviour
         public SpriteRenderer target;
         public SpriteRenderer ghost;
         public System.Func<Clip, Sprite[]> frames;
+        public bool isEffect;
+        public bool isFire;   // the orange flame layer: can be hidden on its own while the teal miasma layer stays
     }
 
     [SerializeField] private SpriteRenderer target;
@@ -66,6 +68,8 @@ public class SpriteAnimator : MonoBehaviour
     [SerializeField] private int activeSkin;
     [Tooltip("Cross-dissolve time (seconds) used when a call doesn't specify its own.")]
     [SerializeField] private float defaultBlendTime = 0.08f;
+    [Tooltip("Clips that never show the flame / smoke effect layers (the normal sword slash).")]
+    [SerializeField] private string[] clipsWithoutFlame = { "sword_slash" };
 
     private SpriteRenderer ghost;
     private Layer[] layers;
@@ -83,6 +87,10 @@ public class SpriteAnimator : MonoBehaviour
     private readonly Dictionary<string, float> loopTime = new Dictionary<string, float>();
 
     public string CurrentName => clip != null ? clip.name : string.Empty;
+    // When true the flame / smoke layers stay hidden even if the clip has frames for them (set per action by PlayerController).
+    public bool HideEffects { get; set; }
+    // When true only the orange flame layer is hidden; the miasma (teal) layer still shows. Used while ignited.
+    public bool HideFire { get; set; }
     public bool IsFinished { get; private set; }
     // Index (within the clip) of the frame currently shown.
     public int CurrentFrame => shownFrame;
@@ -253,6 +261,23 @@ public class SpriteAnimator : MonoBehaviour
         Show(frame);
     }
 
+    private bool HidesFlame(Clip c)
+    {
+        if (c == null || clipsWithoutFlame == null)
+        {
+            return false;
+        }
+
+        foreach (string n in clipsWithoutFlame)
+        {
+            if (n == c.name)
+            {
+                return true;
+            }
+        }
+        return false;
+    }
+
     private void RememberLoopTime()
     {
         if (mode == Mode.Loop && clip != null)
@@ -289,7 +314,7 @@ public class SpriteAnimator : MonoBehaviour
             }
 
             Sprite sprite = null;
-            Sprite[] set = clip != null ? layer.frames(clip) : null;
+            Sprite[] set = clip != null && !(layer.isEffect && (HideEffects || HidesFlame(clip))) && !(layer.isFire && HideFire) ? layer.frames(clip) : null;
             if (set != null && frame >= 0 && frame < set.Length)
             {
                 sprite = set[frame];
@@ -369,8 +394,8 @@ public class SpriteAnimator : MonoBehaviour
         layers = new[]
         {
             new Layer { ghostName = "BlendGhostOverlay", target = overlayTarget, frames = c => c.overlayFrames },
-            new Layer { ghostName = "BlendGhostFx", target = fxTarget, frames = c => c.fxFrames },
-            new Layer { ghostName = "BlendGhostMiasma", target = miasmaTarget, frames = c => c.miasmaFrames },
+            new Layer { ghostName = "BlendGhostFx", target = fxTarget, frames = c => c.fxFrames, isEffect = true, isFire = true },
+            new Layer { ghostName = "BlendGhostMiasma", target = miasmaTarget, frames = c => c.miasmaFrames, isEffect = true },
         };
 
         foreach (Layer layer in layers)

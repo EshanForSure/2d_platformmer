@@ -7344,5 +7344,4091 @@
       },
       "index": 23
     }
+  ],
+  "TPO_WPN01_groundedIgnition_armor00_notint_IC": [
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_0",
+      "rect": {
+        "m_Height": 76,
+        "m_Width": 36,
+        "m_X": 184,
+        "m_Y": 139
+      },
+      "pivot": {
+        "m_X": 0.6388889,
+        "m_Y": -0.0005263153
+      },
+      "offset": {
+        "m_X": 5,
+        "m_Y": -38.04
+      },
+      "index": 0
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_1",
+      "rect": {
+        "m_Height": 76,
+        "m_Width": 37,
+        "m_X": 145,
+        "m_Y": 366
+      },
+      "pivot": {
+        "m_X": 0.5135135,
+        "m_Y": -0.0005263153
+      },
+      "offset": {
+        "m_X": 0.4999997,
+        "m_Y": -38.04
+      },
+      "index": 1
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_2",
+      "rect": {
+        "m_Height": 76,
+        "m_Width": 39,
+        "m_X": 101,
+        "m_Y": 298
+      },
+      "pivot": {
+        "m_X": 0.4871795,
+        "m_Y": -0.0005263153
+      },
+      "offset": {
+        "m_X": -0.49999997,
+        "m_Y": -38.04
+      },
+      "index": 2
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_3",
+      "rect": {
+        "m_Height": 76,
+        "m_Width": 39,
+        "m_X": 101,
+        "m_Y": 374
+      },
+      "pivot": {
+        "m_X": 0.5641026,
+        "m_Y": -0.0005263153
+      },
+      "offset": {
+        "m_X": 2.500001,
+        "m_Y": -38.04
+      },
+      "index": 3
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_4",
+      "rect": {
+        "m_Height": 75,
+        "m_Width": 36,
+        "m_X": 220,
+        "m_Y": 139
+      },
+      "pivot": {
+        "m_X": 0.5555556,
+        "m_Y": -0.0005333328
+      },
+      "offset": {
+        "m_X": 2.000001,
+        "m_Y": -37.54
+      },
+      "index": 4
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_5",
+      "rect": {
+        "m_Height": 75,
+        "m_Width": 38,
+        "m_X": 145,
+        "m_Y": 291
+      },
+      "pivot": {
+        "m_X": 0.5,
+        "m_Y": -0.0005333328
+      },
+      "offset": {
+        "m_X": 0,
+        "m_Y": -37.54
+      },
+      "index": 5
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_6",
+      "rect": {
+        "m_Height": 75,
+        "m_Width": 43,
+        "m_X": 55,
+        "m_Y": 382
+      },
+      "pivot": {
+        "m_X": 0.44186047,
+        "m_Y": -0.0005333328
+      },
+      "offset": {
+        "m_X": -2.5,
+        "m_Y": -37.54
+      },
+      "index": 6
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_7",
+      "rect": {
+        "m_Height": 76,
+        "m_Width": 43,
+        "m_X": 55,
+        "m_Y": 306
+      },
+      "pivot": {
+        "m_X": 0.3488372,
+        "m_Y": -0.0005263153
+      },
+      "offset": {
+        "m_X": -6.5000005,
+        "m_Y": -38.04
+      },
+      "index": 7
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_8",
+      "rect": {
+        "m_Height": 74,
+        "m_Width": 55,
+        "m_X": 0,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.38181818,
+        "m_Y": -0.00054054003
+      },
+      "offset": {
+        "m_X": -6.5000005,
+        "m_Y": -37.04
+      },
+      "index": 8
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_9",
+      "rect": {
+        "m_Height": 74,
+        "m_Width": 49,
+        "m_X": 55,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.3265306,
+        "m_Y": -0.00054054003
+      },
+      "offset": {
+        "m_X": -8.5,
+        "m_Y": -37.04
+      },
+      "index": 9
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_10",
+      "rect": {
+        "m_Height": 72,
+        "m_Width": 44,
+        "m_X": 449,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.36363637,
+        "m_Y": -0.00055555505
+      },
+      "offset": {
+        "m_X": -5.9999995,
+        "m_Y": -36.04
+      },
+      "index": 10
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_11",
+      "rect": {
+        "m_Height": 65,
+        "m_Width": 49,
+        "m_X": 253,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.3469388,
+        "m_Y": -0.000615384
+      },
+      "offset": {
+        "m_X": -7.4999995,
+        "m_Y": -32.539997
+      },
+      "index": 11
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_12",
+      "rect": {
+        "m_Height": 66,
+        "m_Width": 49,
+        "m_X": 155,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.3469388,
+        "m_Y": -0.00060606
+      },
+      "offset": {
+        "m_X": -7.4999995,
+        "m_Y": -33.04
+      },
+      "index": 12
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_13",
+      "rect": {
+        "m_Height": 65,
+        "m_Width": 49,
+        "m_X": 302,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.3469388,
+        "m_Y": -0.000615384
+      },
+      "offset": {
+        "m_X": -7.4999995,
+        "m_Y": -32.539997
+      },
+      "index": 13
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_14",
+      "rect": {
+        "m_Height": 65,
+        "m_Width": 49,
+        "m_X": 351,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.3469388,
+        "m_Y": -0.000615384
+      },
+      "offset": {
+        "m_X": -7.4999995,
+        "m_Y": -32.539997
+      },
+      "index": 14
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_15",
+      "rect": {
+        "m_Height": 66,
+        "m_Width": 49,
+        "m_X": 204,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.3469388,
+        "m_Y": -0.00060606
+      },
+      "offset": {
+        "m_X": -7.4999995,
+        "m_Y": -33.04
+      },
+      "index": 15
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_16",
+      "rect": {
+        "m_Height": 65,
+        "m_Width": 49,
+        "m_X": 400,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.3469388,
+        "m_Y": -0.000615384
+      },
+      "offset": {
+        "m_X": -7.4999995,
+        "m_Y": -32.539997
+      },
+      "index": 16
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_17",
+      "rect": {
+        "m_Height": 65,
+        "m_Width": 51,
+        "m_X": 104,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.3529412,
+        "m_Y": -0.000615384
+      },
+      "offset": {
+        "m_X": -7.4999995,
+        "m_Y": -32.539997
+      },
+      "index": 17
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_18",
+      "rect": {
+        "m_Height": 65,
+        "m_Width": 47,
+        "m_X": 145,
+        "m_Y": 74
+      },
+      "pivot": {
+        "m_X": 0.27659574,
+        "m_Y": -0.000615384
+      },
+      "offset": {
+        "m_X": -10.5,
+        "m_Y": -32.539997
+      },
+      "index": 18
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_19",
+      "rect": {
+        "m_Height": 72,
+        "m_Width": 44,
+        "m_X": 101,
+        "m_Y": 74
+      },
+      "pivot": {
+        "m_X": 0.36363637,
+        "m_Y": -0.00055555505
+      },
+      "offset": {
+        "m_X": -5.9999995,
+        "m_Y": -36.04
+      },
+      "index": 19
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_20",
+      "rect": {
+        "m_Height": 74,
+        "m_Width": 55,
+        "m_X": 0,
+        "m_Y": 74
+      },
+      "pivot": {
+        "m_X": 0.4,
+        "m_Y": -0.00054054003
+      },
+      "offset": {
+        "m_X": -5.4999995,
+        "m_Y": -37.04
+      },
+      "index": 20
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_21",
+      "rect": {
+        "m_Height": 78,
+        "m_Width": 52,
+        "m_X": 0,
+        "m_Y": 148
+      },
+      "pivot": {
+        "m_X": 0.5,
+        "m_Y": -0.00051282
+      },
+      "offset": {
+        "m_X": 0,
+        "m_Y": -39.04
+      },
+      "index": 21
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_22",
+      "rect": {
+        "m_Height": 78,
+        "m_Width": 49,
+        "m_X": 0,
+        "m_Y": 226
+      },
+      "pivot": {
+        "m_X": 0.46938777,
+        "m_Y": -0.00051282
+      },
+      "offset": {
+        "m_X": -1.4999993,
+        "m_Y": -39.04
+      },
+      "index": 22
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_23",
+      "rect": {
+        "m_Height": 78,
+        "m_Width": 48,
+        "m_X": 0,
+        "m_Y": 304
+      },
+      "pivot": {
+        "m_X": 0.45833334,
+        "m_Y": -0.00051282
+      },
+      "offset": {
+        "m_X": -1.9999995,
+        "m_Y": -39.04
+      },
+      "index": 23
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_24",
+      "rect": {
+        "m_Height": 78,
+        "m_Width": 48,
+        "m_X": 0,
+        "m_Y": 382
+      },
+      "pivot": {
+        "m_X": 0.5208333,
+        "m_Y": -0.00051282
+      },
+      "offset": {
+        "m_X": 0.99999905,
+        "m_Y": -39.04
+      },
+      "index": 24
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_25",
+      "rect": {
+        "m_Height": 78,
+        "m_Width": 46,
+        "m_X": 55,
+        "m_Y": 74
+      },
+      "pivot": {
+        "m_X": 0.54347825,
+        "m_Y": -0.00051282
+      },
+      "offset": {
+        "m_X": 1.9999995,
+        "m_Y": -39.04
+      },
+      "index": 25
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_26",
+      "rect": {
+        "m_Height": 77,
+        "m_Width": 45,
+        "m_X": 55,
+        "m_Y": 152
+      },
+      "pivot": {
+        "m_X": 0.5777778,
+        "m_Y": -0.00051948003
+      },
+      "offset": {
+        "m_X": 3.5000012,
+        "m_Y": -38.539997
+      },
+      "index": 26
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_27",
+      "rect": {
+        "m_Height": 77,
+        "m_Width": 45,
+        "m_X": 55,
+        "m_Y": 229
+      },
+      "pivot": {
+        "m_X": 0.62222224,
+        "m_Y": -0.00051948003
+      },
+      "offset": {
+        "m_X": 5.500001,
+        "m_Y": -38.539997
+      },
+      "index": 27
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_28",
+      "rect": {
+        "m_Height": 76,
+        "m_Width": 39,
+        "m_X": 145,
+        "m_Y": 139
+      },
+      "pivot": {
+        "m_X": 0.5641026,
+        "m_Y": -0.0005263153
+      },
+      "offset": {
+        "m_X": 2.500001,
+        "m_Y": -38.04
+      },
+      "index": 28
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_29",
+      "rect": {
+        "m_Height": 76,
+        "m_Width": 41,
+        "m_X": 101,
+        "m_Y": 146
+      },
+      "pivot": {
+        "m_X": 0.5121951,
+        "m_Y": -0.0005263153
+      },
+      "offset": {
+        "m_X": 0.49999952,
+        "m_Y": -38.04
+      },
+      "index": 29
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_30",
+      "rect": {
+        "m_Height": 76,
+        "m_Width": 40,
+        "m_X": 101,
+        "m_Y": 222
+      },
+      "pivot": {
+        "m_X": 0.55,
+        "m_Y": -0.0005263153
+      },
+      "offset": {
+        "m_X": 2.0000005,
+        "m_Y": -38.04
+      },
+      "index": 30
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_armor00_31",
+      "rect": {
+        "m_Height": 76,
+        "m_Width": 38,
+        "m_X": 145,
+        "m_Y": 215
+      },
+      "pivot": {
+        "m_X": 0.6052632,
+        "m_Y": -0.0005263153
+      },
+      "offset": {
+        "m_X": 4.0000005,
+        "m_Y": -38.04
+      },
+      "index": 31
+    }
+  ],
+  "TPO_WPN01_airIgnition_armor00_IC": [
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_0",
+      "rect": {
+        "m_Height": 79,
+        "m_Width": 44,
+        "m_X": 0,
+        "m_Y": 216
+      },
+      "pivot": {
+        "m_X": 0.6136364,
+        "m_Y": 0.001518998
+      },
+      "offset": {
+        "m_X": 5.0000005,
+        "m_Y": -39.38
+      },
+      "index": 0
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_1",
+      "rect": {
+        "m_Height": 74,
+        "m_Width": 50,
+        "m_X": 0,
+        "m_Y": 142
+      },
+      "pivot": {
+        "m_X": 0.62,
+        "m_Y": -0.011891881
+      },
+      "offset": {
+        "m_X": 6,
+        "m_Y": -37.88
+      },
+      "index": 1
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_2",
+      "rect": {
+        "m_Height": 63,
+        "m_Width": 52,
+        "m_X": 156,
+        "m_Y": 142
+      },
+      "pivot": {
+        "m_X": 0.53846157,
+        "m_Y": -0.12507935
+      },
+      "offset": {
+        "m_X": 2.0000014,
+        "m_Y": -39.379997
+      },
+      "index": 2
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_3",
+      "rect": {
+        "m_Height": 60,
+        "m_Width": 52,
+        "m_X": 44,
+        "m_Y": 216
+      },
+      "pivot": {
+        "m_X": 0.5192308,
+        "m_Y": -0.14799999
+      },
+      "offset": {
+        "m_X": 1.0000007,
+        "m_Y": -38.88
+      },
+      "index": 3
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_4",
+      "rect": {
+        "m_Height": 60,
+        "m_Width": 52,
+        "m_X": 96,
+        "m_Y": 216
+      },
+      "pivot": {
+        "m_X": 0.5192308,
+        "m_Y": -0.14799999
+      },
+      "offset": {
+        "m_X": 1.0000007,
+        "m_Y": -38.88
+      },
+      "index": 4
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_5",
+      "rect": {
+        "m_Height": 60,
+        "m_Width": 52,
+        "m_X": 148,
+        "m_Y": 216
+      },
+      "pivot": {
+        "m_X": 0.5192308,
+        "m_Y": -0.14799999
+      },
+      "offset": {
+        "m_X": 1.0000007,
+        "m_Y": -38.88
+      },
+      "index": 5
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_6",
+      "rect": {
+        "m_Height": 65,
+        "m_Width": 54,
+        "m_X": 102,
+        "m_Y": 142
+      },
+      "pivot": {
+        "m_X": 0.6296296,
+        "m_Y": -0.12123076
+      },
+      "offset": {
+        "m_X": 6.999999,
+        "m_Y": -40.38
+      },
+      "index": 6
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_7",
+      "rect": {
+        "m_Height": 70,
+        "m_Width": 55,
+        "m_X": 58,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.38181818,
+        "m_Y": -0.012571417
+      },
+      "offset": {
+        "m_X": -6.5000005,
+        "m_Y": -35.879997
+      },
+      "index": 7
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_8",
+      "rect": {
+        "m_Height": 70,
+        "m_Width": 52,
+        "m_X": 52,
+        "m_Y": 70
+      },
+      "pivot": {
+        "m_X": 0.3653846,
+        "m_Y": -0.012571417
+      },
+      "offset": {
+        "m_X": -7.0000005,
+        "m_Y": -35.879997
+      },
+      "index": 8
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_9",
+      "rect": {
+        "m_Height": 70,
+        "m_Width": 55,
+        "m_X": 113,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.38181818,
+        "m_Y": -0.012571417
+      },
+      "offset": {
+        "m_X": -6.5000005,
+        "m_Y": -35.879997
+      },
+      "index": 9
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_10",
+      "rect": {
+        "m_Height": 70,
+        "m_Width": 52,
+        "m_X": 104,
+        "m_Y": 70
+      },
+      "pivot": {
+        "m_X": 0.3653846,
+        "m_Y": -0.012571417
+      },
+      "offset": {
+        "m_X": -7.0000005,
+        "m_Y": -35.879997
+      },
+      "index": 10
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_11",
+      "rect": {
+        "m_Height": 70,
+        "m_Width": 55,
+        "m_X": 168,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.38181818,
+        "m_Y": -0.012571417
+      },
+      "offset": {
+        "m_X": -6.5000005,
+        "m_Y": -35.879997
+      },
+      "index": 11
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_12",
+      "rect": {
+        "m_Height": 70,
+        "m_Width": 52,
+        "m_X": 156,
+        "m_Y": 70
+      },
+      "pivot": {
+        "m_X": 0.3653846,
+        "m_Y": -0.012571417
+      },
+      "offset": {
+        "m_X": -7.0000005,
+        "m_Y": -35.879997
+      },
+      "index": 12
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_13",
+      "rect": {
+        "m_Height": 69,
+        "m_Width": 52,
+        "m_X": 50,
+        "m_Y": 142
+      },
+      "pivot": {
+        "m_X": 0.40384614,
+        "m_Y": -0.012753611
+      },
+      "offset": {
+        "m_X": -5.0000005,
+        "m_Y": -35.379997
+      },
+      "index": 13
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_14",
+      "rect": {
+        "m_Height": 70,
+        "m_Width": 58,
+        "m_X": 0,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.51724136,
+        "m_Y": 0.0017142977
+      },
+      "offset": {
+        "m_X": 0.9999988,
+        "m_Y": -34.88
+      },
+      "index": 14
+    },
+    {
+      "name": "TPO_WPN01_airIgnition_armor00_15",
+      "rect": {
+        "m_Height": 72,
+        "m_Width": 52,
+        "m_X": 0,
+        "m_Y": 70
+      },
+      "pivot": {
+        "m_X": 0.53846157,
+        "m_Y": 0.0016666783
+      },
+      "offset": {
+        "m_X": 2.0000014,
+        "m_Y": -35.88
+      },
+      "index": 15
+    }
+  ],
+  "TPO_WPN01_groundedIgnition_censerAndFireVFX": [
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_0",
+      "rect": {
+        "m_Height": 34,
+        "m_Width": 54,
+        "m_X": 438,
+        "m_Y": 50
+      },
+      "pivot": {
+        "m_X": 0.5555556,
+        "m_Y": -0.94235295
+      },
+      "offset": {
+        "m_X": 3.0000014,
+        "m_Y": -49.04
+      },
+      "index": 0
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_1",
+      "rect": {
+        "m_Height": 42,
+        "m_Width": 36,
+        "m_X": 77,
+        "m_Y": 213
+      },
+      "pivot": {
+        "m_X": 0.5833333,
+        "m_Y": -0.73904765
+      },
+      "offset": {
+        "m_X": 2.9999993,
+        "m_Y": -52.04
+      },
+      "index": 1
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_2",
+      "rect": {
+        "m_Height": 53,
+        "m_Width": 27,
+        "m_X": 335,
+        "m_Y": 187
+      },
+      "pivot": {
+        "m_X": 0.7777778,
+        "m_Y": -0.49132076
+      },
+      "offset": {
+        "m_X": 7.5000005,
+        "m_Y": -52.539997
+      },
+      "index": 2
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_3",
+      "rect": {
+        "m_Height": 29,
+        "m_Width": 27,
+        "m_X": 417,
+        "m_Y": 223
+      },
+      "pivot": {
+        "m_X": 1,
+        "m_Y": -1.0703448
+      },
+      "offset": {
+        "m_X": 13.5,
+        "m_Y": -45.54
+      },
+      "index": 3
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_4",
+      "rect": {
+        "m_Height": 40,
+        "m_Width": 28,
+        "m_X": 480,
+        "m_Y": 100
+      },
+      "pivot": {
+        "m_X": 1.0714285,
+        "m_Y": -0.076
+      },
+      "offset": {
+        "m_X": 15.999999,
+        "m_Y": -23.039999
+      },
+      "index": 4
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_5",
+      "rect": {
+        "m_Height": 38,
+        "m_Width": 38,
+        "m_X": 442,
+        "m_Y": 100
+      },
+      "pivot": {
+        "m_X": 1.0789474,
+        "m_Y": -0.0010526306
+      },
+      "offset": {
+        "m_X": 22.000002,
+        "m_Y": -19.039999
+      },
+      "index": 5
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_6",
+      "rect": {
+        "m_Height": 25,
+        "m_Width": 33,
+        "m_X": 417,
+        "m_Y": 198
+      },
+      "pivot": {
+        "m_X": 1.1212121,
+        "m_Y": -0.4816
+      },
+      "offset": {
+        "m_X": 20.5,
+        "m_Y": -24.539999
+      },
+      "index": 6
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_7",
+      "rect": {
+        "m_Height": 27,
+        "m_Width": 27,
+        "m_X": 450,
+        "m_Y": 198
+      },
+      "pivot": {
+        "m_X": 1.1851852,
+        "m_Y": -0.66814816
+      },
+      "offset": {
+        "m_X": 18.5,
+        "m_Y": -31.54
+      },
+      "index": 7
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_8",
+      "rect": {
+        "m_Height": 27,
+        "m_Width": 52,
+        "m_X": 362,
+        "m_Y": 229
+      },
+      "pivot": {
+        "m_X": 1,
+        "m_Y": -0.55703706
+      },
+      "offset": {
+        "m_X": 26,
+        "m_Y": -28.540003
+      },
+      "index": 8
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_9",
+      "rect": {
+        "m_Height": 27,
+        "m_Width": 47,
+        "m_X": 417,
+        "m_Y": 171
+      },
+      "pivot": {
+        "m_X": 1.0851064,
+        "m_Y": -0.59407413
+      },
+      "offset": {
+        "m_X": 27.5,
+        "m_Y": -29.54
+      },
+      "index": 9
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_10",
+      "rect": {
+        "m_Height": 31,
+        "m_Width": 84,
+        "m_X": 417,
+        "m_Y": 140
+      },
+      "pivot": {
+        "m_X": 0.45238096,
+        "m_Y": -0.6787097
+      },
+      "offset": {
+        "m_X": -3.9999998,
+        "m_Y": -36.54
+      },
+      "index": 10
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_11",
+      "rect": {
+        "m_Height": 72,
+        "m_Width": 57,
+        "m_X": 197,
+        "m_Y": 116
+      },
+      "pivot": {
+        "m_X": 0.21052632,
+        "m_Y": -0.23666668
+      },
+      "offset": {
+        "m_X": -16.5,
+        "m_Y": -53.04
+      },
+      "index": 11
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_12",
+      "rect": {
+        "m_Height": 76,
+        "m_Width": 68,
+        "m_X": 259,
+        "m_Y": 161
+      },
+      "pivot": {
+        "m_X": 0.20588236,
+        "m_Y": -0.23736843
+      },
+      "offset": {
+        "m_X": -19.999998,
+        "m_Y": -56.040005
+      },
+      "index": 12
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_13",
+      "rect": {
+        "m_Height": 81,
+        "m_Width": 77,
+        "m_X": 0,
+        "m_Y": 165
+      },
+      "pivot": {
+        "m_X": 0.24675325,
+        "m_Y": -0.21037038
+      },
+      "offset": {
+        "m_X": -19.5,
+        "m_Y": -57.54
+      },
+      "index": 13
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_14",
+      "rect": {
+        "m_Height": 81,
+        "m_Width": 77,
+        "m_X": 120,
+        "m_Y": 116
+      },
+      "pivot": {
+        "m_X": 0.25974026,
+        "m_Y": -0.21037038
+      },
+      "offset": {
+        "m_X": -18.5,
+        "m_Y": -57.54
+      },
+      "index": 14
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_15",
+      "rect": {
+        "m_Height": 80,
+        "m_Width": 76,
+        "m_X": 259,
+        "m_Y": 81
+      },
+      "pivot": {
+        "m_X": 0.27631578,
+        "m_Y": -0.22550002
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -58.04
+      },
+      "index": 15
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_16",
+      "rect": {
+        "m_Height": 81,
+        "m_Width": 76,
+        "m_X": 259,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.27631578,
+        "m_Y": -0.21037038
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -57.54
+      },
+      "index": 16
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_17",
+      "rect": {
+        "m_Height": 87,
+        "m_Width": 84,
+        "m_X": 0,
+        "m_Y": 78
+      },
+      "pivot": {
+        "m_X": 0.30952382,
+        "m_Y": -0.17287356
+      },
+      "offset": {
+        "m_X": -15.999999,
+        "m_Y": -58.54
+      },
+      "index": 17
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_18",
+      "rect": {
+        "m_Height": 66,
+        "m_Width": 50,
+        "m_X": 197,
+        "m_Y": 188
+      },
+      "pivot": {
+        "m_X": 0.24,
+        "m_Y": -0.16727273
+      },
+      "offset": {
+        "m_X": -13,
+        "m_Y": -44.04
+      },
+      "index": 18
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_19",
+      "rect": {
+        "m_Height": 50,
+        "m_Width": 64,
+        "m_X": 120,
+        "m_Y": 197
+      },
+      "pivot": {
+        "m_X": 0.234375,
+        "m_Y": -0.42080003
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -46.04
+      },
+      "index": 19
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_20",
+      "rect": {
+        "m_Height": 50,
+        "m_Width": 103,
+        "m_X": 335,
+        "m_Y": 50
+      },
+      "pivot": {
+        "m_X": 0.29126215,
+        "m_Y": -0.1808
+      },
+      "offset": {
+        "m_X": -21.499998,
+        "m_Y": -34.04
+      },
+      "index": 20
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_21",
+      "rect": {
+        "m_Height": 78,
+        "m_Width": 120,
+        "m_X": 0,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.49166667,
+        "m_Y": -0.00051282
+      },
+      "offset": {
+        "m_X": -0.99999905,
+        "m_Y": -39.04
+      },
+      "index": 21
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_22",
+      "rect": {
+        "m_Height": 59,
+        "m_Width": 132,
+        "m_X": 120,
+        "m_Y": 57
+      },
+      "pivot": {
+        "m_X": 0.5,
+        "m_Y": -0.068474576
+      },
+      "offset": {
+        "m_X": 0,
+        "m_Y": -33.54
+      },
+      "index": 22
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_23",
+      "rect": {
+        "m_Height": 57,
+        "m_Width": 139,
+        "m_X": 120,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.51079136,
+        "m_Y": -0.105964914
+      },
+      "offset": {
+        "m_X": 1.4999993,
+        "m_Y": -34.54
+      },
+      "index": 23
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_24",
+      "rect": {
+        "m_Height": 40,
+        "m_Width": 107,
+        "m_X": 335,
+        "m_Y": 100
+      },
+      "pivot": {
+        "m_X": 0.682243,
+        "m_Y": -0.201
+      },
+      "offset": {
+        "m_X": 19.5,
+        "m_Y": -28.039999
+      },
+      "index": 24
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_25",
+      "rect": {
+        "m_Height": 50,
+        "m_Width": 111,
+        "m_X": 335,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.6846847,
+        "m_Y": 0.0592
+      },
+      "offset": {
+        "m_X": 20.500002,
+        "m_Y": -22.04
+      },
+      "index": 25
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_26",
+      "rect": {
+        "m_Height": 47,
+        "m_Width": 82,
+        "m_X": 335,
+        "m_Y": 140
+      },
+      "pivot": {
+        "m_X": 0.74390244,
+        "m_Y": -0.000851063
+      },
+      "offset": {
+        "m_X": 20,
+        "m_Y": -23.539999
+      },
+      "index": 26
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_27",
+      "rect": {
+        "m_Height": 26,
+        "m_Width": 37,
+        "m_X": 464,
+        "m_Y": 171
+      },
+      "pivot": {
+        "m_X": 1.1081082,
+        "m_Y": -0.11692308
+      },
+      "offset": {
+        "m_X": 22.500002,
+        "m_Y": -16.04
+      },
+      "index": 27
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_28",
+      "rect": {
+        "m_Height": 42,
+        "m_Width": 34,
+        "m_X": 362,
+        "m_Y": 187
+      },
+      "pivot": {
+        "m_X": 0.9705882,
+        "m_Y": -0.4057143
+      },
+      "offset": {
+        "m_X": 15.999999,
+        "m_Y": -38.04
+      },
+      "index": 28
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_29",
+      "rect": {
+        "m_Height": 71,
+        "m_Width": 29,
+        "m_X": 84,
+        "m_Y": 78
+      },
+      "pivot": {
+        "m_X": 0.79310346,
+        "m_Y": -0.36676058
+      },
+      "offset": {
+        "m_X": 8.5,
+        "m_Y": -61.540005
+      },
+      "index": 29
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_30",
+      "rect": {
+        "m_Height": 48,
+        "m_Width": 39,
+        "m_X": 77,
+        "m_Y": 165
+      },
+      "pivot": {
+        "m_X": 0.53846157,
+        "m_Y": -0.6466667
+      },
+      "offset": {
+        "m_X": 1.5000011,
+        "m_Y": -55.040005
+      },
+      "index": 30
+    },
+    {
+      "name": "TPO_WPN01_groundedIgnition_censerAndFireVFX_31",
+      "rect": {
+        "m_Height": 46,
+        "m_Width": 51,
+        "m_X": 446,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.5882353,
+        "m_Y": -0.74
+      },
+      "offset": {
+        "m_X": 4.5000014,
+        "m_Y": -57.04
+      },
+      "index": 31
+    }
+  ],
+  "TPO_idle_wieldingCenser_FireVFX": [
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_0",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 20,
+        "m_X": 66,
+        "m_Y": 176
+      },
+      "pivot": {
+        "m_X": -0.3,
+        "m_Y": -0.95219517
+      },
+      "offset": {
+        "m_X": -16,
+        "m_Y": -59.54
+      },
+      "index": 0
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_1",
+      "rect": {
+        "m_Height": 43,
+        "m_Width": 20,
+        "m_X": 66,
+        "m_Y": 90
+      },
+      "pivot": {
+        "m_X": -0.3,
+        "m_Y": -0.907907
+      },
+      "offset": {
+        "m_X": -16,
+        "m_Y": -60.54
+      },
+      "index": 1
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_2",
+      "rect": {
+        "m_Height": 44,
+        "m_Width": 21,
+        "m_X": 116,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": -0.2857143,
+        "m_Y": -0.8872728
+      },
+      "offset": {
+        "m_X": -16.5,
+        "m_Y": -61.040005
+      },
+      "index": 2
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_3",
+      "rect": {
+        "m_Height": 46,
+        "m_Width": 21,
+        "m_X": 23,
+        "m_Y": 186
+      },
+      "pivot": {
+        "m_X": -0.2857143,
+        "m_Y": -0.8486957
+      },
+      "offset": {
+        "m_X": -16.5,
+        "m_Y": -62.040005
+      },
+      "index": 3
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_4",
+      "rect": {
+        "m_Height": 47,
+        "m_Width": 22,
+        "m_X": 23,
+        "m_Y": 45
+      },
+      "pivot": {
+        "m_X": -0.27272728,
+        "m_Y": -0.8306383
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -62.54
+      },
+      "index": 4
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_5",
+      "rect": {
+        "m_Height": 43,
+        "m_Width": 23,
+        "m_X": 93,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": -0.26086956,
+        "m_Y": -0.907907
+      },
+      "offset": {
+        "m_X": -17.5,
+        "m_Y": -60.54
+      },
+      "index": 5
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_6",
+      "rect": {
+        "m_Height": 45,
+        "m_Width": 23,
+        "m_X": 23,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": -0.26086956,
+        "m_Y": -0.86755556
+      },
+      "offset": {
+        "m_X": -17.5,
+        "m_Y": -61.54
+      },
+      "index": 6
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_7",
+      "rect": {
+        "m_Height": 46,
+        "m_Width": 23,
+        "m_X": 0,
+        "m_Y": 47
+      },
+      "pivot": {
+        "m_X": -0.26086956,
+        "m_Y": -0.8486957
+      },
+      "offset": {
+        "m_X": -17.5,
+        "m_Y": -62.040005
+      },
+      "index": 7
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_8",
+      "rect": {
+        "m_Height": 47,
+        "m_Width": 22,
+        "m_X": 23,
+        "m_Y": 92
+      },
+      "pivot": {
+        "m_X": -0.27272728,
+        "m_Y": -0.8306383
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -62.54
+      },
+      "index": 8
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_9",
+      "rect": {
+        "m_Height": 48,
+        "m_Width": 22,
+        "m_X": 0,
+        "m_Y": 139
+      },
+      "pivot": {
+        "m_X": -0.27272728,
+        "m_Y": -0.81333333
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -63.039997
+      },
+      "index": 9
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_10",
+      "rect": {
+        "m_Height": 42,
+        "m_Width": 22,
+        "m_X": 137,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": -0.27272728,
+        "m_Y": -0.9295238
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -60.04
+      },
+      "index": 10
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_11",
+      "rect": {
+        "m_Height": 42,
+        "m_Width": 22,
+        "m_X": 159,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": -0.27272728,
+        "m_Y": -0.9533334
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -61.04
+      },
+      "index": 11
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_12",
+      "rect": {
+        "m_Height": 45,
+        "m_Width": 20,
+        "m_X": 45,
+        "m_Y": 178
+      },
+      "pivot": {
+        "m_X": -0.35,
+        "m_Y": -0.84533334
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -60.54
+      },
+      "index": 12
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_13",
+      "rect": {
+        "m_Height": 45,
+        "m_Width": 20,
+        "m_X": 66,
+        "m_Y": 45
+      },
+      "pivot": {
+        "m_X": -0.35,
+        "m_Y": -0.84533334
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -60.54
+      },
+      "index": 13
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_14",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 20,
+        "m_X": 86,
+        "m_Y": 45
+      },
+      "pivot": {
+        "m_X": -0.35,
+        "m_Y": -0.9278049
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -58.54
+      },
+      "index": 14
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_15",
+      "rect": {
+        "m_Height": 43,
+        "m_Width": 20,
+        "m_X": 66,
+        "m_Y": 133
+      },
+      "pivot": {
+        "m_X": -0.35,
+        "m_Y": -0.8846512
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -59.54
+      },
+      "index": 15
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_16",
+      "rect": {
+        "m_Height": 44,
+        "m_Width": 21,
+        "m_X": 181,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": -0.33333334,
+        "m_Y": -0.86454546
+      },
+      "offset": {
+        "m_X": -17.5,
+        "m_Y": -60.04
+      },
+      "index": 16
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_17",
+      "rect": {
+        "m_Height": 46,
+        "m_Width": 21,
+        "m_X": 45,
+        "m_Y": 45
+      },
+      "pivot": {
+        "m_X": -0.33333334,
+        "m_Y": -0.82695657
+      },
+      "offset": {
+        "m_X": -17.5,
+        "m_Y": -61.04
+      },
+      "index": 17
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_18",
+      "rect": {
+        "m_Height": 47,
+        "m_Width": 23,
+        "m_X": 0,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": -0.26086956,
+        "m_Y": -0.8093617
+      },
+      "offset": {
+        "m_X": -17.5,
+        "m_Y": -61.54
+      },
+      "index": 18
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_19",
+      "rect": {
+        "m_Height": 43,
+        "m_Width": 24,
+        "m_X": 69,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": -0.25,
+        "m_Y": -0.8846512
+      },
+      "offset": {
+        "m_X": -18,
+        "m_Y": -59.54
+      },
+      "index": 19
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_20",
+      "rect": {
+        "m_Height": 45,
+        "m_Width": 23,
+        "m_X": 46,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": -0.26086956,
+        "m_Y": -0.86755556
+      },
+      "offset": {
+        "m_X": -17.5,
+        "m_Y": -61.54
+      },
+      "index": 20
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_21",
+      "rect": {
+        "m_Height": 46,
+        "m_Width": 23,
+        "m_X": 0,
+        "m_Y": 93
+      },
+      "pivot": {
+        "m_X": -0.26086956,
+        "m_Y": -0.8486957
+      },
+      "offset": {
+        "m_X": -17.5,
+        "m_Y": -62.040005
+      },
+      "index": 21
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_22",
+      "rect": {
+        "m_Height": 47,
+        "m_Width": 22,
+        "m_X": 23,
+        "m_Y": 139
+      },
+      "pivot": {
+        "m_X": -0.27272728,
+        "m_Y": -0.8306383
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -62.54
+      },
+      "index": 22
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_23",
+      "rect": {
+        "m_Height": 48,
+        "m_Width": 22,
+        "m_X": 0,
+        "m_Y": 187
+      },
+      "pivot": {
+        "m_X": -0.27272728,
+        "m_Y": -0.81333333
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -63.039997
+      },
+      "index": 23
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_24",
+      "rect": {
+        "m_Height": 42,
+        "m_Width": 22,
+        "m_X": 202,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": -0.27272728,
+        "m_Y": -0.9295238
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -60.04
+      },
+      "index": 24
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_25",
+      "rect": {
+        "m_Height": 42,
+        "m_Width": 22,
+        "m_X": 224,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": -0.27272728,
+        "m_Y": -0.9533334
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -61.04
+      },
+      "index": 25
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_26",
+      "rect": {
+        "m_Height": 43,
+        "m_Width": 21,
+        "m_X": 45,
+        "m_Y": 135
+      },
+      "pivot": {
+        "m_X": -0.2857143,
+        "m_Y": -0.93116283
+      },
+      "offset": {
+        "m_X": -16.5,
+        "m_Y": -61.54
+      },
+      "index": 26
+    },
+    {
+      "name": "TPO_idle_wieldingCenser_FireVFX_27",
+      "rect": {
+        "m_Height": 44,
+        "m_Width": 21,
+        "m_X": 45,
+        "m_Y": 91
+      },
+      "pivot": {
+        "m_X": -0.2857143,
+        "m_Y": -0.8872728
+      },
+      "offset": {
+        "m_X": -16.5,
+        "m_Y": -61.040005
+      },
+      "index": 27
+    }
+  ],
+  "TPO_runCycleCompleteWieldingWarcenser_FireVFX": [
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_0",
+      "rect": {
+        "m_Height": 43,
+        "m_Width": 25,
+        "m_X": 103,
+        "m_Y": 194
+      },
+      "pivot": {
+        "m_X": 0,
+        "m_Y": -0.907907
+      },
+      "offset": {
+        "m_X": -12.5,
+        "m_Y": -60.54
+      },
+      "index": 0
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_1",
+      "rect": {
+        "m_Height": 37,
+        "m_Width": 26,
+        "m_X": 227,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.1923077,
+        "m_Y": -1.2443243
+      },
+      "offset": {
+        "m_X": -7.9999995,
+        "m_Y": -64.54
+      },
+      "index": 1
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_2",
+      "rect": {
+        "m_Height": 34,
+        "m_Width": 39,
+        "m_X": 126,
+        "m_Y": 152
+      },
+      "pivot": {
+        "m_X": 0.46153846,
+        "m_Y": -1.5011765
+      },
+      "offset": {
+        "m_X": -1.4999999,
+        "m_Y": -68.03999
+      },
+      "index": 2
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_3",
+      "rect": {
+        "m_Height": 34,
+        "m_Width": 44,
+        "m_X": 162,
+        "m_Y": 114
+      },
+      "pivot": {
+        "m_X": 0.52272725,
+        "m_Y": -1.5305883
+      },
+      "offset": {
+        "m_X": 0.99999905,
+        "m_Y": -69.03999
+      },
+      "index": 3
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_4",
+      "rect": {
+        "m_Height": 38,
+        "m_Width": 46.923878,
+        "m_X": 0,
+        "m_Y": 114
+      },
+      "pivot": {
+        "m_X": 0.7032667,
+        "m_Y": -1.2642106
+      },
+      "offset": {
+        "m_X": 9.538061,
+        "m_Y": -67.04
+      },
+      "index": 4
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_5",
+      "rect": {
+        "m_Height": 52,
+        "m_Width": 54,
+        "m_X": 101,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.7777778,
+        "m_Y": -0.6546154
+      },
+      "offset": {
+        "m_X": 15.000001,
+        "m_Y": -60.04
+      },
+      "index": 5
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_6",
+      "rect": {
+        "m_Height": 58,
+        "m_Width": 52,
+        "m_X": 49,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.90384614,
+        "m_Y": -0.4662069
+      },
+      "offset": {
+        "m_X": 21,
+        "m_Y": -56.04
+      },
+      "index": 6
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_7",
+      "rect": {
+        "m_Height": 67,
+        "m_Width": 49,
+        "m_X": 0,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.9183673,
+        "m_Y": -0.28417912
+      },
+      "offset": {
+        "m_X": 20.499998,
+        "m_Y": -52.54
+      },
+      "index": 7
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_8",
+      "rect": {
+        "m_Height": 34,
+        "m_Width": 41,
+        "m_X": 206,
+        "m_Y": 114
+      },
+      "pivot": {
+        "m_X": 1.3414634,
+        "m_Y": -0.32470587
+      },
+      "offset": {
+        "m_X": 34.5,
+        "m_Y": -28.039999
+      },
+      "index": 8
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_9",
+      "rect": {
+        "m_Height": 38,
+        "m_Width": 41,
+        "m_X": 121,
+        "m_Y": 114
+      },
+      "pivot": {
+        "m_X": 1.3658537,
+        "m_Y": -0.15894736
+      },
+      "offset": {
+        "m_X": 35.5,
+        "m_Y": -25.039999
+      },
+      "index": 9
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_10",
+      "rect": {
+        "m_Height": 39,
+        "m_Width": 41,
+        "m_X": 85,
+        "m_Y": 152
+      },
+      "pivot": {
+        "m_X": 1.2682927,
+        "m_Y": -0.10358974
+      },
+      "offset": {
+        "m_X": 31.5,
+        "m_Y": -23.54
+      },
+      "index": 10
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_11",
+      "rect": {
+        "m_Height": 40,
+        "m_Width": 41,
+        "m_X": 44,
+        "m_Y": 152
+      },
+      "pivot": {
+        "m_X": 1.2926829,
+        "m_Y": -0.025999999
+      },
+      "offset": {
+        "m_X": 32.5,
+        "m_Y": -21.04
+      },
+      "index": 11
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_12",
+      "rect": {
+        "m_Height": 40,
+        "m_Width": 54,
+        "m_X": 122,
+        "m_Y": 67
+      },
+      "pivot": {
+        "m_X": 1.037037,
+        "m_Y": -0.000999999
+      },
+      "offset": {
+        "m_X": 28.999998,
+        "m_Y": -20.039999
+      },
+      "index": 12
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_13",
+      "rect": {
+        "m_Height": 36,
+        "m_Width": 59,
+        "m_X": 176,
+        "m_Y": 67
+      },
+      "pivot": {
+        "m_X": 0.9830508,
+        "m_Y": -0.0011111101
+      },
+      "offset": {
+        "m_X": 28.499998,
+        "m_Y": -18.039999
+      },
+      "index": 13
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_14",
+      "rect": {
+        "m_Height": 29,
+        "m_Width": 64,
+        "m_X": 155,
+        "m_Y": 38
+      },
+      "pivot": {
+        "m_X": 0.90625,
+        "m_Y": -0.001379309
+      },
+      "offset": {
+        "m_X": 26,
+        "m_Y": -14.54
+      },
+      "index": 14
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_15",
+      "rect": {
+        "m_Height": 30,
+        "m_Width": 67,
+        "m_X": 54,
+        "m_Y": 114
+      },
+      "pivot": {
+        "m_X": 0.880597,
+        "m_Y": -0.001333332
+      },
+      "offset": {
+        "m_X": 25.499998,
+        "m_Y": -15.040001
+      },
+      "index": 15
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_16",
+      "rect": {
+        "m_Height": 27,
+        "m_Width": 40,
+        "m_X": 63,
+        "m_Y": 194
+      },
+      "pivot": {
+        "m_X": 0.925,
+        "m_Y": -0.0014814801
+      },
+      "offset": {
+        "m_X": 17,
+        "m_Y": -13.54
+      },
+      "index": 16
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_17",
+      "rect": {
+        "m_Height": 28,
+        "m_Width": 39,
+        "m_X": 165,
+        "m_Y": 152
+      },
+      "pivot": {
+        "m_X": 0.974359,
+        "m_Y": -0.00142857
+      },
+      "offset": {
+        "m_X": 18.5,
+        "m_Y": -14.039999
+      },
+      "index": 17
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_18",
+      "rect": {
+        "m_Height": 26,
+        "m_Width": 36,
+        "m_X": 68,
+        "m_Y": 239
+      },
+      "pivot": {
+        "m_X": 1.0833334,
+        "m_Y": -0.04
+      },
+      "offset": {
+        "m_X": 21.000002,
+        "m_Y": -14.040001
+      },
+      "index": 18
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_19",
+      "rect": {
+        "m_Height": 29,
+        "m_Width": 33,
+        "m_X": 0,
+        "m_Y": 239
+      },
+      "pivot": {
+        "m_X": 1.3333334,
+        "m_Y": -0.07034483
+      },
+      "offset": {
+        "m_X": 27.500002,
+        "m_Y": -16.539999
+      },
+      "index": 19
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_20",
+      "rect": {
+        "m_Height": 27,
+        "m_Width": 35,
+        "m_X": 33,
+        "m_Y": 239
+      },
+      "pivot": {
+        "m_X": 1.3428571,
+        "m_Y": -0.18666667
+      },
+      "offset": {
+        "m_X": 29.5,
+        "m_Y": -18.54
+      },
+      "index": 20
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_21",
+      "rect": {
+        "m_Height": 28,
+        "m_Width": 36,
+        "m_X": 190,
+        "m_Y": 194
+      },
+      "pivot": {
+        "m_X": 1.4166666,
+        "m_Y": -0.25142857
+      },
+      "offset": {
+        "m_X": 33,
+        "m_Y": -21.04
+      },
+      "index": 21
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_22",
+      "rect": {
+        "m_Height": 29,
+        "m_Width": 36,
+        "m_X": 128,
+        "m_Y": 194
+      },
+      "pivot": {
+        "m_X": 1.5,
+        "m_Y": -0.4151724
+      },
+      "offset": {
+        "m_X": 36,
+        "m_Y": -26.539999
+      },
+      "index": 22
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_23",
+      "rect": {
+        "m_Height": 29,
+        "m_Width": 37,
+        "m_X": 219,
+        "m_Y": 38
+      },
+      "pivot": {
+        "m_X": 1.4864864,
+        "m_Y": -0.48413792
+      },
+      "offset": {
+        "m_X": 36.5,
+        "m_Y": -28.539999
+      },
+      "index": 23
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_24",
+      "rect": {
+        "m_Height": 45,
+        "m_Width": 36,
+        "m_X": 0,
+        "m_Y": 194
+      },
+      "pivot": {
+        "m_X": 1.3333334,
+        "m_Y": -0.40088892
+      },
+      "offset": {
+        "m_X": 30.000002,
+        "m_Y": -40.54
+      },
+      "index": 24
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_25",
+      "rect": {
+        "m_Height": 42,
+        "m_Width": 44,
+        "m_X": 0,
+        "m_Y": 152
+      },
+      "pivot": {
+        "m_X": 1.0227273,
+        "m_Y": -0.6914286
+      },
+      "offset": {
+        "m_X": 23,
+        "m_Y": -50.040005
+      },
+      "index": 25
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_26",
+      "rect": {
+        "m_Height": 47,
+        "m_Width": 58,
+        "m_X": 0,
+        "m_Y": 67
+      },
+      "pivot": {
+        "m_X": 0.8103448,
+        "m_Y": -0.63914895
+      },
+      "offset": {
+        "m_X": 18,
+        "m_Y": -53.54
+      },
+      "index": 26
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_27",
+      "rect": {
+        "m_Height": 37,
+        "m_Width": 64,
+        "m_X": 58,
+        "m_Y": 67
+      },
+      "pivot": {
+        "m_X": 0.671875,
+        "m_Y": -1.0010811
+      },
+      "offset": {
+        "m_X": 11,
+        "m_Y": -55.54
+      },
+      "index": 27
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_28",
+      "rect": {
+        "m_Height": 38,
+        "m_Width": 72,
+        "m_X": 155,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.6111111,
+        "m_Y": -1.0010526
+      },
+      "offset": {
+        "m_X": 7.9999995,
+        "m_Y": -57.04
+      },
+      "index": 28
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_29",
+      "rect": {
+        "m_Height": 40,
+        "m_Width": 26,
+        "m_X": 164,
+        "m_Y": 194
+      },
+      "pivot": {
+        "m_X": -0.15384616,
+        "m_Y": -0.976
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -59.04
+      },
+      "index": 29
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_30",
+      "rect": {
+        "m_Height": 42,
+        "m_Width": 26,
+        "m_X": 204,
+        "m_Y": 152
+      },
+      "pivot": {
+        "m_X": -0.15384616,
+        "m_Y": -0.90571433
+      },
+      "offset": {
+        "m_X": -17,
+        "m_Y": -59.04
+      },
+      "index": 30
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_31",
+      "rect": {
+        "m_Height": 42,
+        "m_Width": 26,
+        "m_X": 230,
+        "m_Y": 152
+      },
+      "pivot": {
+        "m_X": -0.115384616,
+        "m_Y": -0.9533334
+      },
+      "offset": {
+        "m_X": -16,
+        "m_Y": -61.04
+      },
+      "index": 31
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_32",
+      "rect": {
+        "m_Height": 43,
+        "m_Width": 27,
+        "m_X": 36,
+        "m_Y": 194
+      },
+      "pivot": {
+        "m_X": -0.037037037,
+        "m_Y": -0.907907
+      },
+      "offset": {
+        "m_X": -14.499999,
+        "m_Y": -60.54
+      },
+      "index": 32
+    },
+    {
+      "name": "TPO_runCycleCompleteWieldingWarcenser_FireVFX_33",
+      "rect": {
+        "m_Height": 44,
+        "m_Width": 21,
+        "m_X": 235,
+        "m_Y": 67
+      },
+      "pivot": {
+        "m_X": -0.2857143,
+        "m_Y": -0.8872728
+      },
+      "offset": {
+        "m_X": -16.5,
+        "m_Y": -61.040005
+      },
+      "index": 33
+    }
+  ],
+  "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX": [
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_0",
+      "rect": {
+        "m_Height": 39,
+        "m_Width": 29,
+        "m_X": 130,
+        "m_Y": 82
+      },
+      "pivot": {
+        "m_X": 1.4482758,
+        "m_Y": 0.12717949
+      },
+      "offset": {
+        "m_X": 27.499998,
+        "m_Y": -14.539999
+      },
+      "index": 0
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_1",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 27,
+        "m_X": 161,
+        "m_Y": 71
+      },
+      "pivot": {
+        "m_X": 1.5185186,
+        "m_Y": 0.1697561
+      },
+      "offset": {
+        "m_X": 27.500002,
+        "m_Y": -13.539999
+      },
+      "index": 1
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_2",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 30,
+        "m_X": 100,
+        "m_Y": 86
+      },
+      "pivot": {
+        "m_X": 1.4666667,
+        "m_Y": 0.19414634
+      },
+      "offset": {
+        "m_X": 29,
+        "m_Y": -12.54
+      },
+      "index": 2
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_3",
+      "rect": {
+        "m_Height": 43,
+        "m_Width": 30,
+        "m_X": 100,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 1.4666667,
+        "m_Y": 0.2083721
+      },
+      "offset": {
+        "m_X": 29,
+        "m_Y": -12.539999
+      },
+      "index": 3
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_4",
+      "rect": {
+        "m_Height": 42,
+        "m_Width": 31,
+        "m_X": 69,
+        "m_Y": 45
+      },
+      "pivot": {
+        "m_X": 1.451613,
+        "m_Y": 0.21333334
+      },
+      "offset": {
+        "m_X": 29.500002,
+        "m_Y": -12.04
+      },
+      "index": 4
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_5",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 31,
+        "m_X": 69,
+        "m_Y": 87
+      },
+      "pivot": {
+        "m_X": 1.451613,
+        "m_Y": 0.1697561
+      },
+      "offset": {
+        "m_X": 29.500002,
+        "m_Y": -13.539999
+      },
+      "index": 5
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_6",
+      "rect": {
+        "m_Height": 45,
+        "m_Width": 29,
+        "m_X": 40,
+        "m_Y": 53
+      },
+      "pivot": {
+        "m_X": 1.5172414,
+        "m_Y": 0.19911112
+      },
+      "offset": {
+        "m_X": 29.5,
+        "m_Y": -13.54
+      },
+      "index": 6
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_7",
+      "rect": {
+        "m_Height": 53,
+        "m_Width": 29,
+        "m_X": 40,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 1.6551725,
+        "m_Y": 0.16905661
+      },
+      "offset": {
+        "m_X": 33.5,
+        "m_Y": -17.54
+      },
+      "index": 7
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_8",
+      "rect": {
+        "m_Height": 59,
+        "m_Width": 35,
+        "m_X": 0,
+        "m_Y": 55
+      },
+      "pivot": {
+        "m_X": 1.4857143,
+        "m_Y": 0.13491525
+      },
+      "offset": {
+        "m_X": 34.5,
+        "m_Y": -21.54
+      },
+      "index": 8
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_9",
+      "rect": {
+        "m_Height": 55,
+        "m_Width": 40,
+        "m_X": 0,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 1.325,
+        "m_Y": -0.16436364
+      },
+      "offset": {
+        "m_X": 33,
+        "m_Y": -36.54
+      },
+      "index": 9
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_10",
+      "rect": {
+        "m_Height": 32,
+        "m_Width": 39,
+        "m_X": 161,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 1.3333334,
+        "m_Y": -1.095
+      },
+      "offset": {
+        "m_X": 32.5,
+        "m_Y": -51.04
+      },
+      "index": 10
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_11",
+      "rect": {
+        "m_Height": 28,
+        "m_Width": 33,
+        "m_X": 200,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 1.4242424,
+        "m_Y": -1.6800001
+      },
+      "offset": {
+        "m_X": 30.499998,
+        "m_Y": -61.04
+      },
+      "index": 11
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_12",
+      "rect": {
+        "m_Height": 39,
+        "m_Width": 29,
+        "m_X": 161,
+        "m_Y": 32
+      },
+      "pivot": {
+        "m_X": 1.4482758,
+        "m_Y": -1.3856411
+      },
+      "offset": {
+        "m_X": 27.499998,
+        "m_Y": -73.54
+      },
+      "index": 12
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_13",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 27,
+        "m_X": 190,
+        "m_Y": 32
+      },
+      "pivot": {
+        "m_X": 1.5185186,
+        "m_Y": -1.3180488
+      },
+      "offset": {
+        "m_X": 27.500002,
+        "m_Y": -74.54
+      },
+      "index": 13
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_14",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 30,
+        "m_X": 130,
+        "m_Y": 41
+      },
+      "pivot": {
+        "m_X": 1.4666667,
+        "m_Y": -1.342439
+      },
+      "offset": {
+        "m_X": 29,
+        "m_Y": -75.54
+      },
+      "index": 14
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_15",
+      "rect": {
+        "m_Height": 43,
+        "m_Width": 30,
+        "m_X": 100,
+        "m_Y": 43
+      },
+      "pivot": {
+        "m_X": 1.4666667,
+        "m_Y": -1.2567443
+      },
+      "offset": {
+        "m_X": 29,
+        "m_Y": -75.54
+      },
+      "index": 15
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_16",
+      "rect": {
+        "m_Height": 45,
+        "m_Width": 31,
+        "m_X": 69,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 1.451613,
+        "m_Y": -1.2231112
+      },
+      "offset": {
+        "m_X": 29.500002,
+        "m_Y": -77.54
+      },
+      "index": 16
+    },
+    {
+      "name": "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX_17",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 31,
+        "m_X": 130,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 1.451613,
+        "m_Y": -1.3180488
+      },
+      "offset": {
+        "m_X": 29.500002,
+        "m_Y": -74.54
+      },
+      "index": 17
+    }
+  ],
+  "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX": [
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_0",
+      "rect": {
+        "m_Height": 31,
+        "m_Width": 35,
+        "m_X": 40,
+        "m_Y": 73
+      },
+      "pivot": {
+        "m_X": 0.6571429,
+        "m_Y": -0.1948387
+      },
+      "offset": {
+        "m_X": 5.500001,
+        "m_Y": -21.539999
+      },
+      "index": 0
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_1",
+      "rect": {
+        "m_Height": 31,
+        "m_Width": 36,
+        "m_X": 156,
+        "m_Y": 39
+      },
+      "pivot": {
+        "m_X": 0.6944444,
+        "m_Y": -0.1948387
+      },
+      "offset": {
+        "m_X": 6.999999,
+        "m_Y": -21.539999
+      },
+      "index": 1
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_2",
+      "rect": {
+        "m_Height": 32,
+        "m_Width": 38,
+        "m_X": 0,
+        "m_Y": 190
+      },
+      "pivot": {
+        "m_X": 0.7105263,
+        "m_Y": -0.12625
+      },
+      "offset": {
+        "m_X": 7.999999,
+        "m_Y": -20.04
+      },
+      "index": 2
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_3",
+      "rect": {
+        "m_Height": 34,
+        "m_Width": 40,
+        "m_X": 0,
+        "m_Y": 122
+      },
+      "pivot": {
+        "m_X": 0.725,
+        "m_Y": -0.089411765
+      },
+      "offset": {
+        "m_X": 9.000001,
+        "m_Y": -20.039999
+      },
+      "index": 3
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_4",
+      "rect": {
+        "m_Height": 34,
+        "m_Width": 41,
+        "m_X": 184,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.73170733,
+        "m_Y": -0.06
+      },
+      "offset": {
+        "m_X": 9.500001,
+        "m_Y": -19.04
+      },
+      "index": 4
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_5",
+      "rect": {
+        "m_Height": 35,
+        "m_Width": 43,
+        "m_X": 98,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.74418604,
+        "m_Y": -0.058285713
+      },
+      "offset": {
+        "m_X": 10.5,
+        "m_Y": -19.54
+      },
+      "index": 5
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_6",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 40,
+        "m_X": 0,
+        "m_Y": 81
+      },
+      "pivot": {
+        "m_X": 0.8,
+        "m_Y": -0.049756095
+      },
+      "offset": {
+        "m_X": 12,
+        "m_Y": -22.54
+      },
+      "index": 6
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_7",
+      "rect": {
+        "m_Height": 28,
+        "m_Width": 31,
+        "m_X": 75,
+        "m_Y": 73
+      },
+      "pivot": {
+        "m_X": 1.1935484,
+        "m_Y": -0.68
+      },
+      "offset": {
+        "m_X": 21.500002,
+        "m_Y": -33.04
+      },
+      "index": 7
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_8",
+      "rect": {
+        "m_Height": 28,
+        "m_Width": 35,
+        "m_X": 40,
+        "m_Y": 175
+      },
+      "pivot": {
+        "m_X": 1.4,
+        "m_Y": -0.85857147
+      },
+      "offset": {
+        "m_X": 31.5,
+        "m_Y": -38.04
+      },
+      "index": 8
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_9",
+      "rect": {
+        "m_Height": 30,
+        "m_Width": 38,
+        "m_X": 118,
+        "m_Y": 39
+      },
+      "pivot": {
+        "m_X": 1.3157895,
+        "m_Y": -1.0680001
+      },
+      "offset": {
+        "m_X": 31,
+        "m_Y": -47.04
+      },
+      "index": 9
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_10",
+      "rect": {
+        "m_Height": 32,
+        "m_Width": 37,
+        "m_X": 81,
+        "m_Y": 39
+      },
+      "pivot": {
+        "m_X": 1.4054054,
+        "m_Y": -1.00125
+      },
+      "offset": {
+        "m_X": 33.5,
+        "m_Y": -48.04
+      },
+      "index": 10
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_11",
+      "rect": {
+        "m_Height": 28,
+        "m_Width": 33,
+        "m_X": 40,
+        "m_Y": 203
+      },
+      "pivot": {
+        "m_X": 1.4545455,
+        "m_Y": -1.6800001
+      },
+      "offset": {
+        "m_X": 31.500002,
+        "m_Y": -61.04
+      },
+      "index": 11
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_12",
+      "rect": {
+        "m_Height": 31,
+        "m_Width": 35,
+        "m_X": 40,
+        "m_Y": 104
+      },
+      "pivot": {
+        "m_X": 1.4285715,
+        "m_Y": -1.7109678
+      },
+      "offset": {
+        "m_X": 32.5,
+        "m_Y": -68.54
+      },
+      "index": 12
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_13",
+      "rect": {
+        "m_Height": 31,
+        "m_Width": 36,
+        "m_X": 192,
+        "m_Y": 39
+      },
+      "pivot": {
+        "m_X": 1.4444444,
+        "m_Y": -1.7109678
+      },
+      "offset": {
+        "m_X": 34,
+        "m_Y": -68.54
+      },
+      "index": 13
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_14",
+      "rect": {
+        "m_Height": 32,
+        "m_Width": 38,
+        "m_X": 0,
+        "m_Y": 222
+      },
+      "pivot": {
+        "m_X": 1.4210526,
+        "m_Y": -1.68875
+      },
+      "offset": {
+        "m_X": 34.999996,
+        "m_Y": -70.04
+      },
+      "index": 14
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_15",
+      "rect": {
+        "m_Height": 34,
+        "m_Width": 40,
+        "m_X": 0,
+        "m_Y": 156
+      },
+      "pivot": {
+        "m_X": 1.4,
+        "m_Y": -1.5600001
+      },
+      "offset": {
+        "m_X": 36,
+        "m_Y": -70.04
+      },
+      "index": 15
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_16",
+      "rect": {
+        "m_Height": 34,
+        "m_Width": 41,
+        "m_X": 40,
+        "m_Y": 39
+      },
+      "pivot": {
+        "m_X": 1.3902439,
+        "m_Y": -1.5894117
+      },
+      "offset": {
+        "m_X": 36.5,
+        "m_Y": -71.04
+      },
+      "index": 16
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_17",
+      "rect": {
+        "m_Height": 35,
+        "m_Width": 43,
+        "m_X": 141,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 1.3720931,
+        "m_Y": -1.5154285
+      },
+      "offset": {
+        "m_X": 37.500004,
+        "m_Y": -70.54
+      },
+      "index": 17
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_18",
+      "rect": {
+        "m_Height": 42,
+        "m_Width": 40,
+        "m_X": 0,
+        "m_Y": 39
+      },
+      "pivot": {
+        "m_X": 0.975,
+        "m_Y": -0.9295238
+      },
+      "offset": {
+        "m_X": 19,
+        "m_Y": -60.04
+      },
+      "index": 18
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_19",
+      "rect": {
+        "m_Height": 39,
+        "m_Width": 49,
+        "m_X": 0,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.79591835,
+        "m_Y": -1.2061539
+      },
+      "offset": {
+        "m_X": 14.499999,
+        "m_Y": -66.54
+      },
+      "index": 19
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_20",
+      "rect": {
+        "m_Height": 32,
+        "m_Width": 49,
+        "m_X": 49,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.6122449,
+        "m_Y": -1.5325
+      },
+      "offset": {
+        "m_X": 5.5000005,
+        "m_Y": -65.04
+      },
+      "index": 20
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_21",
+      "rect": {
+        "m_Height": 37,
+        "m_Width": 25,
+        "m_X": 225,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.04,
+        "m_Y": -1.0281081
+      },
+      "offset": {
+        "m_X": -11.5,
+        "m_Y": -56.54
+      },
+      "index": 21
+    },
+    {
+      "name": "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX_22",
+      "rect": {
+        "m_Height": 40,
+        "m_Width": 26,
+        "m_X": 40,
+        "m_Y": 135
+      },
+      "pivot": {
+        "m_X": -0.07692308,
+        "m_Y": -0.976
+      },
+      "offset": {
+        "m_X": -15,
+        "m_Y": -59.04
+      },
+      "index": 22
+    }
+  ],
+  "TPO_WPN01_groundedAttackRevamp_fireVFX": [
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_0",
+      "rect": {
+        "m_Height": 43,
+        "m_Width": 20,
+        "m_X": 353,
+        "m_Y": 99
+      },
+      "pivot": {
+        "m_X": -0.3,
+        "m_Y": -0.93116283
+      },
+      "offset": {
+        "m_X": -16,
+        "m_Y": -61.54
+      },
+      "index": 0
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_1",
+      "rect": {
+        "m_Height": 39,
+        "m_Width": 19,
+        "m_X": 392,
+        "m_Y": 99
+      },
+      "pivot": {
+        "m_X": -0.21052632,
+        "m_Y": -1.1548718
+      },
+      "offset": {
+        "m_X": -13.500001,
+        "m_Y": -64.54
+      },
+      "index": 1
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_2",
+      "rect": {
+        "m_Height": 44,
+        "m_Width": 21,
+        "m_X": 78,
+        "m_Y": 303
+      },
+      "pivot": {
+        "m_X": -0.0952381,
+        "m_Y": -0.9327273
+      },
+      "offset": {
+        "m_X": -12.5,
+        "m_Y": -63.04
+      },
+      "index": 2
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_3",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 26,
+        "m_X": 479,
+        "m_Y": 45
+      },
+      "pivot": {
+        "m_X": 0.42307693,
+        "m_Y": -1.147317
+      },
+      "offset": {
+        "m_X": -1.9999999,
+        "m_Y": -67.54
+      },
+      "index": 3
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_4",
+      "rect": {
+        "m_Height": 38,
+        "m_Width": 38,
+        "m_X": 315,
+        "m_Y": 99
+      },
+      "pivot": {
+        "m_X": 0.39473686,
+        "m_Y": -1.1589473
+      },
+      "offset": {
+        "m_X": -3.9999995,
+        "m_Y": -63.04
+      },
+      "index": 4
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_5",
+      "rect": {
+        "m_Height": 58,
+        "m_Width": 39,
+        "m_X": 50,
+        "m_Y": 363
+      },
+      "pivot": {
+        "m_X": 0.15384616,
+        "m_Y": -0.4662069
+      },
+      "offset": {
+        "m_X": -13.5,
+        "m_Y": -56.04
+      },
+      "index": 5
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_6",
+      "rect": {
+        "m_Height": 67,
+        "m_Width": 50,
+        "m_X": 0,
+        "m_Y": 363
+      },
+      "pivot": {
+        "m_X": 0.34,
+        "m_Y": -0.13492538
+      },
+      "offset": {
+        "m_X": -8,
+        "m_Y": -42.54
+      },
+      "index": 6
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_7",
+      "rect": {
+        "m_Height": 60,
+        "m_Width": 78,
+        "m_X": 0,
+        "m_Y": 303
+      },
+      "pivot": {
+        "m_X": 0.5897436,
+        "m_Y": -0.16733335
+      },
+      "offset": {
+        "m_X": 7.000002,
+        "m_Y": -40.04
+      },
+      "index": 7
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_8",
+      "rect": {
+        "m_Height": 34,
+        "m_Width": 85,
+        "m_X": 155,
+        "m_Y": 107
+      },
+      "pivot": {
+        "m_X": 0.5764706,
+        "m_Y": -0.41294122
+      },
+      "offset": {
+        "m_X": 6.500002,
+        "m_Y": -31.04
+      },
+      "index": 8
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_9",
+      "rect": {
+        "m_Height": 45,
+        "m_Width": 28,
+        "m_X": 479,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 1.1428572,
+        "m_Y": -0.6008889
+      },
+      "offset": {
+        "m_X": 18.000002,
+        "m_Y": -49.540005
+      },
+      "index": 9
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_10",
+      "rect": {
+        "m_Height": 59,
+        "m_Width": 34,
+        "m_X": 0,
+        "m_Y": 430
+      },
+      "pivot": {
+        "m_X": 0.5882353,
+        "m_Y": -0.3905085
+      },
+      "offset": {
+        "m_X": 3.000001,
+        "m_Y": -52.540005
+      },
+      "index": 10
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_11",
+      "rect": {
+        "m_Height": 83,
+        "m_Width": 133,
+        "m_X": 369,
+        "m_Y": 142
+      },
+      "pivot": {
+        "m_X": 0.15789473,
+        "m_Y": -0.38602412
+      },
+      "offset": {
+        "m_X": -45.5,
+        "m_Y": -73.54
+      },
+      "index": 11
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_12",
+      "rect": {
+        "m_Height": 142,
+        "m_Width": 155,
+        "m_X": 0,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.13548388,
+        "m_Y": 0.16873239
+      },
+      "offset": {
+        "m_X": -56.5,
+        "m_Y": -47.039997
+      },
+      "index": 12
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_13",
+      "rect": {
+        "m_Height": 161,
+        "m_Width": 99,
+        "m_X": 0,
+        "m_Y": 142
+      },
+      "pivot": {
+        "m_X": -0.46464646,
+        "m_Y": 0.33515528
+      },
+      "offset": {
+        "m_X": -95.5,
+        "m_Y": -26.54
+      },
+      "index": 13
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_14",
+      "rect": {
+        "m_Height": 122,
+        "m_Width": 122,
+        "m_X": 99,
+        "m_Y": 254
+      },
+      "pivot": {
+        "m_X": -0.18032786,
+        "m_Y": 0.44229507
+      },
+      "offset": {
+        "m_X": -83,
+        "m_Y": -7.040001
+      },
+      "index": 14
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_15",
+      "rect": {
+        "m_Height": 107,
+        "m_Width": 160,
+        "m_X": 155,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.1375,
+        "m_Y": 0.5323364
+      },
+      "offset": {
+        "m_X": -58,
+        "m_Y": 3.4599962
+      },
+      "index": 15
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_16",
+      "rect": {
+        "m_Height": 99,
+        "m_Width": 164,
+        "m_X": 315,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.17073171,
+        "m_Y": 0.5450505
+      },
+      "offset": {
+        "m_X": -53.999996,
+        "m_Y": 4.4599996
+      },
+      "index": 16
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_17",
+      "rect": {
+        "m_Height": 110,
+        "m_Width": 136,
+        "m_X": 233,
+        "m_Y": 142
+      },
+      "pivot": {
+        "m_X": 0.24264705,
+        "m_Y": 0.51781815
+      },
+      "offset": {
+        "m_X": -35,
+        "m_Y": 1.9599968
+      },
+      "index": 17
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_18",
+      "rect": {
+        "m_Height": 112,
+        "m_Width": 134,
+        "m_X": 99,
+        "m_Y": 142
+      },
+      "pivot": {
+        "m_X": 0.2835821,
+        "m_Y": 0.45499998
+      },
+      "offset": {
+        "m_X": -29,
+        "m_Y": -5.040002
+      },
+      "index": 18
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_19",
+      "rect": {
+        "m_Height": 109,
+        "m_Width": 112,
+        "m_X": 99,
+        "m_Y": 376
+      },
+      "pivot": {
+        "m_X": 0.41964287,
+        "m_Y": 0.4491743
+      },
+      "offset": {
+        "m_X": -8.999999,
+        "m_Y": -5.5399995
+      },
+      "index": 19
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_20",
+      "rect": {
+        "m_Height": 46,
+        "m_Width": 23,
+        "m_X": 72,
+        "m_Y": 430
+      },
+      "pivot": {
+        "m_X": 1.7826087,
+        "m_Y": -0.5008696
+      },
+      "offset": {
+        "m_X": 29.500002,
+        "m_Y": -46.039997
+      },
+      "index": 20
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_21",
+      "rect": {
+        "m_Height": 47,
+        "m_Width": 38,
+        "m_X": 34,
+        "m_Y": 430
+      },
+      "pivot": {
+        "m_X": 1.0263158,
+        "m_Y": -0.46893618
+      },
+      "offset": {
+        "m_X": 20,
+        "m_Y": -45.54
+      },
+      "index": 21
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_22",
+      "rect": {
+        "m_Height": 34,
+        "m_Width": 53,
+        "m_X": 240,
+        "m_Y": 107
+      },
+      "pivot": {
+        "m_X": 0.8490566,
+        "m_Y": -1.442353
+      },
+      "offset": {
+        "m_X": 18.5,
+        "m_Y": -66.04
+      },
+      "index": 22
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_23",
+      "rect": {
+        "m_Height": 35,
+        "m_Width": 20,
+        "m_X": 293,
+        "m_Y": 107
+      },
+      "pivot": {
+        "m_X": 0.25,
+        "m_Y": -1.3725715
+      },
+      "offset": {
+        "m_X": -5,
+        "m_Y": -65.54
+      },
+      "index": 23
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_24",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 19,
+        "m_X": 373,
+        "m_Y": 99
+      },
+      "pivot": {
+        "m_X": -0.2631579,
+        "m_Y": -0.95219517
+      },
+      "offset": {
+        "m_X": -14.5,
+        "m_Y": -59.54
+      },
+      "index": 24
+    },
+    {
+      "name": "TPO_WPN01_groundedAttackRevamp_fireVFX_25",
+      "rect": {
+        "m_Height": 44,
+        "m_Width": 20,
+        "m_X": 211,
+        "m_Y": 376
+      },
+      "pivot": {
+        "m_X": -0.3,
+        "m_Y": -0.8872728
+      },
+      "offset": {
+        "m_X": -16,
+        "m_Y": -61.040005
+      },
+      "index": 25
+    }
+  ],
+  "TPO_WPN01_jumpAttackRevamp_fireVFX": [
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_0",
+      "rect": {
+        "m_Height": 45,
+        "m_Width": 26,
+        "m_X": 122,
+        "m_Y": 379
+      },
+      "pivot": {
+        "m_X": 1.3075385,
+        "m_Y": -0.33422208
+      },
+      "offset": {
+        "m_X": 20.996002,
+        "m_Y": -37.539993
+      },
+      "index": 0
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_1",
+      "rect": {
+        "m_Height": 60,
+        "m_Width": 34,
+        "m_X": 465,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 1.0587059,
+        "m_Y": -0.35066655
+      },
+      "offset": {
+        "m_X": 18.996002,
+        "m_Y": -51.039993
+      },
+      "index": 1
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_2",
+      "rect": {
+        "m_Height": 41,
+        "m_Width": 26,
+        "m_X": 85,
+        "m_Y": 456
+      },
+      "pivot": {
+        "m_X": 0.076769315,
+        "m_Y": -1.2936584
+      },
+      "offset": {
+        "m_X": -11.003998,
+        "m_Y": -73.53999
+      },
+      "index": 2
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_3",
+      "rect": {
+        "m_Height": 46,
+        "m_Width": 28,
+        "m_X": 465,
+        "m_Y": 60
+      },
+      "pivot": {
+        "m_X": -0.46442848,
+        "m_Y": -0.6530433
+      },
+      "offset": {
+        "m_X": -27.003998,
+        "m_Y": -53.03999
+      },
+      "index": 3
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_4",
+      "rect": {
+        "m_Height": 67,
+        "m_Width": 50,
+        "m_X": 155,
+        "m_Y": 344
+      },
+      "pivot": {
+        "m_X": 0.15992004,
+        "m_Y": -0.17970139
+      },
+      "offset": {
+        "m_X": -17.003998,
+        "m_Y": -45.539993
+      },
+      "index": 4
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_5",
+      "rect": {
+        "m_Height": 60,
+        "m_Width": 78,
+        "m_X": 155,
+        "m_Y": 284
+      },
+      "pivot": {
+        "m_X": 0.47430772,
+        "m_Y": -0.20066656
+      },
+      "offset": {
+        "m_X": -2.0039983,
+        "m_Y": -42.039993
+      },
+      "index": 5
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_6",
+      "rect": {
+        "m_Height": 34,
+        "m_Width": 85,
+        "m_X": 0,
+        "m_Y": 456
+      },
+      "pivot": {
+        "m_X": 0.5411294,
+        "m_Y": -0.41294098
+      },
+      "offset": {
+        "m_X": 3.4959998,
+        "m_Y": -31.039993
+      },
+      "index": 6
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_7",
+      "rect": {
+        "m_Height": 45,
+        "m_Width": 28,
+        "m_X": 122,
+        "m_Y": 334
+      },
+      "pivot": {
+        "m_X": 1.5355715,
+        "m_Y": -0.6675554
+      },
+      "offset": {
+        "m_X": 28.996,
+        "m_Y": -52.53999
+      },
+      "index": 7
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_8",
+      "rect": {
+        "m_Height": 123,
+        "m_Width": 141,
+        "m_X": 0,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.2765674,
+        "m_Y": -0.13040645
+      },
+      "offset": {
+        "m_X": -31.503996,
+        "m_Y": -77.53999
+      },
+      "index": 8
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_9",
+      "rect": {
+        "m_Height": 101,
+        "m_Width": 155,
+        "m_X": 0,
+        "m_Y": 123
+      },
+      "pivot": {
+        "m_X": 0.17416775,
+        "m_Y": -0.3964356
+      },
+      "offset": {
+        "m_X": -50.503998,
+        "m_Y": -90.54
+      },
+      "index": 9
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_10",
+      "rect": {
+        "m_Height": 161,
+        "m_Width": 92,
+        "m_X": 155,
+        "m_Y": 123
+      },
+      "pivot": {
+        "m_X": -0.46743476,
+        "m_Y": 0.17987582
+      },
+      "offset": {
+        "m_X": -89.004,
+        "m_Y": -51.539993
+      },
+      "index": 10
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_11",
+      "rect": {
+        "m_Height": 122,
+        "m_Width": 122,
+        "m_X": 0,
+        "m_Y": 334
+      },
+      "pivot": {
+        "m_X": -0.06560654,
+        "m_Y": 0.27836072
+      },
+      "offset": {
+        "m_X": -69.004,
+        "m_Y": -27.039991
+      },
+      "index": 11
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_12",
+      "rect": {
+        "m_Height": 107,
+        "m_Width": 160,
+        "m_X": 141,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.17497501,
+        "m_Y": 0.35476643
+      },
+      "offset": {
+        "m_X": -52.003998,
+        "m_Y": -15.539992
+      },
+      "index": 12
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_13",
+      "rect": {
+        "m_Height": 99,
+        "m_Width": 164,
+        "m_X": 301,
+        "m_Y": 0
+      },
+      "pivot": {
+        "m_X": 0.21948782,
+        "m_Y": 0.3834344
+      },
+      "offset": {
+        "m_X": -46.003998,
+        "m_Y": -11.539993
+      },
+      "index": 13
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_14",
+      "rect": {
+        "m_Height": 110,
+        "m_Width": 136,
+        "m_X": 0,
+        "m_Y": 224
+      },
+      "pivot": {
+        "m_X": 0.3161471,
+        "m_Y": 0.38145462
+      },
+      "offset": {
+        "m_X": -25.003996,
+        "m_Y": -13.039992
+      },
+      "index": 14
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_15",
+      "rect": {
+        "m_Height": 105,
+        "m_Width": 132,
+        "m_X": 247,
+        "m_Y": 123
+      },
+      "pivot": {
+        "m_X": 0.3408788,
+        "m_Y": 0.304381
+      },
+      "offset": {
+        "m_X": -21.003996,
+        "m_Y": -20.539993
+      },
+      "index": 15
+    },
+    {
+      "name": "TPO_WPN01_jumpAttackRevamp_fireVFX_16",
+      "rect": {
+        "m_Height": 108,
+        "m_Width": 106,
+        "m_X": 247,
+        "m_Y": 228
+      },
+      "pivot": {
+        "m_X": 0.4716604,
+        "m_Y": 0.25888896
+      },
+      "offset": {
+        "m_X": -3.003997,
+        "m_Y": -26.039993
+      },
+      "index": 16
+    }
   ]
 }

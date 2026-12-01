@@ -1,0 +1,523 @@
+fileFormatVersion: 2
+guid: f3028ea1381c88344a50c4a438a6f27d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6535483358077228227
+    second: BS01Radames_attack02_BuriedFKF-Sheet_0
+  - first:
+      213: 6664349174540142755
+    second: BS01Radames_attack02_BuriedFKF-Sheet_1
+  - first:
+      213: 1194343547852919377
+    second: BS01Radames_attack02_BuriedFKF-Sheet_2
+  - first:
+      213: 1189496311654687391
+    second: BS01Radames_attack02_BuriedFKF-Sheet_3
+  - first:
+      213: -7002830208741144298
+    second: BS01Radames_attack02_BuriedFKF-Sheet_4
+  - first:
+      213: 5993227210045485166
+    second: BS01Radames_attack02_BuriedFKF-Sheet_5
+  - first:
+      213: -8209754952095067571
+    second: BS01Radames_attack02_BuriedFKF-Sheet_6
+  - first:
+      213: 5802494166848391591
+    second: BS01Radames_attack02_BuriedFKF-Sheet_7
+  - first:
+      213: -5625136781000233386
+    second: BS01Radames_attack02_BuriedFKF-Sheet_8
+  - first:
+      213: -6354673299664156112
+    second: BS01Radames_attack02_BuriedFKF-Sheet_9
+  - first:
+      213: -1437481231587385845
+    second: BS01Radames_attack02_BuriedFKF-Sheet_000
+  - first:
+      213: 8690128538143943646
+    second: BS01Radames_attack02_BuriedFKF-Sheet_001
+  - first:
+      213: -4842028330551324011
+    second: BS01Radames_attack02_BuriedFKF-Sheet_002
+  - first:
+      213: 8169748004250339716
+    second: BS01Radames_attack02_BuriedFKF-Sheet_003
+  - first:
+      213: -8752396998588958489
+    second: BS01Radames_attack02_BuriedFKF-Sheet_004
+  - first:
+      213: -7506656705093656190
+    second: BS01Radames_attack02_BuriedFKF-Sheet_005
+  - first:
+      213: 1047573781823072379
+    second: BS01Radames_attack02_BuriedFKF-Sheet_006
+  - first:
+      213: 5523031894514162571
+    second: BS01Radames_attack02_BuriedFKF-Sheet_007
+  - first:
+      213: 699056762781409777
+    second: BS01Radames_attack02_BuriedFKF-Sheet_008
+  - first:
+      213: -8658120819408366848
+    second: BS01Radames_attack02_BuriedFKF-Sheet_009
+  - first:
+      213: -694875656397745777
+    second: BS01Radames_attack02_BuriedFKF-Sheet_010
+  - first:
+      213: 5462499063579672091
+    second: BS01Radames_attack02_BuriedFKF-Sheet_011
+  - first:
+      213: 6065002410751547157
+    second: BS01Radames_attack02_BuriedFKF-Sheet_012
+  - first:
+      213: -5871485644493900759
+    second: BS01Radames_attack02_BuriedFKF-Sheet_013
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 153
+        height: 149
+      alignment: 9
+      pivot: {x: 0.28627452, y: 0.021476509}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e51fb9f6a0d0ce0800000000000000
+      internalID: -1437481231587385845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 293
+        width: 153
+        height: 143
+      alignment: 9
+      pivot: {x: 0.28627452, y: 0.022377621}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbed88fcd9899870800000000000000
+      internalID: 8690128538143943646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_002
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 139
+        width: 150
+        height: 142
+      alignment: 9
+      pivot: {x: 0.29200003, y: 0.02253521}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5925c1533e8adccb0800000000000000
+      internalID: -4842028330551324011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_003
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 281
+        width: 151
+        height: 141
+      alignment: 9
+      pivot: {x: 0.29006624, y: 0.022695035}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4894cc15686c06170800000000000000
+      internalID: 8169748004250339716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_004
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 0
+        width: 151
+        height: 140
+      alignment: 9
+      pivot: {x: 0.29006624, y: 0.02285714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8f8ed4d4d398680800000000000000
+      internalID: -8752396998588958489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_005
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 140
+        width: 150
+        height: 139
+      alignment: 9
+      pivot: {x: 0.29200003, y: 0.02302158}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281a61aaf7ff2d790800000000000000
+      internalID: -7506656705093656190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_006
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 138
+        height: 138
+      alignment: 9
+      pivot: {x: 0.3536232, y: 0.023188405}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78a395edcab98e00800000000000000
+      internalID: 1047573781823072379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_007
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 278
+        width: 159
+        height: 139
+      alignment: 9
+      pivot: {x: 0.43270442, y: 0.02302158}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b5babee30c5ac40800000000000000
+      internalID: 5523031894514162571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_008
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 0
+        width: 161
+        height: 139
+      alignment: 9
+      pivot: {x: 0.43975157, y: 0.02302158}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1ab670c6c83b900800000000000000
+      internalID: 699056762781409777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_009
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 0
+        width: 154
+        height: 139
+      alignment: 9
+      pivot: {x: 0.41428572, y: 0.02302158}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00310c8ccfc28d780800000000000000
+      internalID: -8658120819408366848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_010
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 139
+        width: 161
+        height: 139
+      alignment: 9
+      pivot: {x: 0.43975157, y: 0.02302158}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f819859a54e4b56f0800000000000000
+      internalID: -694875656397745777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_011
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 279
+        width: 150
+        height: 139
+      alignment: 9
+      pivot: {x: 0.41200003, y: 0.02302158}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ef19ee4f1becb40800000000000000
+      internalID: 5462499063579672091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_012
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 0
+        width: 149
+        height: 139
+      alignment: 9
+      pivot: {x: 0.33422822, y: 0.02302158}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517dbbe0f873b2450800000000000000
+      internalID: 6065002410751547157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_attack02_BuriedFKF-Sheet_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 149
+        width: 153
+        height: 144
+      alignment: 9
+      pivot: {x: 0.3254902, y: 0.02222222}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924b2203aea448ea0800000000000000
+      internalID: -5871485644493900759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS01Radames_attack02_BuriedFKF-Sheet_0: -6535483358077228227
+      BS01Radames_attack02_BuriedFKF-Sheet_000: -1437481231587385845
+      BS01Radames_attack02_BuriedFKF-Sheet_001: 8690128538143943646
+      BS01Radames_attack02_BuriedFKF-Sheet_002: -4842028330551324011
+      BS01Radames_attack02_BuriedFKF-Sheet_003: 8169748004250339716
+      BS01Radames_attack02_BuriedFKF-Sheet_004: -8752396998588958489
+      BS01Radames_attack02_BuriedFKF-Sheet_005: -7506656705093656190
+      BS01Radames_attack02_BuriedFKF-Sheet_006: 1047573781823072379
+      BS01Radames_attack02_BuriedFKF-Sheet_007: 5523031894514162571
+      BS01Radames_attack02_BuriedFKF-Sheet_008: 699056762781409777
+      BS01Radames_attack02_BuriedFKF-Sheet_009: -8658120819408366848
+      BS01Radames_attack02_BuriedFKF-Sheet_010: -694875656397745777
+      BS01Radames_attack02_BuriedFKF-Sheet_011: 5462499063579672091
+      BS01Radames_attack02_BuriedFKF-Sheet_012: 6065002410751547157
+      BS01Radames_attack02_BuriedFKF-Sheet_013: -5871485644493900759
+      BS01Radames_attack02_BuriedFKF-Sheet_1: 6664349174540142755
+      BS01Radames_attack02_BuriedFKF-Sheet_2: 1194343547852919377
+      BS01Radames_attack02_BuriedFKF-Sheet_3: 1189496311654687391
+      BS01Radames_attack02_BuriedFKF-Sheet_4: -7002830208741144298
+      BS01Radames_attack02_BuriedFKF-Sheet_5: 5993227210045485166
+      BS01Radames_attack02_BuriedFKF-Sheet_6: -8209754952095067571
+      BS01Radames_attack02_BuriedFKF-Sheet_7: 5802494166848391591
+      BS01Radames_attack02_BuriedFKF-Sheet_8: -5625136781000233386
+      BS01Radames_attack02_BuriedFKF-Sheet_9: -6354673299664156112
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

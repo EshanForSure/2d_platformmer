@@ -1,0 +1,1315 @@
+fileFormatVersion: 2
+guid: 8118b6b29cf3c484c9819873addbee15
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5142264139618278623
+    second: rise_0
+  - first:
+      213: -7330889280805228606
+    second: rise_1
+  - first:
+      213: 223361319637407430
+    second: rise_2
+  - first:
+      213: -628914164942991329
+    second: rise_3
+  - first:
+      213: -5415322397511665085
+    second: rise_4
+  - first:
+      213: -1147131411492956239
+    second: rise_5
+  - first:
+      213: -174652034499620246
+    second: rise_6
+  - first:
+      213: -4120266601461959339
+    second: rise_7
+  - first:
+      213: -2919238604063686988
+    second: rise_8
+  - first:
+      213: -7713142617402404292
+    second: rise_9
+  - first:
+      213: 947176201724836330
+    second: rise_10
+  - first:
+      213: -8149256652677653032
+    second: rise_11
+  - first:
+      213: 700711008387699921
+    second: rise_12
+  - first:
+      213: -3307284401516338052
+    second: rise_13
+  - first:
+      213: -2544365201104156643
+    second: rise_14
+  - first:
+      213: -6789909631327346805
+    second: rise_15
+  - first:
+      213: -7735542627265944910
+    second: rise_16
+  - first:
+      213: -3861553851901096891
+    second: rise_17
+  - first:
+      213: 5773043806338316286
+    second: rise_18
+  - first:
+      213: 4767932787206450561
+    second: rise_19
+  - first:
+      213: -6971648775529676567
+    second: rise_20
+  - first:
+      213: 5275647825428902187
+    second: rise_21
+  - first:
+      213: 1166303780804460248
+    second: rise_22
+  - first:
+      213: -8284237193498669017
+    second: rise_23
+  - first:
+      213: 7784599944752543475
+    second: rise_24
+  - first:
+      213: -7726080184011272061
+    second: rise_25
+  - first:
+      213: 8023641861654736488
+    second: rise_26
+  - first:
+      213: -5860362464370897249
+    second: rise_27
+  - first:
+      213: 7992013948698191059
+    second: rise_28
+  - first:
+      213: 3364021777513945562
+    second: rise_29
+  - first:
+      213: 3179065200070467825
+    second: rise_30
+  - first:
+      213: -2529243820488599593
+    second: rise_31
+  - first:
+      213: -8421133452779657073
+    second: rise_32
+  - first:
+      213: 5723175959847163791
+    second: rise_33
+  - first:
+      213: 9071850814616683351
+    second: rise_34
+  - first:
+      213: 3450249252215376752
+    second: rise_35
+  - first:
+      213: 3573225685753409101
+    second: rise_36
+  - first:
+      213: 2961446941861381903
+    second: rise_37
+  - first:
+      213: -2562432684189689098
+    second: rise_38
+  - first:
+      213: -5552305948836754974
+    second: rise_39
+  - first:
+      213: -458896664734223597
+    second: rise_40
+  - first:
+      213: 3127414449992540301
+    second: rise_41
+  - first:
+      213: -4930290562260131891
+    second: rise_42
+  - first:
+      213: -1961772088246704987
+    second: rise_43
+  - first:
+      213: -2377793498764432743
+    second: rise_44
+  - first:
+      213: -5176531286404033897
+    second: rise_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rise_0
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 74
+        width: 41
+        height: 48
+      alignment: 9
+      pivot: {x: -0.04975612, y: -1.6029167}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc5d277dfdfc5740800000000000000
+      internalID: 5142264139618278623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 196
+        width: 45
+        height: 50
+      alignment: 9
+      pivot: {x: 0.043555535, y: -1.5388}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfa2e13a03734a90800000000000000
+      internalID: -7330889280805228606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_2
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 0
+        width: 40
+        height: 49
+      alignment: 9
+      pivot: {x: -0.026000023, y: -1.5906123}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6dc81dfe9891300800000000000000
+      internalID: 223361319637407430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_3
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 169
+        width: 40
+        height: 50
+      alignment: 9
+      pivot: {x: -0.026000023, y: -1.5188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f109c5c26e5a547f0800000000000000
+      internalID: -628914164942991329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_4
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 194
+        width: 42
+        height: 49
+      alignment: 9
+      pivot: {x: -0.00095240277, y: -1.5906123}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ab91898f8e8d4b0800000000000000
+      internalID: -5415322397511665085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_5
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 76
+        width: 47
+        height: 52
+      alignment: 9
+      pivot: {x: -0.043404274, y: -1.4988462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7154b1f029410f0800000000000000
+      internalID: -1147131411492956239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 62
+        width: 52
+        height: 55
+      alignment: 9
+      pivot: {x: 0.13384613, y: -1.3625455}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62d95466e2839df0800000000000000
+      internalID: -174652034499620246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 57
+        height: 62
+      alignment: 9
+      pivot: {x: 0.19228068, y: -1.0796775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55534f72b5fd1d6c0800000000000000
+      internalID: -4120266601461959339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 194
+        width: 47
+        height: 62
+      alignment: 9
+      pivot: {x: 0.23319148, y: -1.0151613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be3d26d4f7cc77d0800000000000000
+      internalID: -2919238604063686988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_9
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 128
+        width: 46
+        height: 68
+      alignment: 9
+      pivot: {x: 0.23826085, y: -0.7197059}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c329dcbc7a965f490800000000000000
+      internalID: -7713142617402404292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_10
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 0
+        width: 50
+        height: 76
+      alignment: 9
+      pivot: {x: 0.21919999, y: -0.59131575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae93383bcbb052d00800000000000000
+      internalID: 947176201724836330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 117
+        width: 50
+        height: 77
+      alignment: 9
+      pivot: {x: 0.21919999, y: -0.45376623}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ddd8a1404608ee80800000000000000
+      internalID: -8149256652677653032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_12
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 70
+        width: 43
+        height: 69
+      alignment: 9
+      pivot: {x: 0.2548837, y: -0.47739127}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4972913fc69b900800000000000000
+      internalID: 700711008387699921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_13
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 97
+        width: 35
+        height: 80
+      alignment: 9
+      pivot: {x: 0.39885712, y: -0.21175}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74ad6c0c5a2a12d0800000000000000
+      internalID: -3307284401516338052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_14
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 75
+        width: 41
+        height: 79
+      alignment: 9
+      pivot: {x: 0.34048778, y: -0.024556963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d184259845990bcd0800000000000000
+      internalID: -2544365201104156643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_15
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 0
+        width: 44
+        height: 70
+      alignment: 9
+      pivot: {x: 0.27181816, y: 0.00085714203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fdabf2a2565c1a0800000000000000
+      internalID: -6789909631327346805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_16
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 139
+        width: 43
+        height: 55
+      alignment: 9
+      pivot: {x: 0.2781395, y: 0.0010909081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2ebe417f4d5a490800000000000000
+      internalID: -7735542627265944910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_17
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 49
+        width: 40
+        height: 49
+      alignment: 9
+      pivot: {x: 0.34899998, y: 0.0012244886}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cc4682b31096ac0800000000000000
+      internalID: -3861553851901096891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_18
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 122
+        width: 41
+        height: 47
+      alignment: 9
+      pivot: {x: 0.38926828, y: 0.0012765945}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7709541c8fd1050800000000000000
+      internalID: 5773043806338316286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_19
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 98
+        width: 40
+        height: 47
+      alignment: 9
+      pivot: {x: 0.37399998, y: 0.0012765945}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18de06ebb991b2240800000000000000
+      internalID: 4767932787206450561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_20
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 39
+        height: 48
+      alignment: 9
+      pivot: {x: 0.3579487, y: 0.0012499988}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e044c3406abf3f90800000000000000
+      internalID: -6971648775529676567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_21
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 175
+        width: 37
+        height: 49
+      alignment: 9
+      pivot: {x: 0.35027024, y: 0.0012244886}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2170c2eebdd63940800000000000000
+      internalID: 5275647825428902187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_22
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 48
+        width: 36
+        height: 49
+      alignment: 9
+      pivot: {x: 0.3322222, y: 0.0012244886}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de7b0bfb1b8f2010800000000000000
+      internalID: 1166303780804460248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_23
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 48
+        width: 36
+        height: 49
+      alignment: 9
+      pivot: {x: 0.3322222, y: 0.0012244886}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720de6e0a2a780d80800000000000000
+      internalID: -8284237193498669017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_24
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 48
+        width: 36
+        height: 49
+      alignment: 9
+      pivot: {x: 0.3322222, y: 0.0012244886}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f63089b764780c60800000000000000
+      internalID: 7784599944752543475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_25
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 145
+        width: 36
+        height: 48
+      alignment: 9
+      pivot: {x: 0.3322222, y: 0.0012499988}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380d2d5d10377c490800000000000000
+      internalID: -7726080184011272061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_26
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 0
+        width: 37
+        height: 48
+      alignment: 9
+      pivot: {x: 0.32324323, y: 0.0012499988}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e62e813c3b95f60800000000000000
+      internalID: 8023641861654736488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_27
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 48
+        width: 37
+        height: 47
+      alignment: 9
+      pivot: {x: 0.32324323, y: 0.0012765945}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ec320636fcbaea0800000000000000
+      internalID: -5860362464370897249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_28
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 0
+        width: 39
+        height: 45
+      alignment: 9
+      pivot: {x: 0.30666664, y: 0.001333332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d46f14c75659ee60800000000000000
+      internalID: 7992013948698191059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_29
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 39
+        height: 45
+      alignment: 9
+      pivot: {x: 0.30666664, y: 0.001333332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad99569bbf76fae20800000000000000
+      internalID: 3364021777513945562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_30
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 189
+        width: 40
+        height: 44
+      alignment: 9
+      pivot: {x: 0.29899997, y: 0.0013636351}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0a100c4fe4e1c20800000000000000
+      internalID: 3179065200070467825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_31
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 145
+        width: 40
+        height: 44
+      alignment: 9
+      pivot: {x: 0.29899997, y: 0.0013636351}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7dc61552256ecd0800000000000000
+      internalID: -2529243820488599593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_32
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 0
+        width: 38
+        height: 46
+      alignment: 9
+      pivot: {x: 0.3147368, y: 0.0013043466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88e8e4edbf122b80800000000000000
+      internalID: -8421133452779657073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_33
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 95
+        width: 37
+        height: 47
+      alignment: 9
+      pivot: {x: 0.32324323, y: 0.0012765945}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87deb9763ecc6f40800000000000000
+      internalID: 5723175959847163791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_34
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 0
+        width: 37
+        height: 48
+      alignment: 9
+      pivot: {x: 0.32324323, y: 0.0012499988}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753c09c4040b5ed70800000000000000
+      internalID: 9071850814616683351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_35
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 97
+        width: 36
+        height: 48
+      alignment: 9
+      pivot: {x: 0.3322222, y: 0.0012499988}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bcad82a6fb1ef20800000000000000
+      internalID: 3450249252215376752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_36
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 48
+        width: 36
+        height: 49
+      alignment: 9
+      pivot: {x: 0.3322222, y: 0.0012244886}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e22a554d5a69130800000000000000
+      internalID: 3573225685753409101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_37
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 124
+        width: 37
+        height: 51
+      alignment: 9
+      pivot: {x: 0.35027024, y: 0.0011764695}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0780de9d4c291920800000000000000
+      internalID: 2961446941861381903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_38
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 193
+        width: 32
+        height: 63
+      alignment: 9
+      pivot: {x: 0.31124997, y: 0.00095238007}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fad502dc09607cd0800000000000000
+      internalID: -2562432684189689098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_39
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 97
+        width: 31
+        height: 70
+      alignment: 9
+      pivot: {x: 0.45032254, y: 0.00085714203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e90c4b282f32f2b0800000000000000
+      internalID: -5552305948836754974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_40
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 177
+        width: 31
+        height: 77
+      alignment: 9
+      pivot: {x: 0.41806448, y: 0.00077922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313b7ed2aeba1a9f0800000000000000
+      internalID: -458896664734223597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_41
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 142
+        width: 36
+        height: 70
+      alignment: 9
+      pivot: {x: 0.4433333, y: 0.00085714203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80aa3d5fdec66b20800000000000000
+      internalID: 3127414449992540301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_42
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 0
+        width: 42
+        height: 75
+      alignment: 9
+      pivot: {x: 0.4990476, y: 0.0007999992}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf160dfad6149bb0800000000000000
+      internalID: -4930290562260131891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_43
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 154
+        width: 41
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5843902, y: 0.00081081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a467cdfda266c4e0800000000000000
+      internalID: -1961772088246704987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_44
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 0
+        width: 41
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5843902, y: 0.00081081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99aa9e43961600fd0800000000000000
+      internalID: -2377793498764432743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rise_45
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 48
+        width: 37
+        height: 76
+      alignment: 9
+      pivot: {x: 0.6205405, y: 0.00078947295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7921131b8344928b0800000000000000
+      internalID: -5176531286404033897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rise_0: 5142264139618278623
+      rise_1: -7330889280805228606
+      rise_10: 947176201724836330
+      rise_11: -8149256652677653032
+      rise_12: 700711008387699921
+      rise_13: -3307284401516338052
+      rise_14: -2544365201104156643
+      rise_15: -6789909631327346805
+      rise_16: -7735542627265944910
+      rise_17: -3861553851901096891
+      rise_18: 5773043806338316286
+      rise_19: 4767932787206450561
+      rise_2: 223361319637407430
+      rise_20: -6971648775529676567
+      rise_21: 5275647825428902187
+      rise_22: 1166303780804460248
+      rise_23: -8284237193498669017
+      rise_24: 7784599944752543475
+      rise_25: -7726080184011272061
+      rise_26: 8023641861654736488
+      rise_27: -5860362464370897249
+      rise_28: 7992013948698191059
+      rise_29: 3364021777513945562
+      rise_3: -628914164942991329
+      rise_30: 3179065200070467825
+      rise_31: -2529243820488599593
+      rise_32: -8421133452779657073
+      rise_33: 5723175959847163791
+      rise_34: 9071850814616683351
+      rise_35: 3450249252215376752
+      rise_36: 3573225685753409101
+      rise_37: 2961446941861381903
+      rise_38: -2562432684189689098
+      rise_39: -5552305948836754974
+      rise_4: -5415322397511665085
+      rise_40: -458896664734223597
+      rise_41: 3127414449992540301
+      rise_42: -4930290562260131891
+      rise_43: -1961772088246704987
+      rise_44: -2377793498764432743
+      rise_45: -5176531286404033897
+      rise_5: -1147131411492956239
+      rise_6: -174652034499620246
+      rise_7: -4120266601461959339
+      rise_8: -2919238604063686988
+      rise_9: -7713142617402404292
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

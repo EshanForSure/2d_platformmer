@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 8edae21f006bb3d49b354d5919897958
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8294568834023614722
+    second: ignite_air_weapon_0
+  - first:
+      213: -8541185903848090478
+    second: ignite_air_weapon_1
+  - first:
+      213: -7362388892981430582
+    second: ignite_air_weapon_2
+  - first:
+      213: -2436638244979413322
+    second: ignite_air_weapon_3
+  - first:
+      213: -7189517699952769895
+    second: ignite_air_weapon_4
+  - first:
+      213: 3407554559604902816
+    second: ignite_air_weapon_5
+  - first:
+      213: 7565700157396975517
+    second: ignite_air_weapon_6
+  - first:
+      213: -8533459790686888595
+    second: ignite_air_weapon_7
+  - first:
+      213: 1113429287613192263
+    second: ignite_air_weapon_8
+  - first:
+      213: 3376027539775901043
+    second: ignite_air_weapon_9
+  - first:
+      213: -8429530265987988707
+    second: ignite_air_weapon_10
+  - first:
+      213: 7521851524488067625
+    second: ignite_air_weapon_11
+  - first:
+      213: -1618828159712801195
+    second: ignite_air_weapon_12
+  - first:
+      213: 8006695085843712092
+    second: ignite_air_weapon_000
+  - first:
+      213: 7722916608613503526
+    second: ignite_air_weapon_001
+  - first:
+      213: -5151589180328903737
+    second: ignite_air_weapon_002
+  - first:
+      213: 5326225771981627485
+    second: ignite_air_weapon_003
+  - first:
+      213: -6494117855126966075
+    second: ignite_air_weapon_004
+  - first:
+      213: 452792191795655372
+    second: ignite_air_weapon_005
+  - first:
+      213: -4344580837681351438
+    second: ignite_air_weapon_006
+  - first:
+      213: -6665573161151627178
+    second: ignite_air_weapon_007
+  - first:
+      213: -853346165939477575
+    second: ignite_air_weapon_008
+  - first:
+      213: 7820323250360368249
+    second: ignite_air_weapon_009
+  - first:
+      213: -4482820252426992145
+    second: ignite_air_weapon_010
+  - first:
+      213: 8402467829311357178
+    second: ignite_air_weapon_011
+  - first:
+      213: -3273619673980933929
+    second: ignite_air_weapon_012
+  - first:
+      213: -6303179955445944698
+    second: ignite_air_weapon_013
+  - first:
+      213: 6594802264871687877
+    second: ignite_air_weapon_014
+  - first:
+      213: 3436728673127093190
+    second: ignite_air_weapon_015
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ignite_air_weapon_000
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 0
+        width: 49
+        height: 31
+      alignment: 9
+      pivot: {x: 0.2857143, y: -0.8670967}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58849062ce7d1f60800000000000000
+      internalID: 8006695085843712092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_001
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 61
+        width: 27
+        height: 52
+      alignment: 9
+      pivot: {x: 0.18518518, y: -0.53615385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6225f5edcbf4d2b60800000000000000
+      internalID: 7722916608613503526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_002
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 43
+        width: 30
+        height: 50
+      alignment: 9
+      pivot: {x: 0.33333334, y: -0.6376}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbffbd4fe0e188b0800000000000000
+      internalID: -5151589180328903737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 44
+        height: 43
+      alignment: 9
+      pivot: {x: 0.45454547, y: -0.8809302}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50ee7cbe1e8ae940800000000000000
+      internalID: 5326225771981627485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 43
+        width: 44
+        height: 43
+      alignment: 9
+      pivot: {x: 0.45454547, y: -0.8809302}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0b2a3d73240e5a0800000000000000
+      internalID: -6494117855126966075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_005
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 0
+        width: 44
+        height: 43
+      alignment: 9
+      pivot: {x: 0.45454547, y: -0.8809302}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2fc057914a84600800000000000000
+      internalID: 452792191795655372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_006
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 31
+        width: 49
+        height: 30
+      alignment: 9
+      pivot: {x: -0.10204082, y: -0.5293333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4b8082fb2f4b3c0800000000000000
+      internalID: -4344580837681351438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_007
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 93
+        width: 37
+        height: 25
+      alignment: 9
+      pivot: {x: 1.2432432, y: -2.3151999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6500e2196802f73a0800000000000000
+      internalID: -6665573161151627178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_008
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 27
+        width: 37
+        height: 25
+      alignment: 9
+      pivot: {x: 1.1891892, y: -2.3151999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b36cbcee2e4824f0800000000000000
+      internalID: -853346165939477575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_009
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 52
+        width: 37
+        height: 25
+      alignment: 9
+      pivot: {x: 1.2432432, y: -2.3151999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c3576ff8e578c60800000000000000
+      internalID: 7820323250360368249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_010
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 77
+        width: 37
+        height: 25
+      alignment: 9
+      pivot: {x: 1.1891892, y: -2.3151999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5892e3bb2d9c1c0800000000000000
+      internalID: -4482820252426992145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_011
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 102
+        width: 37
+        height: 25
+      alignment: 9
+      pivot: {x: 1.2432432, y: -2.3151999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af040caf8ff8b9470800000000000000
+      internalID: 8402467829311357178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_012
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 27
+        width: 37
+        height: 25
+      alignment: 9
+      pivot: {x: 1.1891892, y: -2.3151999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8e2aa3044c192d0800000000000000
+      internalID: -3273619673980933929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 86
+        width: 38
+        height: 26
+      alignment: 9
+      pivot: {x: 1.2368422, y: -1.9953845}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e2848e93b9688a0800000000000000
+      internalID: -6303179955445944698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_014
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 0
+        width: 56
+        height: 27
+      alignment: 9
+      pivot: {x: 1.125, y: -1.514074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c65e9918b1758b50800000000000000
+      internalID: 6594802264871687877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_weapon_015
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 0
+        width: 49
+        height: 26
+      alignment: 9
+      pivot: {x: 1.2040817, y: -1.3415383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3d3270586b1bf20800000000000000
+      internalID: 3436728673127093190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ignite_air_weapon_0: 8294568834023614722
+      ignite_air_weapon_000: 8006695085843712092
+      ignite_air_weapon_001: 7722916608613503526
+      ignite_air_weapon_002: -5151589180328903737
+      ignite_air_weapon_003: 5326225771981627485
+      ignite_air_weapon_004: -6494117855126966075
+      ignite_air_weapon_005: 452792191795655372
+      ignite_air_weapon_006: -4344580837681351438
+      ignite_air_weapon_007: -6665573161151627178
+      ignite_air_weapon_008: -853346165939477575
+      ignite_air_weapon_009: 7820323250360368249
+      ignite_air_weapon_010: -4482820252426992145
+      ignite_air_weapon_011: 8402467829311357178
+      ignite_air_weapon_012: -3273619673980933929
+      ignite_air_weapon_013: -6303179955445944698
+      ignite_air_weapon_014: 6594802264871687877
+      ignite_air_weapon_015: 3436728673127093190
+      ignite_air_weapon_1: -8541185903848090478
+      ignite_air_weapon_10: -8429530265987988707
+      ignite_air_weapon_11: 7521851524488067625
+      ignite_air_weapon_12: -1618828159712801195
+      ignite_air_weapon_2: -7362388892981430582
+      ignite_air_weapon_3: -2436638244979413322
+      ignite_air_weapon_4: -7189517699952769895
+      ignite_air_weapon_5: 3407554559604902816
+      ignite_air_weapon_6: 7565700157396975517
+      ignite_air_weapon_7: -8533459790686888595
+      ignite_air_weapon_8: 1113429287613192263
+      ignite_air_weapon_9: 3376027539775901043
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1071 @@
+fileFormatVersion: 2
+guid: 0a50f1a0e3e7dcb49ba6c66c16d7a033
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1552929986379579833
+    second: BS01Radames_Attack01_0
+  - first:
+      213: -5445638940089074693
+    second: BS01Radames_Attack01_1
+  - first:
+      213: -795990502057991576
+    second: BS01Radames_Attack01_2
+  - first:
+      213: 8206711425242520227
+    second: BS01Radames_Attack01_3
+  - first:
+      213: 5425547689595725381
+    second: BS01Radames_Attack01_4
+  - first:
+      213: 2913594778515677890
+    second: BS01Radames_Attack01_5
+  - first:
+      213: -7481511834685341177
+    second: BS01Radames_Attack01_6
+  - first:
+      213: -6543176799435848808
+    second: BS01Radames_Attack01_7
+  - first:
+      213: 5956756394107137881
+    second: BS01Radames_Attack01_8
+  - first:
+      213: 2645068249450434722
+    second: BS01Radames_Attack01_9
+  - first:
+      213: 5107095261000559144
+    second: BS01Radames_Attack01_10
+  - first:
+      213: -4048778644847443716
+    second: BS01Radames_Attack01_11
+  - first:
+      213: -5898924119302119211
+    second: BS01Radames_Attack01_12
+  - first:
+      213: -711691897256630038
+    second: BS01Radames_Attack01_13
+  - first:
+      213: -3056678355235426489
+    second: BS01Radames_Attack01_14
+  - first:
+      213: -5559814165974965295
+    second: BS01Radames_Attack01_15
+  - first:
+      213: -3853436606227648949
+    second: BS01Radames_Attack01_16
+  - first:
+      213: 5663769377735070913
+    second: BS01Radames_Attack01_17
+  - first:
+      213: 4679201239959678960
+    second: BS01Radames_Attack01_18
+  - first:
+      213: -5986897284271906119
+    second: BS01Radames_Attack01_19
+  - first:
+      213: 429271724454599096
+    second: BS01Radames_Attack01_20
+  - first:
+      213: -151295998711426524
+    second: BS01Radames_Attack01_21
+  - first:
+      213: -1573538344929976482
+    second: BS01Radames_Attack01_22
+  - first:
+      213: -8553438801407940595
+    second: BS01Radames_Attack01_23
+  - first:
+      213: 5730457910938873091
+    second: BS01Radames_Attack01_24
+  - first:
+      213: 8374442084985821004
+    second: BS01Radames_Attack01_25
+  - first:
+      213: 2169569980673203311
+    second: BS01Radames_Attack01_26
+  - first:
+      213: 975558310889182737
+    second: BS01Radames_Attack01_27
+  - first:
+      213: 6541161460579041882
+    second: BS01Radames_Attack01_28
+  - first:
+      213: -4412877354113698126
+    second: BS01Radames_Attack01_29
+  - first:
+      213: -221137384673440215
+    second: BS01Radames_Attack01_30
+  - first:
+      213: 7207346863798949641
+    second: BS01Radames_Attack01_31
+  - first:
+      213: 4502351327619712680
+    second: BS01Radames_Attack01_32
+  - first:
+      213: -183655275400503
+    second: BS01Radames_Attack01_33
+  - first:
+      213: 5757101718968791918
+    second: BS01Radames_Attack01_34
+  - first:
+      213: -8728991114294769048
+    second: BS01Radames_Attack01_35
+  - first:
+      213: -6187400702371613662
+    second: BS01Radames_Attack01_36
+  - first:
+      213: -4210915006738901336
+    second: BS01Radames_Attack01_37
+  - first:
+      213: -8962801598910922228
+    second: BS01Radames_Attack01_38
+  - first:
+      213: 441598074397391011
+    second: BS01Radames_Attack01_39
+  - first:
+      213: 7011920047575044376
+    second: BS01Radames_Attack01_40
+  - first:
+      213: 2858846858048751809
+    second: BS01Radames_Attack01_41
+  - first:
+      213: 2927093192053918332
+    second: BS01Radames_Attack01_42
+  - first:
+      213: 3393380984364508751
+    second: BS01Radames_Attack01_43
+  - first:
+      213: 6606827480048649941
+    second: BS01Radames_Attack01_44
+  - first:
+      213: -6598137473201926856
+    second: BS01Radames_Attack01_45
+  - first:
+      213: 5315640026423122380
+    second: BS01Radames_Attack01_46
+  - first:
+      213: -5621508413657720287
+    second: BS01Radames_Attack01_47
+  - first:
+      213: -7990955511860594773
+    second: BS01Radames_Attack01_48
+  - first:
+      213: -9187034106799463812
+    second: BS01Radames_Attack01_49
+  - first:
+      213: 3198137756363311926
+    second: BS01Radames_Attack01_50
+  - first:
+      213: 8388355628295555509
+    second: BS01Radames_Attack01_51
+  - first:
+      213: 8861410868233558772
+    second: BS01Radames_Attack01_52
+  - first:
+      213: 4123538378046809997
+    second: BS01Radames_Attack01_53
+  - first:
+      213: -2109813617793107732
+    second: BS01Radames_Attack01_54
+  - first:
+      213: 2641006088879986899
+    second: BS01Radames_Attack01_55
+  - first:
+      213: -2993227227191654831
+    second: BS01Radames_Attack01_000
+  - first:
+      213: 5518072717903995693
+    second: BS01Radames_Attack01_001
+  - first:
+      213: 8428131039470070629
+    second: BS01Radames_Attack01_002
+  - first:
+      213: 4939291261146865481
+    second: BS01Radames_Attack01_003
+  - first:
+      213: -8828307013480153691
+    second: BS01Radames_Attack01_004
+  - first:
+      213: -2484960860165659702
+    second: BS01Radames_Attack01_005
+  - first:
+      213: 2390971284636968070
+    second: BS01Radames_Attack01_006
+  - first:
+      213: -2266804584516339289
+    second: BS01Radames_Attack01_007
+  - first:
+      213: 4267336332033795236
+    second: BS01Radames_Attack01_008
+  - first:
+      213: 3713318551970358586
+    second: BS01Radames_Attack01_009
+  - first:
+      213: -8442903448521517355
+    second: BS01Radames_Attack01_010
+  - first:
+      213: -7440828714193423244
+    second: BS01Radames_Attack01_011
+  - first:
+      213: 2656981717480044233
+    second: BS01Radames_Attack01_012
+  - first:
+      213: -2405375450447663634
+    second: BS01Radames_Attack01_013
+  - first:
+      213: 5963062769879024358
+    second: BS01Radames_Attack01_014
+  - first:
+      213: -5246295322048875204
+    second: BS01Radames_Attack01_015
+  - first:
+      213: 836137040886117897
+    second: BS01Radames_Attack01_016
+  - first:
+      213: 1812781577472696410
+    second: BS01Radames_Attack01_017
+  - first:
+      213: -2496104555166754070
+    second: BS01Radames_Attack01_018
+  - first:
+      213: -7120934304562067322
+    second: BS01Radames_Attack01_019
+  - first:
+      213: 3088580297625720194
+    second: BS01Radames_Attack01_020
+  - first:
+      213: -1613084423061599078
+    second: BS01Radames_Attack01_021
+  - first:
+      213: 5633408823427829354
+    second: BS01Radames_Attack01_022
+  - first:
+      213: 5927054484959151489
+    second: BS01Radames_Attack01_023
+  - first:
+      213: -6678682479473972517
+    second: BS01Radames_Attack01_024
+  - first:
+      213: 1873438156151782485
+    second: BS01Radames_Attack01_025
+  - first:
+      213: -1590413156059013808
+    second: BS01Radames_Attack01_026
+  - first:
+      213: -7633242211991116536
+    second: BS01Radames_Attack01_027
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1084
+        width: 153
+        height: 149
+      alignment: 9
+      pivot: {x: 0.3137255, y: 0.018791944}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156c63712bbe576d0800000000000000
+      internalID: -2993227227191654831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_001
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 0
+        width: 148
+        height: 163
+      alignment: 9
+      pivot: {x: 0.3243243, y: 0.017177911}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d232173a6e1249c40800000000000000
+      internalID: 5518072717903995693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1233
+        width: 134
+        height: 160
+      alignment: 9
+      pivot: {x: 0.35820895, y: 0.017499998}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bae08b68cb6f470800000000000000
+      internalID: 8428131039470070629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1393
+        width: 137
+        height: 146
+      alignment: 9
+      pivot: {x: 0.37226278, y: 0.01917808}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f99d68b33eb8440800000000000000
+      internalID: 4939291261146865481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_004
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 206
+        width: 207
+        height: 137
+      alignment: 9
+      pivot: {x: 0.589372, y: 0.020437954}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adfc6dab8d8b7580800000000000000
+      internalID: -8828307013480153691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_005
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 0
+        width: 264
+        height: 138
+      alignment: 9
+      pivot: {x: 0.64772725, y: 0.020289853}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3a3197345a38dd0800000000000000
+      internalID: -2484960860165659702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_006
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 0
+        width: 263
+        height: 138
+      alignment: 9
+      pivot: {x: 0.65779465, y: 0.020289853}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68422f827bf6e2120800000000000000
+      internalID: 2390971284636968070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 206
+        width: 263
+        height: 138
+      alignment: 9
+      pivot: {x: 0.65779465, y: 0.020289853}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a93dac8d31ba80e0800000000000000
+      internalID: -2266804584516339289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_008
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 206
+        width: 239
+        height: 136
+      alignment: 9
+      pivot: {x: 0.64016736, y: 0.020588234}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a42effd8cf983b30800000000000000
+      internalID: 4267336332033795236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_009
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 500
+        width: 196
+        height: 152
+      alignment: 9
+      pivot: {x: 0.53061223, y: 0.01842105}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35af0c8c8b588330800000000000000
+      internalID: 3713318551970358586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 317
+        height: 206
+      alignment: 9
+      pivot: {x: 0.15141957, y: 0.013592232}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d654f5cb08c4da80800000000000000
+      internalID: -8442903448521517355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_011
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 344
+        width: 366
+        height: 85
+      alignment: 9
+      pivot: {x: 0.13114753, y: 0.04470588}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47479f725bddcb890800000000000000
+      internalID: -7440828714193423244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 659
+        width: 372
+        height: 77
+      alignment: 9
+      pivot: {x: 0.13172042, y: 0.06233766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6fa157bce7fd420800000000000000
+      internalID: 2656981717480044233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 373
+        height: 75
+      alignment: 9
+      pivot: {x: 0.1313673, y: 0.050666664}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed2f94a5c36e9ed0800000000000000
+      internalID: -2405375450447663634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 811
+        width: 373
+        height: 74
+      alignment: 9
+      pivot: {x: 0.1313673, y: 0.051351346}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e20ffbdefd01c250800000000000000
+      internalID: 5963062769879024358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_015
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 659
+        width: 372
+        height: 76
+      alignment: 9
+      pivot: {x: 0.13172042, y: 0.049999997}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35bb7e533a6137b0800000000000000
+      internalID: -5246295322048875204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_016
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 736
+        width: 372
+        height: 75
+      alignment: 9
+      pivot: {x: 0.13172042, y: 0.03733333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9063099653e8a9b00800000000000000
+      internalID: 836137040886117897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_017
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 885
+        width: 322
+        height: 76
+      alignment: 9
+      pivot: {x: 0.14906833, y: 0.0368421}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50e1ac7d3b482910800000000000000
+      internalID: 1812781577472696410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1005
+        width: 306
+        height: 79
+      alignment: 9
+      pivot: {x: 0.1503268, y: 0.035443034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea1d0bc12e0c5dd0800000000000000
+      internalID: -2496104555166754070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_019
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 500
+        width: 300
+        height: 88
+      alignment: 9
+      pivot: {x: 0.15, y: 0.031818178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6884fa37afb5d2d90800000000000000
+      internalID: -7120934304562067322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_020
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 500
+        width: 296
+        height: 98
+      alignment: 9
+      pivot: {x: 0.15202703, y: 0.028571425}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285504caa67dcda20800000000000000
+      internalID: 3088580297625720194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_021
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 206
+        width: 292
+        height: 114
+      alignment: 9
+      pivot: {x: 0.15753424, y: 0.024561401}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c82b2834c2d99e0800000000000000
+      internalID: -1613084423061599078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_022
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 885
+        width: 215
+        height: 119
+      alignment: 9
+      pivot: {x: 0.20930232, y: 0.023529408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e87f25a73ed2e40800000000000000
+      internalID: 5633408823427829354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_023
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 885
+        width: 215
+        height: 120
+      alignment: 9
+      pivot: {x: 0.21860465, y: 0.023333332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1854064b6a0214250800000000000000
+      internalID: 5927054484959151489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 218
+        height: 159
+      alignment: 9
+      pivot: {x: 0.22018349, y: 0.030188678}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda245b8bad8053a0800000000000000
+      internalID: -6678682479473972517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 344
+        width: 225
+        height: 156
+      alignment: 9
+      pivot: {x: 0.21333334, y: 0.024358973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cf61eb31acff910800000000000000
+      internalID: 1873438156151782485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_026
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 344
+        width: 220
+        height: 149
+      alignment: 9
+      pivot: {x: 0.21818182, y: 0.018791944}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d9ef239a7bde9e0800000000000000
+      internalID: -1590413156059013808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_Attack01_027
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 344
+        width: 212
+        height: 149
+      alignment: 9
+      pivot: {x: 0.2264151, y: 0.018791944}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805a0cd96a6411690800000000000000
+      internalID: -7633242211991116536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS01Radames_Attack01_0: -1552929986379579833
+      BS01Radames_Attack01_000: -2993227227191654831
+      BS01Radames_Attack01_001: 5518072717903995693
+      BS01Radames_Attack01_002: 8428131039470070629
+      BS01Radames_Attack01_003: 4939291261146865481
+      BS01Radames_Attack01_004: -8828307013480153691
+      BS01Radames_Attack01_005: -2484960860165659702
+      BS01Radames_Attack01_006: 2390971284636968070
+      BS01Radames_Attack01_007: -2266804584516339289
+      BS01Radames_Attack01_008: 4267336332033795236
+      BS01Radames_Attack01_009: 3713318551970358586
+      BS01Radames_Attack01_010: -8442903448521517355
+      BS01Radames_Attack01_011: -7440828714193423244
+      BS01Radames_Attack01_012: 2656981717480044233
+      BS01Radames_Attack01_013: -2405375450447663634
+      BS01Radames_Attack01_014: 5963062769879024358
+      BS01Radames_Attack01_015: -5246295322048875204
+      BS01Radames_Attack01_016: 836137040886117897
+      BS01Radames_Attack01_017: 1812781577472696410
+      BS01Radames_Attack01_018: -2496104555166754070
+      BS01Radames_Attack01_019: -7120934304562067322
+      BS01Radames_Attack01_020: 3088580297625720194
+      BS01Radames_Attack01_021: -1613084423061599078
+      BS01Radames_Attack01_022: 5633408823427829354
+      BS01Radames_Attack01_023: 5927054484959151489
+      BS01Radames_Attack01_024: -6678682479473972517
+      BS01Radames_Attack01_025: 1873438156151782485
+      BS01Radames_Attack01_026: -1590413156059013808
+      BS01Radames_Attack01_027: -7633242211991116536
+      BS01Radames_Attack01_1: -5445638940089074693
+      BS01Radames_Attack01_10: 5107095261000559144
+      BS01Radames_Attack01_11: -4048778644847443716
+      BS01Radames_Attack01_12: -5898924119302119211
+      BS01Radames_Attack01_13: -711691897256630038
+      BS01Radames_Attack01_14: -3056678355235426489
+      BS01Radames_Attack01_15: -5559814165974965295
+      BS01Radames_Attack01_16: -3853436606227648949
+      BS01Radames_Attack01_17: 5663769377735070913
+      BS01Radames_Attack01_18: 4679201239959678960
+      BS01Radames_Attack01_19: -5986897284271906119
+      BS01Radames_Attack01_2: -795990502057991576
+      BS01Radames_Attack01_20: 429271724454599096
+      BS01Radames_Attack01_21: -151295998711426524
+      BS01Radames_Attack01_22: -1573538344929976482
+      BS01Radames_Attack01_23: -8553438801407940595
+      BS01Radames_Attack01_24: 5730457910938873091
+      BS01Radames_Attack01_25: 8374442084985821004
+      BS01Radames_Attack01_26: 2169569980673203311
+      BS01Radames_Attack01_27: 975558310889182737
+      BS01Radames_Attack01_28: 6541161460579041882
+      BS01Radames_Attack01_29: -4412877354113698126
+      BS01Radames_Attack01_3: 8206711425242520227
+      BS01Radames_Attack01_30: -221137384673440215
+      BS01Radames_Attack01_31: 7207346863798949641
+      BS01Radames_Attack01_32: 4502351327619712680
+      BS01Radames_Attack01_33: -183655275400503
+      BS01Radames_Attack01_34: 5757101718968791918
+      BS01Radames_Attack01_35: -8728991114294769048
+      BS01Radames_Attack01_36: -6187400702371613662
+      BS01Radames_Attack01_37: -4210915006738901336
+      BS01Radames_Attack01_38: -8962801598910922228
+      BS01Radames_Attack01_39: 441598074397391011
+      BS01Radames_Attack01_4: 5425547689595725381
+      BS01Radames_Attack01_40: 7011920047575044376
+      BS01Radames_Attack01_41: 2858846858048751809
+      BS01Radames_Attack01_42: 2927093192053918332
+      BS01Radames_Attack01_43: 3393380984364508751
+      BS01Radames_Attack01_44: 6606827480048649941
+      BS01Radames_Attack01_45: -6598137473201926856
+      BS01Radames_Attack01_46: 5315640026423122380
+      BS01Radames_Attack01_47: -5621508413657720287
+      BS01Radames_Attack01_48: -7990955511860594773
+      BS01Radames_Attack01_49: -9187034106799463812
+      BS01Radames_Attack01_5: 2913594778515677890
+      BS01Radames_Attack01_50: 3198137756363311926
+      BS01Radames_Attack01_51: 8388355628295555509
+      BS01Radames_Attack01_52: 8861410868233558772
+      BS01Radames_Attack01_53: 4123538378046809997
+      BS01Radames_Attack01_54: -2109813617793107732
+      BS01Radames_Attack01_55: 2641006088879986899
+      BS01Radames_Attack01_6: -7481511834685341177
+      BS01Radames_Attack01_7: -6543176799435848808
+      BS01Radames_Attack01_8: 5956756394107137881
+      BS01Radames_Attack01_9: 2645068249450434722
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

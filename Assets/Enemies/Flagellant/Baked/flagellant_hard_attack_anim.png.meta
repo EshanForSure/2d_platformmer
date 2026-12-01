@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 2dd248bdcaeb1dc448769aa2df7925a2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1783540109751699288
+    second: flagellant_hard_attack_anim_0
+  - first:
+      213: -5769429366080617276
+    second: flagellant_hard_attack_anim_1
+  - first:
+      213: -927489411951092414
+    second: flagellant_hard_attack_anim_2
+  - first:
+      213: -7345041191612468933
+    second: flagellant_hard_attack_anim_3
+  - first:
+      213: 3522437774606253721
+    second: flagellant_hard_attack_anim_4
+  - first:
+      213: 1716151705263163700
+    second: flagellant_hard_attack_anim_5
+  - first:
+      213: 1788345674297232926
+    second: flagellant_hard_attack_anim_6
+  - first:
+      213: 3988128281946327433
+    second: flagellant_hard_attack_anim_7
+  - first:
+      213: -7930320012368777885
+    second: flagellant_hard_attack_anim_8
+  - first:
+      213: -6966263968648074773
+    second: flagellant_hard_attack_anim_9
+  - first:
+      213: -6256916803148510203
+    second: flagellant_hard_attack_anim_10
+  - first:
+      213: 1319709085316080052
+    second: flagellant_hard_attack_anim_11
+  - first:
+      213: 12752503783216999
+    second: flagellant_hard_attack_anim_12
+  - first:
+      213: -5688533236808063347
+    second: flagellant_hard_attack_anim_13
+  - first:
+      213: 8410995705303133783
+    second: flagellant_hard_attack_anim_14
+  - first:
+      213: -6655547940865993802
+    second: flagellant_hard_attack_anim_15
+  - first:
+      213: 3611608298229213613
+    second: flagellant_hard_attack_anim_16
+  - first:
+      213: 787543105320580335
+    second: flagellant_hard_attack_anim_17
+  - first:
+      213: 3614651114445713947
+    second: flagellant_hard_attack_anim_18
+  - first:
+      213: 9084412693487235322
+    second: flagellant_hard_attack_anim_19
+  - first:
+      213: 5402072720136525358
+    second: flagellant_hard_attack_anim_20
+  - first:
+      213: 7268678007594350042
+    second: flagellant_hard_attack_anim_21
+  - first:
+      213: 5982916443727222654
+    second: flagellant_hard_attack_anim_22
+  - first:
+      213: -4997038509175820177
+    second: flagellant_hard_attack_anim_23
+  - first:
+      213: -8823766403686880106
+    second: flagellant_hard_attack_anim_24
+  - first:
+      213: 7099721135702484319
+    second: flagellant_hard_attack_anim_25
+  - first:
+      213: 5292533203336672578
+    second: flagellant_hard_attack_anim_26
+  - first:
+      213: -6139654159789645193
+    second: flagellant_hard_attack_anim_27
+  - first:
+      213: -5715451635925236945
+    second: flagellant_hard_attack_anim_28
+  - first:
+      213: -3831731729377063608
+    second: flagellant_hard_attack_anim_29
+  - first:
+      213: -5759263677020319253
+    second: flagellant_hard_attack_anim_30
+  - first:
+      213: -8903473044991050812
+    second: flagellant_hard_attack_anim_31
+  - first:
+      213: 9219913168880487765
+    second: flagellant_hard_attack_anim_001
+  - first:
+      213: 1856895126655171166
+    second: flagellant_hard_attack_anim_002
+  - first:
+      213: 8377409622160066011
+    second: flagellant_hard_attack_anim_003
+  - first:
+      213: 4397155408293494870
+    second: flagellant_hard_attack_anim_004
+  - first:
+      213: 2108028020575059428
+    second: flagellant_hard_attack_anim_005
+  - first:
+      213: 6306184465552976812
+    second: flagellant_hard_attack_anim_006
+  - first:
+      213: 3149847462736696173
+    second: flagellant_hard_attack_anim_007
+  - first:
+      213: 6984788052307406416
+    second: flagellant_hard_attack_anim_008
+  - first:
+      213: 4211547737280629491
+    second: flagellant_hard_attack_anim_009
+  - first:
+      213: 1872982712086238797
+    second: flagellant_hard_attack_anim_010
+  - first:
+      213: -3299009793494282136
+    second: flagellant_hard_attack_anim_011
+  - first:
+      213: -7790284812115064126
+    second: flagellant_hard_attack_anim_012
+  - first:
+      213: 815135202359085540
+    second: flagellant_hard_attack_anim_013
+  - first:
+      213: 8319218105729241260
+    second: flagellant_hard_attack_anim_014
+  - first:
+      213: -2180534939811113279
+    second: flagellant_hard_attack_anim_015
+  - first:
+      213: -330280884426715331
+    second: flagellant_hard_attack_anim_016
+  - first:
+      213: -6560971400490052674
+    second: flagellant_hard_attack_anim_017
+  - first:
+      213: 7674590618389546997
+    second: flagellant_hard_attack_anim_018
+  - first:
+      213: -3538128619489915719
+    second: flagellant_hard_attack_anim_019
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_001
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 64
+        width: 33
+        height: 49
+      alignment: 9
+      pivot: {x: 0.57212114, y: 0.042040844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d411b8d26b3ff70800000000000000
+      internalID: 9219913168880487765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_002
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 161
+        width: 31
+        height: 50
+      alignment: 9
+      pivot: {x: 0.7058064, y: 0.041200027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a7f69874405c910800000000000000
+      internalID: 1856895126655171166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_003
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 64
+        width: 30
+        height: 50
+      alignment: 9
+      pivot: {x: 0.7626666, y: 0.041200027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd54aca7aa9824470800000000000000
+      internalID: 8377409622160066011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_004
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 189
+        width: 38
+        height: 48
+      alignment: 9
+      pivot: {x: 0.8126315, y: 0.042916697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6508585fb85d50d30800000000000000
+      internalID: 4397155408293494870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_005
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 143
+        width: 46
+        height: 46
+      alignment: 9
+      pivot: {x: 0.84521735, y: 0.04478264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed32fed058314d10800000000000000
+      internalID: 2108028020575059428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_006
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 53
+        width: 53
+        height: 45
+      alignment: 9
+      pivot: {x: 0.8656603, y: 0.04577781}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab2f5d1c51148750800000000000000
+      internalID: 6306184465552976812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_007
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 175
+        width: 54
+        height: 45
+      alignment: 9
+      pivot: {x: 0.8681481, y: 0.04577781}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d631619249186bb20800000000000000
+      internalID: 3149847462736696173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_008
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 98
+        width: 53
+        height: 45
+      alignment: 9
+      pivot: {x: 0.8656603, y: 0.04577781}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05eec210ab3fee060800000000000000
+      internalID: 6984788052307406416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_009
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 189
+        width: 40
+        height: 50
+      alignment: 9
+      pivot: {x: 0.8219999, y: 0.041200027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa46337a5c627a30800000000000000
+      internalID: 4211547737280629491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_010
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 121
+        width: 50
+        height: 54
+      alignment: 9
+      pivot: {x: 0.69759995, y: 0.038148172}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4619586adb2ef910800000000000000
+      internalID: 1872982712086238797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_011
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 64
+        width: 58
+        height: 57
+      alignment: 9
+      pivot: {x: 0.37724134, y: 0.036140375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8601d3c52109732d0800000000000000
+      internalID: -3299009793494282136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_012
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 0
+        width: 78
+        height: 64
+      alignment: 9
+      pivot: {x: 0.26769227, y: 0.03218752}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cac2c2fc3953e390800000000000000
+      internalID: -7790284812115064126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_013
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 0
+        width: 94
+        height: 53
+      alignment: 9
+      pivot: {x: 0.22212763, y: 0.03886795}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e98784d521ff4b00800000000000000
+      internalID: 815135202359085540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_014
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 34
+        width: 113
+        height: 30
+      alignment: 9
+      pivot: {x: 0.18477874, y: 0.06866671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca05df04accc37370800000000000000
+      internalID: 8319218105729241260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_015
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 0
+        width: 112
+        height: 34
+      alignment: 9
+      pivot: {x: 0.18642855, y: 0.119411804}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c61b34760f2db1e0800000000000000
+      internalID: -2180534939811113279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 198
+        width: 120
+        height: 53
+      alignment: 9
+      pivot: {x: 0.17399998, y: 0.2275472}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fc4a7194b9a6bf0800000000000000
+      internalID: -330280884426715331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_017
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 123
+        height: 66
+      alignment: 9
+      pivot: {x: 0.161626, y: 0.3039394}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb31b44d54fb2f4a0800000000000000
+      internalID: -6560971400490052674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 121
+        height: 66
+      alignment: 9
+      pivot: {x: 0.14776857, y: 0.3039394}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f787a5718f918a60800000000000000
+      internalID: 7674590618389546997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flagellant_hard_attack_anim_019
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 132
+        width: 118
+        height: 66
+      alignment: 9
+      pivot: {x: 0.12610167, y: 0.3039394}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc09a134ca06eec0800000000000000
+      internalID: -3538128619489915719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      flagellant_hard_attack_anim_0: -1783540109751699288
+      flagellant_hard_attack_anim_001: 9219913168880487765
+      flagellant_hard_attack_anim_002: 1856895126655171166
+      flagellant_hard_attack_anim_003: 8377409622160066011
+      flagellant_hard_attack_anim_004: 4397155408293494870
+      flagellant_hard_attack_anim_005: 2108028020575059428
+      flagellant_hard_attack_anim_006: 6306184465552976812
+      flagellant_hard_attack_anim_007: 3149847462736696173
+      flagellant_hard_attack_anim_008: 6984788052307406416
+      flagellant_hard_attack_anim_009: 4211547737280629491
+      flagellant_hard_attack_anim_010: 1872982712086238797
+      flagellant_hard_attack_anim_011: -3299009793494282136
+      flagellant_hard_attack_anim_012: -7790284812115064126
+      flagellant_hard_attack_anim_013: 815135202359085540
+      flagellant_hard_attack_anim_014: 8319218105729241260
+      flagellant_hard_attack_anim_015: -2180534939811113279
+      flagellant_hard_attack_anim_016: -330280884426715331
+      flagellant_hard_attack_anim_017: -6560971400490052674
+      flagellant_hard_attack_anim_018: 7674590618389546997
+      flagellant_hard_attack_anim_019: -3538128619489915719
+      flagellant_hard_attack_anim_1: -5769429366080617276
+      flagellant_hard_attack_anim_10: -6256916803148510203
+      flagellant_hard_attack_anim_11: 1319709085316080052
+      flagellant_hard_attack_anim_12: 12752503783216999
+      flagellant_hard_attack_anim_13: -5688533236808063347
+      flagellant_hard_attack_anim_14: 8410995705303133783
+      flagellant_hard_attack_anim_15: -6655547940865993802
+      flagellant_hard_attack_anim_16: 3611608298229213613
+      flagellant_hard_attack_anim_17: 787543105320580335
+      flagellant_hard_attack_anim_18: 3614651114445713947
+      flagellant_hard_attack_anim_19: 9084412693487235322
+      flagellant_hard_attack_anim_2: -927489411951092414
+      flagellant_hard_attack_anim_20: 5402072720136525358
+      flagellant_hard_attack_anim_21: 7268678007594350042
+      flagellant_hard_attack_anim_22: 5982916443727222654
+      flagellant_hard_attack_anim_23: -4997038509175820177
+      flagellant_hard_attack_anim_24: -8823766403686880106
+      flagellant_hard_attack_anim_25: 7099721135702484319
+      flagellant_hard_attack_anim_26: 5292533203336672578
+      flagellant_hard_attack_anim_27: -6139654159789645193
+      flagellant_hard_attack_anim_28: -5715451635925236945
+      flagellant_hard_attack_anim_29: -3831731729377063608
+      flagellant_hard_attack_anim_3: -7345041191612468933
+      flagellant_hard_attack_anim_30: -5759263677020319253
+      flagellant_hard_attack_anim_31: -8903473044991050812
+      flagellant_hard_attack_anim_4: 3522437774606253721
+      flagellant_hard_attack_anim_5: 1716151705263163700
+      flagellant_hard_attack_anim_6: 1788345674297232926
+      flagellant_hard_attack_anim_7: 3988128281946327433
+      flagellant_hard_attack_anim_8: -7930320012368777885
+      flagellant_hard_attack_anim_9: -6966263968648074773
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

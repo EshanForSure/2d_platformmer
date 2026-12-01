@@ -1,0 +1,1007 @@
+fileFormatVersion: 2
+guid: e339b552cc33e914992c09eaa1e3db74
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1643788974501243917
+    second: BS01Radames_turnarround_0
+  - first:
+      213: -3150912185334250984
+    second: BS01Radames_turnarround_1
+  - first:
+      213: 2425836216126563479
+    second: BS01Radames_turnarround_2
+  - first:
+      213: -4846421712718924982
+    second: BS01Radames_turnarround_3
+  - first:
+      213: -4626079852552766607
+    second: BS01Radames_turnarround_4
+  - first:
+      213: 113856666945933028
+    second: BS01Radames_turnarround_5
+  - first:
+      213: -3068160675135536636
+    second: BS01Radames_turnarround_6
+  - first:
+      213: 8490206845524097189
+    second: BS01Radames_turnarround_7
+  - first:
+      213: 6819750045917731456
+    second: BS01Radames_turnarround_8
+  - first:
+      213: 2852368171067394171
+    second: BS01Radames_turnarround_9
+  - first:
+      213: 5289762997931786758
+    second: BS01Radames_turnarround_10
+  - first:
+      213: 4358243042724574790
+    second: BS01Radames_turnarround_11
+  - first:
+      213: -7916285325086750685
+    second: BS01Radames_turnarround_12
+  - first:
+      213: -415685839352238890
+    second: BS01Radames_turnarround_13
+  - first:
+      213: 9160905991301043217
+    second: BS01Radames_turnarround_14
+  - first:
+      213: -8042438454027136270
+    second: BS01Radames_turnarround_15
+  - first:
+      213: 6633991821966753831
+    second: BS01Radames_turnarround_16
+  - first:
+      213: 3327459782268618090
+    second: BS01Radames_turnarround_17
+  - first:
+      213: -7513295924134104524
+    second: BS01Radames_turnarround_18
+  - first:
+      213: 6703579070123124548
+    second: BS01Radames_turnarround_19
+  - first:
+      213: 7973568110252307384
+    second: BS01Radames_turnarround_20
+  - first:
+      213: -7319620910005516612
+    second: BS01Radames_turnarround_21
+  - first:
+      213: -2054660747137512297
+    second: BS01Radames_turnarround_22
+  - first:
+      213: 2245827978134663155
+    second: BS01Radames_turnarround_23
+  - first:
+      213: -3397499067822574040
+    second: BS01Radames_turnarround_24
+  - first:
+      213: 9003900369199950381
+    second: BS01Radames_turnarround_25
+  - first:
+      213: 8872563962359470142
+    second: BS01Radames_turnarround_26
+  - first:
+      213: 7057799762208759889
+    second: BS01Radames_turnarround_27
+  - first:
+      213: 187611346731976891
+    second: BS01Radames_turnarround_28
+  - first:
+      213: -6933754769825700379
+    second: BS01Radames_turnarround_29
+  - first:
+      213: -2221967935816691014
+    second: BS01Radames_turnarround_30
+  - first:
+      213: -3356139615919119016
+    second: BS01Radames_turnarround_31
+  - first:
+      213: -7088618372261612237
+    second: BS01Radames_turnarround_32
+  - first:
+      213: 445763549894800924
+    second: BS01Radames_turnarround_33
+  - first:
+      213: 7654586173524665629
+    second: BS01Radames_turnarround_34
+  - first:
+      213: -5925891622831697257
+    second: BS01Radames_turnarround_35
+  - first:
+      213: -6742194685846029255
+    second: BS01Radames_turnarround_36
+  - first:
+      213: 3280868964533796037
+    second: BS01Radames_turnarround_37
+  - first:
+      213: 6704248442097946712
+    second: BS01Radames_turnarround_38
+  - first:
+      213: 5334423616231372887
+    second: BS01Radames_turnarround_39
+  - first:
+      213: -6225981149919109432
+    second: BS01Radames_turnarround_40
+  - first:
+      213: 5053918517402075032
+    second: BS01Radames_turnarround_41
+  - first:
+      213: -1331331127117766091
+    second: BS01Radames_turnarround_42
+  - first:
+      213: -7454616550390564111
+    second: BS01Radames_turnarround_43
+  - first:
+      213: -2143661138236970036
+    second: BS01Radames_turnarround_44
+  - first:
+      213: -37132296760263444
+    second: BS01Radames_turnarround_45
+  - first:
+      213: -102001596748122453
+    second: BS01Radames_turnarround_46
+  - first:
+      213: -6101501783682739320
+    second: BS01Radames_turnarround_47
+  - first:
+      213: -6669462931603046852
+    second: BS01Radames_turnarround_48
+  - first:
+      213: 8352020046462969923
+    second: BS01Radames_turnarround_49
+  - first:
+      213: -8698317448841161925
+    second: BS01Radames_turnarround_50
+  - first:
+      213: -3514891444917476205
+    second: BS01Radames_turnarround_51
+  - first:
+      213: -8241770094761345052
+    second: BS01Radames_turnarround_52
+  - first:
+      213: 6851316057826207397
+    second: BS01Radames_turnarround_53
+  - first:
+      213: -8437645071176821134
+    second: BS01Radames_turnarround_54
+  - first:
+      213: -7837034522562404005
+    second: BS01Radames_turnarround_55
+  - first:
+      213: -963839238867489748
+    second: BS01Radames_turnarround_56
+  - first:
+      213: 2343874592246141856
+    second: BS01Radames_turnarround_57
+  - first:
+      213: 2343033971151226343
+    second: BS01Radames_turnarround_58
+  - first:
+      213: -1464770934422152829
+    second: BS01Radames_turnarround_59
+  - first:
+      213: 1347496845634497720
+    second: BS01Radames_turnarround_60
+  - first:
+      213: -9078975864589206372
+    second: BS01Radames_turnarround_61
+  - first:
+      213: 9080549766677880251
+    second: BS01Radames_turnarround_62
+  - first:
+      213: -7630878624240058112
+    second: BS01Radames_turnarround_63
+  - first:
+      213: 1851898824378533107
+    second: BS01Radames_turnarround_64
+  - first:
+      213: 8033460947457148070
+    second: BS01Radames_turnarround_65
+  - first:
+      213: 6195913881783886511
+    second: BS01Radames_turnarround_66
+  - first:
+      213: 3928187627454571872
+    second: BS01Radames_turnarround_67
+  - first:
+      213: -3027739101566253113
+    second: BS01Radames_turnarround_68
+  - first:
+      213: 3090546356340444003
+    second: BS01Radames_turnarround_69
+  - first:
+      213: -617185637722756423
+    second: BS01Radames_turnarround_70
+  - first:
+      213: -5393197097983366047
+    second: BS01Radames_turnarround_71
+  - first:
+      213: 9191586961001674080
+    second: BS01Radames_turnarround_72
+  - first:
+      213: 8949473840530872573
+    second: BS01Radames_turnarround_73
+  - first:
+      213: 9067975793235140739
+    second: BS01Radames_turnarround_74
+  - first:
+      213: 6007350285126566216
+    second: BS01Radames_turnarround_75
+  - first:
+      213: 9067692565400386939
+    second: BS01Radames_turnarround_76
+  - first:
+      213: -6442613601270040701
+    second: BS01Radames_turnarround_77
+  - first:
+      213: -2385674007151057750
+    second: BS01Radames_turnarround_78
+  - first:
+      213: -6700069144924158809
+    second: BS01Radames_turnarround_79
+  - first:
+      213: 5567177236551117657
+    second: BS01Radames_turnarround_80
+  - first:
+      213: 8193320316905844901
+    second: BS01Radames_turnarround_81
+  - first:
+      213: 5230025303896754063
+    second: BS01Radames_turnarround_82
+  - first:
+      213: -1066721507781031323
+    second: BS01Radames_turnarround_83
+  - first:
+      213: -3143871618194733484
+    second: BS01Radames_turnarround_84
+  - first:
+      213: -5600916353250509412
+    second: BS01Radames_turnarround_85
+  - first:
+      213: -3793299053513683587
+    second: BS01Radames_turnarround_86
+  - first:
+      213: 1004583783232659982
+    second: BS01Radames_turnarround_87
+  - first:
+      213: 3025012891764033920
+    second: BS01Radames_turnarround_88
+  - first:
+      213: 442787441468740130
+    second: BS01Radames_turnarround_89
+  - first:
+      213: -5147464026383197161
+    second: BS01Radames_turnarround_90
+  - first:
+      213: -2717617504877298511
+    second: BS01Radames_turnarround_91
+  - first:
+      213: 2711344896234790058
+    second: BS01Radames_turnarround_000
+  - first:
+      213: -149677492626073107
+    second: BS01Radames_turnarround_001
+  - first:
+      213: 4779128436006198817
+    second: BS01Radames_turnarround_002
+  - first:
+      213: -3952543087540454013
+    second: BS01Radames_turnarround_003
+  - first:
+      213: -3062759701427793942
+    second: BS01Radames_turnarround_004
+  - first:
+      213: -3021873665120619903
+    second: BS01Radames_turnarround_005
+  - first:
+      213: -3172949261738421526
+    second: BS01Radames_turnarround_006
+  - first:
+      213: 2365894215093759607
+    second: BS01Radames_turnarround_007
+  - first:
+      213: 7465058930554806892
+    second: BS01Radames_turnarround_008
+  - first:
+      213: 5466548136871817047
+    second: BS01Radames_turnarround_009
+  - first:
+      213: 8020176148456985336
+    second: BS01Radames_turnarround_010
+  - first:
+      213: 3809834257752968718
+    second: BS01Radames_turnarround_011
+  - first:
+      213: 9218603150694655551
+    second: BS01Radames_turnarround_012
+  - first:
+      213: -1445755799305349887
+    second: BS01Radames_turnarround_013
+  - first:
+      213: 216508450421775104
+    second: BS01Radames_turnarround_014
+  - first:
+      213: 6026345059388187105
+    second: BS01Radames_turnarround_015
+  - first:
+      213: 6078713613721930086
+    second: BS01Radames_turnarround_016
+  - first:
+      213: -677369210196779870
+    second: BS01Radames_turnarround_017
+  - first:
+      213: -4994454281527576376
+    second: BS01Radames_turnarround_018
+  - first:
+      213: 3131580135614666562
+    second: BS01Radames_turnarround_019
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 579
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.54736847, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac94ab51d1a0a520800000000000000
+      internalID: 2711344896234790058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_001
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 579
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.54736847, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9d62d0d1d3cedf0800000000000000
+      internalID: -149677492626073107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_002
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 579
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.54736847, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e1e1cddffd25240800000000000000
+      internalID: 4779128436006198817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_003
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 579
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.54736847, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38db9bbd00fb529c0800000000000000
+      internalID: -3952543087540454013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_004
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 579
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.54736847, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefc30c5744ee75d0800000000000000
+      internalID: -3062759701427793942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 386
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.54736847, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182b06289e52016d0800000000000000
+      internalID: -3021873665120619903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_006
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 386
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.54736847, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae25ebb157b67f3d0800000000000000
+      internalID: -3172949261738421526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_007
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 386
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.54736847, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ea0dae04855d020800000000000000
+      internalID: 2365894215093759607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_008
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 386
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.54736847, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62a317bb87399760800000000000000
+      internalID: 7465058930554806892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_009
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 386
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.54736847, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f61d541941ddb40800000000000000
+      internalID: 5466548136871817047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 193
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.5473684, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2d6dcd6b36d4f60800000000000000
+      internalID: 8020176148456985336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_011
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 193
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.5473684, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0eca7272104fd430800000000000000
+      internalID: 3809834257752968718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_012
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 193
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.5473684, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36a37a29be0fef70800000000000000
+      internalID: 9218603150694655551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_013
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 193
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.5473684, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105917ea2c4afebe0800000000000000
+      internalID: -1445755799305349887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_014
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 193
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b924ed941310300800000000000000
+      internalID: 216508450421775104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.45, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e163ce07e0e1a350800000000000000
+      internalID: 6026345059388187105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_016
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 0
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.4, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6690a3543ddeb5450800000000000000
+      internalID: 6078713613721930086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_017
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 0
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.4, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac1f6cca408996f0800000000000000
+      internalID: -677369210196779870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_018
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 0
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.4, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8be9eea4220bab0800000000000000
+      internalID: -4994454281527576376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_turnarround_019
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 0
+        width: 380
+        height: 193
+      alignment: 9
+      pivot: {x: 0.4026316, y: 0.031088082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2475bf0aa8b957b20800000000000000
+      internalID: 3131580135614666562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS01Radames_turnarround_0: 1643788974501243917
+      BS01Radames_turnarround_000: 2711344896234790058
+      BS01Radames_turnarround_001: -149677492626073107
+      BS01Radames_turnarround_002: 4779128436006198817
+      BS01Radames_turnarround_003: -3952543087540454013
+      BS01Radames_turnarround_004: -3062759701427793942
+      BS01Radames_turnarround_005: -3021873665120619903
+      BS01Radames_turnarround_006: -3172949261738421526
+      BS01Radames_turnarround_007: 2365894215093759607
+      BS01Radames_turnarround_008: 7465058930554806892
+      BS01Radames_turnarround_009: 5466548136871817047
+      BS01Radames_turnarround_010: 8020176148456985336
+      BS01Radames_turnarround_011: 3809834257752968718
+      BS01Radames_turnarround_012: 9218603150694655551
+      BS01Radames_turnarround_013: -1445755799305349887
+      BS01Radames_turnarround_014: 216508450421775104
+      BS01Radames_turnarround_015: 6026345059388187105
+      BS01Radames_turnarround_016: 6078713613721930086
+      BS01Radames_turnarround_017: -677369210196779870
+      BS01Radames_turnarround_018: -4994454281527576376
+      BS01Radames_turnarround_019: 3131580135614666562
+      BS01Radames_turnarround_1: -3150912185334250984
+      BS01Radames_turnarround_10: 5289762997931786758
+      BS01Radames_turnarround_11: 4358243042724574790
+      BS01Radames_turnarround_12: -7916285325086750685
+      BS01Radames_turnarround_13: -415685839352238890
+      BS01Radames_turnarround_14: 9160905991301043217
+      BS01Radames_turnarround_15: -8042438454027136270
+      BS01Radames_turnarround_16: 6633991821966753831
+      BS01Radames_turnarround_17: 3327459782268618090
+      BS01Radames_turnarround_18: -7513295924134104524
+      BS01Radames_turnarround_19: 6703579070123124548
+      BS01Radames_turnarround_2: 2425836216126563479
+      BS01Radames_turnarround_20: 7973568110252307384
+      BS01Radames_turnarround_21: -7319620910005516612
+      BS01Radames_turnarround_22: -2054660747137512297
+      BS01Radames_turnarround_23: 2245827978134663155
+      BS01Radames_turnarround_24: -3397499067822574040
+      BS01Radames_turnarround_25: 9003900369199950381
+      BS01Radames_turnarround_26: 8872563962359470142
+      BS01Radames_turnarround_27: 7057799762208759889
+      BS01Radames_turnarround_28: 187611346731976891
+      BS01Radames_turnarround_29: -6933754769825700379
+      BS01Radames_turnarround_3: -4846421712718924982
+      BS01Radames_turnarround_30: -2221967935816691014
+      BS01Radames_turnarround_31: -3356139615919119016
+      BS01Radames_turnarround_32: -7088618372261612237
+      BS01Radames_turnarround_33: 445763549894800924
+      BS01Radames_turnarround_34: 7654586173524665629
+      BS01Radames_turnarround_35: -5925891622831697257
+      BS01Radames_turnarround_36: -6742194685846029255
+      BS01Radames_turnarround_37: 3280868964533796037
+      BS01Radames_turnarround_38: 6704248442097946712
+      BS01Radames_turnarround_39: 5334423616231372887
+      BS01Radames_turnarround_4: -4626079852552766607
+      BS01Radames_turnarround_40: -6225981149919109432
+      BS01Radames_turnarround_41: 5053918517402075032
+      BS01Radames_turnarround_42: -1331331127117766091
+      BS01Radames_turnarround_43: -7454616550390564111
+      BS01Radames_turnarround_44: -2143661138236970036
+      BS01Radames_turnarround_45: -37132296760263444
+      BS01Radames_turnarround_46: -102001596748122453
+      BS01Radames_turnarround_47: -6101501783682739320
+      BS01Radames_turnarround_48: -6669462931603046852
+      BS01Radames_turnarround_49: 8352020046462969923
+      BS01Radames_turnarround_5: 113856666945933028
+      BS01Radames_turnarround_50: -8698317448841161925
+      BS01Radames_turnarround_51: -3514891444917476205
+      BS01Radames_turnarround_52: -8241770094761345052
+      BS01Radames_turnarround_53: 6851316057826207397
+      BS01Radames_turnarround_54: -8437645071176821134
+      BS01Radames_turnarround_55: -7837034522562404005
+      BS01Radames_turnarround_56: -963839238867489748
+      BS01Radames_turnarround_57: 2343874592246141856
+      BS01Radames_turnarround_58: 2343033971151226343
+      BS01Radames_turnarround_59: -1464770934422152829
+      BS01Radames_turnarround_6: -3068160675135536636
+      BS01Radames_turnarround_60: 1347496845634497720
+      BS01Radames_turnarround_61: -9078975864589206372
+      BS01Radames_turnarround_62: 9080549766677880251
+      BS01Radames_turnarround_63: -7630878624240058112
+      BS01Radames_turnarround_64: 1851898824378533107
+      BS01Radames_turnarround_65: 8033460947457148070
+      BS01Radames_turnarround_66: 6195913881783886511
+      BS01Radames_turnarround_67: 3928187627454571872
+      BS01Radames_turnarround_68: -3027739101566253113
+      BS01Radames_turnarround_69: 3090546356340444003
+      BS01Radames_turnarround_7: 8490206845524097189
+      BS01Radames_turnarround_70: -617185637722756423
+      BS01Radames_turnarround_71: -5393197097983366047
+      BS01Radames_turnarround_72: 9191586961001674080
+      BS01Radames_turnarround_73: 8949473840530872573
+      BS01Radames_turnarround_74: 9067975793235140739
+      BS01Radames_turnarround_75: 6007350285126566216
+      BS01Radames_turnarround_76: 9067692565400386939
+      BS01Radames_turnarround_77: -6442613601270040701
+      BS01Radames_turnarround_78: -2385674007151057750
+      BS01Radames_turnarround_79: -6700069144924158809
+      BS01Radames_turnarround_8: 6819750045917731456
+      BS01Radames_turnarround_80: 5567177236551117657
+      BS01Radames_turnarround_81: 8193320316905844901
+      BS01Radames_turnarround_82: 5230025303896754063
+      BS01Radames_turnarround_83: -1066721507781031323
+      BS01Radames_turnarround_84: -3143871618194733484
+      BS01Radames_turnarround_85: -5600916353250509412
+      BS01Radames_turnarround_86: -3793299053513683587
+      BS01Radames_turnarround_87: 1004583783232659982
+      BS01Radames_turnarround_88: 3025012891764033920
+      BS01Radames_turnarround_89: 442787441468740130
+      BS01Radames_turnarround_9: 2852368171067394171
+      BS01Radames_turnarround_90: -5147464026383197161
+      BS01Radames_turnarround_91: -2717617504877298511
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

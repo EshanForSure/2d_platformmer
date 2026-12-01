@@ -1,0 +1,551 @@
+fileFormatVersion: 2
+guid: a1d4eb8c69ca2bb48975710540f4ec8c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2679474126134128085
+    second: BS01Radames_lowmelee_0
+  - first:
+      213: 5682002864823679211
+    second: BS01Radames_lowmelee_1
+  - first:
+      213: -1657788125846781050
+    second: BS01Radames_lowmelee_2
+  - first:
+      213: -1919324249823786509
+    second: BS01Radames_lowmelee_3
+  - first:
+      213: -3958175702870950556
+    second: BS01Radames_lowmelee_4
+  - first:
+      213: 5769229656614229771
+    second: BS01Radames_lowmelee_5
+  - first:
+      213: 7393530593949084346
+    second: BS01Radames_lowmelee_6
+  - first:
+      213: -6016423175924186583
+    second: BS01Radames_lowmelee_7
+  - first:
+      213: -6918288473570084366
+    second: BS01Radames_lowmelee_8
+  - first:
+      213: -8129036662526896019
+    second: BS01Radames_lowmelee_9
+  - first:
+      213: -5387756480679457137
+    second: BS01Radames_lowmelee_10
+  - first:
+      213: 7752543474816219951
+    second: BS01Radames_lowmelee_11
+  - first:
+      213: 810988190846427065
+    second: BS01Radames_lowmelee_12
+  - first:
+      213: 7377302546299666714
+    second: BS01Radames_lowmelee_13
+  - first:
+      213: 928126677889052248
+    second: BS01Radames_lowmelee_14
+  - first:
+      213: -3140904057375262323
+    second: BS01Radames_lowmelee_15
+  - first:
+      213: -3920018845054264297
+    second: BS01Radames_lowmelee_16
+  - first:
+      213: 928725562226233064
+    second: BS01Radames_lowmelee_17
+  - first:
+      213: 7581998739288082350
+    second: BS01Radames_lowmelee_18
+  - first:
+      213: -3037686492586059477
+    second: BS01Radames_lowmelee_19
+  - first:
+      213: 6063067699828848522
+    second: BS01Radames_lowmelee_20
+  - first:
+      213: 1262677034116693535
+    second: BS01Radames_lowmelee_21
+  - first:
+      213: 3939170141834806088
+    second: BS01Radames_lowmelee_22
+  - first:
+      213: -8355433488197358082
+    second: BS01Radames_lowmelee_23
+  - first:
+      213: -2962434135830587216
+    second: BS01Radames_lowmelee_24
+  - first:
+      213: -2168329752008896411
+    second: BS01Radames_lowmelee_25
+  - first:
+      213: 650051487540242445
+    second: BS01Radames_lowmelee_26
+  - first:
+      213: 7574490240774233758
+    second: BS01Radames_lowmelee_27
+  - first:
+      213: -6845383048497113865
+    second: BS01Radames_lowmelee_28
+  - first:
+      213: -2352149659667832413
+    second: BS01Radames_lowmelee_29
+  - first:
+      213: -9158195910098804008
+    second: BS01Radames_lowmelee_000
+  - first:
+      213: 9023072284296562707
+    second: BS01Radames_lowmelee_001
+  - first:
+      213: 927432495394570722
+    second: BS01Radames_lowmelee_002
+  - first:
+      213: -1939230326539250865
+    second: BS01Radames_lowmelee_003
+  - first:
+      213: -4295716266742246741
+    second: BS01Radames_lowmelee_004
+  - first:
+      213: 2490864188669684855
+    second: BS01Radames_lowmelee_005
+  - first:
+      213: 1110686319877247355
+    second: BS01Radames_lowmelee_006
+  - first:
+      213: -3526637418042915114
+    second: BS01Radames_lowmelee_007
+  - first:
+      213: 1936908512280924609
+    second: BS01Radames_lowmelee_008
+  - first:
+      213: 2905468007820428088
+    second: BS01Radames_lowmelee_009
+  - first:
+      213: 547899243265722419
+    second: BS01Radames_lowmelee_010
+  - first:
+      213: 5048670453767271178
+    second: BS01Radames_lowmelee_011
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_000
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 0
+        width: 200
+        height: 143
+      alignment: 9
+      pivot: {x: 0.7949999, y: 0.006993007}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2202b875d87e080800000000000000
+      internalID: -9158195910098804008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_001
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 145
+        width: 181
+        height: 148
+      alignment: 9
+      pivot: {x: 0.3756906, y: 0.006756757}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3184b20bf64683d70800000000000000
+      internalID: 9023072284296562707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 309
+        width: 248
+        height: 145
+      alignment: 9
+      pivot: {x: 0.35080644, y: 0.04137931}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1c529d0f6eedc00800000000000000
+      internalID: 927432495394570722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_003
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 309
+        width: 204
+        height: 155
+      alignment: 9
+      pivot: {x: 0.29411766, y: 0.04516129}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4396f0ea487615e0800000000000000
+      internalID: -1939230326539250865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 294
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044871796}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba216f8a0dc8264c0800000000000000
+      internalID: -4295716266742246741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_005
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 295
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5118644, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ce56d48c3519220800000000000000
+      internalID: 2490864188669684855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_006
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 155
+        width: 295
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5118644, y: 0.02631579}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b715b21c253f96f00800000000000000
+      internalID: 1110686319877247355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 158
+        width: 262
+        height: 149
+      alignment: 9
+      pivot: {x: 0.47709924, y: 0.026845638}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d683f504fdde0fc0800000000000000
+      internalID: -3526637418042915114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_008
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 0
+        width: 171
+        height: 137
+      alignment: 9
+      pivot: {x: 0.34502923, y: 0.00729927}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c15fec970841ea10800000000000000
+      internalID: 1936908512280924609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_009
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 295
+        width: 151
+        height: 145
+      alignment: 9
+      pivot: {x: 0.37086093, y: 0.0068965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833066062cb425820800000000000000
+      internalID: 2905468007820428088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_010
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 145
+        width: 150
+        height: 148
+      alignment: 9
+      pivot: {x: 0.39333335, y: 0.006756757}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3380f8775778a9700800000000000000
+      internalID: 547899243265722419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_lowmelee_011
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 295
+        width: 153
+        height: 149
+      alignment: 9
+      pivot: {x: 0.39869282, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03fec8570b701640800000000000000
+      internalID: 5048670453767271178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS01Radames_lowmelee_0: -2679474126134128085
+      BS01Radames_lowmelee_000: -9158195910098804008
+      BS01Radames_lowmelee_001: 9023072284296562707
+      BS01Radames_lowmelee_002: 927432495394570722
+      BS01Radames_lowmelee_003: -1939230326539250865
+      BS01Radames_lowmelee_004: -4295716266742246741
+      BS01Radames_lowmelee_005: 2490864188669684855
+      BS01Radames_lowmelee_006: 1110686319877247355
+      BS01Radames_lowmelee_007: -3526637418042915114
+      BS01Radames_lowmelee_008: 1936908512280924609
+      BS01Radames_lowmelee_009: 2905468007820428088
+      BS01Radames_lowmelee_010: 547899243265722419
+      BS01Radames_lowmelee_011: 5048670453767271178
+      BS01Radames_lowmelee_1: 5682002864823679211
+      BS01Radames_lowmelee_10: -5387756480679457137
+      BS01Radames_lowmelee_11: 7752543474816219951
+      BS01Radames_lowmelee_12: 810988190846427065
+      BS01Radames_lowmelee_13: 7377302546299666714
+      BS01Radames_lowmelee_14: 928126677889052248
+      BS01Radames_lowmelee_15: -3140904057375262323
+      BS01Radames_lowmelee_16: -3920018845054264297
+      BS01Radames_lowmelee_17: 928725562226233064
+      BS01Radames_lowmelee_18: 7581998739288082350
+      BS01Radames_lowmelee_19: -3037686492586059477
+      BS01Radames_lowmelee_2: -1657788125846781050
+      BS01Radames_lowmelee_20: 6063067699828848522
+      BS01Radames_lowmelee_21: 1262677034116693535
+      BS01Radames_lowmelee_22: 3939170141834806088
+      BS01Radames_lowmelee_23: -8355433488197358082
+      BS01Radames_lowmelee_24: -2962434135830587216
+      BS01Radames_lowmelee_25: -2168329752008896411
+      BS01Radames_lowmelee_26: 650051487540242445
+      BS01Radames_lowmelee_27: 7574490240774233758
+      BS01Radames_lowmelee_28: -6845383048497113865
+      BS01Radames_lowmelee_29: -2352149659667832413
+      BS01Radames_lowmelee_3: -1919324249823786509
+      BS01Radames_lowmelee_4: -3958175702870950556
+      BS01Radames_lowmelee_5: 5769229656614229771
+      BS01Radames_lowmelee_6: 7393530593949084346
+      BS01Radames_lowmelee_7: -6016423175924186583
+      BS01Radames_lowmelee_8: -6918288473570084366
+      BS01Radames_lowmelee_9: -8129036662526896019
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

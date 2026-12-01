@@ -1,0 +1,1493 @@
+fileFormatVersion: 2
+guid: b3ac9cc06c984344ab4c0fc36c8f3ea9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7800187495448921024
+    second: BS01Radames_charge2_0
+  - first:
+      213: -2968590673755672637
+    second: BS01Radames_charge2_1
+  - first:
+      213: 5868864797219085923
+    second: BS01Radames_charge2_2
+  - first:
+      213: -8711671595514253479
+    second: BS01Radames_charge2_3
+  - first:
+      213: -2351376485242458662
+    second: BS01Radames_charge2_4
+  - first:
+      213: 7822190440028462710
+    second: BS01Radames_charge2_5
+  - first:
+      213: -7545945399530093342
+    second: BS01Radames_charge2_6
+  - first:
+      213: -8847327361094740878
+    second: BS01Radames_charge2_7
+  - first:
+      213: 8098696466864007385
+    second: BS01Radames_charge2_8
+  - first:
+      213: 2997929749009258641
+    second: BS01Radames_charge2_9
+  - first:
+      213: -5324409097768373184
+    second: BS01Radames_charge2_10
+  - first:
+      213: 7126988795422532293
+    second: BS01Radames_charge2_11
+  - first:
+      213: -6632778899384813758
+    second: BS01Radames_charge2_12
+  - first:
+      213: 6499663045599550622
+    second: BS01Radames_charge2_13
+  - first:
+      213: 5254643962628107607
+    second: BS01Radames_charge2_14
+  - first:
+      213: -1053000624912563023
+    second: BS01Radames_charge2_15
+  - first:
+      213: 2040055936264256914
+    second: BS01Radames_charge2_16
+  - first:
+      213: -5508384263922579822
+    second: BS01Radames_charge2_17
+  - first:
+      213: -8558290110196230449
+    second: BS01Radames_charge2_18
+  - first:
+      213: -2413318671600563057
+    second: BS01Radames_charge2_19
+  - first:
+      213: 4809828700941813904
+    second: BS01Radames_charge2_20
+  - first:
+      213: 4177049196144214233
+    second: BS01Radames_charge2_21
+  - first:
+      213: 3060130920215945866
+    second: BS01Radames_charge2_22
+  - first:
+      213: -6968056242498657488
+    second: BS01Radames_charge2_23
+  - first:
+      213: 968325924029601284
+    second: BS01Radames_charge2_24
+  - first:
+      213: 766631661686286749
+    second: BS01Radames_charge2_25
+  - first:
+      213: 748847383269867929
+    second: BS01Radames_charge2_26
+  - first:
+      213: -6000903103596166897
+    second: BS01Radames_charge2_27
+  - first:
+      213: 839227574327378699
+    second: BS01Radames_charge2_28
+  - first:
+      213: -1436989835100795928
+    second: BS01Radames_charge2_29
+  - first:
+      213: 1186208394900746656
+    second: BS01Radames_charge2_30
+  - first:
+      213: -1254665755365116151
+    second: BS01Radames_charge2_31
+  - first:
+      213: 8799670776373190716
+    second: BS01Radames_charge2_32
+  - first:
+      213: 8402966556397424502
+    second: BS01Radames_charge2_33
+  - first:
+      213: -7949909526620745550
+    second: BS01Radames_charge2_34
+  - first:
+      213: 5572719634238238122
+    second: BS01Radames_charge2_35
+  - first:
+      213: -3642008667909111782
+    second: BS01Radames_charge2_36
+  - first:
+      213: -426419371396492249
+    second: BS01Radames_charge2_37
+  - first:
+      213: 9005064796922339130
+    second: BS01Radames_charge2_38
+  - first:
+      213: 2513670177809503520
+    second: BS01Radames_charge2_39
+  - first:
+      213: 6123477395093220641
+    second: BS01Radames_charge2_40
+  - first:
+      213: -2348741721150508687
+    second: BS01Radames_charge2_41
+  - first:
+      213: 571777791949614508
+    second: BS01Radames_charge2_42
+  - first:
+      213: 4301682071525303461
+    second: BS01Radames_charge2_43
+  - first:
+      213: -5938120631209520204
+    second: BS01Radames_charge2_44
+  - first:
+      213: 4041584166319138666
+    second: BS01Radames_charge2_45
+  - first:
+      213: 4789470336170055233
+    second: BS01Radames_charge2_46
+  - first:
+      213: -3563495387431146474
+    second: BS01Radames_charge2_47
+  - first:
+      213: 6888733799383738791
+    second: BS01Radames_charge2_48
+  - first:
+      213: -7256738752430979709
+    second: BS01Radames_charge2_49
+  - first:
+      213: 8568508932821631860
+    second: BS01Radames_charge2_50
+  - first:
+      213: 7933181933575681247
+    second: BS01Radames_charge2_51
+  - first:
+      213: -8556312073248302178
+    second: BS01Radames_charge2_52
+  - first:
+      213: 2656694441863950050
+    second: BS01Radames_charge2_53
+  - first:
+      213: -2410770565096992242
+    second: BS01Radames_charge2_54
+  - first:
+      213: 5605358737003011745
+    second: BS01Radames_charge2_55
+  - first:
+      213: 6819713834012733770
+    second: BS01Radames_charge2_56
+  - first:
+      213: -4868147756034137885
+    second: BS01Radames_charge2_57
+  - first:
+      213: 4598662502265404776
+    second: BS01Radames_charge2_58
+  - first:
+      213: 4861545763522350748
+    second: BS01Radames_charge2_59
+  - first:
+      213: 2937635490974463937
+    second: BS01Radames_charge2_60
+  - first:
+      213: -238761839895563670
+    second: BS01Radames_charge2_61
+  - first:
+      213: -5211631950102916584
+    second: BS01Radames_charge2_62
+  - first:
+      213: 1600262186300836089
+    second: BS01Radames_charge2_63
+  - first:
+      213: 155617882429776825
+    second: BS01Radames_charge2_000
+  - first:
+      213: -8788842313259610868
+    second: BS01Radames_charge2_001
+  - first:
+      213: 6387652608274756474
+    second: BS01Radames_charge2_002
+  - first:
+      213: -8128437169913153249
+    second: BS01Radames_charge2_003
+  - first:
+      213: -6664608871262461262
+    second: BS01Radames_charge2_004
+  - first:
+      213: -282328170355328573
+    second: BS01Radames_charge2_005
+  - first:
+      213: 7116426366017376152
+    second: BS01Radames_charge2_006
+  - first:
+      213: 1170231425559986814
+    second: BS01Radames_charge2_007
+  - first:
+      213: -3773176749063176499
+    second: BS01Radames_charge2_008
+  - first:
+      213: -8746509308838405837
+    second: BS01Radames_charge2_009
+  - first:
+      213: -6810439723412908522
+    second: BS01Radames_charge2_010
+  - first:
+      213: -496490237963290055
+    second: BS01Radames_charge2_011
+  - first:
+      213: 3250934228516276881
+    second: BS01Radames_charge2_012
+  - first:
+      213: -1688245150475944332
+    second: BS01Radames_charge2_013
+  - first:
+      213: 9172994254070135411
+    second: BS01Radames_charge2_014
+  - first:
+      213: 2396556321809503834
+    second: BS01Radames_charge2_015
+  - first:
+      213: -6518344498236113210
+    second: BS01Radames_charge2_016
+  - first:
+      213: 4155921574730224675
+    second: BS01Radames_charge2_017
+  - first:
+      213: -2444483333519787229
+    second: BS01Radames_charge2_018
+  - first:
+      213: 4377238008144300247
+    second: BS01Radames_charge2_019
+  - first:
+      213: 2234922051634913670
+    second: BS01Radames_charge2_020
+  - first:
+      213: -441725630281707206
+    second: BS01Radames_charge2_021
+  - first:
+      213: -6165682711775268158
+    second: BS01Radames_charge2_022
+  - first:
+      213: 7248311693170802820
+    second: BS01Radames_charge2_023
+  - first:
+      213: -6855917240042978064
+    second: BS01Radames_charge2_024
+  - first:
+      213: 6642124187461024868
+    second: BS01Radames_charge2_025
+  - first:
+      213: 6032718192994095466
+    second: BS01Radames_charge2_026
+  - first:
+      213: -4860587401916042538
+    second: BS01Radames_charge2_027
+  - first:
+      213: -6433386744900835075
+    second: BS01Radames_charge2_028
+  - first:
+      213: -6951827503041067307
+    second: BS01Radames_charge2_029
+  - first:
+      213: 7381727748145144598
+    second: BS01Radames_charge2_030
+  - first:
+      213: -1625304222779179081
+    second: BS01Radames_charge2_031
+  - first:
+      213: 8247794198219899230
+    second: BS01Radames_charge2_032
+  - first:
+      213: 5808035889670110390
+    second: BS01Radames_charge2_033
+  - first:
+      213: 8689828159891897662
+    second: BS01Radames_charge2_034
+  - first:
+      213: 2269484248955702732
+    second: BS01Radames_charge2_035
+  - first:
+      213: 5474388337989564953
+    second: BS01Radames_charge2_036
+  - first:
+      213: -7380016327681950036
+    second: BS01Radames_charge2_037
+  - first:
+      213: -4873333582640586911
+    second: BS01Radames_charge2_038
+  - first:
+      213: 4291795992793264149
+    second: BS01Radames_charge2_039
+  - first:
+      213: -5185484941063936539
+    second: BS01Radames_charge2_040
+  - first:
+      213: 7393064545420938629
+    second: BS01Radames_charge2_041
+  - first:
+      213: 1713383540884074774
+    second: BS01Radames_charge2_042
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BS01Radames_charge2_000
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 0
+        width: 176
+        height: 200
+      alignment: 9
+      pivot: {x: 0.47727272, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3eceab3add82200800000000000000
+      internalID: 155617882429776825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_001
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 605
+        width: 170
+        height: 197
+      alignment: 9
+      pivot: {x: 0.49411765, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d0d3b3b72c70680800000000000000
+      internalID: -8788842313259610868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_002
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 804
+        width: 169
+        height: 197
+      alignment: 9
+      pivot: {x: 0.49704143, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7370d8343085a850800000000000000
+      internalID: 6387652608274756474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_003
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 770
+        width: 155
+        height: 213
+      alignment: 9
+      pivot: {x: 0.5225806, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19be34d57df13f80800000000000000
+      internalID: -8128437169913153249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_004
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 397
+        width: 137
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5985401, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2eb7dca8d8283a0800000000000000
+      internalID: -6664608871262461262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_005
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 603
+        width: 132
+        height: 225
+      alignment: 9
+      pivot: {x: 0.72727275, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c972ef5608f41cf0800000000000000
+      internalID: -282328170355328573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_006
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 176
+        width: 138
+        height: 215
+      alignment: 9
+      pivot: {x: 0.73913044, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f80b05310a2c260800000000000000
+      internalID: 7116426366017376152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_007
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 147
+        width: 141
+        height: 203
+      alignment: 9
+      pivot: {x: 0.73758864, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e728089084f7d3010800000000000000
+      internalID: 1170231425559986814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 691
+        width: 152
+        height: 221
+      alignment: 9
+      pivot: {x: 0.7565789, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce7355ecbbf2abc0800000000000000
+      internalID: -3773176749063176499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 463
+        width: 152
+        height: 226
+      alignment: 9
+      pivot: {x: 0.7565789, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3391a06ef182e9680800000000000000
+      internalID: -8746509308838405837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 163
+        height: 229
+      alignment: 9
+      pivot: {x: 0.77300614, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61693c1a7257c71a0800000000000000
+      internalID: -6810439723412908522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 167
+        height: 230
+      alignment: 9
+      pivot: {x: 0.7784431, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93abfb352cc1c19f0800000000000000
+      internalID: -496490237963290055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_012
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 0
+        width: 167
+        height: 197
+      alignment: 9
+      pivot: {x: 0.7784431, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a0fd6e473ad1d20800000000000000
+      internalID: 3250934228516276881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_013
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 399
+        width: 152
+        height: 202
+      alignment: 9
+      pivot: {x: 0.7565789, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47efa18faf52298e0800000000000000
+      internalID: -1688245150475944332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_014
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 190
+        width: 152
+        height: 207
+      alignment: 9
+      pivot: {x: 0.7565789, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37abc886ca50d4f70800000000000000
+      internalID: 9172994254070135411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_015
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 630
+        width: 152
+        height: 208
+      alignment: 9
+      pivot: {x: 0.7565789, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a561ca5f647424120800000000000000
+      internalID: 2396556321809503834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_016
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 393
+        width: 152
+        height: 193
+      alignment: 9
+      pivot: {x: 0.7565789, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ceb30be6303a85a0800000000000000
+      internalID: -6518344498236113210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_017
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 588
+        width: 152
+        height: 192
+      alignment: 9
+      pivot: {x: 0.7565789, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3245d2837accca930800000000000000
+      internalID: 4155921574730224675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_018
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 830
+        width: 152
+        height: 193
+      alignment: 9
+      pivot: {x: 0.7565789, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bb03e0c53731ed0800000000000000
+      internalID: -2444483333519787229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_019
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 782
+        width: 152
+        height: 192
+      alignment: 9
+      pivot: {x: 0.7565789, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d887ccd6c21fbc30800000000000000
+      internalID: 4377238008144300247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_020
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 352
+        width: 128
+        height: 205
+      alignment: 9
+      pivot: {x: 0.7109375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681e26cc3c9040f10800000000000000
+      internalID: 2234922051634913670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_021
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 840
+        width: 133
+        height: 178
+      alignment: 9
+      pivot: {x: 0.65413535, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a319fde21ecaed9f0800000000000000
+      internalID: -441725630281707206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_022
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 147
+        width: 179
+        height: 137
+      alignment: 9
+      pivot: {x: 0.48603353, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c23ed6ad381f6aa0800000000000000
+      internalID: -6165682711775268158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_023
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 0
+        width: 203
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5221675, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48081cce41d279460800000000000000
+      internalID: 7248311693170802820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_024
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 147
+        width: 183
+        height: 138
+      alignment: 9
+      pivot: {x: 0.4863388, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f403c92893ead0a0800000000000000
+      internalID: -6855917240042978064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_025
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 0
+        width: 184
+        height: 141
+      alignment: 9
+      pivot: {x: 0.52717394, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46cf4abc1c09d2c50800000000000000
+      internalID: 6642124187461024868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_026
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 0
+        width: 204
+        height: 145
+      alignment: 9
+      pivot: {x: 0.53431374, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61137bdb3588b350800000000000000
+      internalID: 6032718192994095466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_027
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 0
+        width: 197
+        height: 144
+      alignment: 9
+      pivot: {x: 0.4720812, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d23e0da289bb8cb0800000000000000
+      internalID: -4860587401916042538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_028
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 0
+        width: 195
+        height: 143
+      alignment: 9
+      pivot: {x: 0.48205128, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8aa7f47d408b6a0800000000000000
+      internalID: -6433386744900835075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_029
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 0
+        width: 171
+        height: 174
+      alignment: 9
+      pivot: {x: 0.47368422, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d64275e7b5268f90800000000000000
+      internalID: -6951827503041067307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_030
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 0
+        width: 168
+        height: 188
+      alignment: 9
+      pivot: {x: 0.3690476, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613e5d0e64a217660800000000000000
+      internalID: 7381727748145144598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_031
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 579
+        width: 175
+        height: 189
+      alignment: 9
+      pivot: {x: 0.36, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bffd4dab62c179e0800000000000000
+      internalID: -1625304222779179081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_032
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 194
+        width: 180
+        height: 193
+      alignment: 9
+      pivot: {x: 0.35555556, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51cc65ef1d067270800000000000000
+      internalID: 8247794198219899230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_033
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 183
+        height: 192
+      alignment: 9
+      pivot: {x: 0.35519126, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcb18e8ed94a9050800000000000000
+      internalID: 5808035889670110390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_034
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 389
+        width: 183
+        height: 188
+      alignment: 9
+      pivot: {x: 0.36612022, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3dfa85bba8789870800000000000000
+      internalID: 8689828159891897662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_035
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 750
+        width: 101
+        height: 175
+      alignment: 9
+      pivot: {x: 0.20792079, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd495276e3de7f10800000000000000
+      internalID: 2269484248955702732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_036
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 462
+        width: 101
+        height: 174
+      alignment: 9
+      pivot: {x: 0.20792079, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ab868503fe8fb40800000000000000
+      internalID: 5474388337989564953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_037
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 638
+        width: 101
+        height: 174
+      alignment: 9
+      pivot: {x: 0.20792079, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae3fef304ae49990800000000000000
+      internalID: -7380016327681950036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_038
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 287
+        width: 102
+        height: 173
+      alignment: 9
+      pivot: {x: 0.20588236, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16fd9b63de07e5cb0800000000000000
+      internalID: -4873333582640586911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_039
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 559
+        width: 128
+        height: 189
+      alignment: 9
+      pivot: {x: 0.359375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51033ee67b58f8b30800000000000000
+      internalID: 4291795992793264149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_040
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 199
+        width: 165
+        height: 196
+      alignment: 9
+      pivot: {x: 0.45454547, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e52fb38be47908b0800000000000000
+      internalID: -5185484941063936539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_041
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 404
+        width: 174
+        height: 199
+      alignment: 9
+      pivot: {x: 0.4770115, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d895fa801799660800000000000000
+      internalID: 7393064545420938629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BS01Radames_charge2_042
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 202
+        width: 176
+        height: 200
+      alignment: 9
+      pivot: {x: 0.47727272, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6117566a04927c710800000000000000
+      internalID: 1713383540884074774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BS01Radames_charge2_0: -7800187495448921024
+      BS01Radames_charge2_000: 155617882429776825
+      BS01Radames_charge2_001: -8788842313259610868
+      BS01Radames_charge2_002: 6387652608274756474
+      BS01Radames_charge2_003: -8128437169913153249
+      BS01Radames_charge2_004: -6664608871262461262
+      BS01Radames_charge2_005: -282328170355328573
+      BS01Radames_charge2_006: 7116426366017376152
+      BS01Radames_charge2_007: 1170231425559986814
+      BS01Radames_charge2_008: -3773176749063176499
+      BS01Radames_charge2_009: -8746509308838405837
+      BS01Radames_charge2_010: -6810439723412908522
+      BS01Radames_charge2_011: -496490237963290055
+      BS01Radames_charge2_012: 3250934228516276881
+      BS01Radames_charge2_013: -1688245150475944332
+      BS01Radames_charge2_014: 9172994254070135411
+      BS01Radames_charge2_015: 2396556321809503834
+      BS01Radames_charge2_016: -6518344498236113210
+      BS01Radames_charge2_017: 4155921574730224675
+      BS01Radames_charge2_018: -2444483333519787229
+      BS01Radames_charge2_019: 4377238008144300247
+      BS01Radames_charge2_020: 2234922051634913670
+      BS01Radames_charge2_021: -441725630281707206
+      BS01Radames_charge2_022: -6165682711775268158
+      BS01Radames_charge2_023: 7248311693170802820
+      BS01Radames_charge2_024: -6855917240042978064
+      BS01Radames_charge2_025: 6642124187461024868
+      BS01Radames_charge2_026: 6032718192994095466
+      BS01Radames_charge2_027: -4860587401916042538
+      BS01Radames_charge2_028: -6433386744900835075
+      BS01Radames_charge2_029: -6951827503041067307
+      BS01Radames_charge2_030: 7381727748145144598
+      BS01Radames_charge2_031: -1625304222779179081
+      BS01Radames_charge2_032: 8247794198219899230
+      BS01Radames_charge2_033: 5808035889670110390
+      BS01Radames_charge2_034: 8689828159891897662
+      BS01Radames_charge2_035: 2269484248955702732
+      BS01Radames_charge2_036: 5474388337989564953
+      BS01Radames_charge2_037: -7380016327681950036
+      BS01Radames_charge2_038: -4873333582640586911
+      BS01Radames_charge2_039: 4291795992793264149
+      BS01Radames_charge2_040: -5185484941063936539
+      BS01Radames_charge2_041: 7393064545420938629
+      BS01Radames_charge2_042: 1713383540884074774
+      BS01Radames_charge2_1: -2968590673755672637
+      BS01Radames_charge2_10: -5324409097768373184
+      BS01Radames_charge2_11: 7126988795422532293
+      BS01Radames_charge2_12: -6632778899384813758
+      BS01Radames_charge2_13: 6499663045599550622
+      BS01Radames_charge2_14: 5254643962628107607
+      BS01Radames_charge2_15: -1053000624912563023
+      BS01Radames_charge2_16: 2040055936264256914
+      BS01Radames_charge2_17: -5508384263922579822
+      BS01Radames_charge2_18: -8558290110196230449
+      BS01Radames_charge2_19: -2413318671600563057
+      BS01Radames_charge2_2: 5868864797219085923
+      BS01Radames_charge2_20: 4809828700941813904
+      BS01Radames_charge2_21: 4177049196144214233
+      BS01Radames_charge2_22: 3060130920215945866
+      BS01Radames_charge2_23: -6968056242498657488
+      BS01Radames_charge2_24: 968325924029601284
+      BS01Radames_charge2_25: 766631661686286749
+      BS01Radames_charge2_26: 748847383269867929
+      BS01Radames_charge2_27: -6000903103596166897
+      BS01Radames_charge2_28: 839227574327378699
+      BS01Radames_charge2_29: -1436989835100795928
+      BS01Radames_charge2_3: -8711671595514253479
+      BS01Radames_charge2_30: 1186208394900746656
+      BS01Radames_charge2_31: -1254665755365116151
+      BS01Radames_charge2_32: 8799670776373190716
+      BS01Radames_charge2_33: 8402966556397424502
+      BS01Radames_charge2_34: -7949909526620745550
+      BS01Radames_charge2_35: 5572719634238238122
+      BS01Radames_charge2_36: -3642008667909111782
+      BS01Radames_charge2_37: -426419371396492249
+      BS01Radames_charge2_38: 9005064796922339130
+      BS01Radames_charge2_39: 2513670177809503520
+      BS01Radames_charge2_4: -2351376485242458662
+      BS01Radames_charge2_40: 6123477395093220641
+      BS01Radames_charge2_41: -2348741721150508687
+      BS01Radames_charge2_42: 571777791949614508
+      BS01Radames_charge2_43: 4301682071525303461
+      BS01Radames_charge2_44: -5938120631209520204
+      BS01Radames_charge2_45: 4041584166319138666
+      BS01Radames_charge2_46: 4789470336170055233
+      BS01Radames_charge2_47: -3563495387431146474
+      BS01Radames_charge2_48: 6888733799383738791
+      BS01Radames_charge2_49: -7256738752430979709
+      BS01Radames_charge2_5: 7822190440028462710
+      BS01Radames_charge2_50: 8568508932821631860
+      BS01Radames_charge2_51: 7933181933575681247
+      BS01Radames_charge2_52: -8556312073248302178
+      BS01Radames_charge2_53: 2656694441863950050
+      BS01Radames_charge2_54: -2410770565096992242
+      BS01Radames_charge2_55: 5605358737003011745
+      BS01Radames_charge2_56: 6819713834012733770
+      BS01Radames_charge2_57: -4868147756034137885
+      BS01Radames_charge2_58: 4598662502265404776
+      BS01Radames_charge2_59: 4861545763522350748
+      BS01Radames_charge2_6: -7545945399530093342
+      BS01Radames_charge2_60: 2937635490974463937
+      BS01Radames_charge2_61: -238761839895563670
+      BS01Radames_charge2_62: -5211631950102916584
+      BS01Radames_charge2_63: 1600262186300836089
+      BS01Radames_charge2_7: -8847327361094740878
+      BS01Radames_charge2_8: 8098696466864007385
+      BS01Radames_charge2_9: 2997929749009258641
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

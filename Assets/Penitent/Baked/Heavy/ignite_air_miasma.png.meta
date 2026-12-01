@@ -1,0 +1,653 @@
+fileFormatVersion: 2
+guid: e6c13b4d9917cc94c86401b8e89df867
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3650206912017772050
+    second: ignite_air_miasma_0
+  - first:
+      213: -6139928470330331864
+    second: ignite_air_miasma_1
+  - first:
+      213: 5417299452335820907
+    second: ignite_air_miasma_2
+  - first:
+      213: 2629564121546761109
+    second: ignite_air_miasma_3
+  - first:
+      213: -8442659018717393039
+    second: ignite_air_miasma_4
+  - first:
+      213: 9035917325381525079
+    second: ignite_air_miasma_5
+  - first:
+      213: 7731244514380101059
+    second: ignite_air_miasma_6
+  - first:
+      213: -555947282867475579
+    second: ignite_air_miasma_7
+  - first:
+      213: 2666693534728977733
+    second: ignite_air_miasma_8
+  - first:
+      213: 5807134216341073702
+    second: ignite_air_miasma_9
+  - first:
+      213: 5694241369849336447
+    second: ignite_air_miasma_10
+  - first:
+      213: -3191224174043649092
+    second: ignite_air_miasma_11
+  - first:
+      213: -3515688972191180661
+    second: ignite_air_miasma_12
+  - first:
+      213: 2840879365205394062
+    second: ignite_air_miasma_13
+  - first:
+      213: 5827542558063083207
+    second: ignite_air_miasma_14
+  - first:
+      213: -8748885783356221851
+    second: ignite_air_miasma_15
+  - first:
+      213: 548535500594219855
+    second: ignite_air_miasma_16
+  - first:
+      213: 2158613748977450992
+    second: ignite_air_miasma_17
+  - first:
+      213: -8537143638985591158
+    second: ignite_air_miasma_18
+  - first:
+      213: 4214459929968557742
+    second: ignite_air_miasma_19
+  - first:
+      213: -6517641300862051864
+    second: ignite_air_miasma_20
+  - first:
+      213: 6556116092114339357
+    second: ignite_air_miasma_21
+  - first:
+      213: -6729066235530878045
+    second: ignite_air_miasma_22
+  - first:
+      213: 5175090337005189716
+    second: ignite_air_miasma_23
+  - first:
+      213: -2585464865457451297
+    second: ignite_air_miasma_24
+  - first:
+      213: -6117902348351701642
+    second: ignite_air_miasma_25
+  - first:
+      213: -165079503242429571
+    second: ignite_air_miasma_26
+  - first:
+      213: 2061889375602596058
+    second: ignite_air_miasma_27
+  - first:
+      213: -4061930776475726806
+    second: ignite_air_miasma_28
+  - first:
+      213: 8883191278839800609
+    second: ignite_air_miasma_29
+  - first:
+      213: -545643459147946200
+    second: ignite_air_miasma_30
+  - first:
+      213: -4125043607983308910
+    second: ignite_air_miasma_31
+  - first:
+      213: 4000375468083925914
+    second: ignite_air_miasma_32
+  - first:
+      213: 1602775748067299616
+    second: ignite_air_miasma_33
+  - first:
+      213: 2951623408103230481
+    second: ignite_air_miasma_34
+  - first:
+      213: -6988424513015632422
+    second: ignite_air_miasma_35
+  - first:
+      213: 2150203061476582386
+    second: ignite_air_miasma_36
+  - first:
+      213: 8793325123989857026
+    second: ignite_air_miasma_37
+  - first:
+      213: 898358064774337780
+    second: ignite_air_miasma_38
+  - first:
+      213: -4058177806412959713
+    second: ignite_air_miasma_39
+  - first:
+      213: -2165352364363547718
+    second: ignite_air_miasma_40
+  - first:
+      213: -3720930906974200146
+    second: ignite_air_miasma_41
+  - first:
+      213: 6802004492276399366
+    second: ignite_air_miasma_42
+  - first:
+      213: -2916216802995327175
+    second: ignite_air_miasma_43
+  - first:
+      213: 4116304656545196814
+    second: ignite_air_miasma_44
+  - first:
+      213: -1809657480001954105
+    second: ignite_air_miasma_45
+  - first:
+      213: 8855457859473511173
+    second: ignite_air_miasma_46
+  - first:
+      213: -3101616968716614815
+    second: ignite_air_miasma_47
+  - first:
+      213: -854847798882966312
+    second: ignite_air_miasma_48
+  - first:
+      213: 7025355408243818199
+    second: ignite_air_miasma_49
+  - first:
+      213: -435384248908448114
+    second: ignite_air_miasma_50
+  - first:
+      213: 5579681215139407048
+    second: ignite_air_miasma_51
+  - first:
+      213: 4612888091338511821
+    second: ignite_air_miasma_52
+  - first:
+      213: -8289482701067301356
+    second: ignite_air_miasma_53
+  - first:
+      213: -1875437141546002930
+    second: ignite_air_miasma_54
+  - first:
+      213: 2519076829468382682
+    second: ignite_air_miasma_55
+  - first:
+      213: 6933215376755274978
+    second: ignite_air_miasma_56
+  - first:
+      213: 1882030796989937580
+    second: ignite_air_miasma_57
+  - first:
+      213: -6773679766332283529
+    second: ignite_air_miasma_58
+  - first:
+      213: -5041530919374278094
+    second: ignite_air_miasma_59
+  - first:
+      213: -6198488027050403655
+    second: ignite_air_miasma_60
+  - first:
+      213: 3584505911840480763
+    second: ignite_air_miasma_61
+  - first:
+      213: -116157153039606296
+    second: ignite_air_miasma_000
+  - first:
+      213: 7790633434278772018
+    second: ignite_air_miasma_001
+  - first:
+      213: -4722476727139360588
+    second: ignite_air_miasma_002
+  - first:
+      213: -3739308598999342302
+    second: ignite_air_miasma_003
+  - first:
+      213: 1027020542761422798
+    second: ignite_air_miasma_004
+  - first:
+      213: 4371887594820413190
+    second: ignite_air_miasma_005
+  - first:
+      213: 1278877635782520860
+    second: ignite_air_miasma_006
+  - first:
+      213: 5435675133160940642
+    second: ignite_air_miasma_007
+  - first:
+      213: -6075114547485834379
+    second: ignite_air_miasma_008
+  - first:
+      213: -8653540484544059732
+    second: ignite_air_miasma_009
+  - first:
+      213: -5333577555377431225
+    second: ignite_air_miasma_010
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ignite_air_miasma_000
+      rect:
+        serializedVersion: 2
+        x: 61.076122
+        y: 449.0761
+        width: 55.84776
+        height: 75.89713
+      alignment: 9
+      pivot: {x: 0.5179058, y: -0.09165181}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed14fa4fa3536ef0800000000000000
+      internalID: -116157153039606296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_miasma_001
+      rect:
+        serializedVersion: 2
+        x: 234.01291
+        y: 448.0761
+        width: 105.910965
+        height: 80.84776
+      alignment: 9
+      pivot: {x: 0.33978626, y: -0.073670685}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23db779f4d3ed1c60800000000000000
+      internalID: 7790633434278772018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_miasma_002
+      rect:
+        serializedVersion: 2
+        x: 375.0761
+        y: 420
+        width: 163.8991
+        height: 133.98709
+      alignment: 9
+      pivot: {x: 0.45713425, y: 0.16509053}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b02fcaff64667eb0800000000000000
+      internalID: -4722476727139360588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_miasma_003
+      rect:
+        serializedVersion: 2
+        x: 12.012913
+        y: 280
+        width: 163.91096
+        height: 138.98709
+      alignment: 9
+      pivot: {x: 0.47578934, y: 0.15915148}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223a41314ae4b1cc0800000000000000
+      internalID: -3739308598999342302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_miasma_004
+      rect:
+        serializedVersion: 2
+        x: 195.14935
+        y: 280
+        width: 160.79933
+        height: 136.98709
+      alignment: 9
+      pivot: {x: 0.46549103, y: 0.16147508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfc2540eb5b04e00800000000000000
+      internalID: 1027020542761422798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_miasma_005
+      rect:
+        serializedVersion: 2
+        x: 378.0129
+        y: 280
+        width: 149.96034
+        height: 135.98709
+      alignment: 9
+      pivot: {x: 0.48004085, y: 0.1626625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607253faa901cac30800000000000000
+      internalID: 4371887594820413190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_miasma_006
+      rect:
+        serializedVersion: 2
+        x: 12.012913
+        y: 140
+        width: 144.96034
+        height: 138.98709
+      alignment: 9
+      pivot: {x: 0.53798914, y: 0.15915148}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1032081f6c7fb110800000000000000
+      internalID: 1278877635782520860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_miasma_007
+      rect:
+        serializedVersion: 2
+        x: 201.07613
+        y: 143.02675
+        width: 125.887596
+        height: 122.96034
+      alignment: 9
+      pivot: {x: 0.5475033, y: 0.15527976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2646b72fbb56f6b40800000000000000
+      internalID: 5435675133160940642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_miasma_008
+      rect:
+        serializedVersion: 2
+        x: 387.05133
+        y: 142.07613
+        width: 118.87256
+        height: 100.89713
+      alignment: 9
+      pivot: {x: 0.5295475, y: 0.19865653}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5738c43a18bd0bba0800000000000000
+      internalID: -6075114547485834379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_miasma_009
+      rect:
+        serializedVersion: 2
+        x: 21.07612
+        y: 2.026751
+        width: 112.91097
+        height: 91.91505
+      alignment: 9
+      pivot: {x: 0.6104268, y: 0.21860676}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca62a4917c278e780800000000000000
+      internalID: -8653540484544059732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignite_air_miasma_010
+      rect:
+        serializedVersion: 2
+        x: 206.05637
+        y: 3.026751
+        width: 44.89231
+        height: 85.93034
+      alignment: 9
+      pivot: {x: 1.4243783, y: 0.22219451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d5bbdc8735bf5b0800000000000000
+      internalID: -5333577555377431225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ignite_air_miasma_0: 3650206912017772050
+      ignite_air_miasma_000: -116157153039606296
+      ignite_air_miasma_001: 7790633434278772018
+      ignite_air_miasma_002: -4722476727139360588
+      ignite_air_miasma_003: -3739308598999342302
+      ignite_air_miasma_004: 1027020542761422798
+      ignite_air_miasma_005: 4371887594820413190
+      ignite_air_miasma_006: 1278877635782520860
+      ignite_air_miasma_007: 5435675133160940642
+      ignite_air_miasma_008: -6075114547485834379
+      ignite_air_miasma_009: -8653540484544059732
+      ignite_air_miasma_010: -5333577555377431225
+      ignite_air_miasma_1: -6139928470330331864
+      ignite_air_miasma_10: 5694241369849336447
+      ignite_air_miasma_11: -3191224174043649092
+      ignite_air_miasma_12: -3515688972191180661
+      ignite_air_miasma_13: 2840879365205394062
+      ignite_air_miasma_14: 5827542558063083207
+      ignite_air_miasma_15: -8748885783356221851
+      ignite_air_miasma_16: 548535500594219855
+      ignite_air_miasma_17: 2158613748977450992
+      ignite_air_miasma_18: -8537143638985591158
+      ignite_air_miasma_19: 4214459929968557742
+      ignite_air_miasma_2: 5417299452335820907
+      ignite_air_miasma_20: -6517641300862051864
+      ignite_air_miasma_21: 6556116092114339357
+      ignite_air_miasma_22: -6729066235530878045
+      ignite_air_miasma_23: 5175090337005189716
+      ignite_air_miasma_24: -2585464865457451297
+      ignite_air_miasma_25: -6117902348351701642
+      ignite_air_miasma_26: -165079503242429571
+      ignite_air_miasma_27: 2061889375602596058
+      ignite_air_miasma_28: -4061930776475726806
+      ignite_air_miasma_29: 8883191278839800609
+      ignite_air_miasma_3: 2629564121546761109
+      ignite_air_miasma_30: -545643459147946200
+      ignite_air_miasma_31: -4125043607983308910
+      ignite_air_miasma_32: 4000375468083925914
+      ignite_air_miasma_33: 1602775748067299616
+      ignite_air_miasma_34: 2951623408103230481
+      ignite_air_miasma_35: -6988424513015632422
+      ignite_air_miasma_36: 2150203061476582386
+      ignite_air_miasma_37: 8793325123989857026
+      ignite_air_miasma_38: 898358064774337780
+      ignite_air_miasma_39: -4058177806412959713
+      ignite_air_miasma_4: -8442659018717393039
+      ignite_air_miasma_40: -2165352364363547718
+      ignite_air_miasma_41: -3720930906974200146
+      ignite_air_miasma_42: 6802004492276399366
+      ignite_air_miasma_43: -2916216802995327175
+      ignite_air_miasma_44: 4116304656545196814
+      ignite_air_miasma_45: -1809657480001954105
+      ignite_air_miasma_46: 8855457859473511173
+      ignite_air_miasma_47: -3101616968716614815
+      ignite_air_miasma_48: -854847798882966312
+      ignite_air_miasma_49: 7025355408243818199
+      ignite_air_miasma_5: 9035917325381525079
+      ignite_air_miasma_50: -435384248908448114
+      ignite_air_miasma_51: 5579681215139407048
+      ignite_air_miasma_52: 4612888091338511821
+      ignite_air_miasma_53: -8289482701067301356
+      ignite_air_miasma_54: -1875437141546002930
+      ignite_air_miasma_55: 2519076829468382682
+      ignite_air_miasma_56: 6933215376755274978
+      ignite_air_miasma_57: 1882030796989937580
+      ignite_air_miasma_58: -6773679766332283529
+      ignite_air_miasma_59: -5041530919374278094
+      ignite_air_miasma_6: 7731244514380101059
+      ignite_air_miasma_60: -6198488027050403655
+      ignite_air_miasma_61: 3584505911840480763
+      ignite_air_miasma_7: -555947282867475579
+      ignite_air_miasma_8: 2666693534728977733
+      ignite_air_miasma_9: 5807134216341073702
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

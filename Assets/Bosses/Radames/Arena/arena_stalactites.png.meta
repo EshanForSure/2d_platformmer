@@ -1,0 +1,769 @@
+fileFormatVersion: 2
+guid: f71a6c4a6e3c55541ba5e895b617c0a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1137361734822349166
+    second: arena_stalactites_0
+  - first:
+      213: -7222862530562150162
+    second: arena_stalactites_1
+  - first:
+      213: 1811702298491344725
+    second: arena_stalactites_2
+  - first:
+      213: 5544339845023521933
+    second: arena_stalactites_3
+  - first:
+      213: 5512075670632669123
+    second: arena_stalactites_4
+  - first:
+      213: 2342812177794775877
+    second: arena_stalactites_5
+  - first:
+      213: 3107724855948991595
+    second: arena_stalactites_6
+  - first:
+      213: 8878519216444637915
+    second: arena_stalactites_7
+  - first:
+      213: 5867741612164511574
+    second: arena_stalactites_8
+  - first:
+      213: 6532644111203526845
+    second: arena_stalactites_9
+  - first:
+      213: -4184382436386886952
+    second: arena_stalactites_10
+  - first:
+      213: -3309303171300993597
+    second: arena_stalactites_11
+  - first:
+      213: -1507406435766435704
+    second: arena_stalactites_12
+  - first:
+      213: 3207744512296475515
+    second: arena_stalactites_13
+  - first:
+      213: -8336363706728995139
+    second: arena_stalactites_14
+  - first:
+      213: -1766971728171321637
+    second: arena_stalactites_15
+  - first:
+      213: -3890185540380208219
+    second: arena_stalactites_16
+  - first:
+      213: 3417545584815914543
+    second: arena_stalactites_17
+  - first:
+      213: 1999285651670028793
+    second: arena_stalactites_18
+  - first:
+      213: -1528624007790231893
+    second: arena_stalactites_19
+  - first:
+      213: 6443475905307961639
+    second: arena_stalactites_20
+  - first:
+      213: -7174622787481626451
+    second: arena_stalactites_21
+  - first:
+      213: -3266491792418394436
+    second: arena_stalactites_22
+  - first:
+      213: 3191568645614699879
+    second: arena_stalactites_23
+  - first:
+      213: 6780862524113081538
+    second: arena_stalactites_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 1}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arena_stalactites_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e694539c878b8cf00800000000000000
+      internalID: 1137361734822349166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 130
+        width: 6
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee03d5cfbcc33cb90800000000000000
+      internalID: -7222862530562150162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_2
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 32
+        width: 38
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557d55444a5742910800000000000000
+      internalID: 1811702298491344725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_3
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 41
+        width: 25
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cdba0c6b371fc40800000000000000
+      internalID: 5544339845023521933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_4
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 85
+        width: 58
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf12234e93de7c40800000000000000
+      internalID: 5512075670632669123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_5
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 129
+        width: 8
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bbae05347538020800000000000000
+      internalID: 2342812177794775877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_6
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 41
+        width: 54
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cdd728a4bd02b20800000000000000
+      internalID: 3107724855948991595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_7
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 29
+        width: 10
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd289abdf26d63b70800000000000000
+      internalID: 8878519216444637915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_8
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 53
+        width: 104
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657f7da58e76e6150800000000000000
+      internalID: 5867741612164511574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_9
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 39
+        width: 28
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8655c253d98aa50800000000000000
+      internalID: 6532644111203526845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_10
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 76
+        width: 18
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8daa6ca08561ee5c0800000000000000
+      internalID: -4184382436386886952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_11
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 100
+        width: 69
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5d7849c4ef212d0800000000000000
+      internalID: -3309303171300993597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_12
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 93
+        width: 29
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880010055dd941be0800000000000000
+      internalID: -1507406435766435704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_13
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 70
+        width: 59
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bd3a973a2348c20800000000000000
+      internalID: 3207744512296475515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_14
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 117
+        width: 8
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6a5fd60694f4c80800000000000000
+      internalID: -8336363706728995139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_15
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 78
+        width: 31
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6b03633947a77e0800000000000000
+      internalID: -1766971728171321637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_16
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 74
+        width: 20
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3d643bcd8430ac0800000000000000
+      internalID: -3890185540380208219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_17
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 28
+        width: 47
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e38aa3a9f8d6f20800000000000000
+      internalID: 3417545584815914543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_18
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 74
+        width: 25
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1d35025b3eebb10800000000000000
+      internalID: 1999285651670028793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_19
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 92
+        width: 53
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae778c509c39cae0800000000000000
+      internalID: -1528624007790231893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_20
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 19
+        width: 37
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7296ba66233db6950800000000000000
+      internalID: 6443475905307961639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_21
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 25
+        width: 82
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da81cba669e9e6c90800000000000000
+      internalID: -7174622787481626451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_22
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 38
+        width: 89
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe2c2b75071ba2d0800000000000000
+      internalID: -3266491792418394436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_23
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 20
+        width: 47
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765832606caba4c20800000000000000
+      internalID: 3191568645614699879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_stalactites_24
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 27
+        width: 76
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4d4840a867a1e50800000000000000
+      internalID: 6780862524113081538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      arena_stalactites_0: 1137361734822349166
+      arena_stalactites_1: -7222862530562150162
+      arena_stalactites_10: -4184382436386886952
+      arena_stalactites_11: -3309303171300993597
+      arena_stalactites_12: -1507406435766435704
+      arena_stalactites_13: 3207744512296475515
+      arena_stalactites_14: -8336363706728995139
+      arena_stalactites_15: -1766971728171321637
+      arena_stalactites_16: -3890185540380208219
+      arena_stalactites_17: 3417545584815914543
+      arena_stalactites_18: 1999285651670028793
+      arena_stalactites_19: -1528624007790231893
+      arena_stalactites_2: 1811702298491344725
+      arena_stalactites_20: 6443475905307961639
+      arena_stalactites_21: -7174622787481626451
+      arena_stalactites_22: -3266491792418394436
+      arena_stalactites_23: 3191568645614699879
+      arena_stalactites_24: 6780862524113081538
+      arena_stalactites_3: 5544339845023521933
+      arena_stalactites_4: 5512075670632669123
+      arena_stalactites_5: 2342812177794775877
+      arena_stalactites_6: 3107724855948991595
+      arena_stalactites_7: 8878519216444637915
+      arena_stalactites_8: 5867741612164511574
+      arena_stalactites_9: 6532644111203526845
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

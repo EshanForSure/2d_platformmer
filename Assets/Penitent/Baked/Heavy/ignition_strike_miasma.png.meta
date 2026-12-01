@@ -1,0 +1,905 @@
+fileFormatVersion: 2
+guid: 0906d3c630c636e40b9fce0c955707a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6075870503967619989
+    second: ignition_strike_miasma_0
+  - first:
+      213: -79483419565303353
+    second: ignition_strike_miasma_1
+  - first:
+      213: 671376399191437833
+    second: ignition_strike_miasma_2
+  - first:
+      213: 4603187415292854342
+    second: ignition_strike_miasma_3
+  - first:
+      213: -3682561293939983671
+    second: ignition_strike_miasma_4
+  - first:
+      213: 8710755873310987682
+    second: ignition_strike_miasma_5
+  - first:
+      213: 641118207310835408
+    second: ignition_strike_miasma_6
+  - first:
+      213: -1108333873581032112
+    second: ignition_strike_miasma_7
+  - first:
+      213: 8878052888561989720
+    second: ignition_strike_miasma_8
+  - first:
+      213: -314105093716322134
+    second: ignition_strike_miasma_9
+  - first:
+      213: -3184157844272190
+    second: ignition_strike_miasma_10
+  - first:
+      213: 3847153236824332980
+    second: ignition_strike_miasma_11
+  - first:
+      213: 5170806197245423043
+    second: ignition_strike_miasma_12
+  - first:
+      213: 6931558652001018887
+    second: ignition_strike_miasma_13
+  - first:
+      213: 4015349790802606071
+    second: ignition_strike_miasma_14
+  - first:
+      213: 636934316792184117
+    second: ignition_strike_miasma_15
+  - first:
+      213: -8121484772953688822
+    second: ignition_strike_miasma_16
+  - first:
+      213: 5297991529964550855
+    second: ignition_strike_miasma_17
+  - first:
+      213: 7795269960959183853
+    second: ignition_strike_miasma_18
+  - first:
+      213: -8624210635589501891
+    second: ignition_strike_miasma_19
+  - first:
+      213: 2181342135633769226
+    second: ignition_strike_miasma_20
+  - first:
+      213: -380405971412831631
+    second: ignition_strike_miasma_21
+  - first:
+      213: 1694353542329144893
+    second: ignition_strike_miasma_22
+  - first:
+      213: 3240561603107187676
+    second: ignition_strike_miasma_23
+  - first:
+      213: -6888819631981759536
+    second: ignition_strike_miasma_24
+  - first:
+      213: -6949204090104473474
+    second: ignition_strike_miasma_25
+  - first:
+      213: 4825447341410329365
+    second: ignition_strike_miasma_26
+  - first:
+      213: -2477964967211450477
+    second: ignition_strike_miasma_27
+  - first:
+      213: -1002143257423066539
+    second: ignition_strike_miasma_28
+  - first:
+      213: 6525281907323403103
+    second: ignition_strike_miasma_29
+  - first:
+      213: -8079145381417904252
+    second: ignition_strike_miasma_30
+  - first:
+      213: -8049700329833133370
+    second: ignition_strike_miasma_31
+  - first:
+      213: -220342347906759817
+    second: ignition_strike_miasma_32
+  - first:
+      213: -3496600566728090893
+    second: ignition_strike_miasma_33
+  - first:
+      213: -1238919547702369236
+    second: ignition_strike_miasma_34
+  - first:
+      213: -3665587165645625665
+    second: ignition_strike_miasma_35
+  - first:
+      213: -5921613731587646705
+    second: ignition_strike_miasma_36
+  - first:
+      213: -8608560007142361764
+    second: ignition_strike_miasma_37
+  - first:
+      213: 5898106919991769960
+    second: ignition_strike_miasma_38
+  - first:
+      213: 4853610485261386521
+    second: ignition_strike_miasma_39
+  - first:
+      213: -6718083835108193913
+    second: ignition_strike_miasma_40
+  - first:
+      213: -5868410719663444143
+    second: ignition_strike_miasma_41
+  - first:
+      213: 4783446134761286324
+    second: ignition_strike_miasma_42
+  - first:
+      213: -2213235820430589135
+    second: ignition_strike_miasma_43
+  - first:
+      213: 3643557337346571554
+    second: ignition_strike_miasma_44
+  - first:
+      213: -2688680141459847144
+    second: ignition_strike_miasma_45
+  - first:
+      213: 3311546274385814186
+    second: ignition_strike_miasma_46
+  - first:
+      213: -4910670517326617984
+    second: ignition_strike_miasma_47
+  - first:
+      213: 2521269247589973445
+    second: ignition_strike_miasma_48
+  - first:
+      213: 4247487583265720924
+    second: ignition_strike_miasma_49
+  - first:
+      213: -700554003392831562
+    second: ignition_strike_miasma_50
+  - first:
+      213: -5216274106628313347
+    second: ignition_strike_miasma_51
+  - first:
+      213: 8762724390417615307
+    second: ignition_strike_miasma_52
+  - first:
+      213: -3271456366425772819
+    second: ignition_strike_miasma_53
+  - first:
+      213: -5896091193569046521
+    second: ignition_strike_miasma_54
+  - first:
+      213: -1997272758963522740
+    second: ignition_strike_miasma_55
+  - first:
+      213: 2079653070260578861
+    second: ignition_strike_miasma_56
+  - first:
+      213: -5241336483044680525
+    second: ignition_strike_miasma_57
+  - first:
+      213: -3050027903111837398
+    second: ignition_strike_miasma_58
+  - first:
+      213: -3672638419312790623
+    second: ignition_strike_miasma_59
+  - first:
+      213: -5429064277272699487
+    second: ignition_strike_miasma_60
+  - first:
+      213: 437591787409545470
+    second: ignition_strike_miasma_61
+  - first:
+      213: -4513421398378478066
+    second: ignition_strike_miasma_62
+  - first:
+      213: 6998711666510393565
+    second: ignition_strike_miasma_63
+  - first:
+      213: 8883368247290496705
+    second: ignition_strike_miasma_64
+  - first:
+      213: 6353279362174146039
+    second: ignition_strike_miasma_65
+  - first:
+      213: -1006608652517396642
+    second: ignition_strike_miasma_66
+  - first:
+      213: 4113201778105755759
+    second: ignition_strike_miasma_67
+  - first:
+      213: 672625702175236556
+    second: ignition_strike_miasma_68
+  - first:
+      213: 4616657269886171951
+    second: ignition_strike_miasma_69
+  - first:
+      213: -5495982474308770456
+    second: ignition_strike_miasma_70
+  - first:
+      213: -8532140416888824484
+    second: ignition_strike_miasma_71
+  - first:
+      213: 4828347478052907607
+    second: ignition_strike_miasma_72
+  - first:
+      213: -3362551823136144318
+    second: ignition_strike_miasma_73
+  - first:
+      213: 5445336914682131215
+    second: ignition_strike_miasma_74
+  - first:
+      213: -4712690773219437442
+    second: ignition_strike_miasma_75
+  - first:
+      213: 3350176448857710195
+    second: ignition_strike_miasma_76
+  - first:
+      213: 3139985320177504483
+    second: ignition_strike_miasma_77
+  - first:
+      213: -7873384197306488290
+    second: ignition_strike_miasma_78
+  - first:
+      213: 6294239989879553913
+    second: ignition_strike_miasma_79
+  - first:
+      213: -2107605601823263261
+    second: ignition_strike_miasma_80
+  - first:
+      213: -6935059429332137582
+    second: ignition_strike_miasma_81
+  - first:
+      213: -7361231405094318526
+    second: ignition_strike_miasma_82
+  - first:
+      213: 2617261588673775128
+    second: ignition_strike_miasma_83
+  - first:
+      213: -8304506438199826503
+    second: ignition_strike_miasma_84
+  - first:
+      213: 8950753647772747066
+    second: ignition_strike_miasma_85
+  - first:
+      213: -6151671764736501695
+    second: ignition_strike_miasma_000
+  - first:
+      213: -3269856069766378670
+    second: ignition_strike_miasma_001
+  - first:
+      213: -4997100718078296659
+    second: ignition_strike_miasma_002
+  - first:
+      213: -4418637993155497538
+    second: ignition_strike_miasma_003
+  - first:
+      213: 8050088390279071367
+    second: ignition_strike_miasma_004
+  - first:
+      213: 7261232438009957143
+    second: ignition_strike_miasma_005
+  - first:
+      213: 1686623024475431337
+    second: ignition_strike_miasma_006
+  - first:
+      213: 100178394315190966
+    second: ignition_strike_miasma_007
+  - first:
+      213: -3276092667475742117
+    second: ignition_strike_miasma_008
+  - first:
+      213: 8786313707964331050
+    second: ignition_strike_miasma_009
+  - first:
+      213: -2046769418801783006
+    second: ignition_strike_miasma_010
+  - first:
+      213: 7125778509827747613
+    second: ignition_strike_miasma_011
+  - first:
+      213: -4581745054431045800
+    second: ignition_strike_miasma_012
+  - first:
+      213: 8314033452719211596
+    second: ignition_strike_miasma_013
+  - first:
+      213: -7899570047178479584
+    second: ignition_strike_miasma_014
+  - first:
+      213: 4277085793518297466
+    second: ignition_strike_miasma_015
+  - first:
+      213: -1461721318690559464
+    second: ignition_strike_miasma_016
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ignition_strike_miasma_000
+      rect:
+        serializedVersion: 2
+        x: 27.059729
+        y: 535.0761
+        width: 42.888954
+        height: 44.919014
+      alignment: 9
+      pivot: {x: 0.534876, y: -0.3142569}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14894187f1fd0aaa0800000000000000
+      internalID: -6151671764736501695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_001
+      rect:
+        serializedVersion: 2
+        x: 218.07613
+        y: 526.05133
+        width: 59.847763
+        height: 62.935776
+      alignment: 9
+      pivot: {x: 0.533418, y: -0.08089724}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b8bee9a332f92d0800000000000000
+      internalID: -3269856069766378670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_002
+      rect:
+        serializedVersion: 2
+        x: 416.0129
+        y: 531.01294
+        width: 85.96034
+        height: 66.97418
+      alignment: 9
+      pivot: {x: 0.39538106, y: -0.1501017}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadf7186f5bb6aab0800000000000000
+      internalID: -4997100718078296659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_003
+      rect:
+        serializedVersion: 2
+        x: 608.01294
+        y: 526.0761
+        width: 96.910965
+        height: 71.91097
+      alignment: 9
+      pivot: {x: 0.43325397, y: -0.071145065}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1fbeaf728dda2c0800000000000000
+      internalID: -4418637993155497538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_004
+      rect:
+        serializedVersion: 2
+        x: 3.0129125
+        y: 387.0761
+        width: 159.96034
+        height: 93.84776
+      alignment: 9
+      pivot: {x: 0.2937421, y: 0.06269611}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78684116db8a7bf60800000000000000
+      internalID: 8050088390279071367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_005
+      rect:
+        serializedVersion: 2
+        x: 205.07613
+        y: 387.0761
+        width: 188.87256
+        height: 93.84776
+      alignment: 9
+      pivot: {x: 0.23785284, y: 0.06269611}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b80234e6415c460800000000000000
+      internalID: 7261232438009957143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_006
+      rect:
+        serializedVersion: 2
+        x: 405.0129
+        y: 386.0761
+        width: 194.98709
+        height: 83.84776
+      alignment: 9
+      pivot: {x: 0.2307183, y: 0.082099855}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a16ad364b6186710800000000000000
+      internalID: 1686623024475431337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_007
+      rect:
+        serializedVersion: 2
+        x: 601.01294
+        y: 385.0761
+        width: 198.98709
+        height: 85.84776
+      alignment: 9
+      pivot: {x: 0.2461821, y: 0.0918357}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2735708b7e36100800000000000000
+      internalID: 100178394315190966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_008
+      rect:
+        serializedVersion: 2
+        x: 8.012913
+        y: 257.02676
+        width: 191.98709
+        height: 87.9465
+      alignment: 9
+      pivot: {x: 0.21869744, y: 0.090205245}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52b8df831bf882d0800000000000000
+      internalID: -3276092667475742117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_009
+      rect:
+        serializedVersion: 2
+        x: 201.07613
+        y: 256.0761
+        width: 198.92387
+        height: 89.84776
+      alignment: 9
+      pivot: {x: 0.2459427, y: 0.09887713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24fb58f3c14fe970800000000000000
+      internalID: 8786313707964331050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_010
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 257.02676
+        width: 194.92387
+        height: 88.96034
+      alignment: 9
+      pivot: {x: 0.2565104, y: 0.08917722}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fdf2fce0a6893e0800000000000000
+      internalID: -2046769418801783006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_011
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 259
+        width: 193.92387
+        height: 86.963715
+      alignment: 9
+      pivot: {x: 0.25783312, y: 0.06853433}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f256afcc9d3e260800000000000000
+      internalID: 7125778509827747613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_012
+      rect:
+        serializedVersion: 2
+        x: 2.1242166
+        y: 129.02675
+        width: 181.79965
+        height: 95.93034
+      alignment: 9
+      pivot: {x: 0.26334363, y: 0.08269804}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8571c3be52f5a60c0800000000000000
+      internalID: -4581745054431045800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_013
+      rect:
+        serializedVersion: 2
+        x: 205.07613
+        y: 128.07613
+        width: 174.91096
+        height: 94.89713
+      alignment: 9
+      pivot: {x: 0.25683853, y: 0.09361583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c440b082061616370800000000000000
+      internalID: 8314033452719211596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_014
+      rect:
+        serializedVersion: 2
+        x: 405.0761
+        y: 128.07613
+        width: 139.91096
+        height: 95.84776
+      alignment: 9
+      pivot: {x: 0.32108912, y: 0.09268734}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0286c9355e61f5290800000000000000
+      internalID: -7899570047178479584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_015
+      rect:
+        serializedVersion: 2
+        x: 609.0429
+        y: 134.07613
+        width: 118.80774
+        height: 88.84776
+      alignment: 9
+      pivot: {x: 0.34473422, y: 0.0324586}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7127844ed24b5b30800000000000000
+      internalID: 4277085793518297466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignition_strike_miasma_016
+      rect:
+        serializedVersion: 2
+        x: 10.026751
+        y: 9.051316
+        width: 67.9465
+        height: 85.87257
+      alignment: 9
+      pivot: {x: 0.58830476, y: -0.0010633923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a65d6843ce6bbe0800000000000000
+      internalID: -1461721318690559464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ignition_strike_miasma_0: 6075870503967619989
+      ignition_strike_miasma_000: -6151671764736501695
+      ignition_strike_miasma_001: -3269856069766378670
+      ignition_strike_miasma_002: -4997100718078296659
+      ignition_strike_miasma_003: -4418637993155497538
+      ignition_strike_miasma_004: 8050088390279071367
+      ignition_strike_miasma_005: 7261232438009957143
+      ignition_strike_miasma_006: 1686623024475431337
+      ignition_strike_miasma_007: 100178394315190966
+      ignition_strike_miasma_008: -3276092667475742117
+      ignition_strike_miasma_009: 8786313707964331050
+      ignition_strike_miasma_010: -2046769418801783006
+      ignition_strike_miasma_011: 7125778509827747613
+      ignition_strike_miasma_012: -4581745054431045800
+      ignition_strike_miasma_013: 8314033452719211596
+      ignition_strike_miasma_014: -7899570047178479584
+      ignition_strike_miasma_015: 4277085793518297466
+      ignition_strike_miasma_016: -1461721318690559464
+      ignition_strike_miasma_1: -79483419565303353
+      ignition_strike_miasma_10: -3184157844272190
+      ignition_strike_miasma_11: 3847153236824332980
+      ignition_strike_miasma_12: 5170806197245423043
+      ignition_strike_miasma_13: 6931558652001018887
+      ignition_strike_miasma_14: 4015349790802606071
+      ignition_strike_miasma_15: 636934316792184117
+      ignition_strike_miasma_16: -8121484772953688822
+      ignition_strike_miasma_17: 5297991529964550855
+      ignition_strike_miasma_18: 7795269960959183853
+      ignition_strike_miasma_19: -8624210635589501891
+      ignition_strike_miasma_2: 671376399191437833
+      ignition_strike_miasma_20: 2181342135633769226
+      ignition_strike_miasma_21: -380405971412831631
+      ignition_strike_miasma_22: 1694353542329144893
+      ignition_strike_miasma_23: 3240561603107187676
+      ignition_strike_miasma_24: -6888819631981759536
+      ignition_strike_miasma_25: -6949204090104473474
+      ignition_strike_miasma_26: 4825447341410329365
+      ignition_strike_miasma_27: -2477964967211450477
+      ignition_strike_miasma_28: -1002143257423066539
+      ignition_strike_miasma_29: 6525281907323403103
+      ignition_strike_miasma_3: 4603187415292854342
+      ignition_strike_miasma_30: -8079145381417904252
+      ignition_strike_miasma_31: -8049700329833133370
+      ignition_strike_miasma_32: -220342347906759817
+      ignition_strike_miasma_33: -3496600566728090893
+      ignition_strike_miasma_34: -1238919547702369236
+      ignition_strike_miasma_35: -3665587165645625665
+      ignition_strike_miasma_36: -5921613731587646705
+      ignition_strike_miasma_37: -8608560007142361764
+      ignition_strike_miasma_38: 5898106919991769960
+      ignition_strike_miasma_39: 4853610485261386521
+      ignition_strike_miasma_4: -3682561293939983671
+      ignition_strike_miasma_40: -6718083835108193913
+      ignition_strike_miasma_41: -5868410719663444143
+      ignition_strike_miasma_42: 4783446134761286324
+      ignition_strike_miasma_43: -2213235820430589135
+      ignition_strike_miasma_44: 3643557337346571554
+      ignition_strike_miasma_45: -2688680141459847144
+      ignition_strike_miasma_46: 3311546274385814186
+      ignition_strike_miasma_47: -4910670517326617984
+      ignition_strike_miasma_48: 2521269247589973445
+      ignition_strike_miasma_49: 4247487583265720924
+      ignition_strike_miasma_5: 8710755873310987682
+      ignition_strike_miasma_50: -700554003392831562
+      ignition_strike_miasma_51: -5216274106628313347
+      ignition_strike_miasma_52: 8762724390417615307
+      ignition_strike_miasma_53: -3271456366425772819
+      ignition_strike_miasma_54: -5896091193569046521
+      ignition_strike_miasma_55: -1997272758963522740
+      ignition_strike_miasma_56: 2079653070260578861
+      ignition_strike_miasma_57: -5241336483044680525
+      ignition_strike_miasma_58: -3050027903111837398
+      ignition_strike_miasma_59: -3672638419312790623
+      ignition_strike_miasma_6: 641118207310835408
+      ignition_strike_miasma_60: -5429064277272699487
+      ignition_strike_miasma_61: 437591787409545470
+      ignition_strike_miasma_62: -4513421398378478066
+      ignition_strike_miasma_63: 6998711666510393565
+      ignition_strike_miasma_64: 8883368247290496705
+      ignition_strike_miasma_65: 6353279362174146039
+      ignition_strike_miasma_66: -1006608652517396642
+      ignition_strike_miasma_67: 4113201778105755759
+      ignition_strike_miasma_68: 672625702175236556
+      ignition_strike_miasma_69: 4616657269886171951
+      ignition_strike_miasma_7: -1108333873581032112
+      ignition_strike_miasma_70: -5495982474308770456
+      ignition_strike_miasma_71: -8532140416888824484
+      ignition_strike_miasma_72: 4828347478052907607
+      ignition_strike_miasma_73: -3362551823136144318
+      ignition_strike_miasma_74: 5445336914682131215
+      ignition_strike_miasma_75: -4712690773219437442
+      ignition_strike_miasma_76: 3350176448857710195
+      ignition_strike_miasma_77: 3139985320177504483
+      ignition_strike_miasma_78: -7873384197306488290
+      ignition_strike_miasma_79: 6294239989879553913
+      ignition_strike_miasma_8: 8878052888561989720
+      ignition_strike_miasma_80: -2107605601823263261
+      ignition_strike_miasma_81: -6935059429332137582
+      ignition_strike_miasma_82: -7361231405094318526
+      ignition_strike_miasma_83: 2617261588673775128
+      ignition_strike_miasma_84: -8304506438199826503
+      ignition_strike_miasma_85: 8950753647772747066
+      ignition_strike_miasma_9: -314105093716322134
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

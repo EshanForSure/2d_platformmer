@@ -38,6 +38,7 @@ namespace PenitentCharacter
         public float attackFps = 16f;
         public float parryFps = 16f;
         public float heavyAttackFps = 16f;
+        public float ignitionFps = 18f;
 
         private void Awake()
         {
@@ -61,7 +62,7 @@ namespace PenitentCharacter
             LoadAnimation("Parry", "TPO_WPN03_parry_armor00_IC", parryFps, false);
             LoadAnimation("ParrySuccess", "TPO_WPN03_parrySuccess_armor00_IC", parryFps, false);
 
-            // Heavy Weapon (Veredicto War Censer) Set
+            // Heavy Weapon (Veredicto War Censer) Base Set
             LoadAnimation("Heavy_Idle", "TPO_idle_wieldingHeavyWeapon_Armor00_IC", idleFps, true);
             LoadAnimation("Heavy_Run", "TPO_runCycleCompleteWieldingHeavyWeapon_Amor00_IC", runFps, true);
             LoadAnimation("Heavy_Jump", "TPO_jumpVerticalSequenceWieldingHeavyWeapon_armor00_IC", jumpFps, false);
@@ -69,6 +70,19 @@ namespace PenitentCharacter
             LoadAnimation("Heavy_Attack", "TPO_WPN01_groundedAttackRevamp_armor00_IC", heavyAttackFps, false);
             LoadAnimation("Heavy_JumpAttack", "TPO_WPN01_jumpAttackRevamp_armor00_IC", heavyAttackFps, false);
             LoadAnimation("Heavy_Charged", "TPO_WPN01_chargedHammer_armor00_IC", heavyAttackFps, false);
+
+            // Heavy Weapon Ignition (Striking Censer with sparks/flame burst to ignite)
+            LoadAnimation("Heavy_Ignition", "TPO_WPN01_groundedIgnition_armor00_notint_IC", ignitionFps, false);
+            LoadAnimation("Heavy_AirIgnition", "TPO_WPN01_airIgnition_armor00_IC", ignitionFps, false);
+
+            // Continuous Fire VFX Overlays
+            LoadAnimation("Fire_IgnitionBurst", "TPO_WPN01_groundedIgnition_censerAndFireVFX", ignitionFps, false);
+            LoadAnimation("Fire_Idle", "TPO_idle_wieldingCenser_FireVFX", idleFps, true);
+            LoadAnimation("Fire_Run", "TPO_runCycleCompleteWieldingWarcenser_FireVFX", runFps, true);
+            LoadAnimation("Fire_Jump", "TPO_jumpVerticalSequenceWieldingHeavyWeapon_FireVFX", jumpFps, false);
+            LoadAnimation("Fire_JumpHorizontal", "TPO_jumpHorizontalSequenceWieldingHeavyWeapon_FireVFX", jumpFps, false);
+            LoadAnimation("Fire_Attack", "TPO_WPN01_groundedAttackRevamp_fireVFX", heavyAttackFps, false);
+            LoadAnimation("Fire_JumpAttack", "TPO_WPN01_jumpAttackRevamp_fireVFX", heavyAttackFps, false);
         }
 
         private void LoadAnimation(string animName, string textureName, float fps, bool loop)
@@ -92,7 +106,6 @@ namespace PenitentCharacter
 
             if (loadedSprites != null && loadedSprites.Length > 0)
             {
-                // Sort naturally by frame number
                 Array.Sort(loadedSprites, (a, b) =>
                 {
                     int numA = ExtractTrailingNumber(a.name);

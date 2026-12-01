@@ -11,5 +11,9 @@ public enum PlayerAction
     Damage,
     Death,
     HitBoss,
-    HitDecoration
+    HitDecoration,
+    Parry,         // the parry swing started
+    ParryHit,      // a blow was parried, value = the damage it would have done
+    Ignite,        // Q: ignite mode switched on
+    Extinguish     // ignite mode switched off (Q, or the power ran out)
 }

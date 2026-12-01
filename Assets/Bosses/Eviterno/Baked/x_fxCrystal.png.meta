@@ -1,0 +1,641 @@
+fileFormatVersion: 2
+guid: c2a81a3b58dd7084c8d4dfb85848a31b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 196004515081817489
+    second: x_fxCrystal_0
+  - first:
+      213: 2145949616390248602
+    second: x_fxCrystal_1
+  - first:
+      213: -437754933946260214
+    second: x_fxCrystal_2
+  - first:
+      213: -9222179934272217767
+    second: x_fxCrystal_3
+  - first:
+      213: -1185073403483736804
+    second: x_fxCrystal_4
+  - first:
+      213: 1347550076387207430
+    second: x_fxCrystal_5
+  - first:
+      213: -7913003444770867371
+    second: x_fxCrystal_6
+  - first:
+      213: -7305765698571875857
+    second: x_fxCrystal_7
+  - first:
+      213: -5192357478129974943
+    second: x_fxCrystal_8
+  - first:
+      213: 7263247394534586171
+    second: x_fxCrystal_9
+  - first:
+      213: 7086542106995062476
+    second: x_fxCrystal_10
+  - first:
+      213: -6693884530337292551
+    second: x_fxCrystal_11
+  - first:
+      213: 4408312942179941455
+    second: x_fxCrystal_12
+  - first:
+      213: -2504832691146052184
+    second: x_fxCrystal_13
+  - first:
+      213: 5216273509718313173
+    second: x_fxCrystal_14
+  - first:
+      213: 2766473144692890640
+    second: x_fxCrystal_15
+  - first:
+      213: -1658757774171753856
+    second: x_fxCrystal_16
+  - first:
+      213: -1939350439727337689
+    second: x_fxCrystal_17
+  - first:
+      213: 282682905455660998
+    second: x_fxCrystal_18
+  - first:
+      213: -5246437410918145698
+    second: x_fxCrystal_19
+  - first:
+      213: 4671406149449514370
+    second: x_fxCrystal_20
+  - first:
+      213: -1594889492828459061
+    second: x_fxCrystal_21
+  - first:
+      213: 4712595705506891539
+    second: x_fxCrystal_22
+  - first:
+      213: 7417087822062605306
+    second: x_fxCrystal_23
+  - first:
+      213: -4560463147774547969
+    second: x_fxCrystal_24
+  - first:
+      213: 6355336298062702984
+    second: x_fxCrystal_25
+  - first:
+      213: -4407241773943084803
+    second: x_fxCrystal_26
+  - first:
+      213: 499548161625921771
+    second: x_fxCrystal_27
+  - first:
+      213: -5844878839188208055
+    second: x_fxCrystal_28
+  - first:
+      213: -8731158596190907959
+    second: x_fxCrystal_29
+  - first:
+      213: -5171145125016993105
+    second: x_fxCrystal_30
+  - first:
+      213: -7417032559884289897
+    second: x_fxCrystal_31
+  - first:
+      213: -6956870720254819214
+    second: x_fxCrystal_32
+  - first:
+      213: -7034779337076080561
+    second: x_fxCrystal_000
+  - first:
+      213: -6209038156419097138
+    second: x_fxCrystal_001
+  - first:
+      213: 8503731188325760904
+    second: x_fxCrystal_002
+  - first:
+      213: 785280068898101153
+    second: x_fxCrystal_003
+  - first:
+      213: -5291425345085355293
+    second: x_fxCrystal_004
+  - first:
+      213: 5491249834409276669
+    second: x_fxCrystal_005
+  - first:
+      213: 640519765129820604
+    second: x_fxCrystal_006
+  - first:
+      213: 5919928913960492343
+    second: x_fxCrystal_007
+  - first:
+      213: -473925366540203839
+    second: x_fxCrystal_008
+  - first:
+      213: -4706760289041985383
+    second: x_fxCrystal_009
+  - first:
+      213: -8013000666824808970
+    second: x_fxCrystal_010
+  - first:
+      213: -8315898281508681458
+    second: x_fxCrystal_011
+  - first:
+      213: 2198125489047177840
+    second: x_fxCrystal_012
+  - first:
+      213: 4005697124776011468
+    second: x_fxCrystal_013
+  - first:
+      213: -1543260866342958528
+    second: x_fxCrystal_014
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: x_fxCrystal_000
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 27
+        width: 40
+        height: 9
+      alignment: 9
+      pivot: {x: 0.65, y: -0.22222222}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40825cf6717f5e90800000000000000
+      internalID: -7034779337076080561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_001
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 0
+        width: 58
+        height: 15
+      alignment: 9
+      pivot: {x: 0.6034483, y: -0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd1bc191b015d9a0800000000000000
+      internalID: -6209038156419097138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 206
+        width: 56
+        height: 49
+      alignment: 9
+      pivot: {x: 0.60714287, y: -0.040816326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f31990672530670800000000000000
+      internalID: 8503731188325760904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 63
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5714286, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a79dd3ef00e5ea00800000000000000
+      internalID: 785280068898101153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_004
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 65
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5846154, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea40be0fa41196b0800000000000000
+      internalID: -5291425345085355293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 63
+        height: 67
+      alignment: 9
+      pivot: {x: 0.5714286, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df433e861a6d43c40800000000000000
+      internalID: 5491249834409276669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 139
+        width: 62
+        height: 67
+      alignment: 9
+      pivot: {x: 0.5645161, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9fd20355593e800800000000000000
+      internalID: 640519765129820604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_007
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 69
+        width: 62
+        height: 67
+      alignment: 9
+      pivot: {x: 0.5645161, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ddd2c6bffc72250800000000000000
+      internalID: 5919928913960492343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_008
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 67
+        height: 64
+      alignment: 9
+      pivot: {x: 0.52238804, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8035dd3674c69f0800000000000000
+      internalID: -473925366540203839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_009
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 69
+        width: 70
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5285714, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990dcb0647a3eaeb0800000000000000
+      internalID: -4706760289041985383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_010
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 120
+        width: 72
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5138889, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f560f4295a1cc090800000000000000
+      internalID: -8013000666824808970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_011
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 155
+        width: 63
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5555556, y: -0.04347826}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09c46e829ef79c80800000000000000
+      internalID: -8315898281508681458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_012
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 15
+        width: 58
+        height: 12
+      alignment: 9
+      pivot: {x: 0.5689655, y: -0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a83627c7f418e10800000000000000
+      internalID: 2198125489047177840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_013
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 26
+        height: 3
+      alignment: 9
+      pivot: {x: 0.5, y: -0.6666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6e318df48179730800000000000000
+      internalID: 4005697124776011468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: x_fxCrystal_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 10
+        height: 1
+      alignment: 9
+      pivot: {x: 0.7, y: -2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04acdd92b6c359ae0800000000000000
+      internalID: -1543260866342958528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      x_fxCrystal_0: 196004515081817489
+      x_fxCrystal_000: -7034779337076080561
+      x_fxCrystal_001: -6209038156419097138
+      x_fxCrystal_002: 8503731188325760904
+      x_fxCrystal_003: 785280068898101153
+      x_fxCrystal_004: -5291425345085355293
+      x_fxCrystal_005: 5491249834409276669
+      x_fxCrystal_006: 640519765129820604
+      x_fxCrystal_007: 5919928913960492343
+      x_fxCrystal_008: -473925366540203839
+      x_fxCrystal_009: -4706760289041985383
+      x_fxCrystal_010: -8013000666824808970
+      x_fxCrystal_011: -8315898281508681458
+      x_fxCrystal_012: 2198125489047177840
+      x_fxCrystal_013: 4005697124776011468
+      x_fxCrystal_014: -1543260866342958528
+      x_fxCrystal_1: 2145949616390248602
+      x_fxCrystal_10: 7086542106995062476
+      x_fxCrystal_11: -6693884530337292551
+      x_fxCrystal_12: 4408312942179941455
+      x_fxCrystal_13: -2504832691146052184
+      x_fxCrystal_14: 5216273509718313173
+      x_fxCrystal_15: 2766473144692890640
+      x_fxCrystal_16: -1658757774171753856
+      x_fxCrystal_17: -1939350439727337689
+      x_fxCrystal_18: 282682905455660998
+      x_fxCrystal_19: -5246437410918145698
+      x_fxCrystal_2: -437754933946260214
+      x_fxCrystal_20: 4671406149449514370
+      x_fxCrystal_21: -1594889492828459061
+      x_fxCrystal_22: 4712595705506891539
+      x_fxCrystal_23: 7417087822062605306
+      x_fxCrystal_24: -4560463147774547969
+      x_fxCrystal_25: 6355336298062702984
+      x_fxCrystal_26: -4407241773943084803
+      x_fxCrystal_27: 499548161625921771
+      x_fxCrystal_28: -5844878839188208055
+      x_fxCrystal_29: -8731158596190907959
+      x_fxCrystal_3: -9222179934272217767
+      x_fxCrystal_30: -5171145125016993105
+      x_fxCrystal_31: -7417032559884289897
+      x_fxCrystal_32: -6956870720254819214
+      x_fxCrystal_4: -1185073403483736804
+      x_fxCrystal_5: 1347550076387207430
+      x_fxCrystal_6: -7913003444770867371
+      x_fxCrystal_7: -7305765698571875857
+      x_fxCrystal_8: -5192357478129974943
+      x_fxCrystal_9: 7263247394534586171
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

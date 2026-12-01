@@ -1,0 +1,1315 @@
+fileFormatVersion: 2
+guid: 80c006743bfa6cd429a89967b58ed81d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7658912544662695710
+    second: Guiltproyectile-Sheet_0
+  - first:
+      213: -6120570161103543612
+    second: Guiltproyectile-Sheet_1
+  - first:
+      213: 8622190474699663280
+    second: Guiltproyectile-Sheet_2
+  - first:
+      213: -5302560030505969931
+    second: Guiltproyectile-Sheet_3
+  - first:
+      213: 7544801269102012005
+    second: Guiltproyectile-Sheet_4
+  - first:
+      213: -6591075809421297936
+    second: Guiltproyectile-Sheet_5
+  - first:
+      213: -5362815462263554994
+    second: Guiltproyectile-Sheet_6
+  - first:
+      213: 1796639798267905808
+    second: Guiltproyectile-Sheet_7
+  - first:
+      213: -6007088545080498987
+    second: Guiltproyectile-Sheet_8
+  - first:
+      213: 6206814355721767790
+    second: Guiltproyectile-Sheet_9
+  - first:
+      213: 6878162276927664047
+    second: Guiltproyectile-Sheet_10
+  - first:
+      213: 5408215043695389695
+    second: Guiltproyectile-Sheet_11
+  - first:
+      213: 2163946402446645337
+    second: Guiltproyectile-Sheet_12
+  - first:
+      213: 1702921099686791560
+    second: Guiltproyectile-Sheet_13
+  - first:
+      213: 3251414933394106518
+    second: Guiltproyectile-Sheet_14
+  - first:
+      213: 3469932549272844559
+    second: Guiltproyectile-Sheet_15
+  - first:
+      213: -1489159336384727200
+    second: Guiltproyectile-Sheet_16
+  - first:
+      213: -8274190302446953565
+    second: Guiltproyectile-Sheet_17
+  - first:
+      213: -8127467855332327288
+    second: Guiltproyectile-Sheet_18
+  - first:
+      213: -2168987833770807384
+    second: Guiltproyectile-Sheet_19
+  - first:
+      213: 6021386489786069600
+    second: Guiltproyectile-Sheet_20
+  - first:
+      213: 8833427406188628030
+    second: Guiltproyectile-Sheet_21
+  - first:
+      213: -3166097065777274107
+    second: Guiltproyectile-Sheet_22
+  - first:
+      213: -1678973651709539116
+    second: Guiltproyectile-Sheet_23
+  - first:
+      213: -8303996362745154083
+    second: Guiltproyectile-Sheet_24
+  - first:
+      213: -8736866276612547500
+    second: Guiltproyectile-Sheet_25
+  - first:
+      213: 9209243376209158224
+    second: Guiltproyectile-Sheet_26
+  - first:
+      213: -4166619869476311608
+    second: Guiltproyectile-Sheet_27
+  - first:
+      213: 4236143431334736111
+    second: Guiltproyectile-Sheet_28
+  - first:
+      213: 4892096086351607688
+    second: Guiltproyectile-Sheet_29
+  - first:
+      213: -807057334737657653
+    second: Guiltproyectile-Sheet_30
+  - first:
+      213: 7883102938453561835
+    second: Guiltproyectile-Sheet_31
+  - first:
+      213: -3031853268100429723
+    second: Guiltproyectile-Sheet_32
+  - first:
+      213: 5225560953689705986
+    second: Guiltproyectile-Sheet_33
+  - first:
+      213: 7114213048544000548
+    second: Guiltproyectile-Sheet_34
+  - first:
+      213: -5420417908078933651
+    second: Guiltproyectile-Sheet_35
+  - first:
+      213: -4565519908904388797
+    second: Guiltproyectile-Sheet_36
+  - first:
+      213: -8208005829037380126
+    second: Guiltproyectile-Sheet_37
+  - first:
+      213: -7185296036320610801
+    second: Guiltproyectile-Sheet_38
+  - first:
+      213: -7338346777948410862
+    second: Guiltproyectile-Sheet_39
+  - first:
+      213: 8036717476331412762
+    second: Guiltproyectile-Sheet_40
+  - first:
+      213: -6419813039285442929
+    second: Guiltproyectile-Sheet_41
+  - first:
+      213: 6148005821421092193
+    second: Guiltproyectile-Sheet_42
+  - first:
+      213: -2110853539414127808
+    second: Guiltproyectile-Sheet_43
+  - first:
+      213: -8001968400116918878
+    second: Guiltproyectile-Sheet_44
+  - first:
+      213: 1591427008302331901
+    second: Guiltproyectile-Sheet_45
+  - first:
+      213: 6866869799460575887
+    second: Guiltproyectile-Sheet_46
+  - first:
+      213: -576545139162774447
+    second: Guiltproyectile-Sheet_47
+  - first:
+      213: 3085626988012813061
+    second: Guiltproyectile-Sheet_48
+  - first:
+      213: 9069809086591992317
+    second: Guiltproyectile-Sheet_49
+  - first:
+      213: 2649849685288516000
+    second: Guiltproyectile-Sheet_50
+  - first:
+      213: 3785644501840018022
+    second: Guiltproyectile-Sheet_51
+  - first:
+      213: -8660191298625688253
+    second: Guiltproyectile-Sheet_52
+  - first:
+      213: 7601940313084401382
+    second: Guiltproyectile-Sheet_53
+  - first:
+      213: -2642924846297697937
+    second: Guiltproyectile-Sheet_54
+  - first:
+      213: 5554638935449714052
+    second: Guiltproyectile-Sheet_55
+  - first:
+      213: -330143787262046660
+    second: Guiltproyectile-Sheet_56
+  - first:
+      213: 3478129699536488869
+    second: Guiltproyectile-Sheet_57
+  - first:
+      213: -4736534902842401977
+    second: Guiltproyectile-Sheet_58
+  - first:
+      213: -5591140574092533408
+    second: Guiltproyectile-Sheet_59
+  - first:
+      213: -8101406845237576528
+    second: Guiltproyectile-Sheet_60
+  - first:
+      213: 4586051740461767969
+    second: Guiltproyectile-Sheet_61
+  - first:
+      213: 5097341924265125838
+    second: Guiltproyectile-Sheet_62
+  - first:
+      213: 4784022523684620334
+    second: Guiltproyectile-Sheet_63
+  - first:
+      213: 7079690534760311960
+    second: Guiltproyectile-Sheet_64
+  - first:
+      213: 214326820874681840
+    second: Guiltproyectile-Sheet_65
+  - first:
+      213: -2099858778707171887
+    second: Guiltproyectile-Sheet_66
+  - first:
+      213: 680377475827858613
+    second: Guiltproyectile-Sheet_67
+  - first:
+      213: -3398050990095544510
+    second: Guiltproyectile-Sheet_68
+  - first:
+      213: -4317543483478611160
+    second: Guiltproyectile-Sheet_69
+  - first:
+      213: 6472122027602773541
+    second: Guiltproyectile-Sheet_70
+  - first:
+      213: 8049042683834378348
+    second: Guiltproyectile-Sheet_71
+  - first:
+      213: 7938811204209001460
+    second: Guiltproyectile-Sheet_72
+  - first:
+      213: 3816252696735199503
+    second: Guiltproyectile-Sheet_73
+  - first:
+      213: 7405305861345304516
+    second: Guiltproyectile-Sheet_74
+  - first:
+      213: -2103048589577732812
+    second: Guiltproyectile-Sheet_75
+  - first:
+      213: -395769064156926025
+    second: Guiltproyectile-Sheet_76
+  - first:
+      213: 5907111990686998957
+    second: Guiltproyectile-Sheet_77
+  - first:
+      213: 3377456835208276284
+    second: Guiltproyectile-Sheet_000
+  - first:
+      213: 8201226367414278293
+    second: Guiltproyectile-Sheet_001
+  - first:
+      213: -6957271012464938599
+    second: Guiltproyectile-Sheet_002
+  - first:
+      213: -5168915805507794623
+    second: Guiltproyectile-Sheet_003
+  - first:
+      213: 7152853899519591102
+    second: Guiltproyectile-Sheet_004
+  - first:
+      213: -7853167634010242219
+    second: Guiltproyectile-Sheet_005
+  - first:
+      213: -3347601266180172890
+    second: Guiltproyectile-Sheet_006
+  - first:
+      213: 3539888786321465175
+    second: Guiltproyectile-Sheet_007
+  - first:
+      213: -7794130240726556570
+    second: Guiltproyectile-Sheet_008
+  - first:
+      213: -560668478866968412
+    second: Guiltproyectile-Sheet_009
+  - first:
+      213: -2254926680085378590
+    second: Guiltproyectile-Sheet_010
+  - first:
+      213: 8394312857929183866
+    second: Guiltproyectile-Sheet_011
+  - first:
+      213: 8780189470726113494
+    second: Guiltproyectile-Sheet_012
+  - first:
+      213: -4363396725171093329
+    second: Guiltproyectile-Sheet_013
+  - first:
+      213: -1256582347924214121
+    second: Guiltproyectile-Sheet_014
+  - first:
+      213: -8134033718291816698
+    second: Guiltproyectile-Sheet_015
+  - first:
+      213: -2597316914999595341
+    second: Guiltproyectile-Sheet_016
+  - first:
+      213: 3578370864944954850
+    second: Guiltproyectile-Sheet_017
+  - first:
+      213: -1875383001346269544
+    second: Guiltproyectile-Sheet_018
+  - first:
+      213: -5661403471252649688
+    second: Guiltproyectile-Sheet_019
+  - first:
+      213: 2739826183564339899
+    second: Guiltproyectile-Sheet_020
+  - first:
+      213: 314874986587525688
+    second: Guiltproyectile-Sheet_021
+  - first:
+      213: 3169516436922110896
+    second: Guiltproyectile-Sheet_022
+  - first:
+      213: -5960428785637311271
+    second: Guiltproyectile-Sheet_023
+  - first:
+      213: 7274947022825712400
+    second: Guiltproyectile-Sheet_024
+  - first:
+      213: 3863431866398413706
+    second: Guiltproyectile-Sheet_025
+  - first:
+      213: -3937843410661094600
+    second: Guiltproyectile-Sheet_026
+  - first:
+      213: -348263575026951379
+    second: Guiltproyectile-Sheet_027
+  - first:
+      213: -3204052766187498570
+    second: Guiltproyectile-Sheet_028
+  - first:
+      213: 7809838314155722967
+    second: Guiltproyectile-Sheet_029
+  - first:
+      213: -2254048733240064920
+    second: Guiltproyectile-Sheet_030
+  - first:
+      213: 8368612244770653880
+    second: Guiltproyectile-Sheet_031
+  - first:
+      213: 3083255433451999755
+    second: Guiltproyectile-Sheet_032
+  - first:
+      213: 7388177119005828646
+    second: Guiltproyectile-Sheet_033
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_000
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 74
+        width: 6
+        height: 14
+      alignment: 9
+      pivot: {x: 0.487882, y: 0.21547808}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39edcad8132fde20800000000000000
+      internalID: 3377456835208276284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_001
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 74
+        width: 10
+        height: 28
+      alignment: 9
+      pivot: {x: 0.3927292, y: 0.14345333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5989b40edeb90d170800000000000000
+      internalID: 8201226367414278293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_002
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 54.076122
+        width: 27.788206
+        height: 30.92388
+      alignment: 9
+      pivot: {x: 0.7171133, y: 0.2244405}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991b7e710eec27f90800000000000000
+      internalID: -6957271012464938599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_003
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 212
+        width: 45
+        height: 44
+      alignment: 9
+      pivot: {x: 0.4206065, y: 0.52310663}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1494ec206725448b0800000000000000
+      internalID: -5168915805507794623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_004
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 53
+        width: 46
+        height: 40
+      alignment: 9
+      pivot: {x: 0.47668025, y: 0.57541734}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2022369ba044360800000000000000
+      internalID: 7152853899519591102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_005
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 53
+        width: 45
+        height: 41
+      alignment: 9
+      pivot: {x: 0.46505094, y: 0.48821202}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553893d05a1f30390800000000000000
+      internalID: -7853167634010242219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_006
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 108
+        width: 42
+        height: 37
+      alignment: 9
+      pivot: {x: 0.49826884, y: 0.4328836}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3deaf726eea81d0800000000000000
+      internalID: -3347601266180172890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_007
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 217
+        width: 35
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5979226, y: 0.41989332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f54159816302130800000000000000
+      internalID: 3539888786321465175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_008
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 94
+        width: 33
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5735543, y: 0.50075877}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6602d5457dfa5d390800000000000000
+      internalID: -7794130240726556570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_009
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 229
+        width: 29
+        height: 25
+      alignment: 9
+      pivot: {x: 0.5147342, y: 0.4806677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a030603dfa1838f0800000000000000
+      internalID: -560668478866968412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_010
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 94
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.4975764, y: 0.5005564}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9c5fea124e4b0e0800000000000000
+      internalID: -2254926680085378590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_011
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 53
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.49772787, y: 0.50052166}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72fc5eb1179e7470800000000000000
+      internalID: 8394312857929183866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_012
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 210
+        width: 34
+        height: 34
+      alignment: 9
+      pivot: {x: 0.49786153, y: 0.50049096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8414fddcf79d970800000000000000
+      internalID: 8780189470726113494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_013
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 145
+        width: 36
+        height: 36
+      alignment: 9
+      pivot: {x: 0.49798033, y: 0.5004637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa00316fbc91273c0800000000000000
+      internalID: -4363396725171093329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_014
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 210
+        width: 46
+        height: 46
+      alignment: 9
+      pivot: {x: 0.49841937, y: 0.5003629}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e63f02309bf8ee0800000000000000
+      internalID: -1256582347924214121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_015
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.49848524, y: 0.5003478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f9a2edd6b1e1f80800000000000000
+      internalID: -8134033718291816698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_016
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 0
+        width: 80
+        height: 54
+      alignment: 9
+      pivot: {x: 0.8490912, y: 0.5373462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bee558e60a74fbd0800000000000000
+      internalID: -2597316914999595341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_017
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 54
+        width: 79
+        height: 54
+      alignment: 9
+      pivot: {x: 0.8471809, y: 0.5373462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edb6a7b75de8a130800000000000000
+      internalID: 3578370864944954850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_018
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 0
+        width: 81
+        height: 51
+      alignment: 9
+      pivot: {x: 0.83860856, y: 0.56895477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e13f2b81d49f5e0800000000000000
+      internalID: -1875383001346269544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_019
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 0
+        width: 81
+        height: 53
+      alignment: 9
+      pivot: {x: 0.85095423, y: 0.52861685}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82982ddc987ae61b0800000000000000
+      internalID: -5661403471252649688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_020
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 108
+        width: 80
+        height: 51
+      alignment: 9
+      pivot: {x: 0.8490912, y: 0.51013124}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbaaaa1d561d50620800000000000000
+      internalID: 2739826183564339899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_021
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 159
+        width: 80
+        height: 51
+      alignment: 9
+      pivot: {x: 0.8490912, y: 0.51013124}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832943cc129ae5400800000000000000
+      internalID: 314874986587525688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_022
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 181
+        width: 36
+        height: 36
+      alignment: 9
+      pivot: {x: 0.49798033, y: 0.5004637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3118418626cfb20800000000000000
+      internalID: 3169516436922110896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_023
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 156
+        width: 56
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49870163, y: 0.5002981}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc3313699d484da0800000000000000
+      internalID: -5960428785637311271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_024
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 166
+        width: 63
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5226554, y: 0.47645545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bef4fd5cdc5f460800000000000000
+      internalID: 7274947022825712400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_025
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 0
+        width: 73
+        height: 74
+      alignment: 9
+      pivot: {x: 0.51955193, y: 0.47319856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a831a9a20daad9530800000000000000
+      internalID: 3863431866398413706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_026
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 86
+        width: 63
+        height: 80
+      alignment: 9
+      pivot: {x: 0.66551256, y: 0.47520867}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bce661848f959c0800000000000000
+      internalID: -3937843410661094600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 66
+        height: 83
+      alignment: 9
+      pivot: {x: 0.6504135, y: 0.48212883}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b9f4aaf18ba2bf0800000000000000
+      internalID: -348263575026951379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 167
+        width: 67
+        height: 81
+      alignment: 9
+      pivot: {x: 0.65563124, y: 0.4569962}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b359c52cfae883d0800000000000000
+      internalID: -3204052766187498570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_029
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 67
+        height: 84
+      alignment: 9
+      pivot: {x: 0.6705566, y: 0.46448445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8cc74819e126c60800000000000000
+      internalID: 7809838314155722967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_030
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 0
+        width: 63
+        height: 86
+      alignment: 9
+      pivot: {x: 0.63376653, y: 0.4653104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8648ecc9e9208b0e0800000000000000
+      internalID: -2254048733240064920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_031
+      rect:
+        serializedVersion: 2
+        x: 132.01291
+        y: 74
+        width: 44.987087
+        height: 69.98709
+      alignment: 9
+      pivot: {x: 0.46489745, y: 0.5289074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b60a807f78432470800000000000000
+      internalID: 8368612244770653880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_032
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 53
+        width: 44
+        height: 55
+      alignment: 9
+      pivot: {x: 0.43016574, y: 0.6912126}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0213be1b7ce9ca20800000000000000
+      internalID: 3083255433451999755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guiltproyectile-Sheet_033
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 229
+        width: 33
+        height: 25
+      alignment: 9
+      pivot: {x: 0.60385734, y: 0.8006677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626e20c02f3188660800000000000000
+      internalID: 7388177119005828646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Guiltproyectile-Sheet_0: 7658912544662695710
+      Guiltproyectile-Sheet_000: 3377456835208276284
+      Guiltproyectile-Sheet_001: 8201226367414278293
+      Guiltproyectile-Sheet_002: -6957271012464938599
+      Guiltproyectile-Sheet_003: -5168915805507794623
+      Guiltproyectile-Sheet_004: 7152853899519591102
+      Guiltproyectile-Sheet_005: -7853167634010242219
+      Guiltproyectile-Sheet_006: -3347601266180172890
+      Guiltproyectile-Sheet_007: 3539888786321465175
+      Guiltproyectile-Sheet_008: -7794130240726556570
+      Guiltproyectile-Sheet_009: -560668478866968412
+      Guiltproyectile-Sheet_010: -2254926680085378590
+      Guiltproyectile-Sheet_011: 8394312857929183866
+      Guiltproyectile-Sheet_012: 8780189470726113494
+      Guiltproyectile-Sheet_013: -4363396725171093329
+      Guiltproyectile-Sheet_014: -1256582347924214121
+      Guiltproyectile-Sheet_015: -8134033718291816698
+      Guiltproyectile-Sheet_016: -2597316914999595341
+      Guiltproyectile-Sheet_017: 3578370864944954850
+      Guiltproyectile-Sheet_018: -1875383001346269544
+      Guiltproyectile-Sheet_019: -5661403471252649688
+      Guiltproyectile-Sheet_020: 2739826183564339899
+      Guiltproyectile-Sheet_021: 314874986587525688
+      Guiltproyectile-Sheet_022: 3169516436922110896
+      Guiltproyectile-Sheet_023: -5960428785637311271
+      Guiltproyectile-Sheet_024: 7274947022825712400
+      Guiltproyectile-Sheet_025: 3863431866398413706
+      Guiltproyectile-Sheet_026: -3937843410661094600
+      Guiltproyectile-Sheet_027: -348263575026951379
+      Guiltproyectile-Sheet_028: -3204052766187498570
+      Guiltproyectile-Sheet_029: 7809838314155722967
+      Guiltproyectile-Sheet_030: -2254048733240064920
+      Guiltproyectile-Sheet_031: 8368612244770653880
+      Guiltproyectile-Sheet_032: 3083255433451999755
+      Guiltproyectile-Sheet_033: 7388177119005828646
+      Guiltproyectile-Sheet_1: -6120570161103543612
+      Guiltproyectile-Sheet_10: 6878162276927664047
+      Guiltproyectile-Sheet_11: 5408215043695389695
+      Guiltproyectile-Sheet_12: 2163946402446645337
+      Guiltproyectile-Sheet_13: 1702921099686791560
+      Guiltproyectile-Sheet_14: 3251414933394106518
+      Guiltproyectile-Sheet_15: 3469932549272844559
+      Guiltproyectile-Sheet_16: -1489159336384727200
+      Guiltproyectile-Sheet_17: -8274190302446953565
+      Guiltproyectile-Sheet_18: -8127467855332327288
+      Guiltproyectile-Sheet_19: -2168987833770807384
+      Guiltproyectile-Sheet_2: 8622190474699663280
+      Guiltproyectile-Sheet_20: 6021386489786069600
+      Guiltproyectile-Sheet_21: 8833427406188628030
+      Guiltproyectile-Sheet_22: -3166097065777274107
+      Guiltproyectile-Sheet_23: -1678973651709539116
+      Guiltproyectile-Sheet_24: -8303996362745154083
+      Guiltproyectile-Sheet_25: -8736866276612547500
+      Guiltproyectile-Sheet_26: 9209243376209158224
+      Guiltproyectile-Sheet_27: -4166619869476311608
+      Guiltproyectile-Sheet_28: 4236143431334736111
+      Guiltproyectile-Sheet_29: 4892096086351607688
+      Guiltproyectile-Sheet_3: -5302560030505969931
+      Guiltproyectile-Sheet_30: -807057334737657653
+      Guiltproyectile-Sheet_31: 7883102938453561835
+      Guiltproyectile-Sheet_32: -3031853268100429723
+      Guiltproyectile-Sheet_33: 5225560953689705986
+      Guiltproyectile-Sheet_34: 7114213048544000548
+      Guiltproyectile-Sheet_35: -5420417908078933651
+      Guiltproyectile-Sheet_36: -4565519908904388797
+      Guiltproyectile-Sheet_37: -8208005829037380126
+      Guiltproyectile-Sheet_38: -7185296036320610801
+      Guiltproyectile-Sheet_39: -7338346777948410862
+      Guiltproyectile-Sheet_4: 7544801269102012005
+      Guiltproyectile-Sheet_40: 8036717476331412762
+      Guiltproyectile-Sheet_41: -6419813039285442929
+      Guiltproyectile-Sheet_42: 6148005821421092193
+      Guiltproyectile-Sheet_43: -2110853539414127808
+      Guiltproyectile-Sheet_44: -8001968400116918878
+      Guiltproyectile-Sheet_45: 1591427008302331901
+      Guiltproyectile-Sheet_46: 6866869799460575887
+      Guiltproyectile-Sheet_47: -576545139162774447
+      Guiltproyectile-Sheet_48: 3085626988012813061
+      Guiltproyectile-Sheet_49: 9069809086591992317
+      Guiltproyectile-Sheet_5: -6591075809421297936
+      Guiltproyectile-Sheet_50: 2649849685288516000
+      Guiltproyectile-Sheet_51: 3785644501840018022
+      Guiltproyectile-Sheet_52: -8660191298625688253
+      Guiltproyectile-Sheet_53: 7601940313084401382
+      Guiltproyectile-Sheet_54: -2642924846297697937
+      Guiltproyectile-Sheet_55: 5554638935449714052
+      Guiltproyectile-Sheet_56: -330143787262046660
+      Guiltproyectile-Sheet_57: 3478129699536488869
+      Guiltproyectile-Sheet_58: -4736534902842401977
+      Guiltproyectile-Sheet_59: -5591140574092533408
+      Guiltproyectile-Sheet_6: -5362815462263554994
+      Guiltproyectile-Sheet_60: -8101406845237576528
+      Guiltproyectile-Sheet_61: 4586051740461767969
+      Guiltproyectile-Sheet_62: 5097341924265125838
+      Guiltproyectile-Sheet_63: 4784022523684620334
+      Guiltproyectile-Sheet_64: 7079690534760311960
+      Guiltproyectile-Sheet_65: 214326820874681840
+      Guiltproyectile-Sheet_66: -2099858778707171887
+      Guiltproyectile-Sheet_67: 680377475827858613
+      Guiltproyectile-Sheet_68: -3398050990095544510
+      Guiltproyectile-Sheet_69: -4317543483478611160
+      Guiltproyectile-Sheet_7: 1796639798267905808
+      Guiltproyectile-Sheet_70: 6472122027602773541
+      Guiltproyectile-Sheet_71: 8049042683834378348
+      Guiltproyectile-Sheet_72: 7938811204209001460
+      Guiltproyectile-Sheet_73: 3816252696735199503
+      Guiltproyectile-Sheet_74: 7405305861345304516
+      Guiltproyectile-Sheet_75: -2103048589577732812
+      Guiltproyectile-Sheet_76: -395769064156926025
+      Guiltproyectile-Sheet_77: 5907111990686998957
+      Guiltproyectile-Sheet_8: -6007088545080498987
+      Guiltproyectile-Sheet_9: 6206814355721767790
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
