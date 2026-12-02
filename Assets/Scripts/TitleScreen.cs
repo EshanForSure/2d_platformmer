@@ -26,7 +26,7 @@ public class TitleScreen : MonoBehaviour
     [Header("Game")]
     [SerializeField] private string gameTitle = "HERO KNIGHT";
     [Tooltip("Scene loaded by PLAY. It must be in the Build Profiles scene list.")]
-    [SerializeField] private string levelSceneName = "SampleScene";
+    [SerializeField] private string levelSceneName = "IntroCoffin";
 
     [Header("Art")]
     [Tooltip("Fallback sky, only used if Resources/TitleBackdropArt is missing. The backdrop's art lives in that asset.")]
@@ -84,6 +84,10 @@ public class TitleScreen : MonoBehaviour
     private Text[] mainItems;
     private RectTransform markL, markR, underline;
     private int mainSel;
+    private static readonly string[] selectLabels = { "STARTING - INTRO LEVEL", "RADAMES - SAMPLE LEVEL", "EVITERNO - SECOND BOSS HALLWAY", "BACK" };
+    private bool selecting;
+    private int itemCount = 3;
+    private string targetScene;
 
     // options (the shared settings screen)
     private SettingsMenu settings;
@@ -508,11 +512,12 @@ public class TitleScreen : MonoBehaviour
         markR = MakeImage("MarkR", mainRoot, diamond, Gold).rectTransform;
         Place(markR, Vector2.zero, new Vector2(20f, 20f));
 
-        mainItems = new Text[mainLabels.Length];
-        for (int i = 0; i < mainLabels.Length; i++)
+        mainItems = new Text[4];   // 3 main entries + BACK (only shown in the level-select)
+        for (int i = 0; i < 4; i++)
         {
             int index = i;
-            Text t = MakeText("Item" + mainLabels[i], mainRoot, mainLabels[i], 62, bodyFont, TextAnchor.MiddleCenter, DimText);
+            string lab = i < mainLabels.Length ? mainLabels[i] : "BACK";
+            Text t = MakeText("Item" + lab, mainRoot, lab, 62, bodyFont, TextAnchor.MiddleCenter, DimText);
             Place(t.rectTransform, new Vector2(0f, 30f - i * 96f), new Vector2(700f, 90f));
             t.raycastTarget = true;
             var shadow = t.gameObject.AddComponent<Shadow>();
@@ -527,6 +532,25 @@ public class TitleScreen : MonoBehaviour
         markY = mainItems[0].rectTransform.anchoredPosition.y;
         markX = 150f;
         underlineW = 200f;
+        SetMenuMode(false);
+    }
+
+    // false: PLAY / OPTIONS / QUIT.  true: the level-select shown after PLAY.
+    private void SetMenuMode(bool select)
+    {
+        selecting = select;
+        mainSel = 0;
+        itemCount = select ? 4 : 3;
+        for (int i = 0; i < mainItems.Length; i++)
+        {
+            bool on = i < itemCount;
+            mainItems[i].gameObject.SetActive(on);
+            if (!on) continue;
+            mainItems[i].text = select ? selectLabels[i] : mainLabels[i];
+            mainItems[i].fontSize = select ? 44 : 62;
+            Place(mainItems[i].rectTransform, new Vector2(0f, select ? 100f - i * 90f : 30f - i * 96f), new Vector2(select ? 1400f : 700f, 90f));
+        }
+        markY = mainItems[0].rectTransform.anchoredPosition.y;
     }
 
     private void BuildOptions()
@@ -627,7 +651,13 @@ public class TitleScreen : MonoBehaviour
         int ny = NavY();
         if (ny != 0)
         {
-            mainSel = (mainSel + ny + mainItems.Length) % mainItems.Length;
+            mainSel = (mainSel + ny + itemCount) % itemCount;
+        }
+
+        if (selecting && BackPressed())
+        {
+            SetMenuMode(false);
+            return;
         }
 
         if (SubmitPressed())
@@ -638,12 +668,39 @@ public class TitleScreen : MonoBehaviour
         UpdateMainVisuals(dt);
     }
 
-    private void ActivateMain(int index)
+    private void ActivateSelect(int index)
     {
         switch (index)
         {
+            case 0:   // the start of the game: intro level
+                LevelSelect.Pending = LevelSelect.StartPoint.Normal;
+                Play(levelSceneName);
+                break;
+            case 1:   // the Radames level from its normal start
+                LevelSelect.Pending = LevelSelect.StartPoint.Normal;
+                Play("SampleScene");
+                break;
+            case 2:   // the hallway before Eviterno's fight (inside the same level)
+                LevelSelect.Pending = LevelSelect.StartPoint.Eviterno;
+                Play("SampleScene");
+                break;
+            default:
+                SetMenuMode(false);
+                break;
+        }
+    }
+
+    private void ActivateMain(int index)
+    {
+        if (selecting)
+        {
+            ActivateSelect(index);
+            return;
+        }
+        switch (index)
+        {
             case 0:
-                Play();
+                SetMenuMode(true);
                 break;
             case 1:
                 OpenOptions();
@@ -656,7 +713,7 @@ public class TitleScreen : MonoBehaviour
 
     private void UpdateMainVisuals(float dt)
     {
-        for (int i = 0; i < mainItems.Length; i++)
+        for (int i = 0; i < itemCount; i++)
         {
             bool sel = i == mainSel && stage != Stage.Loading;
             Color target = sel ? Gold : DimText;
@@ -665,7 +722,7 @@ public class TitleScreen : MonoBehaviour
             mainItems[i].rectTransform.localScale = new Vector3(s, s, 1f);
         }
 
-        Text cur = mainItems[Mathf.Clamp(mainSel, 0, mainItems.Length - 1)];
+        Text cur = mainItems[Mathf.Clamp(mainSel, 0, itemCount - 1)];
         float k = Mathf.Clamp01(dt * 14f);
         markY = Mathf.Lerp(markY, cur.rectTransform.anchoredPosition.y, k);
         float spread = cur.preferredWidth * 0.5f * 1.1f + 46f;
@@ -726,9 +783,10 @@ public class TitleScreen : MonoBehaviour
 #endif
     }
 
-    private void Play()
+    private void Play(string scene)
     {
         if (stage == Stage.Loading) return;
+        targetScene = scene;
         stage = Stage.Loading;
         StartCoroutine(LoadRoutine());
     }
@@ -749,17 +807,18 @@ public class TitleScreen : MonoBehaviour
         SetGroup(mainGroup, 0f);
         SetGroup(loadingGroup, 1f);
 
-        if (!Application.CanStreamedLevelBeLoaded(levelSceneName))
+        if (!Application.CanStreamedLevelBeLoaded(targetScene))
         {
-            Debug.LogError("TitleScreen: scene '" + levelSceneName + "' can't be loaded. Add it to the Build Profiles scene list.");
+            Debug.LogError("TitleScreen: scene '" + targetScene + "' can't be loaded. Add it to the Build Profiles scene list.");
             SetGroup(loadingGroup, 0f);
             SetFade(0f);
             if (menuMusic != null) menuMusic.volume = startVolume;
             stage = Stage.Main;
+            SetGroup(mainGroup, 1f);
             yield break;
         }
 
-        AsyncOperation op = SceneManager.LoadSceneAsync(levelSceneName);
+        AsyncOperation op = SceneManager.LoadSceneAsync(targetScene);
         op.allowSceneActivation = false;
         float shown = 0f;
         float spin = 0f;

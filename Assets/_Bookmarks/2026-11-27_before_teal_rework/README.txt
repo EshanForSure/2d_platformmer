@@ -1,0 +1,1 @@
+Bookmark taken before the teal ignition / parry rework. Scripts are .txt copies; the scene is a full copy of Assets/Scenes/SampleScene.unity.

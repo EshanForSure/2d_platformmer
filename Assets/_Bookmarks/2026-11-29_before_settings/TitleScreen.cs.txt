@@ -1,0 +1,1054 @@
+using System.Collections;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.UI;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+// The title screen. Everything on screen is built in code from a few sprites and the two Blasphemous fonts already in the
+// project, so the scene only needs this one component (its sprite slots are filled in the scene).
+//
+//   Intro   fade up from black, the title appears, embers start to drift
+//   Prompt  "PRESS ANY BUTTON"
+//   Main    PLAY / OPTIONS / QUIT      (mouse, W S / arrows / Enter, gamepad D-pad / stick / A / B)
+//   Options master volume (saved) and fullscreen; Esc / B goes back
+//   Loading fade to black, spinner, then the level is loaded
+public class TitleScreen : MonoBehaviour
+{
+    private const string VolumeKey = "MasterVolume";
+    private const string FontDir = "BlasphemousHUD/";
+
+    private enum Stage { Intro, Prompt, Main, Options, Loading }
+
+    [Header("Game")]
+    [SerializeField] private string gameTitle = "HERO KNIGHT";
+    [Tooltip("Scene loaded by PLAY. It must be in the Build Profiles scene list.")]
+    [SerializeField] private string levelSceneName = "SampleScene";
+
+    [Header("Art (Blasphemous II sprites already in the project)")]
+    [Tooltip("The far sky and the buttress silhouettes: the same two slices the level's background uses.")]
+    [SerializeField] private Sprite skyFar;
+    [SerializeField] private Sprite skyNear;
+    [Tooltip("Frames of the loading icon. Without them a simple spinning diamond is shown.")]
+    [SerializeField] private Sprite[] spinnerFrames;
+
+    [Header("Look")]
+    [SerializeField] private Color skyTint = new Color(0.9f, 0.72f, 0.72f, 1f);
+    [SerializeField] private Color midTint = new Color(0.5f, 0.3f, 0.34f, 0.95f);
+    [SerializeField] private Color nearTint = new Color(0.08f, 0.04f, 0.06f, 0.97f);
+    [SerializeField] private int emberCount = 70;
+    [Tooltip("How far the layers shift with the mouse (pixels at the screen edge, for the far layer).")]
+    [SerializeField] private float parallaxPixels = 26f;
+
+    private static readonly Color Parchment = new Color(0.93f, 0.88f, 0.76f, 1f);
+    private static readonly Color Gold = new Color(1f, 0.86f, 0.52f, 1f);
+    private static readonly Color DimText = new Color(0.93f, 0.88f, 0.76f, 0.5f);
+    private static readonly Color BloodRed = new Color(0.85f, 0.25f, 0.17f, 1f);
+
+    private Font bodyFont, titleFont;
+    private Sprite soft, vignette, line, diamond;
+
+    private RectTransform root;
+    private Image fade;
+    private CanvasGroup mainGroup, optionsGroup, loadingGroup;
+    private RectTransform mainRoot;
+
+    // backdrop
+    private RectTransform farRt, midRt, nearLeftRt, nearRightRt, fogA, fogB;
+    private Vector2 parallax;
+
+    // embers
+    private RectTransform[] emberRt;
+    private Image[] emberImg;
+    private Vector2[] emberPos;
+    private float[] emberSpeed, emberSway, emberPhase, emberLife, emberAge, emberSize;
+
+    // title
+    private Text titleText, glowText, promptText;
+    private RectTransform titleRoot;
+
+    // main menu
+    private string[] mainLabels = { "PLAY", "OPTIONS", "QUIT" };
+    private Text[] mainItems;
+    private RectTransform markL, markR, underline;
+    private int mainSel;
+
+    // options
+    private Text[] optLabels = new Text[3];
+    private Image[] optBars = new Image[3];
+    private RectTransform volumeFill, volumeBar;
+    private Text volumeValue, fullscreenValue;
+    private int optSel;
+    private float holdTimer;
+    private float lastHorizontal;
+    private float stickY;
+
+    // loading
+    private Image spinner;
+    private AudioSource menuMusic;
+
+    private Stage stage = Stage.Intro;
+    private float time;
+    private float menuShow;       // 0..1, how far the main menu has faded in
+    private float optionsShow;    // 0..1
+    private float markX;          // smoothed marker half-spread
+    private float markY;          // smoothed y of the marker / underline
+    private float underlineW;
+
+    // ------------------------------------------------------------------ setup
+
+    private void Awake()
+    {
+        Time.timeScale = 1f;
+        fullscreenOn = Screen.fullScreen;
+        Cursor.visible = true;
+        Cursor.lockState = CursorLockMode.None;
+        AudioListener.volume = Mathf.Clamp01(PlayerPrefs.GetFloat(VolumeKey, 1f));
+
+        Font builtin = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        bodyFont = Resources.Load<Font>(FontDir + "CompassPro");
+        if (bodyFont == null) bodyFont = builtin;
+        titleFont = Resources.Load<Font>(FontDir + "Blasphemy");
+        if (titleFont == null) titleFont = bodyFont;
+
+        soft = MakeSoftSprite(64, 1.7f);
+        vignette = MakeVignetteSprite();
+        line = MakeLineSprite();
+        diamond = MakeDiamondSprite();
+
+        GameObject music = GameObject.Find("MenuMusic");
+        if (music != null) menuMusic = music.GetComponent<AudioSource>();
+
+        EnsureEventSystem();
+        BuildCanvas();
+        BuildBackdrop();
+        BuildEmbers();
+        BuildVignette();
+        BuildTitle();
+        BuildMainMenu();
+        BuildOptions();
+        BuildLoading();
+        BuildFade();
+
+        SetGroup(mainGroup, 0f);
+        SetGroup(optionsGroup, 0f);
+        SetGroup(loadingGroup, 0f);
+        UpdateMainVisuals(1f);
+    }
+
+    private static void EnsureEventSystem()
+    {
+        if (EventSystem.current != null) return;
+        var go = new GameObject("EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule));
+        go.transform.SetParent(null);
+    }
+
+    private void BuildCanvas()
+    {
+        var go = new GameObject("TitleCanvas", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
+        go.transform.SetParent(transform, false);
+        var canvas = go.GetComponent<Canvas>();
+        canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+        canvas.sortingOrder = 10;
+        var scaler = go.GetComponent<CanvasScaler>();
+        scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+        scaler.referenceResolution = new Vector2(1920f, 1080f);
+        scaler.matchWidthOrHeight = 0.5f;
+        root = go.GetComponent<RectTransform>();
+
+        var black = MakeImage("Black", root, null, Color.black);
+        Stretch(black.rectTransform, 0f);
+    }
+
+    private void BuildBackdrop()
+    {
+        var holder = new GameObject("Backdrop", typeof(RectTransform)).GetComponent<RectTransform>();
+        holder.SetParent(root, false);
+        Stretch(holder, 0f);
+
+        // far sky: bigger than the screen so it can drift without showing an edge
+        Image far = MakeImage("SkyFar", holder, skyFar, skyFar != null ? skyTint : new Color(0.25f, 0.05f, 0.07f, 1f));
+        farRt = far.rectTransform;
+        float farH = 1260f;
+        float farW = skyFar != null ? farH * skyFar.rect.width / skyFar.rect.height : 2240f;
+        Place(farRt, new Vector2(0f, 20f), new Vector2(farW, farH));
+
+        // mid buttresses, centred low
+        if (skyNear != null)
+        {
+            Image mid = MakeImage("Mid", holder, skyNear, midTint);
+            midRt = mid.rectTransform;
+            float midH = 1040f;
+            Place(midRt, new Vector2(0f, -60f), new Vector2(midH * skyNear.rect.width / skyNear.rect.height, midH));
+
+            // near silhouettes framing the left and right edges
+            float nearH = 1240f;
+            float nearW = nearH * skyNear.rect.width / skyNear.rect.height;
+            Image nl = MakeImage("NearLeft", holder, skyNear, nearTint);
+            nearLeftRt = nl.rectTransform;
+            Place(nearLeftRt, new Vector2(-nearW * 0.5f - 520f, -110f), new Vector2(nearW, nearH));
+            Image nr = MakeImage("NearRight", holder, skyNear, nearTint);
+            nearRightRt = nr.rectTransform;
+            Place(nearRightRt, new Vector2(nearW * 0.5f + 520f, -110f), new Vector2(nearW, nearH));
+            nearRightRt.localScale = new Vector3(-1f, 1f, 1f);   // mirrored
+        }
+
+        // two slow banks of fog
+        Image fa = MakeImage("FogA", holder, soft, new Color(0.7f, 0.18f, 0.18f, 0.32f));
+        fogA = fa.rectTransform;
+        Place(fogA, new Vector2(0f, -380f), new Vector2(2600f, 520f));
+        Image fb = MakeImage("FogB", holder, soft, new Color(0.45f, 0.1f, 0.14f, 0.3f));
+        fogB = fb.rectTransform;
+        Place(fogB, new Vector2(300f, -250f), new Vector2(2200f, 420f));
+    }
+
+    private void BuildEmbers()
+    {
+        var holder = new GameObject("Embers", typeof(RectTransform)).GetComponent<RectTransform>();
+        holder.SetParent(root, false);
+        Stretch(holder, 0f);
+
+        int n = Mathf.Max(0, emberCount);
+        emberRt = new RectTransform[n];
+        emberImg = new Image[n];
+        emberPos = new Vector2[n];
+        emberSpeed = new float[n];
+        emberSway = new float[n];
+        emberPhase = new float[n];
+        emberLife = new float[n];
+        emberAge = new float[n];
+        emberSize = new float[n];
+
+        for (int i = 0; i < n; i++)
+        {
+            Image img = MakeImage("Ember", holder, soft, Color.white);
+            emberImg[i] = img;
+            emberRt[i] = img.rectTransform;
+            ResetEmber(i, true);
+        }
+    }
+
+    private void ResetEmber(int i, bool scatter)
+    {
+        emberPos[i] = new Vector2(Random.Range(-1000f, 1000f), scatter ? Random.Range(-560f, 560f) : Random.Range(-620f, -540f));
+        emberSpeed[i] = Random.Range(40f, 150f);
+        emberSway[i] = Random.Range(15f, 70f);
+        emberPhase[i] = Random.Range(0f, 6.28f);
+        emberLife[i] = Random.Range(6f, 14f);
+        emberAge[i] = scatter ? Random.Range(0f, emberLife[i]) : 0f;
+        emberSize[i] = Random.Range(5f, 16f);
+        var rt = emberRt[i];
+        rt.anchorMin = rt.anchorMax = rt.pivot = new Vector2(0.5f, 0.5f);
+        rt.sizeDelta = Vector2.one * emberSize[i];
+    }
+
+    private void BuildVignette()
+    {
+        Image v = MakeImage("Vignette", root, vignette, new Color(0f, 0f, 0f, 1f));
+        Stretch(v.rectTransform, 40f);
+    }
+
+    private void BuildTitle()
+    {
+        titleRoot = new GameObject("Title", typeof(RectTransform)).GetComponent<RectTransform>();
+        titleRoot.SetParent(root, false);
+        Place(titleRoot, new Vector2(0f, 270f), new Vector2(1600f, 300f));
+
+        glowText = MakeText("Glow", titleRoot, gameTitle, 150, titleFont, TextAnchor.MiddleCenter, new Color(1f, 0.4f, 0.12f, 0.3f));
+        Place(glowText.rectTransform, Vector2.zero, new Vector2(1600f, 300f));
+        var glowOutline = glowText.gameObject.AddComponent<Outline>();
+        glowOutline.effectColor = new Color(1f, 0.35f, 0.1f, 0.18f);
+        glowOutline.effectDistance = new Vector2(9f, 9f);
+
+        titleText = MakeText("TitleText", titleRoot, gameTitle, 150, titleFont, TextAnchor.MiddleCenter, Parchment);
+        Place(titleText.rectTransform, Vector2.zero, new Vector2(1600f, 300f));
+        var outline = titleText.gameObject.AddComponent<Outline>();
+        outline.effectColor = new Color(0.3f, 0.02f, 0.04f, 0.9f);
+        outline.effectDistance = new Vector2(3f, -3f);
+        var shadow = titleText.gameObject.AddComponent<Shadow>();
+        shadow.effectColor = new Color(0f, 0f, 0f, 0.85f);
+        shadow.effectDistance = new Vector2(0f, -8f);
+
+        // ornament under the title: a fading line with a diamond in the middle and one at each end
+        Image rule = MakeImage("Rule", root, line, new Color(Gold.r, Gold.g, Gold.b, 0.85f));
+        Place(rule.rectTransform, new Vector2(0f, 150f), new Vector2(900f, 6f));
+        Image mid = MakeImage("RuleMid", root, diamond, Gold);
+        Place(mid.rectTransform, new Vector2(0f, 150f), new Vector2(26f, 26f));
+        Image endL = MakeImage("RuleL", root, diamond, new Color(Gold.r, Gold.g, Gold.b, 0.7f));
+        Place(endL.rectTransform, new Vector2(-420f, 150f), new Vector2(12f, 12f));
+        Image endR = MakeImage("RuleR", root, diamond, new Color(Gold.r, Gold.g, Gold.b, 0.7f));
+        Place(endR.rectTransform, new Vector2(420f, 150f), new Vector2(12f, 12f));
+
+        promptText = MakeText("Prompt", root, "PRESS ANY BUTTON", 36, bodyFont, TextAnchor.MiddleCenter, Parchment);
+        Place(promptText.rectTransform, new Vector2(0f, -90f), new Vector2(900f, 80f));
+        var ps = promptText.gameObject.AddComponent<Shadow>();
+        ps.effectColor = new Color(0f, 0f, 0f, 0.9f);
+        ps.effectDistance = new Vector2(0f, -3f);
+
+        Text help = MakeText("Help", root, "W S / D-Pad: Select      Enter / A: Confirm      Esc / B: Back", 24, bodyFont, TextAnchor.MiddleCenter, new Color(Parchment.r, Parchment.g, Parchment.b, 0.4f));
+        Place(help.rectTransform, new Vector2(0f, -480f), new Vector2(1400f, 40f));
+    }
+
+    private void BuildMainMenu()
+    {
+        mainRoot = new GameObject("MainMenu", typeof(RectTransform), typeof(CanvasGroup)).GetComponent<RectTransform>();
+        mainRoot.SetParent(root, false);
+        Stretch(mainRoot, 0f);
+        mainGroup = mainRoot.GetComponent<CanvasGroup>();
+
+        underline = MakeImage("Underline", mainRoot, line, new Color(Gold.r, Gold.g, Gold.b, 0.6f)).rectTransform;
+        Place(underline, new Vector2(0f, -40f), new Vector2(300f, 4f));
+        markL = MakeImage("MarkL", mainRoot, diamond, Gold).rectTransform;
+        Place(markL, Vector2.zero, new Vector2(20f, 20f));
+        markR = MakeImage("MarkR", mainRoot, diamond, Gold).rectTransform;
+        Place(markR, Vector2.zero, new Vector2(20f, 20f));
+
+        mainItems = new Text[mainLabels.Length];
+        for (int i = 0; i < mainLabels.Length; i++)
+        {
+            int index = i;
+            Text t = MakeText("Item" + mainLabels[i], mainRoot, mainLabels[i], 62, bodyFont, TextAnchor.MiddleCenter, DimText);
+            Place(t.rectTransform, new Vector2(0f, 30f - i * 96f), new Vector2(700f, 90f));
+            t.raycastTarget = true;
+            var shadow = t.gameObject.AddComponent<Shadow>();
+            shadow.effectColor = new Color(0f, 0f, 0f, 0.9f);
+            shadow.effectDistance = new Vector2(0f, -4f);
+            AddEvent(t.gameObject, EventTriggerType.PointerEnter, d => { if (stage == Stage.Main) mainSel = index; });
+            AddEvent(t.gameObject, EventTriggerType.PointerClick, d => { if (stage == Stage.Main) { mainSel = index; ActivateMain(index); } });
+            mainItems[i] = t;
+        }
+
+        // start the marker on the first item
+        markY = mainItems[0].rectTransform.anchoredPosition.y;
+        markX = 150f;
+        underlineW = 200f;
+    }
+
+    private void BuildOptions()
+    {
+        var rootRt = new GameObject("Options", typeof(RectTransform), typeof(CanvasGroup)).GetComponent<RectTransform>();
+        rootRt.SetParent(root, false);
+        Stretch(rootRt, 0f);
+        optionsGroup = rootRt.GetComponent<CanvasGroup>();
+
+        Image dim = MakeImage("Dim", rootRt, null, new Color(0f, 0f, 0f, 0.62f));
+        Stretch(dim.rectTransform, 0f);
+        dim.raycastTarget = true;
+
+        // double frame: gold edge, dark fill, thin inner line
+        Image edge = MakeImage("FrameEdge", rootRt, null, new Color(Gold.r, Gold.g, Gold.b, 0.55f));
+        Place(edge.rectTransform, Vector2.zero, new Vector2(1000f, 640f));
+        Image fill = MakeImage("FrameFill", rootRt, null, new Color(0.05f, 0.02f, 0.03f, 0.96f));
+        Place(fill.rectTransform, Vector2.zero, new Vector2(992f, 632f));
+        Image inEdge = MakeImage("FrameInnerEdge", rootRt, null, new Color(Gold.r, Gold.g, Gold.b, 0.22f));
+        Place(inEdge.rectTransform, Vector2.zero, new Vector2(960f, 600f));
+        Image inFill = MakeImage("FrameInnerFill", rootRt, null, new Color(0.07f, 0.03f, 0.04f, 1f));
+        Place(inFill.rectTransform, Vector2.zero, new Vector2(956f, 596f));
+
+        Text title = MakeText("OptionsTitle", rootRt, "OPTIONS", 84, titleFont, TextAnchor.MiddleCenter, Parchment);
+        Place(title.rectTransform, new Vector2(0f, 205f), new Vector2(800f, 120f));
+        Image rule = MakeImage("OptionsRule", rootRt, line, new Color(Gold.r, Gold.g, Gold.b, 0.8f));
+        Place(rule.rectTransform, new Vector2(0f, 140f), new Vector2(700f, 5f));
+        Image ruleDot = MakeImage("OptionsRuleDot", rootRt, diamond, Gold);
+        Place(ruleDot.rectTransform, new Vector2(0f, 140f), new Vector2(20f, 20f));
+
+        float[] ys = { 50f, -50f, -170f };
+        string[] names = { "MASTER VOLUME", "FULLSCREEN", "BACK" };
+        for (int i = 0; i < 3; i++)
+        {
+            int index = i;
+            Image bar = MakeImage("RowBar" + i, rootRt, null, new Color(Gold.r, Gold.g, Gold.b, 0f));
+            Place(bar.rectTransform, new Vector2(0f, ys[i]), new Vector2(840f, 76f));
+            bar.raycastTarget = true;
+            AddEvent(bar.gameObject, EventTriggerType.PointerEnter, d => { if (stage == Stage.Options) optSel = index; });
+            AddEvent(bar.gameObject, EventTriggerType.PointerClick, d => { if (stage == Stage.Options) { optSel = index; if (index == 1) ToggleFullscreen(); else if (index == 2) CloseOptions(); } });
+            optBars[i] = bar;
+
+            TextAnchor anchor = i == 2 ? TextAnchor.MiddleCenter : TextAnchor.MiddleLeft;
+            Text label = MakeText("RowLabel" + i, rootRt, names[i], 46, bodyFont, anchor, DimText);
+            Place(label.rectTransform, new Vector2(i == 2 ? 0f : -380f, ys[i]), new Vector2(i == 2 ? 700f : 420f, 70f));
+            optLabels[i] = label;
+        }
+
+        // volume bar
+        var barBack = MakeImage("VolumeBackEdge", rootRt, null, new Color(Gold.r, Gold.g, Gold.b, 0.5f));
+        Place(barBack.rectTransform, new Vector2(110f, 50f), new Vector2(384f, 30f));
+        volumeBar = barBack.rectTransform;
+        var barIn = MakeImage("VolumeBack", rootRt, null, new Color(0.13f, 0.03f, 0.05f, 1f));
+        Place(barIn.rectTransform, new Vector2(110f, 50f), new Vector2(380f, 26f));
+        var fillImg = MakeImage("VolumeFill", rootRt, null, BloodRed);
+        volumeFill = fillImg.rectTransform;
+        volumeFill.anchorMin = volumeFill.anchorMax = new Vector2(0.5f, 0.5f);
+        volumeFill.pivot = new Vector2(0f, 0.5f);
+        volumeFill.anchoredPosition = new Vector2(110f - 190f, 50f);
+        volumeFill.sizeDelta = new Vector2(380f, 26f);
+        for (int i = 1; i < 10; i++)
+        {
+            Image tick = MakeImage("Tick" + i, rootRt, null, new Color(0f, 0f, 0f, 0.55f));
+            Place(tick.rectTransform, new Vector2(110f - 190f + 38f * i, 50f), new Vector2(2f, 26f));
+        }
+        volumeBar.GetComponent<Image>().raycastTarget = true;
+        AddEvent(volumeBar.gameObject, EventTriggerType.PointerDown, d => VolumeFromPointer(d));
+        AddEvent(volumeBar.gameObject, EventTriggerType.Drag, d => VolumeFromPointer(d));
+        volumeValue = MakeText("VolumeValue", rootRt, "100%", 40, bodyFont, TextAnchor.MiddleRight, Parchment);
+        Place(volumeValue.rectTransform, new Vector2(390f, 50f), new Vector2(160f, 60f));
+
+        fullscreenValue = MakeText("FullscreenValue", rootRt, "ON", 46, bodyFont, TextAnchor.MiddleRight, Parchment);
+        Place(fullscreenValue.rectTransform, new Vector2(380f, -50f), new Vector2(300f, 70f));
+
+        Text hint = MakeText("OptionsHint", rootRt, "A D / Left Right: Adjust      Esc / B: Back", 24, bodyFont, TextAnchor.MiddleCenter, new Color(Parchment.r, Parchment.g, Parchment.b, 0.4f));
+        Place(hint.rectTransform, new Vector2(0f, -255f), new Vector2(800f, 40f));
+
+        RefreshVolumeVisuals();
+        RefreshFullscreenVisuals();
+    }
+
+    private void BuildLoading()
+    {
+        var rt = new GameObject("Loading", typeof(RectTransform), typeof(CanvasGroup)).GetComponent<RectTransform>();
+        rt.SetParent(root, false);
+        Stretch(rt, 0f);
+        loadingGroup = rt.GetComponent<CanvasGroup>();
+
+        spinner = MakeImage("Spinner", rt, spinnerFrames != null && spinnerFrames.Length > 0 ? spinnerFrames[0] : diamond, Parchment);
+        Place(spinner.rectTransform, new Vector2(800f, -440f), new Vector2(110f, 110f));
+
+        Text label = MakeText("LoadingLabel", rt, "LOADING", 40, bodyFont, TextAnchor.MiddleRight, new Color(Parchment.r, Parchment.g, Parchment.b, 0.85f));
+        Place(label.rectTransform, new Vector2(630f, -440f), new Vector2(400f, 60f));
+    }
+
+    private void BuildFade()
+    {
+        fade = MakeImage("Fade", root, null, Color.black);
+        Stretch(fade.rectTransform, 0f);
+        fade.raycastTarget = false;
+        // the fade object has to stay above everything except the loading label, so loading is re-parented on top of it
+        loadingGroup.transform.SetAsLastSibling();
+    }
+
+    // ------------------------------------------------------------------ update
+
+    private void Update()
+    {
+        float dt = Time.unscaledDeltaTime;
+        time += dt;
+
+        AnimateBackdrop(dt);
+        AnimateEmbers(dt);
+
+        switch (stage)
+        {
+            case Stage.Intro:
+                UpdateIntro();
+                break;
+            case Stage.Prompt:
+                UpdatePrompt(dt);
+                break;
+            case Stage.Main:
+                UpdateMain(dt);
+                break;
+            case Stage.Options:
+                UpdateOptions(dt);
+                break;
+        }
+
+        AnimateTitle();
+    }
+
+    private void UpdateIntro()
+    {
+        SetFade(1f - Mathf.SmoothStep(0f, 1f, time / 1.6f));
+        float titleA = Mathf.SmoothStep(0f, 1f, (time - 0.5f) / 1.6f);
+        SetTitleAlpha(titleA);
+        promptText.color = new Color(Parchment.r, Parchment.g, Parchment.b, 0f);
+
+        if (AnyPress() && time > 0.3f)
+        {
+            time = Mathf.Max(time, 2.4f);
+        }
+        if (time >= 2.4f)
+        {
+            SetFade(0f);
+            SetTitleAlpha(1f);
+            stage = Stage.Prompt;
+        }
+    }
+
+    private void UpdatePrompt(float dt)
+    {
+        float pulse = 0.55f + 0.45f * Mathf.Sin(time * 2.4f);
+        promptText.color = new Color(Parchment.r, Parchment.g, Parchment.b, pulse);
+
+        if (AnyPress())
+        {
+            stage = Stage.Main;
+            mainSel = 0;
+        }
+    }
+
+    private void UpdateMain(float dt)
+    {
+        menuShow = Mathf.MoveTowards(menuShow, 1f, dt * 2.2f);
+        SetGroup(mainGroup, Mathf.SmoothStep(0f, 1f, menuShow));
+        mainRoot.anchoredPosition = new Vector2(0f, (1f - menuShow) * -24f);
+        promptText.color = new Color(Parchment.r, Parchment.g, Parchment.b, Mathf.Lerp(promptText.color.a, 0f, dt * 12f));
+
+        int ny = NavY();
+        if (ny != 0)
+        {
+            mainSel = (mainSel + ny + mainItems.Length) % mainItems.Length;
+        }
+
+        if (SubmitPressed())
+        {
+            ActivateMain(mainSel);
+        }
+
+        UpdateMainVisuals(dt);
+    }
+
+    private void ActivateMain(int index)
+    {
+        switch (index)
+        {
+            case 0:
+                Play();
+                break;
+            case 1:
+                OpenOptions();
+                break;
+            default:
+                Quit();
+                break;
+        }
+    }
+
+    private void UpdateMainVisuals(float dt)
+    {
+        for (int i = 0; i < mainItems.Length; i++)
+        {
+            bool sel = i == mainSel && stage != Stage.Loading;
+            Color target = sel ? Gold : DimText;
+            mainItems[i].color = Color.Lerp(mainItems[i].color, target, Mathf.Clamp01(dt * 14f));
+            float s = Mathf.Lerp(mainItems[i].rectTransform.localScale.x, sel ? 1.1f : 1f, Mathf.Clamp01(dt * 14f));
+            mainItems[i].rectTransform.localScale = new Vector3(s, s, 1f);
+        }
+
+        Text cur = mainItems[Mathf.Clamp(mainSel, 0, mainItems.Length - 1)];
+        float k = Mathf.Clamp01(dt * 14f);
+        markY = Mathf.Lerp(markY, cur.rectTransform.anchoredPosition.y, k);
+        float spread = cur.preferredWidth * 0.5f * 1.1f + 46f;
+        markX = Mathf.Lerp(markX, spread, k);
+        underlineW = Mathf.Lerp(underlineW, cur.preferredWidth * 1.1f + 110f, k);
+
+        float bob = Mathf.Sin(time * 3f) * 3f;
+        markL.anchoredPosition = new Vector2(-markX - bob, markY);
+        markR.anchoredPosition = new Vector2(markX + bob, markY);
+        underline.anchoredPosition = new Vector2(0f, markY - 44f);
+        underline.sizeDelta = new Vector2(underlineW, 4f);
+    }
+
+    private void UpdateOptions(float dt)
+    {
+        optionsShow = Mathf.MoveTowards(optionsShow, 1f, dt * 4f);
+        SetGroup(optionsGroup, Mathf.SmoothStep(0f, 1f, optionsShow));
+
+        int ny = NavY();
+        if (ny != 0)
+        {
+            optSel = (optSel + ny + 3) % 3;
+        }
+
+        // left / right: volume steps (held = repeats) or toggles fullscreen
+        float h = HorizontalValue();
+        int dir = h > 0.5f ? 1 : (h < -0.5f ? -1 : 0);
+        if (dir == 0)
+        {
+            holdTimer = 0f;
+            lastHorizontal = 0f;
+        }
+        else
+        {
+            if (lastHorizontal == 0f)
+            {
+                Adjust(dir);
+                holdTimer = 0.4f;
+            }
+            else
+            {
+                holdTimer -= dt;
+                if (holdTimer <= 0f)
+                {
+                    Adjust(dir);
+                    holdTimer = 0.08f;
+                }
+            }
+            lastHorizontal = dir;
+        }
+
+        if (SubmitPressed())
+        {
+            if (optSel == 1) ToggleFullscreen();
+            else if (optSel == 2) CloseOptions();
+        }
+        if (BackPressed())
+        {
+            CloseOptions();
+        }
+
+        for (int i = 0; i < 3; i++)
+        {
+            bool sel = i == optSel;
+            optLabels[i].color = Color.Lerp(optLabels[i].color, sel ? Gold : DimText, Mathf.Clamp01(dt * 14f));
+            Color c = optBars[i].color;
+            c.a = Mathf.Lerp(c.a, sel ? 0.12f : 0f, Mathf.Clamp01(dt * 14f));
+            optBars[i].color = c;
+        }
+        volumeValue.color = optSel == 0 ? Gold : Parchment;
+        fullscreenValue.color = optSel == 1 ? Gold : Parchment;
+    }
+
+    private void Adjust(int dir)
+    {
+        if (optSel == 0)
+        {
+            SetVolume(AudioListener.volume + dir * 0.1f);
+        }
+        else if (optSel == 1)
+        {
+            ToggleFullscreen();
+        }
+    }
+
+    // ------------------------------------------------------------- actions
+
+    private void OpenOptions()
+    {
+        stage = Stage.Options;
+        optSel = 0;
+        optionsShow = 0f;
+        holdTimer = 99f;
+        lastHorizontal = 1f;   // ignore a direction that is still held from the menu until it is let go
+    }
+
+    private void CloseOptions()
+    {
+        stage = Stage.Main;
+        SetGroup(optionsGroup, 0f);
+        PlayerPrefs.Save();
+    }
+
+    private void SetVolume(float v)
+    {
+        v = Mathf.Clamp01(Mathf.Round(v * 20f) / 20f);
+        AudioListener.volume = v;
+        PlayerPrefs.SetFloat(VolumeKey, v);
+        RefreshVolumeVisuals();
+    }
+
+    private void RefreshVolumeVisuals()
+    {
+        float v = AudioListener.volume;
+        volumeFill.sizeDelta = new Vector2(380f * v, 26f);
+        volumeValue.text = Mathf.RoundToInt(v * 100f) + "%";
+    }
+
+    private void VolumeFromPointer(BaseEventData data)
+    {
+        var p = data as PointerEventData;
+        if (p == null) return;
+        if (RectTransformUtility.ScreenPointToLocalPointInRectangle(volumeBar, p.position, null, out Vector2 local))
+        {
+            Rect r = volumeBar.rect;
+            SetVolume(Mathf.InverseLerp(r.xMin + 2f, r.xMax - 2f, local.x));
+        }
+    }
+
+    private void ToggleFullscreen()
+    {
+        fullscreenOn = !fullscreenOn;
+        Screen.fullScreen = fullscreenOn;
+        RefreshFullscreenVisuals();
+    }
+
+    private bool fullscreenOn = true;
+
+    private void RefreshFullscreenVisuals()
+    {
+        fullscreenValue.text = fullscreenOn ? "ON" : "OFF";
+    }
+
+    private void Quit()
+    {
+        PlayerPrefs.Save();
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
+    }
+
+    private void Play()
+    {
+        if (stage == Stage.Loading) return;
+        stage = Stage.Loading;
+        StartCoroutine(LoadRoutine());
+    }
+
+    private IEnumerator LoadRoutine()
+    {
+        float startVolume = menuMusic != null ? menuMusic.volume : 0f;
+        float t = 0f;
+        while (t < 1f)
+        {
+            t += Time.unscaledDeltaTime / 0.9f;
+            SetFade(Mathf.SmoothStep(0f, 1f, t));
+            SetGroup(mainGroup, 1f - Mathf.Clamp01(t * 2f));
+            if (menuMusic != null) menuMusic.volume = startVolume * (1f - Mathf.Clamp01(t));
+            yield return null;
+        }
+        SetFade(1f);
+        SetGroup(mainGroup, 0f);
+        SetGroup(loadingGroup, 1f);
+
+        if (!Application.CanStreamedLevelBeLoaded(levelSceneName))
+        {
+            Debug.LogError("TitleScreen: scene '" + levelSceneName + "' can't be loaded. Add it to the Build Profiles scene list.");
+            SetGroup(loadingGroup, 0f);
+            SetFade(0f);
+            if (menuMusic != null) menuMusic.volume = startVolume;
+            stage = Stage.Main;
+            yield break;
+        }
+
+        AsyncOperation op = SceneManager.LoadSceneAsync(levelSceneName);
+        op.allowSceneActivation = false;
+        float shown = 0f;
+        float spin = 0f;
+        while (op.progress < 0.9f || shown < 1.2f)
+        {
+            shown += Time.unscaledDeltaTime;
+            spin += Time.unscaledDeltaTime;
+            AnimateSpinner(spin);
+            yield return null;
+        }
+        op.allowSceneActivation = true;
+    }
+
+    private void AnimateSpinner(float spin)
+    {
+        if (spinnerFrames != null && spinnerFrames.Length > 0)
+        {
+            spinner.sprite = spinnerFrames[(int)(spin * 14f) % spinnerFrames.Length];
+        }
+        else
+        {
+            spinner.rectTransform.localRotation = Quaternion.Euler(0f, 0f, -spin * 180f);
+        }
+    }
+
+    // ------------------------------------------------------------ animation
+
+    private void AnimateBackdrop(float dt)
+    {
+        Vector2 target = Vector2.zero;
+        if (Mouse.current != null)
+        {
+            Vector2 m = Mouse.current.position.ReadValue();
+            target = new Vector2(m.x / Mathf.Max(1f, Screen.width) - 0.5f, m.y / Mathf.Max(1f, Screen.height) - 0.5f);
+        }
+        parallax = Vector2.Lerp(parallax, target, Mathf.Clamp01(dt * 2.5f));
+
+        float breathe = 1f + 0.015f * Mathf.Sin(time * 0.18f);
+        float idle = Mathf.Sin(time * 0.09f);
+
+        if (farRt != null)
+        {
+            farRt.anchoredPosition = new Vector2(-parallax.x * parallaxPixels * 2f + idle * 14f, 20f - parallax.y * parallaxPixels);
+            farRt.localScale = new Vector3(breathe, breathe, 1f);
+        }
+        if (midRt != null)
+        {
+            midRt.anchoredPosition = new Vector2(-parallax.x * parallaxPixels * 3.5f + idle * 24f, -60f - parallax.y * parallaxPixels * 1.5f);
+        }
+        if (nearLeftRt != null)
+        {
+            float off = -parallax.x * parallaxPixels * 6f;
+            nearLeftRt.anchoredPosition = new Vector2(nearLeftRt.anchoredPosition.x + (off - nearOffsetLeft) , nearLeftRt.anchoredPosition.y);
+            nearRightRt.anchoredPosition = new Vector2(nearRightRt.anchoredPosition.x + (off - nearOffsetLeft), nearRightRt.anchoredPosition.y);
+            nearOffsetLeft = off;
+        }
+        if (fogA != null)
+        {
+            fogA.anchoredPosition = new Vector2(Mathf.Sin(time * 0.05f) * 260f, -380f + Mathf.Sin(time * 0.13f) * 14f);
+            fogB.anchoredPosition = new Vector2(300f - Mathf.Sin(time * 0.04f + 1f) * 320f, -250f + Mathf.Sin(time * 0.11f) * 12f);
+        }
+    }
+
+    private float nearOffsetLeft;
+
+    private void AnimateEmbers(float dt)
+    {
+        for (int i = 0; i < emberRt.Length; i++)
+        {
+            emberAge[i] += dt;
+            if (emberAge[i] >= emberLife[i] || emberPos[i].y > 620f)
+            {
+                ResetEmber(i, false);
+            }
+
+            emberPos[i].y += emberSpeed[i] * dt;
+            float x = emberPos[i].x + Mathf.Sin(time * 0.8f + emberPhase[i]) * emberSway[i];
+            emberRt[i].anchoredPosition = new Vector2(x - parallax.x * 40f, emberPos[i].y);
+
+            float u = emberAge[i] / emberLife[i];
+            float fadeIn = Mathf.Clamp01(u * 8f);
+            float fadeOut = 1f - Mathf.Clamp01((u - 0.55f) / 0.45f);
+            float flicker = 0.75f + 0.25f * Mathf.Sin(time * 9f + emberPhase[i] * 3f);
+            Color c = Color.Lerp(new Color(1f, 0.72f, 0.28f), new Color(0.9f, 0.18f, 0.1f), u);
+            c.a = fadeIn * fadeOut * flicker * 0.85f * Mathf.Clamp01(1f - fade.color.a);
+            emberImg[i].color = c;
+        }
+    }
+
+    private void AnimateTitle()
+    {
+        float pulse = 0.28f + 0.14f * Mathf.Sin(time * 1.3f);
+        float a = titleText.color.a;
+        glowText.color = new Color(1f, 0.4f, 0.12f, pulse * a);
+        float scale = 1f + (1f - Mathf.SmoothStep(0f, 1f, time / 3f)) * 0.05f;
+        titleRoot.localScale = new Vector3(scale, scale, 1f);
+    }
+
+    private void SetTitleAlpha(float a)
+    {
+        titleText.color = new Color(Parchment.r, Parchment.g, Parchment.b, a);
+    }
+
+    private void SetFade(float a)
+    {
+        fade.color = new Color(0f, 0f, 0f, Mathf.Clamp01(a));
+    }
+
+    private static void SetGroup(CanvasGroup g, float alpha)
+    {
+        g.alpha = alpha;
+        g.blocksRaycasts = alpha > 0.5f;
+        g.interactable = alpha > 0.5f;
+    }
+
+    // --------------------------------------------------------------- input
+
+    private static bool AnyPress()
+    {
+        var kb = Keyboard.current;
+        if (kb != null && kb.anyKey.wasPressedThisFrame) return true;
+        var mouse = Mouse.current;
+        if (mouse != null && (mouse.leftButton.wasPressedThisFrame || mouse.rightButton.wasPressedThisFrame)) return true;
+        var pad = Gamepad.current;
+        return pad != null && (pad.buttonSouth.wasPressedThisFrame || pad.buttonEast.wasPressedThisFrame ||
+                               pad.buttonWest.wasPressedThisFrame || pad.buttonNorth.wasPressedThisFrame ||
+                               pad.startButton.wasPressedThisFrame || pad.selectButton.wasPressedThisFrame);
+    }
+
+    // -1 = up pressed this frame, +1 = down pressed this frame
+    private int NavY()
+    {
+        int v = 0;
+        var kb = Keyboard.current;
+        if (kb != null)
+        {
+            if (kb.upArrowKey.wasPressedThisFrame || kb.wKey.wasPressedThisFrame) v = -1;
+            if (kb.downArrowKey.wasPressedThisFrame || kb.sKey.wasPressedThisFrame) v = 1;
+        }
+
+        var pad = Gamepad.current;
+        if (pad != null)
+        {
+            if (pad.dpad.up.wasPressedThisFrame) v = -1;
+            if (pad.dpad.down.wasPressedThisFrame) v = 1;
+            float y = pad.leftStick.y.ReadValue();
+            if (y > 0.6f && stickY <= 0.6f) v = -1;
+            if (y < -0.6f && stickY >= -0.6f) v = 1;
+            stickY = y;
+        }
+        return v;
+    }
+
+    private static float HorizontalValue()
+    {
+        float h = 0f;
+        var kb = Keyboard.current;
+        if (kb != null)
+        {
+            if (kb.leftArrowKey.isPressed || kb.aKey.isPressed) h -= 1f;
+            if (kb.rightArrowKey.isPressed || kb.dKey.isPressed) h += 1f;
+        }
+        var pad = Gamepad.current;
+        if (pad != null)
+        {
+            h += pad.dpad.x.ReadValue();
+            float sx = pad.leftStick.x.ReadValue();
+            if (Mathf.Abs(sx) > 0.6f) h += sx;
+        }
+        return Mathf.Clamp(h, -1f, 1f);
+    }
+
+    private static bool SubmitPressed()
+    {
+        var kb = Keyboard.current;
+        if (kb != null && (kb.enterKey.wasPressedThisFrame || kb.numpadEnterKey.wasPressedThisFrame || kb.spaceKey.wasPressedThisFrame)) return true;
+        var pad = Gamepad.current;
+        return pad != null && (pad.buttonSouth.wasPressedThisFrame || pad.startButton.wasPressedThisFrame);
+    }
+
+    private static bool BackPressed()
+    {
+        var kb = Keyboard.current;
+        if (kb != null && kb.escapeKey.wasPressedThisFrame) return true;
+        var pad = Gamepad.current;
+        return pad != null && pad.buttonEast.wasPressedThisFrame;
+    }
+
+    // ------------------------------------------------------------- builders
+
+    private static Image MakeImage(string name, Transform parent, Sprite sprite, Color color)
+    {
+        var go = new GameObject(name, typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+        go.transform.SetParent(parent, false);
+        var img = go.GetComponent<Image>();
+        img.sprite = sprite;
+        img.color = color;
+        img.raycastTarget = false;
+        return img;
+    }
+
+    private static Text MakeText(string name, Transform parent, string text, int size, Font font, TextAnchor anchor, Color color)
+    {
+        var go = new GameObject(name, typeof(RectTransform), typeof(CanvasRenderer), typeof(Text));
+        go.transform.SetParent(parent, false);
+        var t = go.GetComponent<Text>();
+        t.font = font;
+        t.text = text;
+        t.fontSize = size;
+        t.alignment = anchor;
+        t.color = color;
+        t.horizontalOverflow = HorizontalWrapMode.Overflow;
+        t.verticalOverflow = VerticalWrapMode.Overflow;
+        t.raycastTarget = false;
+        return t;
+    }
+
+    private static void Stretch(RectTransform rt, float inset)
+    {
+        rt.anchorMin = Vector2.zero;
+        rt.anchorMax = Vector2.one;
+        rt.offsetMin = new Vector2(-inset, -inset);
+        rt.offsetMax = new Vector2(inset, inset);
+    }
+
+    private static void Place(RectTransform rt, Vector2 position, Vector2 size)
+    {
+        rt.anchorMin = rt.anchorMax = rt.pivot = new Vector2(0.5f, 0.5f);
+        rt.anchoredPosition = position;
+        rt.sizeDelta = size;
+    }
+
+    private static void AddEvent(GameObject go, EventTriggerType type, System.Action<BaseEventData> callback)
+    {
+        var trigger = go.GetComponent<EventTrigger>();
+        if (trigger == null) trigger = go.AddComponent<EventTrigger>();
+        var entry = new EventTrigger.Entry { eventID = type };
+        entry.callback.AddListener(d => callback(d));
+        trigger.triggers.Add(entry);
+    }
+
+    // ------------------------------------------------------ generated sprites
+
+    private static Sprite MakeSprite(Texture2D tex)
+    {
+        tex.Apply();
+        return Sprite.Create(tex, new Rect(0f, 0f, tex.width, tex.height), new Vector2(0.5f, 0.5f), 100f);
+    }
+
+    // a round soft blob: embers and fog
+    private static Sprite MakeSoftSprite(int n, float power)
+    {
+        var tex = new Texture2D(n, n, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, filterMode = FilterMode.Bilinear, name = "TitleSoft" };
+        var px = new Color32[n * n];
+        for (int y = 0; y < n; y++)
+        {
+            for (int x = 0; x < n; x++)
+            {
+                float dx = (x + 0.5f) / n * 2f - 1f;
+                float dy = (y + 0.5f) / n * 2f - 1f;
+                float a = Mathf.Pow(Mathf.Clamp01(1f - Mathf.Sqrt(dx * dx + dy * dy)), power);
+                px[y * n + x] = new Color32(255, 255, 255, (byte)(a * 255f));
+            }
+        }
+        tex.SetPixels32(px);
+        return MakeSprite(tex);
+    }
+
+    // black at the edges and corners, clear in the middle
+    private static Sprite MakeVignetteSprite()
+    {
+        const int n = 128;
+        var tex = new Texture2D(n, n, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, filterMode = FilterMode.Bilinear, name = "TitleVignette" };
+        var px = new Color32[n * n];
+        for (int y = 0; y < n; y++)
+        {
+            for (int x = 0; x < n; x++)
+            {
+                float dx = (x + 0.5f) / n * 2f - 1f;
+                float dy = (y + 0.5f) / n * 2f - 1f;
+                float d = Mathf.Sqrt(dx * dx * 0.8f + dy * dy);
+                float a = Mathf.Clamp01((d - 0.45f) / 0.85f);
+                a = a * a * 0.92f;
+                px[y * n + x] = new Color32(255, 255, 255, (byte)(a * 255f));
+            }
+        }
+        tex.SetPixels32(px);
+        return MakeSprite(tex);
+    }
+
+    // a thin horizontal rule that fades out towards both ends
+    private static Sprite MakeLineSprite()
+    {
+        const int w = 256, h = 8;
+        var tex = new Texture2D(w, h, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, filterMode = FilterMode.Bilinear, name = "TitleLine" };
+        var px = new Color32[w * h];
+        for (int y = 0; y < h; y++)
+        {
+            float vy = 1f - Mathf.Abs((y + 0.5f) / h * 2f - 1f);
+            for (int x = 0; x < w; x++)
+            {
+                float u = (x + 0.5f) / w;
+                float a = Mathf.Pow(Mathf.Sin(u * Mathf.PI), 0.7f) * Mathf.Clamp01(vy * 3f);
+                px[y * w + x] = new Color32(255, 255, 255, (byte)(a * 255f));
+            }
+        }
+        tex.SetPixels32(px);
+        return MakeSprite(tex);
+    }
+
+    private static Sprite MakeDiamondSprite()
+    {
+        const int n = 48;
+        var tex = new Texture2D(n, n, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, filterMode = FilterMode.Bilinear, name = "TitleDiamond" };
+        var px = new Color32[n * n];
+        for (int y = 0; y < n; y++)
+        {
+            for (int x = 0; x < n; x++)
+            {
+                float dx = Mathf.Abs((x + 0.5f) / n * 2f - 1f);
+                float dy = Mathf.Abs((y + 0.5f) / n * 2f - 1f);
+                float a = Mathf.Clamp01((1f - (dx + dy)) * 7f);
+                px[y * n + x] = new Color32(255, 255, 255, (byte)(a * 255f));
+            }
+        }
+        tex.SetPixels32(px);
+        return MakeSprite(tex);
+    }
+}

@@ -130,16 +130,13 @@ public partial class PlayerController : MonoBehaviour
     [Tooltip("The overhead attack's shake, hit-stop and sparks are this much stronger.")]
     [SerializeField] private float overheadImpactBoost = 1.5f;
 
-    [Header("Sword damage (testing)")]
-    [Tooltip("The normal damage of a slash (left click). Kept here so it can be switched back.")]
-    [SerializeField] private int slashDamage = 1;
-    [Tooltip("The normal damage of the overhead swing (right click) and the air attack.")]
-    [SerializeField] private int overheadDamage = 2;
-    [Tooltip("TESTING: on = every hit does One Shot Damage, so everything dies in one blow. Untick it to go back to Slash Damage / Overhead Damage above.")]
-    [SerializeField] private bool oneShotMode = true;
-    [SerializeField] private int oneShotDamage = 999999;
-    [Tooltip("Eviterno only: each hit takes this fraction of HIS max health (0.75 = three quarters). Set to 0 to use the normal / one-shot damage above.")]
-    [SerializeField, Range(0f, 1f)] private float eviternoDamageFraction = 0.75f;
+    [Header("Sword damage on bosses")]
+    [Tooltip("Damage of a normal slash (left click). Radames has 150 health and Eviterno 160, so 6 = about 25 slashes to win. Ordinary enemies (4 health) still die in one blow.")]
+    [SerializeField] private int bossSlashDamage = 6;
+    [Tooltip("Damage of the overhead power swing (every attack while ignited) and the air attack. 12 = about 13 swings.")]
+    [SerializeField] private int bossOverheadDamage = 12;
+    [Tooltip("Damage per hit on ordinary enemies (Flagellants have 4 health). 1 = four hits to kill, whichever attack you use.")]
+    [SerializeField] private int enemyHitDamage = 1;
 
     [Header("Power and Healing (shown on the HUD)")]
     [SerializeField] private float maxPower = 100f;
@@ -148,9 +145,6 @@ public partial class PlayerController : MonoBehaviour
     [Tooltip("Power spent on one heal. Max Power / Heal Cost = the heals you can hold.")]
     [SerializeField] private float healCost = 33f;
     [SerializeField] private int healAmount = 400;
-    [Tooltip("Power gained when a swing hits the boss.")]
-    [SerializeField] private float powerPerHit = 10f;
-    [SerializeField] private float powerPerOverheadHit = 18f;
     [SerializeField] private float healCooldown = 0.6f;
 
     [Header("Heal Animation (R / left shoulder)")]
@@ -198,7 +192,7 @@ public partial class PlayerController : MonoBehaviour
     [SerializeField] private ActionClip death = new ActionClip("death", 0, 15, 1.3f, 0, 15, 0.1f);
     [Tooltip("Seconds after dying before the level restarts.")]
     [SerializeField] private float respawnDelay = 2.2f;
-    [Tooltip("Testing only: H = take 1 damage, K = die, C = swap character. Switch off once real hazards exist.")]
+    [Tooltip("Testing only: H = take damage, C = swap character. (K always kills the boss you are fighting, whatever this is set to.) Switch off once real hazards exist.")]
     [SerializeField] private bool enableDebugKeys = true;
 
     [Header("Audio - Sword Swing")]
@@ -585,17 +579,18 @@ public partial class PlayerController : MonoBehaviour
             pIgnite |= keyboard.qKey.wasPressedThisFrame;
             pParry |= keyboard.fKey.wasPressedThisFrame;
 
+            if (keyboard.kKey.wasPressedThisFrame)
+            {
+                KillCurrentBoss();   // K: instantly kills the boss you are fighting (always on)
+            }
+
             if (enableDebugKeys)
             {
                 if (keyboard.hKey.wasPressedThisFrame)
                 {
                     TakeDamage(100);
                 }
-                if (keyboard.kKey.wasPressedThisFrame)
-                {
-                    Die();
-                }
-                if (keyboard.cKey.wasPressedThisFrame && spriteAnimator != null)
+if (keyboard.cKey.wasPressedThisFrame && spriteAnimator != null)
                 {
                     spriteAnimator.CycleSkin(); // swap between the characters
                 }
@@ -1354,7 +1349,6 @@ public partial class PlayerController : MonoBehaviour
                 int dmg = HitDamage();
                 boss.TakeDamage(dmg, direction.x);
                 hitBoss = true;
-                AddPower(state == State.Overhead ? powerPerOverheadHit : powerPerHit);
             }
 
             RadamesBoss radames = hit.GetComponentInParent<RadamesBoss>();
@@ -1362,7 +1356,6 @@ public partial class PlayerController : MonoBehaviour
             {
                 radames.TakeDamage(HitDamage(), direction.x);
                 hitBoss = true;
-                AddPower(state == State.Overhead ? powerPerOverheadHit : powerPerHit);
             }
 
             EviternoProjectile evOrb = hit.GetComponentInParent<EviternoProjectile>();
@@ -1377,15 +1370,13 @@ public partial class PlayerController : MonoBehaviour
             {
                 eviterno.TakeDamage(EviternoHit(eviterno), direction.x);
                 hitBoss = true;
-                AddPower(state == State.Overhead ? powerPerOverheadHit : powerPerHit);
             }
 
             FlagellantEnemy flagellant = hit.GetComponentInParent<FlagellantEnemy>();
             if (flagellant != null && !flagellant.IsDead)
             {
-                flagellant.TakeDamage(HitDamage(), direction.x);
+                flagellant.TakeDamage(EnemyHit(), direction.x);
                 hitBoss = true;
-                AddPower(state == State.Overhead ? powerPerOverheadHit : powerPerHit);
             }
         }
 
@@ -1472,14 +1463,17 @@ public partial class PlayerController : MonoBehaviour
 
     private int EviternoHit(EviternoBoss e)
     {
-        if (eviternoDamageFraction <= 0f) return HitDamage();
-        return Mathf.Max(1, Mathf.RoundToInt(e.maxHealth * eviternoDamageFraction));
+        return HitDamage();
+    }
+
+    private int EnemyHit()
+    {
+        return Mathf.Max(1, enemyHitDamage);
     }
 
     private int HitDamage()
     {
-        if (oneShotMode) return oneShotDamage;
-        return state == State.Overhead ? overheadDamage : slashDamage;
+        return state == State.Overhead ? bossOverheadDamage : bossSlashDamage;
     }
 
     public void AddPower(float amount)

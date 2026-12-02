@@ -1,0 +1,182 @@
+using UnityEngine;
+
+// Ignite mode (Q) and the right-click parry, kept in their own file so the main controller stays readable.
+//
+// Q toggles ignite mode. While it is on:
+//   - the power (fervor) bar drains smoothly, and ignite switches itself off when the power runs out
+//   - left click does the charged overhead slam instead of the plain sword slash
+//   - a fire aura burns around the player, and switching on / off each plays an effect (see IgniteFx)
+//
+// Right click is always the parry. The weapon is swung round the body, and a hit that lands during the first part of
+// the swing is turned aside: no damage, sparks, a little power gained, and a short breather of invulnerability.
+public partial class PlayerController
+{
+    [Header("Ignite Mode (Q)")]
+    [Tooltip("Power (fervor) lost per second while ignite is on. 6 = about 6 seconds from the starting power.")]
+    [SerializeField] private float igniteDrainPerSecond = 6f;
+    [Tooltip("The least power needed to switch ignite on.")]
+    [SerializeField] private float igniteMinPower = 5f;
+
+    [Header("Parry (right click)")]
+    [Tooltip("The swing animation. Type any clip name from the Sprite Animator to try another one. Its Key Frame is not used; the window below decides what is parried.")]
+    [SerializeField] private ActionClip parry = new ActionClip("heavy_air", 0, 16, 0.42f, 4, 10, 0.04f);
+    [Tooltip("Seconds from the start of the swing during which a hit is parried. After that the swing is only recovery.")]
+    [SerializeField] private float parryWindow = 0.3f;
+    [SerializeField] private float parryCooldown = 0.5f;
+    [Tooltip("Power gained for a successful parry.")]
+    [SerializeField] private float parryPowerGain = 12f;
+    [Tooltip("Seconds you can't be hurt after a parry, so a flurry of hits is turned aside as one.")]
+    [SerializeField] private float parryInvulnerable = 0.35f;
+    [SerializeField] private float parryHitStop = 0.08f;
+    [SerializeField] private float parryShake = 0.12f;
+    [SerializeField] private float parryShakeTime = 0.18f;
+
+    private bool ignited;
+    private float parryReadyTime;
+
+    public bool IsIgnited => ignited;
+    public bool IsParrying => state == State.Parry;
+    /// <summary>Seconds of ignite left at the current power.</summary>
+    public float IgniteSecondsLeft => ignited ? power / Mathf.Max(0.01f, igniteDrainPerSecond) : 0f;
+
+    /// <summary>Fired when ignite is switched on (true) or off (false).</summary>
+    public event System.Action<bool> IgniteChanged;
+    /// <summary>Fired when the parry swing starts.</summary>
+    public event System.Action ParryStarted;
+    /// <summary>Fired when a blow is parried, with the point where it was turned aside.</summary>
+    public event System.Action<Vector2> ParrySucceeded;
+
+    // --------------------------------------------------------------- ignite
+
+    private void UpdateIgnite(float dt)
+    {
+        if (state == State.Dead)
+        {
+            SetIgnited(false);
+            return;
+        }
+
+        if (pIgnite)
+        {
+            ToggleIgnite();
+        }
+
+        if (ignited)
+        {
+            // Continuous drain, so the bar on the HUD glides down. Runs out -> ignite goes out by itself.
+            power = Mathf.Max(0f, power - igniteDrainPerSecond * dt);
+            if (power <= 0.0001f)
+            {
+                power = 0f;
+                SetIgnited(false);
+            }
+        }
+    }
+
+    /// <summary>Q: switches ignite mode on or off. Returns whether it is on afterwards.</summary>
+    public bool ToggleIgnite()
+    {
+        if (state == State.Dead)
+        {
+            return false;
+        }
+
+        if (ignited)
+        {
+            SetIgnited(false);
+        }
+        else if (power >= igniteMinPower)
+        {
+            SetIgnited(true);
+        }
+
+        return ignited;
+    }
+
+    private void SetIgnited(bool on)
+    {
+        if (ignited == on)
+        {
+            return;
+        }
+
+        ignited = on;
+        IgniteChanged?.Invoke(on);
+        Raise(on ? PlayerAction.Ignite : PlayerAction.Extinguish);
+    }
+
+    // ---------------------------------------------------------------- parry
+
+    // The swing clip; falls back to the overhead clip if the configured one doesn't exist for this character.
+    private ActionClip ParryClip()
+    {
+        if (spriteAnimator != null && spriteAnimator.FrameCount(parry.clip) == 0)
+        {
+            return overhead;
+        }
+
+        parry.lengthScale = 1f;   // the parry doesn't slow down with Attack Speed
+        return parry;
+    }
+
+    private void StartParry(float move)
+    {
+        ActionClip clip = ParryClip();
+
+        // Holding a direction as you parry turns you that way, like an attack does.
+        if (Mathf.Abs(move) > 0.1f)
+        {
+            SetFacing(move > 0f);
+        }
+
+        state = State.Parry;
+        actionElapsed = 0f;
+        parryReadyTime = clock + parryCooldown;
+        jumpRequested = false;
+        landTimer = 0f;
+        // Rooted on the ground, like the other swings.
+        if (isGrounded)
+        {
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+        }
+
+        if (spriteAnimator != null)
+        {
+            spriteAnimator.HideEffects = false;
+            spriteAnimator.PlaySegment(clip.clip, clip.startFrame, clip.endFrame, clip.Duration, clip.blendIn);
+        }
+
+        PlaySwordSwingSound();
+        ParryStarted?.Invoke();
+        Raise(PlayerAction.Parry);
+    }
+
+    private void UpdateParry(float dt, float move)
+    {
+        actionElapsed += dt;
+        moveInput = Mathf.Clamp(move, -1f, 1f) * (isGrounded ? 0f : airAttackMoveMultiplier);
+        ProcessAction(move, ParryClip());
+    }
+
+    // Called by TakeDamage before any damage is taken. True = the blow was parried and does nothing.
+    private bool TryParryHit(int amount, float knockbackDirection)
+    {
+        if (state != State.Parry || actionElapsed > parryWindow)
+        {
+            return false;
+        }
+
+        invulnerableUntil = Mathf.Max(invulnerableUntil, clock + parryInvulnerable);
+        AddPower(parryPowerGain);
+
+        // knockbackDirection is where the blow would push us, so the attacker is on the other side.
+        float side = Mathf.Abs(knockbackDirection) > 0.01f ? -Mathf.Sign(knockbackDirection) : FacingDirection;
+        Vector2 spot = (Vector2)transform.position + Vector2.up * attackHeight + Vector2.right * (side * 0.7f);
+
+        CameraFollow.Shake(parryShake, parryShakeTime);
+        HeavyAttackFx.HitStop(parryHitStop);
+        ParrySucceeded?.Invoke(spot);
+        Raise(PlayerAction.ParryHit, amount);
+        return true;
+    }
+}

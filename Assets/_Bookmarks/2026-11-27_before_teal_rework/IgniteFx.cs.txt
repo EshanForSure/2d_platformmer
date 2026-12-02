@@ -1,0 +1,380 @@
+using UnityEngine;
+
+// Visual effects for ignite mode (Q) and the parry, built in code so nothing has to be wired up in the scene.
+// PlayerController adds this component to the player by itself.
+//
+//   Ignite ON  - a ring and a column of flames burst out of the body, a bright pop, an orange screen flash, the body glows
+//                orange for a moment, and a fire aura of rising embers burns around the player until it is switched off.
+//   Ignite OFF - the aura stops, a puff of smoke and a few dark cinders fall away, a cool grey flash, the body cools back.
+//   Parry      - a trail of white-gold sparks is swept once round the body while the weapon swings.
+//   Parried    - a burst of sparks, a white pop and a flash where the blow was turned aside.
+[DefaultExecutionOrder(60)]
+public class IgniteFx : MonoBehaviour
+{
+    private static readonly Color Warm = new Color(1f, 0.72f, 0.42f, 1f);
+    private static readonly Color Cool = new Color(0.62f, 0.74f, 1f, 1f);
+    private const float BodyHeight = 0.9f;   // chest height above the feet, where the effects are centred
+
+    private static Material sparkMaterial, puffMaterial;
+
+    private PlayerController player;
+    private SpriteRenderer body, weapon;
+    private ParticleSystem aura;
+    private Color pulseFrom = Color.white;
+    private float pulseStart = -999f, pulseLength = 0.4f;
+    private Color applied = Color.white;
+
+    // ------------------------------------------------------------------ setup
+
+    private void Awake()
+    {
+        player = GetComponent<PlayerController>();
+        body = GetComponent<SpriteRenderer>();
+        Transform w = transform.Find("HeavyWeapon");
+        weapon = w != null ? w.GetComponent<SpriteRenderer>() : null;
+        BuildAura();
+    }
+
+    private void OnEnable()
+    {
+        if (player == null) return;
+        player.IgniteChanged += OnIgnite;
+        player.ParryStarted += OnParryStarted;
+        player.ParrySucceeded += OnParried;
+    }
+
+    private void OnDisable()
+    {
+        if (player == null) return;
+        player.IgniteChanged -= OnIgnite;
+        player.ParryStarted -= OnParryStarted;
+        player.ParrySucceeded -= OnParried;
+    }
+
+    private static Material Spark
+    {
+        get
+        {
+            if (sparkMaterial == null) sparkMaterial = new Material(Shader.Find("Sprites/Default")) { name = "IgniteFxSpark" };
+            return sparkMaterial;
+        }
+    }
+
+    // A soft round blob (smoke, glow). The texture is made once, in code.
+    private static Material Puff
+    {
+        get
+        {
+            if (puffMaterial == null)
+            {
+                const int n = 32;
+                var tex = new Texture2D(n, n, TextureFormat.RGBA32, false) { name = "IgnitePuff", filterMode = FilterMode.Bilinear, wrapMode = TextureWrapMode.Clamp };
+                for (int y = 0; y < n; y++)
+                {
+                    for (int x = 0; x < n; x++)
+                    {
+                        float d = Vector2.Distance(new Vector2(x + 0.5f, y + 0.5f), new Vector2(n * 0.5f, n * 0.5f)) / (n * 0.5f);
+                        float a = Mathf.Clamp01(1f - d);
+                        a = a * a * (3f - 2f * a);
+                        tex.SetPixel(x, y, new Color(1f, 1f, 1f, a));
+                    }
+                }
+                tex.Apply();
+                puffMaterial = new Material(Shader.Find("Sprites/Default")) { name = "IgniteFxPuff", mainTexture = tex };
+            }
+            return puffMaterial;
+        }
+    }
+
+    // ------------------------------------------------------------------- glow
+
+    // The body (and the weapon on it) glows warm while ignited, flickering faster as the fire runs low, and pulses on every switch.
+    private void LateUpdate()
+    {
+        if (player == null || body == null) return;
+
+        Color c = Color.white;
+        if (player.IsIgnited)
+        {
+            float flicker = player.Power < 20f ? 14f : 7f;
+            c = Color.Lerp(Color.white, Warm, 0.22f + 0.12f * Mathf.Sin(Time.unscaledTime * flicker));
+        }
+
+        float t = (Time.unscaledTime - pulseStart) / pulseLength;
+        if (t >= 0f && t < 1f)
+        {
+            float k = 1f - t;
+            c = Color.Lerp(c, pulseFrom, k * k);
+        }
+
+        if (c != applied)   // only write on change, so nothing else that tints the sprite gets stomped while we're idle
+        {
+            applied = c;
+            body.color = c;
+            if (weapon != null) weapon.color = c;
+        }
+    }
+
+    private void Pulse(Color from, float seconds)
+    {
+        pulseFrom = from;
+        pulseLength = Mathf.Max(0.05f, seconds);
+        pulseStart = Time.unscaledTime;
+    }
+
+    private Vector3 Chest()
+    {
+        return transform.position + Vector3.up * BodyHeight;
+    }
+
+    // ----------------------------------------------------------------- ignite
+
+    private void OnIgnite(bool on)
+    {
+        Vector3 chest = Chest();
+
+        if (on)
+        {
+            // flame ring thrown out of the body
+            ParticleSystem ring = Make("IgniteRing", chest, null, Spark, 21);
+            var m = ring.main;
+            m.duration = 0.3f;
+            m.startLifetime = new ParticleSystem.MinMaxCurve(0.3f, 0.6f);
+            m.startSpeed = new ParticleSystem.MinMaxCurve(4f, 8f);
+            m.startSize = new ParticleSystem.MinMaxCurve(0.07f, 0.17f);
+            m.startColor = new ParticleSystem.MinMaxGradient(new Color(1f, 0.45f, 0.08f, 1f), new Color(1f, 0.92f, 0.45f, 1f));
+            m.gravityModifier = -0.3f;
+            var e = ring.emission;
+            e.rateOverTime = 0f;
+            e.SetBursts(new[] { new ParticleSystem.Burst(0f, (short)46) });
+            var s = ring.shape;
+            s.shapeType = ParticleSystemShapeType.Circle;
+            s.radius = 0.25f;
+            FadeAndShrink(ring, 1f, 0f);
+            ring.Play();
+
+            // a column of flame shooting upward
+            ParticleSystem column = Make("IgniteColumn", chest + Vector3.down * 0.4f, null, Spark, 21);
+            m = column.main;
+            m.duration = 0.3f;
+            m.startLifetime = new ParticleSystem.MinMaxCurve(0.4f, 0.8f);
+            m.startSpeed = new ParticleSystem.MinMaxCurve(5f, 10f);
+            m.startSize = new ParticleSystem.MinMaxCurve(0.06f, 0.15f);
+            m.startColor = new ParticleSystem.MinMaxGradient(new Color(1f, 0.5f, 0.1f, 1f), new Color(1f, 0.85f, 0.3f, 1f));
+            m.gravityModifier = -0.2f;
+            e = column.emission;
+            e.rateOverTime = 0f;
+            e.SetBursts(new[] { new ParticleSystem.Burst(0f, (short)26) });
+            s = column.shape;
+            s.shapeType = ParticleSystemShapeType.Cone;
+            s.angle = 16f;
+            s.radius = 0.2f;
+            s.rotation = new Vector3(-90f, 0f, 0f);   // cones point along +Z; turn it to point up
+            FadeAndShrink(column, 1f, 0f);
+            column.Play();
+
+            Pop(chest, new Color(1f, 0.7f, 0.3f, 0.85f), 2.2f, 0.22f);
+            HeavyAttackFx.ScreenFlash(new Color(1f, 0.5f, 0.1f, 0.28f), 0.4f);
+            CameraFollow.Shake(0.05f, 0.12f);
+            Pulse(new Color(1f, 0.5f, 0.15f, 1f), 0.45f);
+
+            if (aura != null) aura.Play();
+        }
+        else
+        {
+            if (aura != null) aura.Stop(true, ParticleSystemStopBehavior.StopEmitting);   // what is already in the air fades out
+
+            // a puff of grey smoke
+            ParticleSystem smoke = Make("ExtinguishSmoke", chest, null, Puff, 21);
+            var m = smoke.main;
+            m.duration = 0.3f;
+            m.startLifetime = new ParticleSystem.MinMaxCurve(0.6f, 1.1f);
+            m.startSpeed = new ParticleSystem.MinMaxCurve(0.4f, 1.4f);
+            m.startSize = new ParticleSystem.MinMaxCurve(0.3f, 0.6f);
+            m.startColor = new ParticleSystem.MinMaxGradient(new Color(0.35f, 0.35f, 0.38f, 0.5f), new Color(0.62f, 0.62f, 0.65f, 0.4f));
+            m.gravityModifier = -0.15f;
+            var e = smoke.emission;
+            e.rateOverTime = 0f;
+            e.SetBursts(new[] { new ParticleSystem.Burst(0f, (short)14) });
+            var s = smoke.shape;
+            s.shapeType = ParticleSystemShapeType.Circle;
+            s.radius = 0.35f;
+            FadeAndShrink(smoke, 1f, 1.8f);   // grows as it fades
+            smoke.Play();
+
+            // dark cinders dropping away
+            ParticleSystem cinders = Make("ExtinguishCinders", chest, null, Spark, 21);
+            m = cinders.main;
+            m.duration = 0.3f;
+            m.startLifetime = new ParticleSystem.MinMaxCurve(0.4f, 0.8f);
+            m.startSpeed = new ParticleSystem.MinMaxCurve(1f, 3f);
+            m.startSize = new ParticleSystem.MinMaxCurve(0.04f, 0.09f);
+            m.startColor = new ParticleSystem.MinMaxGradient(new Color(0.5f, 0.1f, 0.05f, 1f), new Color(0.9f, 0.35f, 0.1f, 1f));
+            m.gravityModifier = 0.8f;
+            e = cinders.emission;
+            e.rateOverTime = 0f;
+            e.SetBursts(new[] { new ParticleSystem.Burst(0f, (short)14) });
+            s = cinders.shape;
+            s.shapeType = ParticleSystemShapeType.Circle;
+            s.radius = 0.4f;
+            FadeAndShrink(cinders, 1f, 0f);
+            cinders.Play();
+
+            HeavyAttackFx.ScreenFlash(new Color(0.7f, 0.8f, 1f, 0.16f), 0.3f);
+            Pulse(Cool, 0.35f);
+        }
+    }
+
+    // A fire aura: embers drifting up around the body for as long as ignite is on. Parented to the player; the particles stay in the world.
+    private void BuildAura()
+    {
+        var go = new GameObject("IgniteAura");
+        go.transform.SetParent(transform, false);
+        go.transform.localPosition = new Vector3(0f, BodyHeight, 0f);
+
+        aura = go.AddComponent<ParticleSystem>();
+        aura.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+
+        var m = aura.main;
+        m.playOnAwake = false;
+        m.loop = true;
+        m.simulationSpace = ParticleSystemSimulationSpace.World;
+        m.maxParticles = 120;
+        m.startLifetime = new ParticleSystem.MinMaxCurve(0.45f, 0.95f);
+        m.startSpeed = new ParticleSystem.MinMaxCurve(0.3f, 1.2f);
+        m.startSize = new ParticleSystem.MinMaxCurve(0.05f, 0.14f);
+        m.startColor = new ParticleSystem.MinMaxGradient(new Color(1f, 0.4f, 0.05f, 1f), new Color(1f, 0.9f, 0.4f, 1f));
+        m.gravityModifier = -0.35f;
+
+        var e = aura.emission;
+        e.rateOverTime = 28f;
+
+        var s = aura.shape;
+        s.shapeType = ParticleSystemShapeType.Box;
+        s.scale = new Vector3(0.7f, 1.3f, 0.1f);
+
+        FadeAndShrink(aura, 1f, 0f);
+
+        var r = go.GetComponent<ParticleSystemRenderer>();
+        r.sharedMaterial = Spark;
+        r.renderMode = ParticleSystemRenderMode.Billboard;
+        r.sortingOrder = 21;
+    }
+
+    // ------------------------------------------------------------------ parry
+
+    // Sparks swept once round the body while the weapon swings (the emitter walks round a circle, leaving a fading trail).
+    private void OnParryStarted()
+    {
+        ParticleSystem sweep = Make("ParrySweep", Chest(), transform, Spark, 22);
+        var m = sweep.main;
+        m.duration = 0.3f;
+        m.startLifetime = new ParticleSystem.MinMaxCurve(0.18f, 0.3f);
+        m.startSpeed = new ParticleSystem.MinMaxCurve(0.2f, 0.8f);
+        m.startSize = new ParticleSystem.MinMaxCurve(0.07f, 0.15f);
+        m.startColor = new ParticleSystem.MinMaxGradient(new Color(1f, 1f, 1f, 1f), new Color(1f, 0.85f, 0.45f, 1f));
+        var e = sweep.emission;
+        e.rateOverTime = 170f;
+        var s = sweep.shape;
+        s.shapeType = ParticleSystemShapeType.Circle;
+        s.radius = 0.95f;
+        s.radiusThickness = 0f;   // only on the rim
+        s.arc = 360f;
+        s.arcMode = ParticleSystemShapeMultiModeValue.Loop;
+        s.arcSpeed = new ParticleSystem.MinMaxCurve(3.2f);   // about one lap during the swing
+        FadeAndShrink(sweep, 1f, 0.2f);
+        sweep.Play();
+    }
+
+    // The blow was turned aside at `spot`.
+    private void OnParried(Vector2 spot)
+    {
+        Vector3 at = new Vector3(spot.x, spot.y, 0f);
+
+        ParticleSystem sparks = Make("ParrySparks", at, null, Spark, 22);
+        var m = sparks.main;
+        m.duration = 0.3f;
+        m.startLifetime = new ParticleSystem.MinMaxCurve(0.2f, 0.45f);
+        m.startSpeed = new ParticleSystem.MinMaxCurve(5f, 12f);
+        m.startSize = new ParticleSystem.MinMaxCurve(0.06f, 0.14f);
+        m.startColor = new ParticleSystem.MinMaxGradient(new Color(1f, 1f, 1f, 1f), new Color(1f, 0.82f, 0.4f, 1f));
+        m.gravityModifier = 0.5f;
+        var e = sparks.emission;
+        e.rateOverTime = 0f;
+        e.SetBursts(new[] { new ParticleSystem.Burst(0f, (short)38) });
+        var s = sparks.shape;
+        s.shapeType = ParticleSystemShapeType.Circle;
+        s.radius = 0.05f;
+        FadeAndShrink(sparks, 1f, 0f);
+        sparks.Play();
+
+        Pop(at, new Color(1f, 1f, 1f, 0.9f), 1.3f, 0.14f);
+        HeavyAttackFx.ScreenFlash(new Color(1f, 1f, 1f, 0.2f), 0.18f);
+    }
+
+    // ---------------------------------------------------------------- helpers
+
+    // One big soft blob that flashes and is gone almost at once: the "pop" of light.
+    private static void Pop(Vector3 position, Color color, float size, float life)
+    {
+        ParticleSystem pop = Make("Pop", position, null, Puff, 22);
+        var m = pop.main;
+        m.duration = 0.1f;
+        m.startLifetime = life;
+        m.startSpeed = 0f;
+        m.startSize = size;
+        m.startColor = color;
+        var e = pop.emission;
+        e.rateOverTime = 0f;
+        e.SetBursts(new[] { new ParticleSystem.Burst(0f, (short)1) });
+        var s = pop.shape;
+        s.enabled = false;
+        FadeAndShrink(pop, 0.6f, 1.2f);
+        pop.Play();
+    }
+
+    // A one-shot particle system that destroys itself when its particles have all died.
+    private static ParticleSystem Make(string label, Vector3 position, Transform parent, Material material, int sortingOrder)
+    {
+        var go = new GameObject(label);
+        if (parent != null)
+        {
+            go.transform.SetParent(parent, false);
+            go.transform.position = position;
+        }
+        else
+        {
+            go.transform.position = new Vector3(position.x, position.y, 0f);
+        }
+
+        var ps = go.AddComponent<ParticleSystem>();
+        ps.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+
+        var main = ps.main;
+        main.playOnAwake = false;
+        main.loop = false;
+        main.simulationSpace = ParticleSystemSimulationSpace.World;
+        main.stopAction = ParticleSystemStopAction.Destroy;
+
+        var renderer = go.GetComponent<ParticleSystemRenderer>();
+        renderer.sharedMaterial = material;
+        renderer.renderMode = ParticleSystemRenderMode.Billboard;
+        renderer.sortingOrder = sortingOrder;   // in front of the body and all of its weapon / flame layers
+        return ps;
+    }
+
+    private static void FadeAndShrink(ParticleSystem ps, float startSize, float endSize)
+    {
+        var colour = ps.colorOverLifetime;
+        colour.enabled = true;
+        var gradient = new Gradient();
+        gradient.SetKeys(
+            new[] { new GradientColorKey(Color.white, 0f), new GradientColorKey(Color.white, 1f) },
+            new[] { new GradientAlphaKey(1f, 0f), new GradientAlphaKey(0.8f, 0.4f), new GradientAlphaKey(0f, 1f) });
+        colour.color = gradient;
+
+        var size = ps.sizeOverLifetime;
+        size.enabled = true;
+        size.size = new ParticleSystem.MinMaxCurve(1f, AnimationCurve.Linear(0f, startSize, 1f, endSize));
+    }
+}

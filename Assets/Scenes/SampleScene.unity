@@ -2982,17 +2982,13 @@ MonoBehaviour:
   hitShakeTime: 0.22
   hitStopTime: 0.07
   overheadImpactBoost: 1.5
-  slashDamage: 1
-  overheadDamage: 2
-  oneShotMode: 1
-  oneShotDamage: 999999
-  eviternoDamageFraction: 0.75
+  bossSlashDamage: 6
+  bossOverheadDamage: 12
+  enemyHitDamage: 1
   maxPower: 100
   power: 34
   healCost: 33
   healAmount: 400
-  powerPerHit: 10
-  powerPerOverheadHit: 18
   healCooldown: 0.6
   healAnim:
     clip: heal
@@ -11692,6 +11688,10 @@ MonoBehaviour:
   secondBossDelay: 7.5
   fadeTime: 0.6
   allowSkip: 1
+  audioOffset: 0
+  audioVolume: 1
+  subtitleOffset: 0
+  subtitleSize: 0.036
 --- !u!4 &691849541
 Transform:
   m_ObjectHideFlags: 0
@@ -23409,6 +23409,14 @@ MonoBehaviour:
   reactionScale: 0.8
   restScale: 1.25
   tellTime: 0.45
+  floatAndVanish: 1
+  hoverHeight: 3.2
+  hoverBob: 0.12
+  vanishTime: 0.22
+  relentless: 1
+  hiddenTime: 0.45
+  volleyShots: 3
+  exposeTime: 2.2
   dmgOrb: 140
   dmgBomb: 200
   dmgBolt: 210
@@ -28373,6 +28381,7 @@ MonoBehaviour:
   portalDelay: 3
   fadeOut: 0.5
   fadeIn: 1
+  hallwayStart: {x: 70, y: -1.8}
 --- !u!4 &1788190758
 Transform:
   m_ObjectHideFlags: 0

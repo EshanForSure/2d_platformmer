@@ -59,6 +59,8 @@ public class EviternoProjectile : MonoBehaviour
     public Color trailColor = new Color(1f, 0.35f, 0.45f, 0.5f);
     public float trailEvery = 0.04f;
     public float spin;
+    [Tooltip("Projectiles are removed when they leave this horizontal range (set by the boss from his arena).")]
+    public float minX = -60f, maxX = 60f;
     public Action<EviternoProjectile> onExplode;
 
     [Header("Hit-able (green) orbs can be struck back at the boss")]
@@ -153,7 +155,7 @@ public class EviternoProjectile : MonoBehaviour
         }
 
         if (!reflected && transform.position.y <= groundY + 0.25f && velocity.y <= 0f) { Explode(); return; }
-        if (Mathf.Abs(transform.position.x) > 60f || transform.position.y < groundY - 6f) Destroy(gameObject);
+        if (transform.position.x < minX || transform.position.x > maxX || transform.position.y < groundY - 6f) Destroy(gameObject);
     }
 
     private void Explode()

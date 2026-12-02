@@ -56,6 +56,23 @@ public class EviternoZone : MonoBehaviour
         if (fightLock != null) fightLock.SetActive(false);
         foreach (var g in openOnRadamesDeath) if (g != null) g.SetActive(false);
         if (showOnEnter != null) foreach (var g in showOnEnter) if (g != null) g.SetActive(false);
+        if (LevelSelect.ConsumeEviterno()) StartCoroutine(StartAtHallway());
+    }
+
+    // Title-screen level-select: skip Radames and start in the hallway just inside the crypt.
+    [Tooltip("Where the player appears when the game is started from the level-select's Eviterno option.")]
+    public Vector2 hallwayStart = new Vector2(70f, -1.8f);
+
+    private IEnumerator StartAtHallway()
+    {
+        yield return null;
+        yield return null;
+        PlayerController player = FindFirstObjectByType<PlayerController>();
+        if (player == null) yield break;
+        exitOpen = true;
+        foreach (var g in closeOnRadamesDeath) if (g != null) g.SetActive(false);
+        foreach (var g in openOnRadamesDeath) if (g != null) g.SetActive(true);
+        yield return EnterPath(player, true, hallwayStart);
     }
 
     private void Update()
@@ -120,10 +137,10 @@ public class EviternoZone : MonoBehaviour
         if (CameraFollow.Instance != null) CameraFollow.Instance.SetBounds(b.x, b.y, b.z, b.w);
     }
 
-    private IEnumerator EnterPath(PlayerController player)
+    private IEnumerator EnterPath(PlayerController player, bool instant = false, Vector2? spawn = null)
     {
         entered = true;
-        yield return Fade(0f, 1f, fadeOut);
+        if (instant) fade = 1f; else yield return Fade(0f, 1f, fadeOut);
 
         foreach (var a in silence) if (a != null) a.Stop();
         foreach (var g in hideOnEnter) if (g != null) g.SetActive(false);
@@ -136,9 +153,10 @@ public class EviternoZone : MonoBehaviour
         }
 
         Vector3 at = player.transform.position;
-        if (teleportPlayer)
+        if (teleportPlayer || spawn.HasValue)
         {
-            at = new Vector3(pathStart.x, pathStart.y, 0f);
+            Vector2 s = spawn ?? pathStart;
+            at = new Vector3(s.x, s.y, 0f);
             player.transform.position = at;
             var rb = player.GetComponent<Rigidbody2D>();
             if (rb != null) rb.linearVelocity = Vector2.zero;

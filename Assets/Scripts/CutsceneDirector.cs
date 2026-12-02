@@ -31,6 +31,15 @@ public class CutsceneDirector : MonoBehaviour
     public float fadeTime = 0.6f;
     public bool allowSkip = true;
 
+    [Header("Cutscene audio and subtitles")]
+    [Tooltip("Audio is loaded from Resources/CutsceneAudio/<clip name> (e.g. CTS01.ogg) and kept in step with the video's own clock. Seconds the audio plays LATER than the video: + delays it, - brings it forward. Use this to nudge it if it ever feels slightly early or late.")]
+    public float audioOffset = 0f;
+    [Range(0f, 1f)] public float audioVolume = 1f;
+    [Tooltip("Subtitles are loaded from Resources/CutsceneSubtitles/<clip name>.txt in SubRip (.srt) layout. Seconds the subtitles show LATER than their times.")]
+    public float subtitleOffset = 0f;
+    [Tooltip("Subtitle text height as a fraction of the screen height.")]
+    [Range(0.02f, 0.06f)] public float subtitleSize = 0.036f;
+
     private static bool startPlayed;
     private static bool busy;
 
@@ -151,6 +160,10 @@ public class CutsceneDirector : MonoBehaviour
             hint.color = new Color(1f, 1f, 1f, 0f);
         }
 
+        // ---- subtitles in the Blasphemous body font
+        Text subtitle = NewSubtitle(go.transform);
+        System.Collections.Generic.List<SubCue> cues = LoadCues(clipName);
+
         Image veil = NewImage("Veil", go.transform, new Color(0f, 0f, 0f, 0f));
         Stretch(veil.rectTransform);
 
@@ -182,6 +195,19 @@ public class CutsceneDirector : MonoBehaviour
 
         bool ended = false;
         vp.loopPointReached += _ => ended = true;
+
+        // the cutscene's own sound (the video files carry none): started and kept in step with the video clock below
+        AudioClip cutAudio = Resources.Load<AudioClip>("CutsceneAudio/" + clipName);
+        if (cutAudio != null)
+        {
+            audio.clip = cutAudio;
+            audio.loop = false;
+            audio.volume = audioVolume;
+        }
+        else
+        {
+            Debug.Log("CutsceneDirector: no audio 'Resources/CutsceneAudio/" + clipName + "' (the cutscene plays silent).");
+        }
 
         // ---- fade the game to black, pause it, start the video
         if (fromBlack) veil.color = new Color(0f, 0f, 0f, 1f);   // the caller already has the screen black
@@ -218,10 +244,13 @@ public class CutsceneDirector : MonoBehaviour
                     float a = Mathf.Clamp01((shown - 1f) / 0.6f) * Mathf.Clamp01((6f - shown) / 0.6f);
                     hint.color = new Color(1f, 1f, 1f, a * 0.7f);
                 }
+                SyncAudioAndSubtitles(vp, audio, cutAudio, subtitle, cues);
                 if (allowSkip && shown > 0.5f && SkipPressed()) break;
                 if (vp.frameCount > 0 && vp.frame >= (long)vp.frameCount - 2) break;
                 yield return null;
             }
+            subtitle.text = "";
+            if (audio.isPlaying) StartCoroutine(FadeAudio(audio, fadeTime));
             yield return FadeVeil(veil, 0f, 1f, fadeTime);
         }
         else
@@ -230,6 +259,7 @@ public class CutsceneDirector : MonoBehaviour
         }
 
         // ---- tidy up, give the game back
+        audio.Stop();
         vp.Stop();
         raw.texture = null;
         rt.Release();
@@ -251,6 +281,146 @@ public class CutsceneDirector : MonoBehaviour
         AudioListener.pause = savedPause;
         if (cutsceneRoot != null) Destroy(cutsceneRoot);
         busy = false;
+    }
+
+    // ---------------------------------------------------------------- audio + subtitles
+
+    private struct SubCue
+    {
+        public float start, end;
+        public string text;
+    }
+
+    // Keeps the sound on the video's own clock: starts it when the video reaches its time, and re-seeks it if it ever drifts.
+    // Then shows the subtitle whose time it is, fading in and out.
+    private void SyncAudioAndSubtitles(VideoPlayer vp, AudioSource audio, AudioClip clip, Text sub, System.Collections.Generic.List<SubCue> cues)
+    {
+        float t = (float)vp.time;
+
+        if (clip != null && vp.isPlaying)
+        {
+            float want = t - audioOffset;
+            if (!audio.isPlaying)
+            {
+                if (want >= 0f && want < clip.length - 0.05f)
+                {
+                    audio.time = want;
+                    audio.Play();
+                }
+            }
+            else if (Mathf.Abs(audio.time - want) > 0.12f)
+            {
+                audio.time = Mathf.Clamp(want, 0f, clip.length - 0.05f);
+            }
+        }
+
+        string line = "";
+        float alpha = 0f;
+        float st = t - subtitleOffset;
+        if (cues != null)
+        {
+            for (int i = 0; i < cues.Count; i++)
+            {
+                if (st < cues[i].start || st > cues[i].end) continue;
+                line = cues[i].text;
+                alpha = Mathf.Clamp01(Mathf.Min((st - cues[i].start) / 0.2f, (cues[i].end - st) / 0.25f));
+                break;
+            }
+        }
+        sub.text = line;
+        Color c = sub.color;
+        c.a = alpha;
+        sub.color = c;
+    }
+
+    private static IEnumerator FadeAudio(AudioSource source, float seconds)
+    {
+        float start = source != null ? source.volume : 0f;
+        float t = 0f;
+        while (t < seconds && source != null)
+        {
+            t += Time.unscaledDeltaTime;
+            source.volume = Mathf.Lerp(start, 0f, Mathf.Clamp01(t / Mathf.Max(0.01f, seconds)));
+            yield return null;
+        }
+    }
+
+    private Text NewSubtitle(Transform parent)
+    {
+        GameObject o = new GameObject("Subtitle", typeof(RectTransform), typeof(CanvasRenderer), typeof(Text));
+        o.transform.SetParent(parent, false);
+        Text t = o.GetComponent<Text>();
+        t.font = MenuUi.BodyFont;   // the Blasphemous body font, as in the game's own dialogue
+        t.fontSize = Mathf.Max(18, Mathf.RoundToInt(Screen.height * subtitleSize));
+        t.alignment = TextAnchor.LowerCenter;
+        t.color = new Color(0.93f, 0.88f, 0.76f, 0f);   // parchment
+        t.supportRichText = true;
+        t.horizontalOverflow = HorizontalWrapMode.Wrap;
+        t.verticalOverflow = VerticalWrapMode.Overflow;
+        t.raycastTarget = false;
+        t.text = "";
+        RectTransform rt = t.rectTransform;
+        rt.anchorMin = new Vector2(0.14f, 0.05f);
+        rt.anchorMax = new Vector2(0.86f, 0.25f);
+        rt.offsetMin = rt.offsetMax = Vector2.zero;
+        Shadow shadow = o.AddComponent<Shadow>();
+        shadow.effectColor = new Color(0f, 0f, 0f, 0.9f);
+        float d = Mathf.Max(1.5f, Screen.height / 540f);
+        shadow.effectDistance = new Vector2(d, -d);
+        return t;
+    }
+
+    // Reads Resources/CutsceneSubtitles/<clip>.txt written like an .srt file:
+    //   1
+    //   00:00:05,000 --> 00:00:08,500
+    //   The line (one or two rows).
+    // Lines that start with # are ignored. A missing file just means no subtitles.
+    private static System.Collections.Generic.List<SubCue> LoadCues(string clipName)
+    {
+        var cues = new System.Collections.Generic.List<SubCue>();
+        TextAsset asset = Resources.Load<TextAsset>("CutsceneSubtitles/" + clipName);
+        if (asset == null) return cues;
+
+        string[] lines = asset.text.Replace("\r", "").Split('\n');
+        int i = 0;
+        while (i < lines.Length)
+        {
+            string line = lines[i].Trim();
+            int arrow = line.IndexOf("-->", System.StringComparison.Ordinal);
+            if (arrow < 0) { i++; continue; }
+
+            float a, b;
+            if (!ParseTime(line.Substring(0, arrow), out a) || !ParseTime(line.Substring(arrow + 3), out b)) { i++; continue; }
+            i++;
+            var text = new System.Text.StringBuilder();
+            while (i < lines.Length && lines[i].Trim().Length > 0)
+            {
+                if (!lines[i].TrimStart().StartsWith("#"))
+                {
+                    if (text.Length > 0) text.Append('\n');
+                    text.Append(lines[i].Trim());
+                }
+                i++;
+            }
+            if (text.Length > 0) cues.Add(new SubCue { start = a, end = b, text = text.ToString() });
+        }
+        return cues;
+    }
+
+    // 00:01:05,250 or 00:01:05.250 or 01:05.25 -> seconds
+    private static bool ParseTime(string s, out float seconds)
+    {
+        seconds = 0f;
+        string[] parts = s.Trim().Replace(',', '.').Split(':');
+        float total = 0f;
+        for (int k = 0; k < parts.Length; k++)
+        {
+            float v;
+            if (!float.TryParse(parts[k], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out v)) return false;
+            total = total * 60f + v;
+        }
+        seconds = total;
+        return true;
     }
 
     private static IEnumerator FadeVeil(Image veil, float from, float to, float seconds)

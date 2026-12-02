@@ -28,7 +28,10 @@ public class BrainModel
 ///  3. To pick an attack it asks "if I start this attack, what will the player do, and will it hit?" for every candidate,
 ///     and favours the attack with the best expected damage (ruthlessness controls how strongly).
 ///  4. It also aims pillars and rocks where the player is predicted to be, and punishes heals.
-/// Everything is visible in the overlay (F8). F7 resets what it has learned, [ and ] change ruthlessness.
+///  PY: when the Python process (Assets/PythonBrain/radames_server.py) is reachable it takes over steps 3 and 4 (Thompson-sampling
+///      bandit + Hedge-weighted predictors + physics aim) and also watches/labels the player on its own. The net and n-gram
+///      below keep learning and are fed to Python as two of its experts. If Python is not there, everything below runs as before.
+/// Everything is visible in the overlay (F8). F7 resets what it has learned, [ and ] change ruthlessness, F6 flips Python on/off.
 /// </summary>
 [DisallowMultipleComponent]
 public class RadamesBrain : MonoBehaviour
@@ -82,6 +85,10 @@ public class RadamesBrain : MonoBehaviour
     private PlayerController player;
     private bool bound;
 
+    // PY: link to the Python process
+    private RadamesPyBridge py;
+    private int tickId;
+
     // ---- recent player behaviour
     private struct ActEv { public float t; public int c; }
     private readonly List<ActEv> actLog = new List<ActEv>();
@@ -101,6 +108,7 @@ public class RadamesBrain : MonoBehaviour
     {
         public RadamesAtk atk; public float[] xOut; public float prior;
         public float tStart, tEnd, finalizeAt; public bool hit, done;
+        public int oid;   // PY: id the Python side knows this attack by
     }
     private Outcome cur;
     private RadamesAtk curAtk;
@@ -111,6 +119,8 @@ public class RadamesBrain : MonoBehaviour
     {
         public RadamesAtk[] atk; public float[] pHit, prob; public float[][] xOut; public float[] prior;
         public float[][] dist; public int chosen; public float time; public float ruth;
+        public string src = "cs";   // PY: "cs" = old C# pick, "python-thompson" / "python-base" = Python's pick
+        public int did;
     }
     public Decision LastDecision { get; private set; }
     private Decision lastDecisionForOutcome;
@@ -156,9 +166,22 @@ public class RadamesBrain : MonoBehaviour
         return mm;
     }
 
+    // PY: the hit-belief table in the flat form Python wants (single source of truth stays here)
+    private static float[] FlatPrior()
+    {
+        var f = new float[NA * K];
+        for (int a = 0; a < NA; a++)
+            for (int k = 0; k < K; k++) f[a * K + k] = Prior[a, k];
+        return f;
+    }
+
     private void Awake()
     {
         boss = GetComponent<RadamesBoss>();
+        // PY: the bridge to the Python process (added automatically, like the brain itself)
+        py = GetComponent<RadamesPyBridge>();
+        if (py == null) py = gameObject.AddComponent<RadamesPyBridge>();
+        py.SetModelConstants(FlatPrior(), (float[])Dmg.Clone());
         if (shared == null)
         {
             if (persistAcrossSessions && TryLoad(out var loaded)) shared = loaded;
@@ -195,6 +218,7 @@ public class RadamesBrain : MonoBehaviour
             File.WriteAllText(SavePath, JsonUtility.ToJson(m));
         }
         catch (Exception e) { Debug.LogWarning("[RadamesBrain] Could not save model: " + e.Message); }
+        if (py != null) py.SendSave();   // PY
     }
 
     public void ResetModel()
@@ -207,6 +231,7 @@ public class RadamesBrain : MonoBehaviour
         accHist.Clear();
         livePred = null;
         try { if (File.Exists(SavePath)) File.Delete(SavePath); } catch (Exception) { }
+        if (py != null) py.SendReset();   // PY: Python forgets the player too
         Debug.Log("[RadamesBrain] Model reset: it knows nothing about this player now.");
     }
 
@@ -245,7 +270,11 @@ public class RadamesBrain : MonoBehaviour
             case PlayerAction.Overhead:
             case PlayerAction.AirAttack: Log(6); break;
             case PlayerAction.Damage: OnDamage(); break;
-            case PlayerAction.Death: pending.Clear(); SaveModel(); break;
+            case PlayerAction.Death:
+                pending.Clear();
+                if (py != null) py.SendClear();   // PY
+                SaveModel();
+                break;
         }
     }
 
@@ -263,6 +292,7 @@ public class RadamesBrain : MonoBehaviour
         if (c == 3) tJump = now;
         else if (c == 4) tDash = now;
         else if (c == 6) tAttack = now;
+        if (py != null) py.SendEvent(c, now);   // PY: Python does its own behaviour detection from this stream
     }
 
     private void OnDamage()
@@ -337,6 +367,25 @@ public class RadamesBrain : MonoBehaviour
         return new[] { c0, c1, c1 + "|" + lastActs[1] };
     }
 
+    // PY: the situation the Python bandit buckets on (distance, grounded, dash ready) plus a few extras
+    private PyCtx MakePyCtx()
+    {
+        var c = new PyCtx();
+        if (player == null || boss == null) return c;
+        float dx = player.transform.position.x - boss.transform.position.x;
+        c.dist = Mathf.Abs(dx);
+        c.dx = dx * (boss.FacingRight ? 1f : -1f);
+        c.vx = player.Velocity.x;
+        c.vy = player.Velocity.y;
+        c.grounded = player.IsGrounded;
+        c.dashReady = player.DashReady;
+        c.teleReady = player.TeleportReady;
+        c.healing = player.IsHealing;
+        c.hp = player.HealthFraction;
+        c.phase = boss.Phase;
+        return c;
+    }
+
     // ------------------------------------------------------------------ prediction
     private float[] PredictParts(float[] x, RadamesAtk atk, out float[] pm, out float[] pn)
     {
@@ -363,7 +412,13 @@ public class RadamesBrain : MonoBehaviour
     public float PredictX(float seconds)
     {
         float px = player != null ? player.transform.position.x : transform.position.x;
-        if (!adaptive || player == null || livePred == null || m.samples < 20) return px;
+        if (!adaptive || player == null) return px;
+
+        // PY: physics aim from Python (position + velocity * delay, clamped to the arena). Works from the first second.
+        if (py != null && py.Aim(seconds, px, player.Velocity.x, boss.arenaMinX + 1f, boss.arenaMaxX - 1f, out float ax))
+            return Mathf.Lerp(px, ax, Mathf.Clamp01(ruthlessness * 1.2f));
+
+        if (livePred == null || m.samples < 20) return px;
 
         float h = Mathf.Min(1f, seconds);
         float toBoss = Mathf.Sign(boss.transform.position.x - px);
@@ -398,13 +453,17 @@ public class RadamesBrain : MonoBehaviour
             prior = new float[n], dist = new float[n][], time = Time.time, ruth = RuthEff
         };
         var score = new float[n];
+        var pmList = new List<float[]>(n);   // PY: the net's and the n-gram's own predictions go to Python as experts
+        var pnList = new List<float[]>(n);
         float maxS = -1e9f;
 
         for (int i = 0; i < n; i++)
         {
             RadamesAtk a = cands[i];
             var x = BuildContext(a, 0.3f);
-            var dist = PredictDist(x, a);
+            var dist = PredictParts(x, a, out var pm, out var pn);
+            pmList.Add(pm);
+            pnList.Add(pn);
             float prior = 0f;
             for (int k = 0; k < K; k++) prior += dist[k] * Prior[(int)a, k];
             if (player.IsHealing) prior = Mathf.Lerp(prior, 0.92f, 0.7f);   // a heal leaves him standing still
@@ -426,9 +485,21 @@ public class RadamesBrain : MonoBehaviour
         int pick = n - 1;
         for (int i = 0; i < n; i++) { r -= d.prob[i]; if (r <= 0f) { pick = i; break; } }
         d.chosen = pick;
+
+        // PY: Python's Thompson bandit overrides the pick when it is reachable and A/B says it is in charge
+        if (py != null && py.Decide(cands, baseW, pmList, pnList, ruthlessness, MakePyCtx(), out var pd))
+        {
+            for (int i = 0; i < n; i++) { d.pHit[i] = pd.mean[i]; d.prob[i] = pd.prob[i]; }
+            d.chosen = pd.pick;
+            d.src = "python-" + pd.src;
+            d.did = pd.did;
+            d.ruth = pd.ruth;
+            RuthEff = pd.ruth;
+        }
+
         LastDecision = d;
         lastDecisionForOutcome = d;
-        return pick;
+        return d.chosen;
     }
 
     private static float Logit(float p)
@@ -452,13 +523,26 @@ public class RadamesBrain : MonoBehaviour
         curAtk = a;
         atkStart = Time.time;
         cur = new Outcome { atk = a, tStart = Time.time, prior = 0.5f };
+        int did = 0;
         var d = lastDecisionForOutcome;
         if (d != null && Time.time - d.time < 3f)
         {
             for (int i = 0; i < d.atk.Length; i++)
-                if (d.atk[i] == a) { cur.xOut = d.xOut[i]; cur.prior = d.prior[i]; break; }
+                if (d.atk[i] == a)
+                {
+                    cur.xOut = d.xOut[i]; cur.prior = d.prior[i];
+                    if (d.src != null && d.src.StartsWith("python")) did = d.did;
+                    break;
+                }
         }
         if (cur.xOut == null && player != null && livePred != null) cur.xOut = OutFeatures(livePred);
+
+        // PY: tell Python an attack started, in which situation, and whether it chose it (did > 0)
+        if (py != null && player != null && boss != null)
+        {
+            cur.oid = py.NextOid();
+            py.SendBegin(cur.oid, (int)a, did, MakePyCtx());
+        }
     }
 
     public void EndAttack()
@@ -473,6 +557,7 @@ public class RadamesBrain : MonoBehaviour
 
     public void CancelAttack()
     {
+        if (cur != null && py != null) py.SendCancel(cur.oid);   // PY
         cur = null;
         curAtk = RadamesAtk.None;
     }
@@ -491,6 +576,7 @@ public class RadamesBrain : MonoBehaviour
                 m.atkN[a] += 1f;
                 if (o.hit) m.atkHit[a] += 1f;
             }
+            if (py != null && o.oid > 0) py.SendOutcome(o.oid, o.hit);   // PY: this is the bandit's reward
             outcomes.RemoveAt(i);
         }
     }
@@ -517,6 +603,10 @@ public class RadamesBrain : MonoBehaviour
         livePred = pred;
         liveAtk = curAtk;
         pending.Enqueue(new Pend { x = x, pm = pm, pn = pn, pred = pred, t = Time.time, d0 = Mathf.Abs(pp.x - bp.x), atk = curAtk, ctx = Ctx(curAtk) });
+
+        // PY: snapshot for Python's behaviour detector, Hedge experts and aim
+        if (py != null)
+            py.SendTick(++tickId, Time.time, pp.x, bp.x, player.Velocity, (int)curAtk, el, pm, pn, boss.arenaMinX + 1f, boss.arenaMaxX - 1f);
 
         while (pending.Count > 0 && pending.Peek().t + HORIZON <= Time.time)
             Learn(pending.Dequeue());
@@ -605,7 +695,7 @@ public class RadamesBrain : MonoBehaviour
 
         float x0 = 10f, y0 = 10f, w = 340f;
         Panel(new Rect(x0 - 4f, y0 - 4f, w + 8f, 392f));
-        GUI.Label(new Rect(x0, y0, w, 20f), "RADAMÉS ADAPTIVE MODEL", title);
+        GUI.Label(new Rect(x0, y0, w, 20f), "RADAMÉS ADAPTIVE MODEL (C# net + habits)", title);
         float trust = 1f - Mathf.Exp(-m.samples / 80f);
         GUI.Label(new Rect(x0, y0 + 20f, w, 18f),
             "samples " + m.samples + "   trust " + (trust * 100f).ToString("0") + "%   ruthless " + (ruthlessness * 100f).ToString("0") + "%  [ ]", small);
@@ -632,9 +722,9 @@ public class RadamesBrain : MonoBehaviour
         else { GUI.Label(new Rect(x0, y, w, 18f), "waiting for the fight to start...", small); y += 18f; }
 
         y += 6f;
-        GUI.Label(new Rect(x0, y, w, 18f), "Last decision: chance to hit / chosen", title);
-        y += 20f;
         var d = LastDecision;
+        GUI.Label(new Rect(x0, y, w, 18f), "Last decision: chance to hit / chosen" + (d != null ? "  [" + d.src + "]" : ""), title);
+        y += 20f;
         if (d != null)
         {
             for (int i = 0; i < d.atk.Length; i++)
@@ -663,12 +753,18 @@ public class RadamesBrain : MonoBehaviour
         }
         GUI.color = Color.white;
 
+        // PY: the Python brain's own panel (Hedge weights, bandit posteriors, A/B hit rates, aim) sits to the right
+        if (py != null) py.DrawOverlay(x0 + w + 16f, y0, small, title);
+
         DrawPredictedMarker();
     }
 
     private void DrawPredictedMarker()
     {
-        if (player == null || livePred == null || Camera.main == null) return;
+        if (player == null) return;
+        // PY: when Python is aiming, show its spots instead (red = where it will aim, yellow = the other spots it covers)
+        if (py != null && py.DrawAimMarkers(small, player.transform.position.y)) return;
+        if (livePred == null || Camera.main == null) return;
         float px = PredictX(1f);
         Vector3 s = Camera.main.WorldToScreenPoint(new Vector3(px, player.transform.position.y + 1f, 0f));
         if (s.z < 0f) return;

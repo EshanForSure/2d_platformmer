@@ -756,6 +756,15 @@ public class RadamesBoss : MonoBehaviour
     }
 
     // ------------------------------------------------------------ damage, phase change, death
+    /// <summary>Kills him outright from any fighting state (the K key), ignoring his invulnerable windows.</summary>
+    public void Kill()
+    {
+        if (state == State.Dead) return;
+        health = 0;
+        flashTimer = 0.1f;
+        Die();
+    }
+
     public void TakeDamage(int amount, float knockbackDir = 0f)
     {
         if (state == State.Dead || invulnerable || amount <= 0) return;

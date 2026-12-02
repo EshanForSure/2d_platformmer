@@ -2444,7 +2444,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TitleScreen
   gameTitle: HERO KNIGHT
-  levelSceneName: SampleScene
+  levelSceneName: IntroCoffin
   skyFar: {fileID: 1852016831843912912, guid: 823fd9d5f866bde46b15e4b6b602ec8c, type: 3}
   spinnerFrames:
   - {fileID: 3124047647601253612, guid: e3a8458f708024b42b99a664cb95184c, type: 3}
@@ -4048,7 +4048,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c480c0a26b64b864ab24d47fe334a8d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  levelSceneName: SampleScene
+  levelSceneName: IntroCoffin
   mainPanel: {fileID: 968950292}
   optionsPanel: {fileID: 298816259}
   loadingLabel: {fileID: 435502151}

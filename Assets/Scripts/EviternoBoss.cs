@@ -66,6 +66,26 @@ public class EviternoBoss : MonoBehaviour
     [Tooltip("Seconds he stands and glows before each attack starts, so the next move is announced. 0 = off.")]
     [Range(0f, 1.5f)] public float tellTime = 0.45f;
 
+    [Header("Float and vanish (Blasphemous 2 style)")]
+    [Tooltip("On = the big bomb is cast from up in the air (he floats up, hovers and comes back down) and his teleports fade out and back in instead of cutting. Off = the old behaviour.")]
+    public bool floatAndVanish = false;
+    [Tooltip("How high he rises for the big bomb, in world units.")]
+    [Range(1f, 6f)] public float hoverHeight = 3.2f;
+    [Tooltip("How far he drifts up and down while he hovers.")]
+    [Range(0f, 0.5f)] public float hoverBob = 0.12f;
+    [Tooltip("Seconds the fade takes when he vanishes into a teleport.")]
+    [Range(0.05f, 0.6f)] public float vanishTime = 0.22f;
+
+    [Header("Relentless mode (harder)")]
+    [Tooltip("On = after every attack he vanishes and reappears somewhere else in the arena, and his attacks fire in wide volleys at many different spots.")]
+    public bool relentless = false;
+    [Tooltip("Seconds he stays invisible between an attack and his next appearance.")]
+    [Range(0.1f, 1.5f)] public float hiddenTime = 0.45f;
+    [Tooltip("Small bombs thrown per cast in the orb volley (two more below half health).")]
+    [Range(2, 9)] public int volleyShots = 3;
+    [Tooltip("Seconds he stays visible and hittable after each attack before he vanishes, so the player can land a hit or two.")]
+    [Range(0f, 5f)] public float exposeTime = 2.2f;
+
     [Header("Damage (player has 1000 hp)")]
     public int dmgOrb = 140;
     public int dmgBomb = 200;
@@ -91,6 +111,7 @@ public class EviternoBoss : MonoBehaviour
     private BoxCollider2D box;
     private SpriteRenderer sr;
     private RadamesAudio sfx;
+    private EviternoBrain brain;   // adaptive brain (Thompson bandit + Hedge + physics aim, via Python)
     private PlayerController player;
     private Collider2D playerCol;
     private Rigidbody2D playerRb;
@@ -285,6 +306,8 @@ public class EviternoBoss : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
         sfx = GetComponent<RadamesAudio>();
         if (sfx == null) sfx = gameObject.AddComponent<RadamesAudio>();
+        brain = GetComponent<EviternoBrain>();
+        if (brain == null) brain = gameObject.AddComponent<EviternoBrain>();
         rb.freezeRotation = true;
         rb.gravityScale = 3f;
         rb.bodyType = RigidbodyType2D.Kinematic;   // he sits on the throne until the intro ends
@@ -356,7 +379,8 @@ public class EviternoBoss : MonoBehaviour
     {
         if (!PlayerAlive) return transform.position.x;
         float vx = playerRb != null ? playerRb.linearVelocity.x : 0f;
-        return Mathf.Clamp(player.transform.position.x + vx * seconds, arenaMinX + 1f, arenaMaxX - 1f);
+        float x = Mathf.Clamp(player.transform.position.x + vx * seconds, arenaMinX + 1f, arenaMaxX - 1f);
+        return brain != null ? brain.PredictX(seconds, x) : x;   // Python's physics aim, blended with this estimate
     }
 
     private void Face(bool right)
@@ -572,7 +596,13 @@ public class EviternoBoss : MonoBehaviour
             FacePlayer();
             float dist = Mathf.Abs(PlayerDx);
             yield return PickAttack(dist);
+            if (relentless && state == State.Fighting && PlayerAlive)
+            {
+                yield return Idle(exposeTime, true);
+                if (state == State.Fighting && PlayerAlive) yield return Relocate();
+            }
             float rest = (phase == 1 ? UnityEngine.Random.Range(1.0f, 1.6f) : UnityEngine.Random.Range(0.7f, 1.2f)) * attackGap * restScale;
+            if (relentless) rest *= 0.45f;
             yield return Idle(rest, true);
         }
     }
@@ -601,14 +631,21 @@ public class EviternoBoss : MonoBehaviour
         if (phase == 2) Add(Atk.RedChain, RedChain, 1.6f);
 
         for (int i = 0; i < ids.Count; i++) if (ids[i] == lastAtk && ids.Count > 1) w[i] *= 0.15f;
-        float total = 0f;
-        foreach (float x in w) total += x;
-        float r = UnityEngine.Random.value * total;
-        int pick = w.Count - 1;
-        for (int i = 0; i < w.Count; i++) { r -= w[i]; if (r <= 0f) { pick = i; break; } }
+        int pick;
+        if (brain != null) pick = brain.Choose(ids, w);   // bandit when Python is up, otherwise the same weighted dice
+        else
+        {
+            float total = 0f;
+            foreach (float x in w) total += x;
+            float r = UnityEngine.Random.value * total;
+            pick = w.Count - 1;
+            for (int i = 0; i < w.Count; i++) { r -= w[i]; if (r <= 0f) { pick = i; break; } }
+        }
         lastAtk = ids[pick];
         yield return Tell();
+        if (brain != null) brain.BeginAttack(ids[pick]);
         yield return acts[pick]();
+        if (brain != null) brain.EndAttack();
     }
 
     // A short, visible pause before each attack so the player can see one is coming.
@@ -640,7 +677,92 @@ public class EviternoBoss : MonoBehaviour
     }
 
     // ------------------------------------------------------------ teleporting
-    private IEnumerator TeleportTo(float x)
+    // ------------------------------------------------------------ floating and vanishing
+    private bool hovering;
+    private float hoverTopY, hoverRestY;
+
+    private void EndHover()
+    {
+        if (!hovering) return;
+        hovering = false;
+        rb.gravityScale = 3f;
+    }
+
+    private void HoverBob()
+    {
+        if (!hovering) return;
+        float y = hoverTopY + Mathf.Sin(Time.time * 3.2f) * hoverBob;
+        transform.position = new Vector3(transform.position.x, y, 0f);
+        rb.linearVelocity = Vector2.zero;
+    }
+
+    private void HoverIdleSprite()
+    {
+        var idle = Frames(phase == 1 ? "mIdle" : "sIdle");
+        if (idle == null || idle.Length == 0) return;
+        idleT += Time.deltaTime;
+        sr.sprite = idle[Mathf.FloorToInt(idleT * 10f) % idle.Length];
+    }
+
+    // He lifts off the floor and hangs in the air, drifting gently, so the big bomb is cast from above.
+    private IEnumerator HoverUp()
+    {
+        float baseY = transform.position.y;
+        hoverRestY = baseY;
+        hoverTopY = baseY + hoverHeight;
+        hovering = true;
+        rb.gravityScale = 0f;
+        rb.linearVelocity = Vector2.zero;
+        Snd(RadamesAudio.Id.ChargeWarn, 0.7f, 0.9f);
+        EviternoFx.Shock(transform.position + Vector3.up * 0.15f, Red, 0.5f, 3f, 0.3f);
+        EviternoFx.Dust(transform.position + Vector3.up * 0.1f, 6, Rock, 1.4f, 1.2f);
+        float dur = 0.7f / TempoNow, t = 0f;
+        while (t < dur)
+        {
+            t += Time.deltaTime;
+            float k = Mathf.SmoothStep(0f, 1f, t / dur);
+            transform.position = new Vector3(transform.position.x, Mathf.Lerp(baseY, hoverTopY, k), 0f);
+            rb.linearVelocity = Vector2.zero;
+            FacePlayer();
+            HoverIdleSprite();
+            yield return null;
+        }
+    }
+
+    private IEnumerator HoverDown()
+    {
+        if (!hovering) yield break;
+        float from = transform.position.y, dur = 0.45f / TempoNow, t = 0f;
+        while (t < dur)
+        {
+            t += Time.deltaTime;
+            float k = Mathf.Clamp01(t / dur);
+            transform.position = new Vector3(transform.position.x, Mathf.Lerp(from, hoverRestY, k * k), 0f);
+            rb.linearVelocity = Vector2.zero;
+            HoverIdleSprite();
+            yield return null;
+        }
+        transform.position = new Vector3(transform.position.x, hoverRestY, 0f);
+        EndHover();
+        Snd(RadamesAudio.Id.SlamImpact, 0.5f, 1.1f);
+        EviternoFx.Dust(transform.position + Vector3.up * 0.1f, 6, Rock, 1.4f, 1.2f);
+        Shake(0.1f, 0.2f);
+    }
+
+    // Fades his body in or out (used when he vanishes into a teleport).
+    private IEnumerator FadeBody(float from, float to, float dur)
+    {
+        float t = 0f;
+        while (t < dur)
+        {
+            t += Time.deltaTime;
+            sr.color = new Color(1f, 1f, 1f, Mathf.Lerp(from, to, t / dur));
+            yield return null;
+        }
+        sr.color = new Color(1f, 1f, 1f, to);
+    }
+
+    private IEnumerator TeleportTo(float x, float hiddenExtra = 0f)
     {
         x = Mathf.Clamp(x, arenaMinX + 1.6f, arenaMaxX - 1.6f);
         StopMoving();
@@ -649,16 +771,16 @@ public class EviternoBoss : MonoBehaviour
         {
             Fx("mTele", transform.position, 24f, 1f, FlipNow, false, 11);
             EviternoFx.Flash(transform.position + Vector3.up, Red, 3.2f, 0.3f);
-            yield return new WaitForSeconds(0.12f);
+            if (floatAndVanish) yield return FadeBody(1f, 0f, vanishTime); else yield return new WaitForSeconds(0.12f);
             sr.enabled = false;
-            yield return new WaitForSeconds(0.2f);
+            yield return new WaitForSeconds(0.2f + hiddenExtra);
             transform.position = new Vector3(x, transform.position.y, 0f);
             FacePlayer();
             Fx("mTeleFront", transform.position, 24f, 1f, FlipNow, false, 11);
             EviternoFx.Flash(transform.position + Vector3.up, Red, 3.6f, 0.35f);
             EviternoFx.Sparks(transform.position + Vector3.up, 0f, 8, Red, 6f);
             sr.enabled = true;
-            yield return new WaitForSeconds(0.1f);
+            if (floatAndVanish) yield return FadeBody(0f, 1f, vanishTime * 0.8f); else yield return new WaitForSeconds(0.1f);
         }
         else
         {
@@ -666,7 +788,7 @@ public class EviternoBoss : MonoBehaviour
             EviternoFx.Flash(transform.position + Vector3.up, Cyan, 2.6f, 0.3f);
             yield return Anim("sTele", 40f);
             sr.enabled = false;
-            yield return new WaitForSeconds(0.12f);
+            yield return new WaitForSeconds(0.12f + hiddenExtra);
             transform.position = new Vector3(x, transform.position.y, 0f);
             FacePlayer();
             sr.enabled = true;
@@ -675,6 +797,26 @@ public class EviternoBoss : MonoBehaviour
             yield return Anim("sTele", 40f, null, null, true);
         }
         StopMoving();
+    }
+
+    // Relentless mode: after every attack he fades away, stays hidden for a moment (and cannot be hit) and appears somewhere else.
+    private IEnumerator Relocate()
+    {
+        float cur = transform.position.x;
+        float px = PlayerAlive ? player.transform.position.x : 0f;
+        float lo = arenaMinX + 2f, hi = arenaMaxX - 2f;
+        float best = Mathf.Clamp(cur + (cur < (lo + hi) * 0.5f ? 8f : -8f), lo, hi);
+        for (int i = 0; i < 16; i++)
+        {
+            float x = UnityEngine.Random.Range(lo, hi);
+            if (Mathf.Abs(x - cur) < 6f || Mathf.Abs(x - px) < 3.5f) continue;
+            best = x;
+            break;
+        }
+        bool wasInvulnerable = invulnerable;
+        invulnerable = true;
+        yield return TeleportTo(best, hiddenTime);
+        invulnerable = wasInvulnerable;
     }
 
     // The side of the player that has the most room, a few units away.
@@ -702,6 +844,7 @@ public class EviternoBoss : MonoBehaviour
         p.damage = dmg;
         p.radius = radius;
         p.groundY = groundY;
+        p.minX = arenaMinX - 14f; p.maxX = arenaMaxX + 14f;
         p.fps = fps;
         p.onExplode = onExplode;
         if (scale > 0.45f) p.trailColor = new Color(0f, 0f, 0f, 0f);
@@ -779,8 +922,21 @@ public class EviternoBoss : MonoBehaviour
                 {
                     fired = true;
                     EviternoFx.Sparks(Hand, Dir, 8, Red, 6f);
-                    float off = (idx - (n - 1) * 0.5f) * 2.6f;
-                    Lob(Frames("bombSmall"), 0.35f, 0.85f, off, dmgOrb, 0.75f, 22f, p => Explosion(p.transform.position.x, 0.7f, dmgOrb));
+                    if (relentless)
+                    {
+                        int shots = health < maxHealth * 0.5f ? volleyShots + 1 : volleyShots;
+                        for (int s = 0; s < shots; s++)
+                        {
+                            float spread = (s - (shots - 1) * 0.5f) * 3.1f + UnityEngine.Random.Range(-0.9f, 0.9f);
+                            float fl = 0.8f + 0.13f * s + UnityEngine.Random.Range(0f, 0.18f);
+                            Lob(Frames("bombSmall"), 0.35f, fl, spread, dmgOrb, 0.75f, 22f, p => Explosion(p.transform.position.x, 0.7f, dmgOrb));
+                        }
+                    }
+                    else
+                    {
+                        float off = (idx - (n - 1) * 0.5f) * 2.6f;
+                        Lob(Frames("bombSmall"), 0.35f, 0.85f, off, dmgOrb, 0.75f, 22f, p => Explosion(p.transform.position.x, 0.7f, dmgOrb));
+                    }
                 }
             });
         }
@@ -790,8 +946,9 @@ public class EviternoBoss : MonoBehaviour
     private IEnumerator BigBomb()
     {
         FacePlayer();
+        if (floatAndVanish) yield return HoverUp();
         bool fired = false;
-        yield return Anim("mAtk0102", 11f, f => StopMoving(), f =>
+        yield return Anim("mAtk0102", 11f, f => { StopMoving(); HoverBob(); }, f =>
         {
             if (f == 2 || f == 4) EviternoFx.Converge(Hand, new Color(1f, 0.55f, 0.2f, 1f), 10, 2.2f, 0.45f);
             if (f == 5) { Snd(RadamesAudio.Id.OrbCast, 1f, 0.8f); EviternoFx.Flash(Hand, new Color(1f, 0.5f, 0.2f, 0.9f), 3.0f, 0.7f); }
@@ -801,8 +958,10 @@ public class EviternoBoss : MonoBehaviour
                 EviternoFx.Sparks(Hand, Dir, 12, new Color(1f, 0.55f, 0.25f, 1f), 8f);
                 Shake(0.1f, 0.2f);
                 Lob(Frames("bombBig"), 0.55f, 1.25f, 0f, dmgBomb, 1.1f, 24f, p => { Explosion(p.transform.position.x, 1.45f, dmgBomb); StartCoroutine(FlameWave(p.transform.position.x)); });
+                if (relentless) for (int s = 0; s < 2; s++) Lob(Frames("bombSmall"), 0.35f, 0.9f + 0.15f * s, (s % 2 == 0 ? -1f : 1f) * (4.5f + 2.2f * (s / 2)), dmgOrb, 0.75f, 22f, p => Explosion(p.transform.position.x, 0.7f, dmgOrb));
             }
         });
+        if (floatAndVanish) yield return HoverDown();
     }
 
     // Staff raised: red lightning warns on the floor, then strikes down a column (more of them as he gets hurt).
@@ -820,6 +979,7 @@ public class EviternoBoss : MonoBehaviour
                 StartCoroutine(BoltStrike(px, 0.95f));
                 if (health < maxHealth * 0.85f) StartCoroutine(BoltStrike(px + 3.6f, 1.2f));
                 if (health < maxHealth * 0.65f) StartCoroutine(BoltStrike(px - 3.6f, 1.45f));
+                if (relentless) StartCoroutine(BoltStrike(UnityEngine.Random.Range(arenaMinX + 1.5f, arenaMaxX - 1.5f), 1.4f));
             }
         });
     }
@@ -1076,6 +1236,7 @@ public class EviternoBoss : MonoBehaviour
             float x = Mathf.Clamp(px + (k - (count - 1) * 0.5f) * spacing, arenaMinX + 1f, arenaMaxX - 1f);
             SpawnPenance(x, (0.85f + 0.2f * k) / TempoNow);
         }
+        if (relentless) for (int j = 0; j < 1; j++) SpawnPenance(UnityEngine.Random.Range(arenaMinX + 1f, arenaMaxX - 1f), (1.0f + 0.25f * j) / TempoNow);
     }
 
     private void SpawnPenance(float x, float warn)
@@ -1228,6 +1389,7 @@ public class EviternoBoss : MonoBehaviour
         p.damage = dmgOrb + 20;
         p.radius = 0.6f;
         p.groundY = groundY;
+        p.minX = arenaMinX - 14f; p.maxX = arenaMaxX + 14f;
         p.hittable = true;
         p.owner = this;
         p.trailColor = new Color(0.5f, 1f, 0.55f, 0.45f);
@@ -1295,6 +1457,15 @@ public class EviternoBoss : MonoBehaviour
     }
 
     // ------------------------------------------------------------ damage, phase change, death
+    /// <summary>Kills him outright from any fighting state (the K key), ignoring his invulnerable windows.</summary>
+    public void Kill()
+    {
+        if (state == State.Dead) return;
+        health = 0;
+        flashTimer = 0.1f;
+        Die();
+    }
+
     public void TakeDamage(int amount, float knockbackDir = 0f)
     {
         if (state == State.Dead || invulnerable || amount <= 0) return;
@@ -1308,6 +1479,7 @@ public class EviternoBoss : MonoBehaviour
 
         if (phase == 1 && state == State.Fighting && health <= Mathf.RoundToInt(maxHealth * phaseTwoAt))
         {
+            if (brain != null) brain.CancelAttack();
             StopAllCoroutines();   // also kills side routines (waves, pillar volleys, chains) so nothing keeps hitting during the transition
             if (overlay != null) overlay.color = new Color(0f, 0f, 0f, 0f);
             StartCoroutine(PhaseChange());
@@ -1364,6 +1536,7 @@ public class EviternoBoss : MonoBehaviour
     private void RecoverLoop()
     {
         Debug.LogWarning("EviternoBoss: attack stalled, recovering to idle");
+        if (brain != null) brain.CancelAttack();
         StopAllCoroutines();
         ClearHazards();
         sr.enabled = true;
@@ -1378,6 +1551,7 @@ public class EviternoBoss : MonoBehaviour
 
     private void ClearHazards()
     {
+        EndHover();
         foreach (var o in UnityEngine.Object.FindObjectsByType<EviternoProjectile>(FindObjectsInactive.Exclude)) Destroy(o.gameObject);
         foreach (var o in UnityEngine.Object.FindObjectsByType<EviternoStrike>(FindObjectsInactive.Exclude)) Destroy(o.gameObject);
         foreach (var o in UnityEngine.Object.FindObjectsByType<EviternoGhost>(FindObjectsInactive.Exclude)) Destroy(o.gameObject);
@@ -1388,6 +1562,7 @@ public class EviternoBoss : MonoBehaviour
     private void Die()
     {
         state = State.Dead;
+        if (brain != null) brain.CancelAttack();
         invulnerable = true;
         StopAllCoroutines();
         ClearHazards();

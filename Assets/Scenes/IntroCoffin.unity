@@ -803,6 +803,7 @@ MonoBehaviour:
   overheadDamage: 2
   oneShotMode: 1
   oneShotDamage: 999999
+  eviternoDamageFraction: 0.75
   maxPower: 100
   power: 34
   healCost: 33
@@ -4816,6 +4817,10 @@ MonoBehaviour:
   kneelTime: 2.2
   handoverTime: 0.6
   startHealth: 0.5
+  playStartCutscenes: 1
+  startCutscenes:
+  - CTS01
+  - CTS03
   nextScene: TutorialMap
   exitX: 38
 --- !u!4 &876860393

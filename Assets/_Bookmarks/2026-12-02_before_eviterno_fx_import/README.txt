@@ -1,0 +1,1 @@
+Bookmark taken before importing the standalone EviternoArena scene's Eviterno attack effects into the SampleScene Eviterno (plus float/disappear behaviour). Scripts (Eviterno*.cs) are .txt copies; SampleScene.unity and EviternoArena.unity are full copies of Assets/Scenes/.
