@@ -10,7 +10,7 @@ using UnityEngine.Video;
 ///
 ///   - startCutscenes (empty by default): CTS01 and CTS03 are played by IntroSequence, between the main menu and the intro level
 ///   - CTS108 after Radamés (first boss) is defeated
-///   - CTS17 after Eviterno (second boss) is defeated
+///   - CTS17 after Eviterno (second boss) is defeated, followed by the end credits (EndCredits) and the return to the main menu
 ///
 /// Everything is found automatically, so the scene only needs this one component on any object.
 /// Enter (or gamepad Y) skips the clip that is playing.
@@ -30,6 +30,10 @@ public class CutsceneDirector : MonoBehaviour
     [Tooltip("Seconds to fade to / from black around each clip.")]
     public float fadeTime = 0.6f;
     public bool allowSkip = true;
+
+    [Header("End credits")]
+    [Tooltip("After Eviterno's cutscene the end credits roll, then this scene is loaded. Empty = no credits (the game just carries on).")]
+    public string creditsReturnScene = "MainMenu";
 
     [Header("Cutscene audio and subtitles")]
     [Tooltip("Audio is loaded from Resources/CutsceneAudio/<clip name> (e.g. CTS01.ogg) and kept in step with the video's own clock. Seconds the audio plays LATER than the video: + delays it, - brings it forward. Use this to nudge it if it ever feels slightly early or late.")]
@@ -89,7 +93,7 @@ public class CutsceneDirector : MonoBehaviour
             FirstBossCutscenePending = false;
         }
         if (eviterno != null && !string.IsNullOrEmpty(secondBossCutscene))
-            StartCoroutine(AfterDeath(() => eviterno.IsDead, secondBossDelay, secondBossCutscene));
+            StartCoroutine(AfterDeath(() => eviterno.IsDead, secondBossDelay, secondBossCutscene, false, true));
 
         if (!startPlayed)
         {
@@ -100,17 +104,20 @@ public class CutsceneDirector : MonoBehaviour
         }
     }
 
-    private IEnumerator AfterDeath(System.Func<bool> isDead, float delay, string clip, bool firstBoss = false)
+    private IEnumerator AfterDeath(System.Func<bool> isDead, float delay, string clip, bool firstBoss = false, bool endsGame = false)
     {
         while (!isDead()) yield return null;
         yield return new WaitForSeconds(delay);
-        yield return Play(clip);
+        bool credits = endsGame && !string.IsNullOrEmpty(creditsReturnScene);
+        yield return Play(clip, false, credits);   // credits: the cutscene's closing black hands straight over to the credits
         if (firstBoss)
         {
             FirstBossCutscenePending = false;
             PlayerController.UnlockDoubleJump();           // the reward for Radamés
             AbilityUnlockPopup.ShowDoubleJump();           // and the banner that tells the player about it
         }
+        if (credits)
+            yield return EndCredits.Run(creditsReturnScene);   // "Thanks for playing" + the team, then back to the main menu
     }
 
     public IEnumerator Play(string clipName, bool fromBlack = false, bool endBlack = false)
